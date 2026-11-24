@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-v="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<script src="gate.js"></script>
+<title>המכשיר – עיצוב לדוגמה</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן הראשי</a>
+
+<!-- אייקונים -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 5h3"/><path d="M11 19h2"/></symbol>
+  <symbol id="i-kosher" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2"/><rect x="8.5" y="4.5" width="7" height="5" rx="1"/><path d="M9 12.5h.01M12 12.5h.01M15 12.5h.01M9 15.5h.01M12 15.5h.01M15 15.5h.01M9 18.5h.01M12 18.5h.01M15 18.5h.01"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20l-2-4H4z"/></symbol>
+  <symbol id="i-watch" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 6l.6-4h4.8l.6 4M9 18l.6 4h4.8l.6-4M12 10v2.5l1.5 1"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v5M15 2v5"/><rect x="6" y="7" width="12" height="7" rx="2"/><path d="M12 14v3a3 3 0 0 1-3 3H7"/></symbol>
+  <symbol id="i-recycle" viewBox="0 0 24 24"><path d="M7 19H4.8a1.8 1.8 0 0 1-1.6-2.7L6 11.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.6-2.7l-1.2-2"/><path d="M14 16l-3 3 3 3"/><path d="M8.3 7.5l1.1-1.9a1.8 1.8 0 0 1 3.2 0l2.8 4.9"/><path d="M5 13l1-1.5L4.5 8"/><path d="M16 7l-.6 3.5 3.5.6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 13.6l-2.4 2.4-2.3-2.3a4 4 0 0 1-5-5"/><path d="M3 21l8.5-8.5"/><path d="M4 4l5 5M3 7l1-3 3-1"/></symbol>
+  <symbol id="i-sim" viewBox="0 0 24 24"><path d="M6 2h8l4 4v16H6z"/><rect x="9" y="11" width="6" height="7" rx="1"/><path d="M12 11v7M9 14.5h6"/></symbol>
+  <symbol id="i-head" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 17h14M3 17v-4l2-5h14l2 5v4"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h10.8L21 7H6.4"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8M10 21v-5h4v5"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+</svg>
+
+<!-- פס בחירת גרסה – קיים רק בעיצוב לדוגמה -->
+<div class="demo-bar" role="region" aria-label="בחירת גרסת עיצוב">
+  <div class="wrap">
+    <span><b>עיצוב לדוגמה</b> · כל המוצרים והמחירים בעמוד הם לדוגמה בלבד</span>
+    <div class="vswitch" role="group" aria-label="גרסת עיצוב">
+      <button type="button" data-set-v="1" aria-pressed="true">גרסה 1 · שחור וכחול</button>
+      <button type="button" data-set-v="2" aria-pressed="false">גרסה 2 · לבן וכחול</button>
+    </div>
+  </div>
+</div>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span>
+    <span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head-row">
+    <button class="icon-btn burger" type="button" aria-label="פתיחת תפריט" data-open-menu><svg class="i"><use href="#i-menu"/></svg></button>
+    <a class="logo" href="index.html" aria-label="המכשיר – לעמוד הבית"><img src="img/logo.png" alt="המכשיר – הבית לסלולר ומחשבים"></a>
+    <div class="search" role="search">
+      <label class="sr" for="q">חיפוש מוצרים</label>
+      <input id="q" type="search" placeholder="מה מחפשים? אייפון, מטען, נוקיה…" autocomplete="off" aria-controls="suggest" aria-expanded="false">
+      <svg class="i"><use href="#i-search"/></svg>
+      <div class="suggest" id="suggest" role="listbox" aria-label="תוצאות חיפוש"></div>
+    </div>
+    <div class="head-actions">
+      <a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>
+      <button class="icon-btn" type="button" aria-label="סל הקניות" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="shade" data-close-menu></div>
+  <div class="panel" role="dialog" aria-label="תפריט">
+    <button class="close" type="button" aria-label="סגירת תפריט" data-close-menu>✕</button>
+    <div style="clear:both;height:8px"></div>
+    <div id="drawerList"></div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- עיגולי קטגוריות -->
+  <div class="cats-round"><div class="wrap"><ul id="roundCats"></ul></div></div>
+
+  <!-- באנר מתחלף -->
+  <section class="hero" aria-roledescription="carousel" aria-label="מבצעים ודגמים חמים">
+    <div class="wrap">
+      <div class="slider" id="slider">
+        <div class="slides" id="slides">
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="1 מתוך 5">
+            <div class="txt">
+              <span class="kicker">המכשיר · אשקלון</span>
+              <h2>הכל <em>במקום אחד</em></h2>
+              <p>סמארטפונים, טלפונים כשרים, מחשבים, אביזרים, תיקונים וסינון. שירות אישי ואמין.</p>
+              <a class="btn" href="#hot">לדגמים החמים</a>
+            </div>
+            <div class="img"><img src="img/hero-store.jpg" alt=""></div>
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="2 מתוך 5">
+            <div class="txt">
+              <span class="kicker">חדש בחנות</span>
+              <h2>הסמארטפונים <em>החמים</em></h2>
+              <p>אייפון, סמסונג ושיאומי. אפשר להוסיף סינון כבר בהזמנה, וכושר פליי בחינם.</p>
+              <a class="btn" href="#hot">להזמנה</a>
+            </div>
+            <div class="img"><img src="img/hero-solutions.jpg" alt=""></div>
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="3 מתוך 5">
+            <div class="txt">
+              <span class="kicker">לציבור הדתי והחרדי</span>
+              <h2>טלפונים <em>כשרים</em></h2>
+              <p>נוקיה ומכשירים כשרים במגוון דגמים. ייעוץ אישי ומחירים הוגנים.</p>
+              <a class="btn" href="#featured">להזמנה</a>
+            </div>
+            <div class="img"><img src="img/hero-kosher.jpg" alt=""></div>
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="4 מתוך 5">
+            <div class="txt">
+              <span class="kicker">מעבדה במקום · מעל 5 שנים במקצוע</span>
+              <h2>מסך <em>שבור?</em></h2>
+              <p>החלפת מסך באותו יום, עם חלקים איכותיים ועבודה נקייה.</p>
+              <a class="btn" href="#repair">לתיאום תיקון</a>
+            </div>
+            <div class="img"><img src="img/hero-repair.jpg" alt=""></div>
+          </div>
+          <div class="slide" role="group" aria-roledescription="slide" aria-label="5 מתוך 5">
+            <div class="txt">
+              <span class="kicker">מטענים · כבלים · מגנים</span>
+              <h2>אביזרים <em>לסלולר</em></h2>
+              <p>כל מה שצריך למכשיר, עם התאמה מדויקת לדגם שלכם.</p>
+              <a class="btn" href="#deals">למבצעים</a>
+            </div>
+            <div class="img"><img src="img/hero-accessories.jpg" alt=""></div>
+          </div>
+        </div>
+        <button class="arrow prev" type="button" aria-label="הבאנר הקודם"><svg class="i"><use href="#i-arrow-r"/></svg></button>
+        <button class="arrow next" type="button" aria-label="הבאנר הבא"><svg class="i"><use href="#i-arrow-l"/></svg></button>
+        <div class="dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- פס אמון -->
+  <div class="trust"><div class="wrap"><ul>
+    <li><span class="ic"><svg class="i"><use href="#i-store"/></svg></span><div><b>איסוף עצמי חינם</b><span>מהחנות בהרצל 36</span></div></li>
+    <li><span class="ic"><svg class="i"><use href="#i-truck"/></svg></span><div><b>משלוח באותו יום</b><span>באשקלון והסביבה</span></div></li>
+    <li><span class="ic"><svg class="i"><use href="#i-card"/></svg></span><div><b>אפשר בתשלומים</b><span>אשראי, ביט ופייבוקס</span></div></li>
+    <li><span class="ic"><svg class="i"><use href="#i-star"/></svg></span><div><b>5.0 בגוגל</b><span>9 ביקורות של לקוחות</span></div></li>
+  </ul></div></div>
+
+  <!-- דגמים חמים -->
+  <section class="block hot" id="hot">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>הדגמים החמים<span class="dot">.</span><span class="sample-note">דוגמה</span></h2><p class="sub">המכשירים המבוקשים ביותר אצלנו. בוחרים, מזמינים, ואביתר חוזר אליכם.</p></div><a class="more" href="category.html?c=iphone">לכל הסמארטפונים ←</a></div>
+      <div class="hot-grid" id="hotGrid"></div>
+    </div>
+  </section>
+
+  <!-- מבצעים -->
+  <section class="block" id="deals">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>מבצעים חמים<span class="dot">.</span><span class="sample-note">דוגמה</span></h2><p class="sub">מחירים מיוחדים לזמן מוגבל</p></div><a class="more" href="category.html?c=deals">לכל המבצעים ←</a></div>
+      <div class="grid" id="dealsGrid"></div>
+    </div>
+  </section>
+
+  <!-- מותגים -->
+  <section class="block brands" aria-label="מותגים">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>קונים לפי מותג<span class="dot">.</span></h2></div></div>
+      <ul>
+        <!-- לוגואים של המותגים (Simple Icons, שמורים בתיקייה img/brands). כל לוגו בצבע המותג, ו-Anker כטקסט כי אין לו קובץ שם -->
+        <li><a href="category.html?brand=Apple" aria-label="Apple"><img class="blogo-img" src="img/brands/apple.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Samsung" aria-label="Samsung"><img class="blogo-img wide" src="img/brands/samsung.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Xiaomi" aria-label="Xiaomi"><img class="blogo-img" src="img/brands/xiaomi.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Nokia" aria-label="Nokia"><img class="blogo-img wide" src="img/brands/nokia.svg" alt=""></a></li>
+        <li><a href="category.html?brand=JBL" aria-label="JBL"><img class="blogo-img" src="img/brands/jbl.svg" alt=""></a></li>
+        <li><a href="category.html?brand=QLYX" aria-label="QLYX"><img class="blogo-img wide" src="img/brands/qlyx.svg" alt=""></a></li>
+        <li><a href="category.html?brand=SanDisk" aria-label="SanDisk"><img class="blogo-img wide" src="img/brands/sandisk.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Anker" aria-label="Anker"><img class="blogo-img wide" src="img/brands/anker.svg" alt=""></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ריבועי קטגוריות -->
+  <section class="block" aria-label="קטגוריות">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>כל המחלקות<span class="dot">.</span></h2></div></div>
+      <div class="tiles">
+        <a class="tile photo wide" href="category.html?c=kosher"><img src="img/hero-kosher.jpg" alt=""><h3>מכשירים כשרים</h3><span>ועדת הרבנים · QLYX · Escolls</span></a>
+        <a class="tile" href="category.html?c=supported"><svg class="i big"><use href="#i-shield"/></svg><h3>מכשירים תומכי כשר</h3><span>נוקיה · שיאומי חצי טאץ׳</span></a>
+        <a class="tile" href="category.html?c=hadran"><svg class="i big"><use href="#i-shield"/></svg><h3>מכשירי הדרן</h3><span>עם סינון הדרן מותקן</span></a>
+        <a class="tile photo" href="category.html?c=headphones"><img src="img/tile-headphones.jpg" alt=""><h3>אוזניות</h3><span>אלחוטיות · חוטיות · קשת</span></a>
+        <a class="tile photo" href="category.html?c=watches"><img src="img/tile-watches.jpg" alt=""><h3>שעונים חכמים</h3><span>לכל המכשירים</span></a>
+        <a class="tile photo wide" href="category.html?c=iphone"><img src="img/hero-solutions.jpg" alt=""><h3>סמארטפונים</h3><span>אייפון · שיאומי</span></a>
+        <a class="tile photo wide" href="category.html?c=accessories"><img src="img/hero-accessories.jpg" alt=""><h3>אביזרים</h3><span>טעינה · הגנה · רמקולים · אחסון · לרכב</span></a>
+        <a class="tile photo wide" href="category.html?c=storage"><img src="img/cat-storage.png" alt=""><h3>אחסון נתונים</h3><span>כרטיסי זיכרון · דיסק און קי</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- מומלצים -->
+  <section class="block" id="featured">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>מוצרים מומלצים<span class="dot">.</span><span class="sample-note">דוגמה</span></h2><p class="sub">מה שאביתר ממליץ החודש</p></div><a class="more" href="category.html?c=supported">לכל המוצרים ←</a></div>
+      <div class="grid" id="featGrid"></div>
+    </div>
+  </section>
+
+  <!-- סינון -->
+  <section class="block filter-sec" id="filter">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>סינון תוכן לכל מכשיר<span class="dot">.</span></h2><p class="sub">מתקינים סינון על כל סמארטפון, כולל אייפון. אפשר להוסיף כבר בזמן ההזמנה, או להביא מכשיר קיים לחנות.</p></div></div>
+
+      <div class="f-intro">
+        <div class="f-photo">
+          <img src="img/hero-kosher.jpg" alt="סינון כשר למכשירים בחנות המכשיר">
+          <div class="f-photo-tag"><svg class="i"><use href="#i-shield"/></svg><div><b>התקנה בחנות</b><span>עם הסבר אישי מאביתר</span></div></div>
+        </div>
+        <div class="f-steps">
+          <h3>איך זה עובד?</h3>
+          <ol>
+            <li><span class="n">1</span><div><b>מביאים את המכשיר</b><p>מכשיר חדש מהחנות או מכשיר שכבר יש לכם. אפשר גם לבחור סינון בזמן ההזמנה באתר.</p></div></li>
+            <li><span class="n">2</span><div><b>בוחרים חבילת סינון</b><p>אביתר עוזר להתאים את הסינון לצרכים שלכם: לכל המשפחה, לילדים או לעבודה.</p></div></li>
+            <li><span class="n">3</span><div><b>מתקינים ובודקים יחד</b><p>ההתקנה נעשית בחנות, ובודקים יחד שהכל עובד כמו שצריך לפני שיוצאים.</p></div></li>
+            <li><span class="n">4</span><div><b>ליווי גם אחרי</b><p>צריכים לפתוח אתר או אפליקציה? יש שאלה? שולחים הודעה בוואטסאפ ומקבלים מענה.</p></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="filter-grid">
+        <div class="fcard"><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><h3>כושר פליי</h3><p>סינון חינמי לסמארטפון, עם התקנה בחנות.</p>
+          <ul class="fl"><li>חסימת תכנים לא ראויים</li><li>התקנה והגדרה בחנות</li><li>מתאים לסמארטפונים</li></ul>
+          <span class="pp free">חינם</span></div>
+        <div class="fcard pop"><span class="pop-tag">מומלץ</span><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><h3>הדרן</h3><p>סינון מקיף בתשלום חודשי, בהוראת קבע.</p>
+          <ul class="fl"><li>סינון מקיף ומתעדכן</li><li>אפשר לאשר אתרים ואפליקציות לפי צורך</li><li>מתאים גם לאייפון</li></ul>
+          <span class="pp">₪__ לחודש <span class="sample-note">יעודכן</span></span></div>
+        <div class="fcard"><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><h3>נטספארק</h3><p>סינון מתקדם בתשלום חודשי, בהוראת קבע.</p>
+          <ul class="fl"><li>סינון מתקדם ברמות שונות</li><li>התאמה אישית לכל משתמש</li><li>התקנה והגדרה בחנות</li></ul>
+          <span class="pp">₪__ לחודש <span class="sample-note">יעודכן</span></span></div>
+        <div class="fcard soon"><img src="img/filter-seal.jpg" alt="בפיקוח המכשיר – סינון מכשירים כשרים"><div><span class="soon-tag">בקרוב</span><h3>בפיקוח המכשיר</h3><p>הסינון של המכשיר בעצמו. סינון מכשירים כשרים, עם ליווי אישי מהחנות.</p></div></div>
+      </div>
+
+      <div class="f-cta">
+        <div><b>לא בטוחים איזה סינון מתאים לכם?</b><span>שלחו הודעה, ואביתר ימליץ על הסינון שמתאים למכשיר ולמשפחה.</span></div>
+        <button class="btn wa" type="button" data-wa="general">להתייעצות בוואטסאפ</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- תיקונים -->
+  <section class="block" id="repair">
+    <div class="wrap">
+      <div class="repair">
+        <div class="txt">
+          <span class="exp-badge">🛠️ מעל 5 שנים במקצוע</span>
+          <h2>מסך שבור? <em>מתקנים באותו יום</em></h2>
+          <p>מעבדה בחנות לטלפונים, טאבלטים, מחשבים ולפטופים. ניסיון של מעל 5 שנים בתיקון מכשירים.</p>
+          <ul class="plist" aria-label="מחירון תיקונים לדוגמה">
+            <li><span>החלפת מסך – אייפון</span><b>החל מ־<span class="nis">₪350</span></b></li>
+            <li><span>החלפת מסך – סמסונג</span><b>החל מ־<span class="nis">₪300</span></b></li>
+            <li><span>החלפת סוללה</span><b>החל מ־<span class="nis">₪180</span></b></li>
+            <li><span>תיקון מחשב / לפטופ</span><b>בדיקה ללא עלות</b></li>
+          </ul>
+          <p style="font-size:13px;margin-top:-10px"><span class="sample-note" style="margin:0">מחירים לדוגמה</span></p>
+          <button class="btn wa" type="button" data-wa="repair">לתיאום תיקון בוואטסאפ</button>
+          <a class="btn ghost" href="#" style="margin-inline-start:8px">למחירון המלא</a>
+        </div>
+        <div class="img"><img src="img/hero-repair.jpg" alt="מסך שבור לעומת מסך מתוקן"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- למה אצלנו + גוגל -->
+  <section class="block" aria-label="למה לקנות אצלנו">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>למה המכשיר<span class="dot">?</span></h2></div></div>
+      <div class="why">
+        <div><span class="ic"><svg class="i"><use href="#i-hand"/></svg></span><h3>שירות אישי</h3><p>אביתר זמין בטלפון ובוואטסאפ</p></div>
+        <div><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><h3>אמינות מעל הכל</h3><p>מוצרים מקוריים עם אחריות</p></div>
+        <div><span class="ic"><svg class="i"><use href="#i-bolt"/></svg></span><h3>פתרונות מהירים</h3><p>תיקון ומשלוח באותו יום</p></div>
+        <div><span class="ic"><svg class="i"><use href="#i-kosher"/></svg></span><h3>מותאם לציבור הדתי</h3><p>מכשירים כשרים וסינון לכל מכשיר</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- לקוחות ממליצים -->
+  <section class="block reviews-sec" id="reviews" aria-label="לקוחות ממליצים">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>לקוחות ממליצים<span class="dot">.</span></h2><p class="sub">ביקורות אמיתיות של לקוחות מעמוד החנות בגוגל</p></div></div>
+      <div class="rv-layout">
+        <div class="rv-score">
+          <div class="g-word" aria-label="Google"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></div>
+          <div class="num">5.0</div>
+          <div class="stars" aria-label="5 כוכבים מתוך 5">★★★★★</div>
+          <small>על סמך 9 ביקורות בגוגל</small>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%9B%D7%A9%D7%99%D7%A8+%D7%94%D7%A8%D7%A6%D7%9C+36+%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F" target="_blank" rel="noopener">לכל הביקורות בגוגל</a>
+          <a class="rv-write" href="https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%9B%D7%A9%D7%99%D7%A8+%D7%94%D7%A8%D7%A6%D7%9C+36+%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F" target="_blank" rel="noopener">היינו אצלנו? נשמח לביקורת ←</a>
+        </div>
+        <div class="rv-list">
+          <figure class="rv">
+            <div class="rv-top"><span class="av" style="background:#7b5cff">ה</span><div><b>הלל</b><span class="stars" aria-label="5 כוכבים">★★★★★</span></div><span class="g-dot" aria-hidden="true">G</span></div>
+            <blockquote>חנות מומלצת-יש בה הכול ומהכול ובעיקר שירות מצוין ומקצועיות גבוה מאוד. הצעת המחיר שקיבלתי על החלפת מסך לאייפון שלי הייתה מאוד הוגנת כללה מספר אפשרויות והייתה זולה ממקומות נוספים שבדקתי</blockquote>
+            <figcaption>ביקורת בגוגל</figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv-top"><span class="av" style="background:#0a9d58">N</span><div><b>Netanel iLuz</b><span class="stars" aria-label="5 כוכבים">★★★★★</span></div><span class="g-dot" aria-hidden="true">G</span></div>
+            <blockquote>הגענו מהאינטרנט ונסענו כשעה עד לחנות, שירות חבל על הזמן, מחירים נוחים</blockquote>
+            <figcaption>ביקורת בגוגל</figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv-top"><span class="av" style="background:#e8710a">D</span><div><b>dlueur</b><span class="stars" aria-label="5 כוכבים">★★★★★</span></div><span class="g-dot" aria-hidden="true">G</span></div>
+            <blockquote>…איך שנכנסנו קיבלנו חיוכים ושירות באהבה ובסבלנות אין סופית, יצאנו סופר מרוצים וגם מחיר מאוד הוגן! בהחלט נחזור</blockquote>
+            <figcaption>ביקורת בגוגל</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ביקור בחנות -->
+  <section class="block" id="visit" aria-label="ביקור בחנות">
+    <div class="wrap">
+      <div class="visit">
+        <div class="v-img"><img src="img/hero-store.jpg" alt="חנות המכשיר מבפנים" loading="lazy"></div>
+        <div class="v-txt">
+          <span class="exp-badge">📍 הרצל 36, אשקלון</span>
+          <h2>בואו לבקר בחנות</h2>
+          <p>מבחר גדול של מוצרים במלאי, מעבדת תיקונים במקום, וייעוץ אישי מאביתר. הרבה מוצרים נמצאים בחנות גם אם הם עוד לא באתר.</p>
+          <ul class="v-list">
+            <li><svg class="i"><use href="#i-store"/></svg>ליד בניין גור, הרצל 36, אשקלון</li>
+            <li><svg class="i"><use href="#i-call"/></svg><a class="ltr" href="tel:0507779355">050-777-9355</a></li>
+            <li><svg class="i"><use href="#i-tools"/></svg>תיקונים במקום, רוב התיקונים באותו יום</li>
+          </ul>
+          <div class="v-btns">
+            <a class="btn" href="https://waze.com/ul?ll=31.6647076,34.5859952&navigate=yes" target="_blank" rel="noopener">ניווט ב־Waze</a>
+            <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%9B%D7%A9%D7%99%D7%A8+%D7%94%D7%A8%D7%A6%D7%9C+36+%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F" target="_blank" rel="noopener">פתיחה בגוגל מפות</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- שאלות נפוצות -->
+  <section class="block" id="faq" aria-label="שאלות נפוצות">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>שאלות נפוצות<span class="dot">.</span></h2></div><a class="more" href="#">לכל השאלות ←</a></div>
+      <div class="faq">
+        <details><summary>איך מזמינים מהאתר?</summary><p>בוחרים מוצרים, ממלאים שם וטלפון, וההזמנה נשלחת לאביתר בוואטסאפ. הוא חוזר אליכם לאישור ולתיאום תשלום.</p></details>
+        <details><summary>כמה עולה משלוח?</summary><p>איסוף עצמי מהחנות בחינם. משלוח עד הבית באשקלון והסביבה ב־50 ₪, ובהזמנה מעל 500 ₪ המשלוח חינם.</p></details>
+        <details><summary>איך אפשר לשלם?</summary><p>מזומן או אשראי בחנות, ביט, פייבוקס, או אשראי בטלפון. על מכשירים אפשר לשלם בתשלומים.</p></details>
+        <details><summary>אפשר להתקין סינון על מכשיר שקונים?</summary><p>כן. בזמן ההזמנה בוחרים סינון: כושר פליי בחינם, או הדרן ונטספארק בתשלום חודשי.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <a class="logo" href="index.html"><img src="img/logo.png" alt="המכשיר"></a>
+      <p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p>
+      <p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p>
+    </div>
+    <div>
+      <h4>מחלקות</h4>
+      <ul><li><a href="category.html?c=kosher">מכשירים כשרים</a></li><li><a href="category.html?c=supported">תומכי כשר</a></li><li><a href="category.html?c=hadran">מכשירי הדרן</a></li><li><a href="category.html?c=headphones">אוזניות</a></li><li><a href="category.html?c=watches">שעונים חכמים</a></li><li><a href="category.html?c=accessories">אביזרים</a></li><li><a href="category.html?c=storage">אחסון נתונים</a></li></ul>
+    </div>
+    <div>
+      <h4>מידע</h4>
+      <ul><li><a href="#">תקנון האתר</a></li><li><a href="#">ביטול עסקה והחזרות</a></li><li><a href="#">אחריות</a></li><li><a href="#">מדיניות פרטיות</a></li><li><a href="#">הצהרת נגישות</a></li><li><a href="#faq">שאלות נפוצות</a></li></ul>
+    </div>
+    <div>
+      <h4 id="contact">יצירת קשר</h4>
+      <ul>
+        <li>📍 הרצל 36, אשקלון (ליד בניין גור)</li>
+        <li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li>
+        <li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li>
+        <li>🕘 שעות פתיחה: <span class="sample-note" style="margin:0">יעודכן בקרוב</span></li>
+      </ul>
+      <div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div>
+    </div>
+  </div>
+  <div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים</span><span>עיצוב לדוגמה · לא אתר פעיל</span></div>
+</footer>
+
+<button class="wa-float" type="button" aria-label="שליחת הודעה בוואטסאפ" data-wa="general">
+  <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="site.js"></script>
+<script>
+(function(){
+  /* ---------- גרסת עיצוב ---------- */
+  var root = document.documentElement;
+  function setV(v){
+    root.setAttribute('data-v', v);
+    document.querySelectorAll('[data-set-v]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.setV === v ? 'true' : 'false'); });
+    try { localStorage.setItem('hm-v', v); } catch(e){}
+  }
+  var saved = null; try { saved = localStorage.getItem('hm-v'); } catch(e){}
+  var fromHash = (location.hash.match(/v=([12])/)||[])[1];
+  setV(fromHash || '2');
+  document.querySelectorAll('[data-set-v]').forEach(function(b){ b.addEventListener('click', function(){ setV(b.dataset.setV); }); });
+
+  /* ---------- קטגוריות ---------- */
+  function cu(c, sub){ return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
+  var cats = [
+    ['מכשירים כשרים','i-kosher',cu('kosher'),'img/cat-kosher.png'],['תומכי כשר','i-shield',cu('supported')],['מכשירי הדרן','i-shield',cu('hadran')],['אוזניות','i-head',cu('headphones'),'img/cat-headphones.png'],
+    ['שעונים חכמים','i-watch',cu('watches'),'img/cat-watches.png'],['אייפון','i-phone',cu('iphone')],
+    ['אביזרים','i-plug',cu('accessories')],['אחסון נתונים','i-plug',cu('storage'),'img/cat-storage.png'],['לרכב','i-car',cu('accessories','לרכב')]
+  ];
+  var nav = [['מכשירים כשרים',cu('kosher')],['תומכי כשר',cu('supported')],['מכשירי הדרן',cu('hadran')],['אוזניות',cu('headphones')],['שעונים חכמים',cu('watches')],['אייפון',cu('iphone')],['אביזרים',cu('accessories')],['אחסון נתונים',cu('storage')],['תיקונים','#repair'],['מבצעים',cu('deals')]];
+  (document.getElementById('navList')||{}).innerHTML = nav.map(function(n){ return '<li><a href="'+n[1]+'"'+(n[0]==='מבצעים'?' class="hl"':'')+'>'+n[0]+'</a></li>'; }).join('');
+  document.getElementById('roundCats').innerHTML = cats.map(function(c){ return '<li><a href="'+c[2]+'">'+(c[3] ? '<span class="ic photo"><img src="'+c[3]+'" alt=""></span>' : '<span class="ic"><svg class="i"><use href="#'+c[1]+'"/></svg></span>')+c[0]+'</a></li>'; }).join('');
+  if (window.HM) HM.autoRow(document.getElementById('roundCats'));  /* העיגולים זזים לבד */
+  document.getElementById('drawerList').innerHTML = cats.map(function(c){ return '<a href="'+c[2]+'"><svg class="i" style="color:var(--brand)"><use href="#'+c[1]+'"/></svg>'+c[0]+'</a>'; }).join('') + '<a href="'+cu('deals')+'">מבצעים</a><a href="#faq">שאלות נפוצות</a><a href="#contact">יצירת קשר</a>';
+
+  /* ---------- תמונה זמנית מעוצבת ---------- */
+  function ph(type, label){
+    var s = '<svg viewBox="0 0 300 300" role="img" aria-label="תמונה זמנית: '+label+'"><defs>'+
+      '<linearGradient id="sc'+uid+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f8bff"/><stop offset=".55" stop-color="#0b2e6b"/><stop offset="1" stop-color="#050a18"/></linearGradient>'+
+      '<radialGradient id="gl'+uid+'" cx=".5" cy=".85" r=".5"><stop offset="0" stop-color="#1f8bff" stop-opacity=".55"/><stop offset="1" stop-color="#1f8bff" stop-opacity="0"/></radialGradient></defs>'+
+      '<ellipse cx="150" cy="262" rx="110" ry="20" fill="url(#gl'+uid+')"/>';
+    var g = 'url(#sc'+uid+')';
+    if(type==='phone'){ s += '<rect x="98" y="34" width="104" height="212" rx="20" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><rect x="105" y="41" width="90" height="198" rx="14" fill="'+g+'"/><rect x="133" y="48" width="34" height="9" rx="4.5" fill="#05070d"/><path d="M105 170 Q150 120 195 150 L195 225 Q195 239 181 239 L119 239 Q105 239 105 225Z" fill="#fff" opacity=".07"/>'; }
+    if(type==='kosher'){ s += '<rect x="108" y="40" width="84" height="206" rx="16" fill="#111827" stroke="#3a4a6b" stroke-width="3"/><rect x="120" y="54" width="60" height="58" rx="6" fill="'+g+'"/><path d="M150 66l14 5v11c0 9-6 15-14 18-8-3-14-9-14-18V71z" fill="none" stroke="#fff" stroke-width="2.5"/>'; for(var r=0;r<4;r++)for(var c=0;c<3;c++){ s+='<rect x="'+(122+c*20)+'" y="'+(132+r*24)+'" width="16" height="14" rx="4" fill="#253049"/>'; } }
+    if(type==='laptop'){ s += '<rect x="62" y="70" width="176" height="118" rx="8" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><rect x="70" y="78" width="160" height="102" rx="4" fill="'+g+'"/><path d="M40 196h220l-14 20H54z" fill="#2a3550"/>'; }
+    if(type==='watch'){ s += '<rect x="126" y="40" width="48" height="60" rx="8" fill="#253049"/><rect x="126" y="200" width="48" height="60" rx="8" fill="#253049"/><rect x="104" y="92" width="92" height="116" rx="26" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><rect x="112" y="100" width="76" height="100" rx="20" fill="'+g+'"/>'; }
+    if(type==='tablet'){ s += '<rect x="70" y="44" width="160" height="210" rx="14" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><rect x="78" y="52" width="144" height="194" rx="8" fill="'+g+'"/>'; }
+    if(type==='acc'){ s += '<rect x="112" y="92" width="76" height="92" rx="14" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><path d="M134 92V66M166 92V66" stroke="#9aa6bd" stroke-width="7" stroke-linecap="round"/><path d="M156 112l-16 22h14l-6 20 18-26h-14z" fill="#1f8bff"/><path d="M150 184v28q0 22 30 22h34" fill="none" stroke="#3a4a6b" stroke-width="7" stroke-linecap="round"/>'; }
+    if(type==='buds'){ s += '<rect x="92" y="120" width="116" height="90" rx="40" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><path d="M96 150h108" stroke="#3a4a6b" stroke-width="3"/><circle cx="150" cy="186" r="4" fill="#1f8bff"/>'; }
+    if(type==='glass'){ s += '<rect x="102" y="40" width="96" height="214" rx="18" fill="#1f8bff" fill-opacity=".12" stroke="#7fbfff" stroke-width="3"/><path d="M118 70l40-20M118 110l66-34" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round"/>'; }
+    if(type==='power'){ s += '<rect x="100" y="56" width="100" height="186" rx="18" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><rect x="118" y="80" width="64" height="10" rx="5" fill="#1f8bff"/><rect x="118" y="98" width="44" height="10" rx="5" fill="#1f8bff" opacity=".5"/><path d="M156 140l-18 26h14l-6 22 20-30h-14z" fill="#1f8bff"/>'; }
+    if(type==='card'){ s += '<path d="M112 70h56l22 22v138H112z" fill="#0d1322" stroke="#3a4a6b" stroke-width="3"/><rect x="128" y="160" width="46" height="52" rx="6" fill="'+g+'"/><text x="150" y="128" text-anchor="middle" font-family="Heebo" font-weight="900" font-size="26" fill="#fff">128GB</text>'; }
+    uid++;
+    return s + '<text x="150" y="292" text-anchor="middle" font-family="Heebo" font-size="13" fill="#7b88a3">תמונה זמנית</text></svg>';
+  }
+  var uid = 0;
+  var PRICE_TBD = true; /* בינתיים כל המחירים 0.0 */
+  function nis(n){ return PRICE_TBD ? '<span class="nis">₪0.0</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
+
+  /* ---------- מוצרים לדוגמה ---------- */
+  var hot = [
+    {n:'iPhone 17 Pro', t:'phone', tag:'הכי נמכר', f:4690, s:['מסך 6.3 אינץ׳','מצלמה משולשת','עד 1TB זיכרון']},
+    {n:'Galaxy S25 Ultra', t:'phone', tag:'חדש', f:4290, s:['מסך 6.9 אינץ׳','עט S Pen מובנה','עד 1TB זיכרון']},
+    {n:'iPhone 16', t:'phone', tag:'משתלם', f:2990, s:['מסך 6.1 אינץ׳','מצלמה כפולה','עד 512GB']},
+    {n:'Galaxy A56', t:'phone', tag:'מחיר מנצח', f:1390, s:['מסך 6.7 אינץ׳','סוללה גדולה','עמיד במים']},
+    {n:'Xiaomi Qin F21 Pro', t:'kosher', tag:'תומך כשר', f:599, s:['חצי טאץ׳: מסך ומקשים','מסך 2.8 אינץ׳','סוללה 2120mAh']}
+  ];
+  var deals = [
+    {b:'Samsung', n:'Galaxy A16 · 128GB', t:'phone', p:699, o:849},
+    {b:'אביזרים', n:'מגן זכוכית מלא לאייפון', t:'glass', p:29, o:49},
+    {b:'Anker', n:'מטען קיר מהיר 25W', t:'acc', p:59, o:89},
+    {b:'JBL', n:'אוזניות אלחוטיות', t:'buds', p:149, o:199}
+  ];
+  var feat = [
+    {b:'Apple', n:'iPhone 15 מחודש', t:'phone', from:2190, badge:['refurb','מחודש']},
+    {b:'Nokia', n:'Nokia 225 4G', t:'kosher', p:249, badge:['supported','תומך כשר']},
+    {b:'Samsung', n:'Galaxy A26 עם סינון מותקן', t:'phone', p:1090, badge:['filtered','מסונן']},
+    {b:'Samsung', n:'Galaxy Tab A9 Plus', t:'tablet', from:899},
+    {b:'Lenovo', n:'לפטופ IdeaPad Slim 3', t:'laptop', p:2490},
+    {b:'Samsung', n:'Galaxy Watch 7', t:'watch', p:899, out:true},
+    {b:'Anker', n:'סוללה ניידת 10,000mAh', t:'power', p:99},
+    {b:'SanDisk', n:'כרטיס זיכרון 128GB', t:'card', p:59}
+  ];
+  var all = [];
+
+  function card(x){
+    var badges = '';
+    if(x.o) badges += '<span class="badge sale">מבצע!</span>';
+    if(x.out) badges += '<span class="badge out">המלאי אזל</span>';
+    if(x.badge) badges += '<span class="badge '+x.badge[0]+'">'+x.badge[1]+'</span>';
+    var price = x.from ? '<span class="now"><small>החל מ־</small>'+nis(x.from)+'</span>'
+      : '<span class="now">'+nis(x.p)+'</span>' + (x.o && !PRICE_TBD ? '<del>'+nis(x.o)+'</del><span class="save">חוסכים '+nis(x.o-x.p)+'</span>' : '');
+    var val = x.p || x.from;
+    var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
+      : x.from ? '<button class="btn ghost" type="button" data-pick>לבחירת גרסה</button>'
+      : '<button class="btn" type="button" data-add="'+x.n+'">הוספה לסל</button>';
+    all.push({n:x.n, t:x.t, pr:x.from ? 'החל מ־'+nis(x.from) : nis(x.p)});
+    return '<article class="card'+(x.out?' is-out':'')+'"><div class="pic"><div class="badges">'+badges+'</div>'+ph(x.t,x.n)+'<span class="demo-chip">דוגמה</span></div>'+
+      '<div class="body"><span class="brand">'+x.b+'</span><h3>'+x.n+'</h3><div class="price">'+price+'</div>'+
+      (val>=500 && !PRICE_TBD ? '<span class="inst">אפשר בתשלומים</span>' : '')+btn+'</div></article>';
+  }
+  /* המוצרים בעמוד הבית נלקחים מהקטלוג המשותף (site.js), כדי שיהיו רק מוצרים שבאמת קיימים באתר, עם התמונות האמיתיות */
+  if (window.HM) {
+    var byName = function(n){ return HM.PRODUCTS.filter(function(x){ return x.n === n; })[0]; };
+    var firstPhoto = function(x){ var d = x.d || {}; if (d.photos) { var k = (d.colors && d.photos[d.colors[0][0]]) ? d.colors[0][0] : Object.keys(d.photos)[0]; return [].concat(d.photos[k])[0]; } return d.gallery ? d.gallery[0] : null; };
+    var hotPick = [['QLYX Q8','הכי נמכר'],['Xiaomi Qin F21 Pro','חצי טאץ׳'],['Escolls 5X5','כשר'],['Nokia 3210 4G (2024)','קלאסי'],['Xiaomi Qin 3 Ultra','מסך גדול']];
+    document.getElementById('hotGrid').innerHTML = hotPick.map(function(h){
+      var x = byName(h[0]); if (!x) return '';
+      var src = firstPhoto(x), pitch = (x.d && x.d.pitch) || [];
+      return '<article class="hot-card"><span class="tag">'+h[1]+'</span><a class="pic" href="product.html?id='+x.id+'">'+(src ? '<img class="real" src="'+src+'" alt="'+HM.esc(x.n)+'">' : ph(x.t,x.n))+'</a><h3>'+HM.esc(x.n)+'</h3><div class="hot-specs">'+HM.keySpecs(x)+'</div>'+
+        '<div class="from">'+(x.from ? 'החל מ־ ' : '')+'<b>'+HM.nis(x.p)+'</b></div><a class="btn sm" href="product.html?id='+x.id+'">להזמנה</a></article>';
+    }).join('');
+    var visible = HM.PRODUCTS.filter(function(x){ return !x.out; });
+    document.getElementById('dealsGrid').innerHTML = visible.filter(function(x){ return x.o; }).slice(0,4).map(HM.card).join('');
+    var featNames = ['Escolls 4X4','QLYX Q3','Xiaomi Qin F22 Pro','Nokia 200 4G (2026)','Xiaomi Qin K25','Nokia 235 4G 2nd Edition (2026)','Nokia 225 4G (2024)','Xiaomi Qin F25 Pro'];
+    document.getElementById('featGrid').innerHTML = featNames.map(byName).filter(Boolean).map(HM.card).join('');
+  }
+
+  /* ---------- הודעה קופצת ---------- */
+  var toastEl = document.getElementById('toast'), tt;
+  function toast(m){ toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(tt); tt = setTimeout(function(){ toastEl.classList.remove('show'); }, 2600); }
+
+  /* ---------- סל (הדגמה) ---------- */
+  /* מספר המוצרים בסל נשמר בדפדפן, כמו בשאר הדפים */
+  var count = 0, cc = document.getElementById('cartCount');
+  try { count = parseInt(localStorage.getItem('hm-cart') || '0', 10) || 0; } catch (e) {}
+  cc.textContent = count;
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('[data-add]');
+    if(a){ var pr = window.HM && HM.byId(a.dataset.add); if (pr) { HM.addToCart({ id: pr.id, n: pr.n, p: pr.p, qty: 1, opts: [] }); try { count = parseInt(localStorage.getItem('hm-cart') || '0', 10) || count + 1; } catch (e) { count++; } } else count++; cc.textContent = count; toast('✓ ' + (pr ? pr.n : a.dataset.add) + ' נוסף לסל'); return; }
+    if(e.target.closest('[data-pick]')){ toast('כאן ייפתח דף המוצר לבחירת זיכרון, צבע וסינון'); return; }
+    var w = e.target.closest('[data-wa]');
+    if(w){ toast(w.dataset.wa==='repair' ? 'בגרסה האמיתית ייפתח טופס תיקון שנשלח לוואטסאפ של אביתר' : 'בגרסה האמיתית ייפתח וואטסאפ עם אביתר'); return; }
+    if(e.target.closest('[data-cart]')){ toast(count ? 'בסל יש '+count+' מוצרים. כאן ייפתח הסל' : 'הסל ריק'); return; }
+    var l = e.target.closest('a[href="#"]');
+    if(l){ e.preventDefault(); toast('בעיצוב לדוגמה הקישורים עוד לא פעילים'); }
+  });
+
+  /* ---------- חיפוש עם הצעות ---------- */
+  var q = document.getElementById('q'), sg = document.getElementById('suggest');
+  q.addEventListener('keydown', function(e){ if (e.key === 'Enter' && q.value.trim()) location.href = 'category.html?q=' + encodeURIComponent(q.value.trim()); });
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase();
+    if(!v){ sg.classList.remove('open'); q.setAttribute('aria-expanded','false'); return; }
+    var src = window.HM ? HM.PRODUCTS.map(function(x){ return { n:x.n, t:x.t, id:x.id, k:(x.n+' '+x.b+' '+HM.CATS[x.c].name+' '+x.s).toLowerCase(), pr:(x.from?'החל מ־':'')+HM.nis(x.p) }; }) : all;
+    var res = (window.HM ? src.filter(function(x){ return HM.match(HM.byId(x.id), v); }) : src.filter(function(x){ return x.n.toLowerCase().indexOf(v) > -1; })).slice(0,6);
+    sg.innerHTML = res.length ? res.map(function(x){ return '<a href="'+(x.id ? 'product.html?id='+x.id : '#')+'" role="option"><span class="th">'+ph(x.t,x.n)+'</span><span><span class="nm">'+x.n+'</span><br><span class="pr">'+x.pr+'</span></span></a>'; }).join('')
+      : '<a href="#" role="option"><span>לא נמצאו מוצרים. אפשר לשאול את אביתר בוואטסאפ</span></a>';
+    sg.classList.add('open'); q.setAttribute('aria-expanded','true');
+  });
+  document.addEventListener('click', function(e){ if(!e.target.closest('.search')){ sg.classList.remove('open'); q.setAttribute('aria-expanded','false'); } });
+
+  /* ---------- תפריט נייד ---------- */
+  var dr = document.getElementById('drawer');
+  document.querySelector('[data-open-menu]').addEventListener('click', function(){ dr.classList.add('open'); dr.setAttribute('aria-hidden','false'); dr.querySelector('.close').focus(); });
+  dr.querySelectorAll('[data-close-menu]').forEach(function(b){ b.addEventListener('click', function(){ dr.classList.remove('open'); dr.setAttribute('aria-hidden','true'); }); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') dr.classList.remove('open'); });
+
+  /* ---------- באנר מתחלף ---------- */
+  var slides = document.getElementById('slides'), n = slides.children.length, i = 0, timer;
+  var dots = document.getElementById('dots');
+  for(var k=0;k<n;k++){ var d=document.createElement('button'); d.type='button'; d.setAttribute('aria-label','באנר '+(k+1)); (function(k){ d.addEventListener('click', function(){ go(k); restart(); }); })(k); dots.appendChild(d); }
+  function go(k){
+    i = (k + n) % n;
+    slides.style.transform = 'translateX(' + (i*100) + '%)';
+    [].forEach.call(dots.children, function(d,j){ d.setAttribute('aria-current', j===i ? 'true' : 'false'); });
+    [].forEach.call(slides.children, function(s,j){ s.setAttribute('aria-hidden', j===i ? 'false' : 'true'); s.querySelectorAll('a,button').forEach(function(el){ el.tabIndex = j===i ? 0 : -1; }); });
+  }
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function restart(){ clearInterval(timer); if(!reduce) timer = setInterval(function(){ go(i+1); }, 5500); }
+  document.querySelector('.arrow.next').addEventListener('click', function(){ go(i+1); restart(); });
+  document.querySelector('.arrow.prev').addEventListener('click', function(){ go(i-1); restart(); });
+  var sl = document.getElementById('slider');
+  sl.addEventListener('mouseenter', function(){ clearInterval(timer); });
+  sl.addEventListener('mouseleave', restart);
+  var x0 = null;
+  sl.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
+  sl.addEventListener('touchend', function(e){ if(x0===null) return; var dx = e.changedTouches[0].clientX - x0; if(Math.abs(dx)>40){ go(dx>0 ? i+1 : i-1); restart(); } x0 = null; });
+  go(0); restart();
+})();
+</script>
+</body>
+</html>

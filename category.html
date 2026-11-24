@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-v="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<script src="gate.js"></script>
+<title>קטגוריה – המכשיר</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="מיקום באתר"><ol><li><a href="index.html">דף הבית</a></li><li aria-current="page" id="crumbName"></li></ol></nav>
+
+    <section class="cat-hero">
+      <div>
+        <h1 id="catTitle"></h1>
+        <p id="catDesc"></p>
+        <span class="count" id="catCount"></span>
+      </div>
+      <svg class="i big" aria-hidden="true"><use id="catIcon" href="#i-phone"/></svg>
+    </section>
+
+    <div class="subchips" id="subchips" role="group" aria-label="תתי קטגוריות"></div>
+
+    <div class="mbar" id="mbar">
+      <button type="button" data-open-filters><svg class="i"><use href="#i-filter"/></svg>סינון <span class="badge-n" id="mFilterN" hidden>0</span></button>
+      <label class="sr" for="mSort">מיון</label>
+      <select id="mSort" aria-label="מיון"></select>
+    </div>
+
+    <div class="cat-layout">
+      <div class="f-shade" id="fShade" data-close-filters></div>
+      <aside class="filters" id="filters" aria-label="סינון מוצרים">
+        <div class="fhead"><h2>סינון</h2><button type="button" aria-label="סגירת הסינון" data-close-filters><svg class="i"><use href="#i-x"/></svg></button></div>
+
+        <details class="fgroup" open id="gBrand"><summary>מותג</summary><div class="opts" id="fBrands"></div></details>
+
+        <details class="fgroup" open><summary>מחיר</summary>
+          <div class="opts">
+            <div class="price-in">
+              <label class="sr" for="pMin">מחיר מינימום</label><input id="pMin" type="number" inputmode="numeric" min="0" placeholder="מ־ ₪">
+              <span>–</span>
+              <label class="sr" for="pMax">מחיר מקסימום</label><input id="pMax" type="number" inputmode="numeric" min="0" placeholder="עד ₪">
+            </div>
+            <div class="presets" id="presets"></div>
+          </div>
+        </details>
+
+        <details class="fgroup" open id="gStorage"><summary>נפח זיכרון</summary><div class="st-chips" id="fStorage"></div></details>
+
+        <details class="fgroup" open><summary>אפשרויות</summary>
+          <div class="opts">
+            <label class="check"><input type="checkbox" id="fStock">רק מוצרים במלאי</label>
+            <label class="check"><input type="checkbox" id="fSale">רק מוצרים במבצע</label>
+            <label class="check" id="fKosherWrap"><input type="checkbox" id="fKosher">כשר / תומך כשר / מסונן</label>
+          </div>
+        </details>
+
+        <button class="clear-all" type="button" data-clear>ניקוי כל הסינונים</button>
+        <div class="ffoot"><button class="btn" type="button" data-close-filters id="showN">הצגת מוצרים</button></div>
+      </aside>
+
+      <div class="results">
+        <div class="toolbar">
+          <span class="found" id="found"></span>
+          <div class="sortbox"><label for="sort">מיון לפי</label><select id="sort"></select></div>
+          <div class="active-chips" id="activeChips" aria-label="סינונים פעילים"></div>
+        </div>
+        <div class="grid g3" id="grid"></div>
+        <div class="empty" id="empty" hidden>
+          <h3>לא מצאנו מוצרים שמתאימים לסינון</h3>
+          <p>אפשר לנקות חלק מהסינונים, או לשאול את אביתר. הרבה מוצרים נמצאים בחנות גם אם הם עוד לא באתר.</p>
+          <button class="btn ghost" type="button" data-clear>ניקוי הסינונים</button>
+          <button class="btn wa" type="button" data-wa="general" style="margin-inline-start:8px">לשאול בוואטסאפ</button>
+        </div>
+        <div class="loadmore" id="loadmore" hidden>
+          <span id="shownTxt"></span>
+          <div class="bar"><span id="shownBar"></span></div>
+          <button class="btn ghost" type="button" id="moreBtn">הצגת עוד מוצרים</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="cat-help">
+      <div><h2>לא מצאתם את מה שחיפשתם?</h2><p>שלחו לאביתר הודעה, ונבדוק בשבילכם מה יש בחנות ומה אפשר להזמין.</p></div>
+      <button class="btn wa" type="button" data-wa="general">שליחת הודעה בוואטסאפ</button>
+    </section>
+
+    <section class="cat-more" aria-label="מחלקות נוספות"><h2>מחלקות נוספות</h2><ul id="moreCats"></ul></section>
+
+    <section class="cat-about"><h2 id="aboutTitle"></h2><p id="aboutText"></p></section>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+(function () {
+  var H = HM, CATS = H.CATS;
+  var c = H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim();
+  /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן) – מעבירים למכשירים כשרים */
+  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && c !== 'deals')) && !brandQ && !q) c = 'kosher';
+  H.mount({ active: c });
+
+  function isKosherTag(x) { return x.tag && (x.tag[0] === 'kosher' || x.tag[0] === 'filtered' || x.tag[0] === 'supported'); }
+
+  /* ---------- בסיס המוצרים לעמוד ---------- */
+  var base, title, desc, icon, subs = [];
+  if (q) {
+    var ql = q.toLowerCase();
+    base = H.PRODUCTS.filter(function (x) { return H.match(x, ql); });
+    title = 'תוצאות חיפוש: ' + q; desc = 'כל המוצרים שמתאימים לחיפוש שלכם.'; icon = 'i-search';
+  } else if (brandQ) {
+    base = H.PRODUCTS.filter(function (x) { return x.b.toLowerCase() === brandQ.toLowerCase(); });
+    title = brandQ; desc = 'כל המוצרים של ' + brandQ + ' בחנות.'; icon = 'i-bolt';
+  } else if (c === 'deals') {
+    base = H.PRODUCTS.filter(function (x) { return x.o > 0; });
+    title = CATS.deals.name; desc = CATS.deals.desc; icon = CATS.deals.icon;
+  } else {
+    base = H.PRODUCTS.filter(function (x) { return x.c === c; });
+    title = CATS[c].name; desc = CATS[c].desc; icon = CATS[c].icon; subs = CATS[c].subs;
+  }
+  document.title = title + ' – המכשיר';
+  document.getElementById('catTitle').textContent = title;
+  document.getElementById('crumbName').textContent = title;
+  document.getElementById('catDesc').textContent = desc;
+  document.getElementById('catIcon').setAttribute('href', '#' + icon);
+  document.getElementById('catCount').textContent = base.length + ' מוצרים לדוגמה';
+
+  /* ---------- מצב הסינון ---------- */
+  var S = { sub: H.qs('sub'), brands: {}, min: '', max: '', st: {}, stock: false, sale: false, kosher: false, sort: 'rec', shown: 12 };
+  var PAGE = 12;
+
+  /* תתי קטגוריות */
+  var chips = document.getElementById('subchips');
+  if (subs.length) {
+    chips.innerHTML = '<button class="chip" type="button" data-sub="">הכל <span class="n">' + base.length + '</span></button>' +
+      subs.map(function (s) { var n = base.filter(function (x) { return x.s === s; }).length; return '<button class="chip" type="button" data-sub="' + H.esc(s) + '">' + H.esc(s) + ' <span class="n">' + n + '</span></button>'; }).join('');
+  } else chips.hidden = true;
+
+  /* מותגים */
+  var brandCount = {};
+  base.forEach(function (x) { brandCount[x.b] = (brandCount[x.b] || 0) + 1; });
+  var brands = Object.keys(brandCount).sort(function (a, b) { return brandCount[b] - brandCount[a]; });
+  if (brands.length < 2) document.getElementById('gBrand').hidden = true;
+  document.getElementById('fBrands').innerHTML = brands.map(function (b) { return '<label class="check"><input type="checkbox" value="' + H.esc(b) + '" data-brand><span class="ltr">' + H.esc(b) + '</span><span class="n">' + brandCount[b] + '</span></label>'; }).join('');
+
+  /* נפחים */
+  var stAll = {}; base.forEach(function (x) { x.st.forEach(function (s) { stAll[s] = 1; }); });
+  var stOrder = ['32GB', '64GB', '128GB', '256GB', '512GB', '1TB'];
+  var stList = stOrder.filter(function (s) { return stAll[s]; });
+  if (!stList.length) document.getElementById('gStorage').hidden = true;
+  document.getElementById('fStorage').innerHTML = stList.map(function (s) { return '<button type="button" data-st="' + s + '" aria-pressed="false">' + s + '</button>'; }).join('');
+
+  /* טווחי מחיר מהירים לפי הקטגוריה */
+  var maxP = Math.max.apply(null, base.map(function (x) { return x.p; }).concat([0]));
+  var presets = maxP > 2000 ? [[0, 1000], [1000, 2500], [2500, 4000], [4000, 0]] : maxP > 400 ? [[0, 200], [200, 500], [500, 1000], [1000, 0]] : [[0, 50], [50, 100], [100, 0]];
+  function fmt(n) { return '₪' + n.toLocaleString('en-US'); }
+  document.getElementById('presets').innerHTML = presets.map(function (p) {
+    var lbl = !p[0] ? '<span class="nis">' + fmt(p[1]) + '</span> ומטה' : !p[1] ? '<span class="nis">' + fmt(p[0]) + '</span> ומעלה' : '<span class="nis">' + fmt(p[0]) + '–' + p[1].toLocaleString('en-US') + '</span>';
+    return '<button type="button" data-preset="' + p[0] + ',' + p[1] + '" aria-pressed="false">' + lbl + '</button>';
+  }).join('');
+
+  if (!base.some(isKosherTag)) document.getElementById('fKosherWrap').hidden = true;
+
+  /* מיון */
+  var sorts = [['rec', 'מומלצים'], ['low', 'מחיר: מהנמוך לגבוה'], ['high', 'מחיר: מהגבוה לנמוך'], ['sale', 'מבצעים קודם'], ['name', 'שם: א–ת']];
+  var sortHtml = sorts.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('');
+  document.getElementById('sort').innerHTML = sortHtml;
+  document.getElementById('mSort').innerHTML = sortHtml;
+
+  /* ---------- סינון ותצוגה ---------- */
+  function filtered() {
+    var min = +S.min || 0, max = +S.max || Infinity;
+    var anyBrand = Object.keys(S.brands).length, anySt = Object.keys(S.st).length;
+    return base.filter(function (x) {
+      if (S.sub && x.s !== S.sub) return false;
+      if (anyBrand && !S.brands[x.b]) return false;
+      if (x.p < min || x.p > max) return false;
+      if (anySt && !x.st.some(function (s) { return S.st[s]; })) return false;
+      if (S.stock && x.out) return false;
+      if (S.sale && !x.o) return false;
+      if (S.kosher && !isKosherTag(x)) return false;
+      return true;
+    }).sort(function (a, b) {
+      if (a.out !== b.out) return a.out ? 1 : -1;            /* מוצרים שאזלו תמיד בסוף */
+      if (S.sort === 'low') return a.p - b.p;
+      if (S.sort === 'high') return b.p - a.p;
+      if (S.sort === 'sale') return (b.o ? 1 : 0) - (a.o ? 1 : 0) || a.rank - b.rank;
+      if (S.sort === 'name') return a.n.localeCompare(b.n, 'he');
+      return a.rank - b.rank;
+    });
+  }
+
+  function activeList() {
+    var a = [];
+    if (S.sub) a.push(['sub', '', S.sub]);
+    Object.keys(S.brands).forEach(function (b) { a.push(['brand', b, b]); });
+    if (S.min || S.max) a.push(['price', '', (S.min ? '₪' + S.min : '') + '–' + (S.max ? '₪' + S.max : '')]);
+    Object.keys(S.st).forEach(function (s) { a.push(['st', s, s]); });
+    if (S.stock) a.push(['stock', '', 'במלאי']);
+    if (S.sale) a.push(['sale', '', 'במבצע']);
+    if (S.kosher) a.push(['kosher', '', 'כשר / תומך כשר']);
+    return a;
+  }
+
+  var grid = document.getElementById('grid');
+  function render() {
+    var list = filtered(), shown = list.slice(0, S.shown);
+    grid.innerHTML = shown.map(H.card).join('');
+    document.getElementById('empty').hidden = list.length > 0;
+    grid.hidden = list.length === 0;
+    document.getElementById('found').innerHTML = 'נמצאו <b>' + list.length + '</b> מוצרים';
+    document.getElementById('showN').textContent = 'הצגת ' + list.length + ' מוצרים';
+    var lm = document.getElementById('loadmore');
+    lm.hidden = list.length <= PAGE;
+    document.getElementById('shownTxt').textContent = 'מוצגים ' + shown.length + ' מתוך ' + list.length;
+    document.getElementById('shownBar').style.width = (list.length ? shown.length / list.length * 100 : 0) + '%';
+    document.getElementById('moreBtn').hidden = shown.length >= list.length;
+
+    [].forEach.call(chips.querySelectorAll('[data-sub]'), function (b) { b.setAttribute('aria-pressed', b.dataset.sub === S.sub ? 'true' : 'false'); });
+    var act = activeList();
+    document.getElementById('activeChips').innerHTML = act.map(function (a) { return '<button type="button" data-rm="' + a[0] + '" data-val="' + H.esc(a[1]) + '" aria-label="הסרת הסינון ' + H.esc(a[2]) + '">' + H.esc(a[2]) + '<svg class="i"><use href="#i-x"/></svg></button>'; }).join('');
+    var fN = act.filter(function (a) { return a[0] !== 'sub'; }).length, b = document.getElementById('mFilterN');
+    b.textContent = fN; b.hidden = !fN;
+
+    var url = location.pathname + '?' + (q ? 'q=' + encodeURIComponent(q) : brandQ ? 'brand=' + encodeURIComponent(brandQ) : 'c=' + c) + (S.sub ? '&sub=' + encodeURIComponent(S.sub) : '');
+    try { history.replaceState(null, '', url); } catch (e) {}
+  }
+
+  function reset() {
+    S.sub = ''; S.brands = {}; S.min = ''; S.max = ''; S.st = {}; S.stock = S.sale = S.kosher = false; S.shown = PAGE;
+    document.querySelectorAll('[data-brand]').forEach(function (i) { i.checked = false; });
+    document.querySelectorAll('[data-st],[data-preset]').forEach(function (i) { i.setAttribute('aria-pressed', 'false'); });
+    ['fStock', 'fSale', 'fKosher'].forEach(function (id) { document.getElementById(id).checked = false; });
+    document.getElementById('pMin').value = ''; document.getElementById('pMax').value = '';
+    render();
+  }
+
+  /* ---------- אירועים ---------- */
+  chips.addEventListener('click', function (e) { var b = e.target.closest('[data-sub]'); if (!b) return; S.sub = b.dataset.sub; S.shown = PAGE; render(); });
+  document.getElementById('fBrands').addEventListener('change', function (e) { var i = e.target; if (i.checked) S.brands[i.value] = 1; else delete S.brands[i.value]; S.shown = PAGE; render(); });
+  document.getElementById('fStorage').addEventListener('click', function (e) { var b = e.target.closest('[data-st]'); if (!b) return; var on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); if (on) S.st[b.dataset.st] = 1; else delete S.st[b.dataset.st]; S.shown = PAGE; render(); });
+  document.getElementById('presets').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-preset]'); if (!b) return;
+    var on = b.getAttribute('aria-pressed') !== 'true', p = b.dataset.preset.split(',');
+    document.querySelectorAll('[data-preset]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+    b.setAttribute('aria-pressed', on);
+    S.min = on && +p[0] ? p[0] : ''; S.max = on && +p[1] ? p[1] : '';
+    document.getElementById('pMin').value = S.min; document.getElementById('pMax').value = S.max;
+    S.shown = PAGE; render();
+  });
+  ['pMin', 'pMax'].forEach(function (id) { document.getElementById(id).addEventListener('input', function () { S[id === 'pMin' ? 'min' : 'max'] = this.value; document.querySelectorAll('[data-preset]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); S.shown = PAGE; render(); }); });
+  [['fStock', 'stock'], ['fSale', 'sale'], ['fKosher', 'kosher']].forEach(function (p) { document.getElementById(p[0]).addEventListener('change', function () { S[p[1]] = this.checked; S.shown = PAGE; render(); }); });
+  ['sort', 'mSort'].forEach(function (id) { document.getElementById(id).addEventListener('change', function () { S.sort = this.value; document.getElementById('sort').value = document.getElementById('mSort').value = S.sort; render(); }); });
+  document.getElementById('moreBtn').addEventListener('click', function () { S.shown += PAGE; render(); });
+  document.addEventListener('click', function (e) { if (e.target.closest('[data-clear]')) reset(); });
+  document.getElementById('activeChips').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-rm]'); if (!b) return;
+    var t = b.dataset.rm, v = b.dataset.val;
+    if (t === 'sub') S.sub = '';
+    if (t === 'brand') { delete S.brands[v]; document.querySelectorAll('[data-brand]').forEach(function (i) { if (i.value === v) i.checked = false; }); }
+    if (t === 'price') { S.min = S.max = ''; document.getElementById('pMin').value = document.getElementById('pMax').value = ''; document.querySelectorAll('[data-preset]').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); }); }
+    if (t === 'st') { delete S.st[v]; document.querySelectorAll('[data-st]').forEach(function (x) { if (x.dataset.st === v) x.setAttribute('aria-pressed', 'false'); }); }
+    if (t === 'stock' || t === 'sale' || t === 'kosher') { S[t] = false; document.getElementById({ stock: 'fStock', sale: 'fSale', kosher: 'fKosher' }[t]).checked = false; }
+    render();
+  });
+
+  /* סינון בטלפון – חלון מלמטה */
+  var fp = document.getElementById('filters'), sh = document.getElementById('fShade');
+  document.querySelector('[data-open-filters]').addEventListener('click', function () { fp.classList.add('open'); sh.classList.add('open'); fp.querySelector('.fhead button').focus(); });
+  document.querySelectorAll('[data-close-filters]').forEach(function (b) { b.addEventListener('click', function () { fp.classList.remove('open'); sh.classList.remove('open'); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { fp.classList.remove('open'); sh.classList.remove('open'); } });
+
+  /* מחלקות נוספות + טקסט על הקטגוריה */
+  document.getElementById('moreCats').innerHTML = H.CAT_ORDER.filter(function (k) { return k !== c; }).map(function (k) { return '<li><a class="chip" href="' + H.catUrl(k) + '"><svg class="i" style="width:18px;height:18px;color:var(--brand)"><use href="#' + CATS[k].icon + '"/></svg>' + (CATS[k].short || CATS[k].name) + '</a></li>'; }).join('');
+  document.getElementById('aboutTitle').textContent = 'על ' + title + ' בהמכשיר';
+  document.getElementById('aboutText').textContent = 'בחנות המכשיר בהרצל 36 באשקלון תמצאו ' + title + ' במבחר דגמים, עם ייעוץ אישי מאביתר. אפשר להזמין באתר ולאסוף מהחנות בחינם, או לקבל משלוח עד הבית באשקלון והסביבה. על מכשירים אפשר לשלם בתשלומים, ולכל סמארטפון אפשר להוסיף סינון כבר בזמן ההזמנה. (טקסט לדוגמה. הטקסט הזה עוזר לגוגל להבין במה עוסק העמוד.)';
+
+  render();
+})();
+</script>
+</body>
+</html>
