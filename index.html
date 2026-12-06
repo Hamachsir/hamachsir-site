@@ -383,7 +383,7 @@
         <li>📍 הרצל 36, אשקלון (ליד בניין גור)</li>
         <li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li>
         <li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li>
-        <li>🕘 שעות פתיחה: <span class="sample-note" style="margin:0">יעודכן בקרוב</span></li>
+        <li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li>
       </ul>
       <div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div>
     </div>
@@ -445,8 +445,8 @@
     return s + '<text x="150" y="292" text-anchor="middle" font-family="Heebo" font-size="13" fill="#7b88a3">תמונה זמנית</text></svg>';
   }
   var uid = 0;
-  var PRICE_TBD = true; /* מוצר בלי מחיר: "לבירור מחיר" */
-  function nis(n){ return PRICE_TBD ? '<span class="nis tbd">לבירור מחיר</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
+  var PRICE_TBD = true; /* בינתיים כל המחירים 0.0 */
+  function nis(n){ return PRICE_TBD ? '<span class="nis">₪0.0</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
 
   /* ---------- מוצרים לדוגמה ---------- */
   var hot = [

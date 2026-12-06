@@ -211,9 +211,9 @@
   PRODUCTS = PRODUCTS.filter(function (x) { return !HIDDEN[x.c]; });
 
   /* ---------- עזרים ---------- */
-  /* מוצר בלי מחיר אמיתי מציג "לבירור מחיר" (לא מספר, כדי שלא ייחשב מחיר מחייב) */
+  /* בינתיים כל המחירים מוצגים 0.0 כדי שלא יתבלבלו עם מחירים אמיתיים. כשיגיעו מחירים – לשנות ל-false */
   var PRICE_TBD = true;
-  function nis(n, force) { return n === 0 ? 'חינם' : PRICE_TBD && !force ? '<span class="nis tbd">לבירור מחיר</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
+  function nis(n, force) { return n === 0 ? 'חינם' : PRICE_TBD && !force ? '<span class="nis">₪0.0</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function qs(name) { var m = new RegExp('[?&]' + name + '=([^&#]*)').exec(location.search); return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : ''; }
   function catUrl(c, sub) { return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
@@ -277,7 +277,7 @@
     if (x.o) badges += '<span class="badge sale">מבצע!</span>';
     if (x.out) badges += '<span class="badge out">המלאי אזל</span>';
     if (x.tag) badges += '<span class="badge ' + x.tag[0] + '">' + x.tag[1] + '</span>';
-    var price = x.from && (x.priced || !PRICE_TBD) ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
+    var price = x.from ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
     if (x.o && !PRICE_TBD) price += '<del>' + nis(x.o) + '</del><span class="save">חוסכים ' + nis(x.o - x.p) + '</span>';
     var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
       : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת גרסה</a>'
@@ -349,7 +349,7 @@
       '<div><a class="logo" href="index.html"><img src="img/logo.png" alt="המכשיר"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p></div>' +
       '<div><h4>מחלקות</h4><ul>' + navItems().slice(0, 7).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h4>מידע</h4><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li></ul></div>' +
-      '<div><h4 id="contact">יצירת קשר</h4><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור)</li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: <span class="sample-note" style="margin:0">יעודכן בקרוב</span></li></ul>' +
+      '<div><h4 id="contact">יצירת קשר</h4><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור)</li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>עיצוב לדוגמה · לא אתר פעיל</span></div></footer>' +
       '<button class="wa-float" type="button" aria-label="שליחת הודעה בוואטסאפ" data-wa="general"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></button>' +
