@@ -565,7 +565,7 @@
       var v = q.value.trim().toLowerCase();
       if (!v) { sg.classList.remove('open'); q.setAttribute('aria-expanded', 'false'); return; }
       var res = PRODUCTS.filter(function (x) { return match(x, v); }).slice(0, 6);
-      sg.innerHTML = res.length ? res.map(function (x) { return '<a href="product.html?id=' + x.id + '" data-product="' + x.id + '" role="option"><span class="th">' + ph(x.t, x.n) + '</span><span><span class="nm">' + esc(x.n) + '</span><br><span class="pr">' + (x.from ? 'החל מ־' : '') + nis(x.p) + '</span></span></a>'; }).join('')
+      sg.innerHTML = res.length ? res.map(function (x) { return '<a href="product.html?id=' + x.id + '" data-product="' + x.id + '" role="option"><span class="th">' + ph(x.t, x.n) + '</span><span><span class="nm">' + esc(x.n) + '</span><br><span class="pr">' + (x.from ? 'החל מ־' : '') + nis(x.p, x.priced) + '</span></span></a>'; }).join('')
         : '<a href="#" role="option"><span>לא נמצאו מוצרים. אפשר לשאול את אביתר בוואטסאפ</span></a>';
       sg.classList.add('open'); q.setAttribute('aria-expanded', 'true');
     });

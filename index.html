@@ -499,7 +499,7 @@
       var x = byName(h[0]); if (!x) return '';
       var src = firstPhoto(x), pitch = (x.d && x.d.pitch) || [];
       return '<article class="hot-card"><span class="tag">'+h[1]+'</span><a class="pic" href="product.html?id='+x.id+'">'+(src ? '<img class="real" src="'+src+'" alt="'+HM.esc(x.n)+'">' : ph(x.t,x.n))+'</a><h3>'+HM.esc(x.n)+'</h3><div class="hot-specs">'+HM.keySpecs(x)+'</div>'+
-        '<div class="from">'+(x.from ? 'החל מ־ ' : '')+'<b>'+HM.nis(x.p)+'</b></div><a class="btn sm" href="product.html?id='+x.id+'">להזמנה</a></article>';
+        '<div class="from">'+(x.from && x.priced ? 'החל מ־ ' : '')+'<b>'+HM.nis(x.p, x.priced)+'</b></div><a class="btn sm" href="product.html?id='+x.id+'">להזמנה</a></article>';
     }).join('');
     var visible = HM.PRODUCTS.filter(function(x){ return !x.out; });
     var dealList = visible.filter(function(x){ return x.o; }).slice(0,4);
@@ -535,7 +535,7 @@
   q.addEventListener('input', function(){
     var v = q.value.trim().toLowerCase();
     if(!v){ sg.classList.remove('open'); q.setAttribute('aria-expanded','false'); return; }
-    var src = window.HM ? HM.PRODUCTS.map(function(x){ return { n:x.n, t:x.t, id:x.id, k:(x.n+' '+x.b+' '+HM.CATS[x.c].name+' '+x.s).toLowerCase(), pr:(x.from?'החל מ־':'')+HM.nis(x.p) }; }) : all;
+    var src = window.HM ? HM.PRODUCTS.map(function(x){ return { n:x.n, t:x.t, id:x.id, k:(x.n+' '+x.b+' '+HM.CATS[x.c].name+' '+x.s).toLowerCase(), pr:(x.from&&x.priced?'החל מ־':'')+HM.nis(x.p, x.priced) }; }) : all;
     var res = (window.HM ? src.filter(function(x){ return HM.match(HM.byId(x.id), v); }) : src.filter(function(x){ return x.n.toLowerCase().indexOf(v) > -1; })).slice(0,6);
     sg.innerHTML = res.length ? res.map(function(x){ return '<a href="'+(x.id ? 'product.html?id='+x.id : '#')+'" role="option"><span class="th">'+ph(x.t,x.n)+'</span><span><span class="nm">'+x.n+'</span><br><span class="pr">'+x.pr+'</span></span></a>'; }).join('')
       : '<a href="#" role="option"><span>לא נמצאו מוצרים. אפשר לשאול את אביתר בוואטסאפ</span></a>';
