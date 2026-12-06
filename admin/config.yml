@@ -144,7 +144,8 @@ collections:
             widget: list
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
-            hint: "לחיצה על 'הוספת מוצר' בתחתית. כדי להסיר מוצר: מתג 'הסתר מהאתר' או מחיקה עם סמל הפח"
+            required: false
+            hint: "מוסיפים עם הכפתור 'הוספת מוצר'. כדי להסיר מוצר: מתג 'הסתר מהאתר', או מחיקה עם סמל הפח"
             fields:
               - { name: name, label: "שם המוצר", widget: string, hint: "שם ייחודי, לא כמו של מוצר אחר" }
               - name: category
