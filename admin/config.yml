@@ -3,6 +3,8 @@ backend:
   name: github
   repo: Hamachsir/hamachsir-site
   branch: main
+  # כניסה עם GitHub (גם מהטלפון) דרך שירות הכניסה ב-Cloudflare
+  base_url: https://hamachshir-cms-auth.hamachshir-api.workers.dev
 
 site_url: https://hamachshir.net
 media_folder: img/uploads
