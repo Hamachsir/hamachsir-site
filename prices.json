@@ -3,29 +3,29 @@
     {
       "name": "QLYX Q8",
       "brand": "QLYX",
-      "price": null,
-      "old_price": null,
+      "price": 450,
+      "old_price": 500,
       "out_of_stock": false
     },
     {
       "name": "QLYX Q3",
       "brand": "QLYX",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false
     },
     {
       "name": "Escolls 5X5",
       "brand": "Escolls",
-      "price": null,
-      "old_price": null,
+      "price": 400,
+      "old_price": 450,
       "out_of_stock": false
     },
     {
       "name": "Escolls 4X4",
       "brand": "Escolls",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false
     }
   ],
@@ -33,15 +33,15 @@
     {
       "name": "Nokia 235 4G 2nd Edition (2026)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false
     },
     {
       "name": "Nokia 215 4G 2nd Edition (2026)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 300,
+      "old_price": 350,
       "out_of_stock": false
     },
     {
