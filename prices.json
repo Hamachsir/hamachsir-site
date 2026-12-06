@@ -110,22 +110,22 @@
     {
       "name": "Nokia 225 4G (2020)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false
     },
     {
       "name": "Xiaomi Qin 3 Ultra",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
+      "price": 750,
+      "old_price": 850,
       "out_of_stock": false
     },
     {
       "name": "Xiaomi Qin F25 Pro",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
+      "price": 750,
+      "old_price": 800,
       "out_of_stock": false
     },
     {
