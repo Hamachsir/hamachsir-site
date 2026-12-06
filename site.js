@@ -211,9 +211,9 @@
   PRODUCTS = PRODUCTS.filter(function (x) { return !HIDDEN[x.c]; });
 
   /* ---------- עזרים ---------- */
-  /* בינתיים כל המחירים מוצגים 0.0 כדי שלא יתבלבלו עם מחירים אמיתיים. כשיגיעו מחירים – לשנות ל-false */
+  /* מוצר בלי מחיר אמיתי מציג "לבירור מחיר" (לא מספר, כדי שלא ייחשב מחיר מחייב) */
   var PRICE_TBD = true;
-  function nis(n, force) { return n === 0 ? 'חינם' : PRICE_TBD && !force ? '<span class="nis">₪0.0</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
+  function nis(n, force) { return n === 0 ? 'חינם' : PRICE_TBD && !force ? '<span class="nis tbd">לבירור מחיר</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function qs(name) { var m = new RegExp('[?&]' + name + '=([^&#]*)').exec(location.search); return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : ''; }
   function catUrl(c, sub) { return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
@@ -277,7 +277,7 @@
     if (x.o) badges += '<span class="badge sale">מבצע!</span>';
     if (x.out) badges += '<span class="badge out">המלאי אזל</span>';
     if (x.tag) badges += '<span class="badge ' + x.tag[0] + '">' + x.tag[1] + '</span>';
-    var price = x.from ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
+    var price = x.from && (x.priced || !PRICE_TBD) ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
     if (x.o && !PRICE_TBD) price += '<del>' + nis(x.o) + '</del><span class="save">חוסכים ' + nis(x.o - x.p) + '</span>';
     var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
       : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת גרסה</a>'

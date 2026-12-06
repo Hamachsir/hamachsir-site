@@ -821,3 +821,6 @@ html[data-v="2"] .card .btn.wa,.btn.wa-out{color:#0b6b33}
 .soon-tag{background:#0866d1!important;color:#fff}
 .chip[aria-pressed="true"] .n,.chip.on .n,.chip .n{opacity:.92}
 html.a11y-contrast .a11y-panel a.a11y-link{color:#0a4fb0}
+
+/* מוצר בלי מחיר: "לבירור מחיר" */
+.nis.tbd{direction:rtl;font-size:.72em;white-space:nowrap}

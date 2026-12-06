@@ -445,8 +445,8 @@
     return s + '<text x="150" y="292" text-anchor="middle" font-family="Heebo" font-size="13" fill="#7b88a3">תמונה זמנית</text></svg>';
   }
   var uid = 0;
-  var PRICE_TBD = true; /* בינתיים כל המחירים 0.0 */
-  function nis(n){ return PRICE_TBD ? '<span class="nis">₪0.0</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
+  var PRICE_TBD = true; /* מוצר בלי מחיר: "לבירור מחיר" */
+  function nis(n){ return PRICE_TBD ? '<span class="nis tbd">לבירור מחיר</span>' : '<span class="nis">₪' + n.toLocaleString('en-US') + '</span>'; }
 
   /* ---------- מוצרים לדוגמה ---------- */
   var hot = [

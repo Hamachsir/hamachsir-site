@@ -279,7 +279,7 @@
   /* ---------- עדכון מחיר ---------- */
   function update() {
     var u = unitPrice(), tot = u * S.qty;
-    document.getElementById('pNow').innerHTML = (p.from && S.st === 0 && !Object.keys(S.addons).length ? '<small style="font-size:16px;color:var(--muted)">החל מ־</small>' : '') + H.nis(tot);
+    document.getElementById('pNow').innerHTML = (p.from && !H.PRICE_TBD && S.st === 0 && !Object.keys(S.addons).length ? '<small style="font-size:16px;color:var(--muted)">החל מ־</small>' : '') + H.nis(tot);
     var old = document.getElementById('pOld'), save = document.getElementById('pSave');
     if (p.o && !H.PRICE_TBD) { var oldTot = (p.o + (unitPrice() - p.p)) * S.qty; old.hidden = save.hidden = false; old.innerHTML = H.nis(oldTot); save.innerHTML = 'חוסכים ' + H.nis(oldTot - tot); }
     var notes = [];
