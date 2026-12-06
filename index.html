@@ -63,7 +63,7 @@
     <a class="logo" href="index.html" aria-label="המכשיר – לעמוד הבית"><img src="img/logo.png" alt="המכשיר – הבית לסלולר ומחשבים"></a>
     <div class="search" role="search">
       <label class="sr" for="q">חיפוש מוצרים</label>
-      <input id="q" type="search" placeholder="מה מחפשים? אייפון, מטען, נוקיה…" autocomplete="off" aria-controls="suggest" aria-expanded="false">
+      <input id="q" type="search" role="combobox" aria-autocomplete="list" placeholder="מה מחפשים? אייפון, מטען, נוקיה…" autocomplete="off" aria-controls="suggest" aria-expanded="false">
       <svg class="i"><use href="#i-search"/></svg>
       <div class="suggest" id="suggest" role="listbox" aria-label="תוצאות חיפוש"></div>
     </div>
@@ -142,6 +142,7 @@
         <button class="arrow prev" type="button" aria-label="הבאנר הקודם"><svg class="i"><use href="#i-arrow-r"/></svg></button>
         <button class="arrow next" type="button" aria-label="הבאנר הבא"><svg class="i"><use href="#i-arrow-l"/></svg></button>
         <div class="dots" id="dots"></div>
+        <button class="pause" id="heroPause" type="button" aria-pressed="false">❚❚ עצירה</button>
       </div>
     </div>
   </section>
@@ -374,7 +375,7 @@
     </div>
     <div>
       <h4>מידע</h4>
-      <ul><li><a href="#">תקנון האתר</a></li><li><a href="#">ביטול עסקה והחזרות</a></li><li><a href="#">אחריות</a></li><li><a href="#">מדיניות פרטיות</a></li><li><a href="#">הצהרת נגישות</a></li><li><a href="#faq">שאלות נפוצות</a></li></ul>
+      <ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="#faq">שאלות נפוצות</a></li></ul>
     </div>
     <div>
       <h4 id="contact">יצירת קשר</h4>
@@ -387,7 +388,7 @@
       <div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div>
     </div>
   </div>
-  <div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים</span><span>עיצוב לדוגמה · לא אתר פעיל</span></div>
+  <div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>עיצוב לדוגמה · לא אתר פעיל</span></div>
 </footer>
 
 <button class="wa-float" type="button" aria-label="שליחת הודעה בוואטסאפ" data-wa="general">
@@ -557,7 +558,9 @@
     [].forEach.call(slides.children, function(s,j){ s.setAttribute('aria-hidden', j===i ? 'false' : 'true'); s.querySelectorAll('a,button').forEach(function(el){ el.tabIndex = j===i ? 0 : -1; }); });
   }
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function restart(){ clearInterval(timer); if(!reduce) timer = setInterval(function(){ go(i+1); }, 5500); }
+  var stopped = false;
+  function still(){ return reduce || stopped || document.documentElement.classList.contains('a11y-still'); }
+  function restart(){ clearInterval(timer); if(!still()) timer = setInterval(function(){ go(i+1); }, 5500); }
   document.querySelector('.arrow.next').addEventListener('click', function(){ go(i+1); restart(); });
   document.querySelector('.arrow.prev').addEventListener('click', function(){ go(i-1); restart(); });
   var sl = document.getElementById('slider');
@@ -566,7 +569,13 @@
   var x0 = null;
   sl.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
   sl.addEventListener('touchend', function(e){ if(x0===null) return; var dx = e.changedTouches[0].clientX - x0; if(Math.abs(dx)>40){ go(dx>0 ? i+1 : i-1); restart(); } x0 = null; });
-  go(0); restart();
+  sl.addEventListener('focusin', function(){ clearInterval(timer); });
+  sl.addEventListener('focusout', function(e){ if(!sl.contains(e.relatedTarget)) restart(); });
+  var pb = document.getElementById('heroPause');
+  function syncPause(){ var s = still(); pb.setAttribute('aria-pressed', String(s)); pb.textContent = s ? '▶ הפעלה' : '❚❚ עצירה'; pb.setAttribute('aria-label', s ? 'הפעלת החלפת הבאנרים' : 'עצירת החלפת הבאנרים'); }
+  pb.addEventListener('click', function(){ if(still()){ stopped = false; reduce = false; document.documentElement.classList.remove('a11y-still'); } else stopped = true; syncPause(); restart(); });
+  document.addEventListener('hm-a11y', function(){ syncPause(); restart(); });
+  go(0); restart(); syncPause();
 })();
 </script>
 </body>

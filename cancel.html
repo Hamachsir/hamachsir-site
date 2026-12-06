@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-v="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ביטול עסקה – המכשיר</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="מיקום באתר"><ol><li><a href="index.html">דף הבית</a></li><li aria-current="page">ביטול עסקה</li></ol></nav>
+    <article class="legal">
+
+<h1>ביטול עסקה</h1>
+<p class="upd">עודכן לאחרונה: 6 בדצמבר 2026</p>
+<p>כאן אפשר לשלוח לנו הודעת ביטול על עסקה שנעשתה מרחוק (באתר, בוואטסאפ או בטלפון). מלאו את הפרטים ובחרו איך לשלוח. ההודעה נפתחת אצלכם בדוא"ל או בוואטסאפ ונשלחת ישירות אלינו. האתר עצמו לא שומר את הפרטים.</p>
+<p>כל תנאי הביטול מופיעים ב<a href="terms.html#returns">תקנון, בסעיף ביטול עסקה והחזרות</a>.</p>
+
+<form id="cancelForm" novalidate>
+<p class="note">שדות שמסומנים ב־<span class="req">*</span> הם שדות חובה.</p>
+<label for="cName"><span>שם מלא <span class="req" aria-hidden="true">*</span></span><input id="cName" autocomplete="name" required></label>
+<label for="cId"><span>מספר תעודת זהות <span class="req" aria-hidden="true">*</span></span><input id="cId" inputmode="numeric" required></label>
+<label for="cPhone"><span>טלפון <span class="req" aria-hidden="true">*</span></span><input id="cPhone" type="tel" autocomplete="tel" required></label>
+<label for="cDate"><span>תאריך ההזמנה <span class="req" aria-hidden="true">*</span></span><input id="cDate" type="date" required></label>
+<label for="cOrder"><span>מה הוזמן / מספר הזמנה <span class="req" aria-hidden="true">*</span></span><textarea id="cOrder" rows="3" required></textarea></label>
+<label for="cWhy"><span>סיבת הביטול (לא חובה)</span><textarea id="cWhy" rows="2"></textarea></label>
+<p class="err" id="cErr" role="alert"></p>
+<div class="btns">
+<button class="btn" type="button" id="sendMail">שליחה בדוא"ל</button>
+<button class="btn wa" type="button" id="sendWa">שליחה בוואטסאפ</button>
+</div>
+</form>
+
+<h2>דרכים נוספות לבטל</h2>
+<ul>
+<li>בטלפון: <a class="ltr" href="tel:0507779355">050-777-9355</a></li>
+<li>בדוא"ל: <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li>
+<li>בדואר רשום או בהגעה לחנות: הרצל 36, אשקלון</li>
+</ul>
+<p class="note">את הפרטים שתשלחו נשתמש רק כדי לטפל בביטול. פרטים נוספים ב<a href="privacy.html">מדיניות הפרטיות</a>.</p>
+
+    </article>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js"></script>
+<script>
+HM.mount({});
+
+(function () {
+  var f = document.getElementById('cancelForm'), err = document.getElementById('cErr');
+  function text() {
+    var g = function (id) { return document.getElementById(id).value.trim(); };
+    return 'הודעת ביטול עסקה\nשם מלא: ' + g('cName') + '\nתעודת זהות: ' + g('cId') + '\nטלפון: ' + g('cPhone') +
+      '\nתאריך ההזמנה: ' + g('cDate') + '\nמה הוזמן / מספר הזמנה: ' + g('cOrder') + (g('cWhy') ? '\nסיבה (לא חובה): ' + g('cWhy') : '');
+  }
+  function ok() {
+    var miss = [].filter.call(f.querySelectorAll('[required]'), function (el) { var bad = !el.value.trim(); el.setAttribute('aria-invalid', String(bad)); return bad; });
+    if (miss.length) { err.textContent = 'נא למלא את כל שדות החובה (מסומנים בכוכבית).'; miss[0].focus(); return false; }
+    err.textContent = ''; return true;
+  }
+  document.getElementById('sendMail').addEventListener('click', function () {
+    if (!ok()) return;
+    location.href = 'mailto:hamachsir@gmail.com?subject=' + encodeURIComponent('הודעת ביטול עסקה') + '&body=' + encodeURIComponent(text());
+  });
+  document.getElementById('sendWa').addEventListener('click', function () {
+    if (!ok()) return;
+    window.open('https://wa.me/972507779355?text=' + encodeURIComponent(text()), '_blank', 'noopener');
+  });
+})();
+
+</script>
+</body>
+</html>

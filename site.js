@@ -334,7 +334,7 @@
       '<header class="site"><div class="wrap head-row">' +
       '<button class="icon-btn burger" type="button" aria-label="פתיחת תפריט" data-open-menu><svg class="i"><use href="#i-menu"/></svg></button>' +
       '<a class="logo" href="index.html" aria-label="המכשיר – לעמוד הבית"><img src="img/logo.png" alt="המכשיר – הבית לסלולר ומחשבים"></a>' +
-      '<div class="search" role="search"><label class="sr" for="q">חיפוש מוצרים</label><input id="q" type="search" placeholder="מה מחפשים? אייפון, מטען, נוקיה…" autocomplete="off" aria-controls="suggest" aria-expanded="false"><svg class="i"><use href="#i-search"/></svg><div class="suggest" id="suggest" role="listbox" aria-label="תוצאות חיפוש"></div></div>' +
+      '<div class="search" role="search"><label class="sr" for="q">חיפוש מוצרים</label><input id="q" type="search" role="combobox" aria-autocomplete="list" placeholder="מה מחפשים? אייפון, מטען, נוקיה…" autocomplete="off" aria-controls="suggest" aria-expanded="false"><svg class="i"><use href="#i-search"/></svg><div class="suggest" id="suggest" role="listbox" aria-label="תוצאות חיפוש"></div></div>' +
       '<div class="head-actions"><a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>' +
       '<button class="icon-btn" type="button" aria-label="סל הקניות" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button></div>' +
       '</div></header>' +
@@ -348,10 +348,10 @@
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo.png" alt="המכשיר"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p></div>' +
       '<div><h4>מחלקות</h4><ul>' + navItems().slice(0, 7).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h4>מידע</h4><ul><li><a href="#">תקנון האתר</a></li><li><a href="#">ביטול עסקה והחזרות</a></li><li><a href="#">אחריות</a></li><li><a href="#">מדיניות פרטיות</a></li><li><a href="#">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li></ul></div>' +
+      '<div><h4>מידע</h4><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li></ul></div>' +
       '<div><h4 id="contact">יצירת קשר</h4><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור)</li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: <span class="sample-note" style="margin:0">יעודכן בקרוב</span></li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
-      '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים</span><span>עיצוב לדוגמה · לא אתר פעיל</span></div></footer>' +
+      '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>עיצוב לדוגמה · לא אתר פעיל</span></div></footer>' +
       '<button class="wa-float" type="button" aria-label="שליחת הודעה בוואטסאפ" data-wa="general"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></button>' +
       '<div class="toast" id="toast" role="status" aria-live="polite"></div>';
   }
@@ -369,7 +369,7 @@
     function half() { return Math.abs(ul.children[n].getBoundingClientRect().left - ul.children[0].getBoundingClientRect().left) || ul.scrollWidth / 2; }
     function step(t) {
       var dt = last ? Math.min(t - last, 50) : 16; last = t;
-      if (!paused) {
+      if (!paused && !document.documentElement.classList.contains('a11y-still')) {
         pos += SPEED * dt / 1000;
         if (pos >= half()) pos -= half();
         ul.scrollLeft = getComputedStyle(ul).direction === 'rtl' ? -pos : pos;
@@ -558,3 +558,57 @@
 
   W.HM = { CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match };
 })(window);
+
+/* ===== תפריט נגישות (מופיע בכל הדפים) =====
+   הגדלת טקסט, ניגודיות גבוהה, הדגשת קישורים ועצירת תנועה. ההגדרות נשמרות בדפדפן של הגולש בלבד. */
+(function () {
+  var KEY = 'hm-a11y', root = document.documentElement;
+  var st = { size: 0, contrast: false, links: false, still: false };
+  try { var s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s) for (var k in st) if (k in s) st[k] = s[k]; } catch (e) {}
+  function apply() {
+    root.classList.toggle('a11y-contrast', !!st.contrast);
+    root.classList.toggle('a11y-links', !!st.links);
+    root.classList.toggle('a11y-still', !!st.still);
+    root.setAttribute('data-a11y-size', String(st.size));
+    try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
+    var p = document.getElementById('a11yPanel');
+    if (p) p.querySelectorAll('[data-a11y]').forEach(function (b) { var t = b.getAttribute('data-a11y'); if (t in st && typeof st[t] === 'boolean') b.setAttribute('aria-pressed', String(st[t])); });
+    var sz = document.getElementById('a11ySize'); if (sz) sz.textContent = st.size ? '+' + (st.size * 15) + '%' : 'רגיל';
+  }
+  apply();
+  function build() {
+    if (document.getElementById('a11yBtn')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.id = 'a11yBtn'; btn.className = 'a11y-btn';
+    btn.setAttribute('aria-label', 'תפריט נגישות'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'a11yPanel');
+    btn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="12" cy="4" r="2"/><path d="M4 7.5l8 1.5 8-1.5.5 2-6 1.5v3.5l2.5 7-2 .8-2.5-6.3-2.5 6.3-2-.8 2.5-7V11l-6-1.5z"/></svg>';
+    var p = document.createElement('div');
+    p.id = 'a11yPanel'; p.className = 'a11y-panel'; p.hidden = true;
+    p.setAttribute('role', 'dialog'); p.setAttribute('aria-labelledby', 'a11yTitle');
+    p.innerHTML =
+      '<div class="a11y-head"><h2 id="a11yTitle">התאמות נגישות</h2><button type="button" class="a11y-x" aria-label="סגירת תפריט הנגישות">✕</button></div>' +
+      '<div class="a11y-row"><span>גודל טקסט: <b id="a11ySize">רגיל</b></span><span class="a11y-pair"><button type="button" data-a11y="minus" aria-label="הקטנת טקסט">A−</button><button type="button" data-a11y="plus" aria-label="הגדלת טקסט">A+</button></span></div>' +
+      '<button type="button" class="a11y-opt" data-a11y="contrast" aria-pressed="false">ניגודיות גבוהה</button>' +
+      '<button type="button" class="a11y-opt" data-a11y="links" aria-pressed="false">הדגשת קישורים</button>' +
+      '<button type="button" class="a11y-opt" data-a11y="still" aria-pressed="false">עצירת אנימציות ותנועה</button>' +
+      '<button type="button" class="a11y-reset" data-a11y="reset">איפוס הגדרות</button>' +
+      '<a class="a11y-link" href="accessibility.html">הצהרת הנגישות של האתר</a>';
+    document.body.appendChild(btn); document.body.appendChild(p);
+    function open(v) { p.hidden = !v; btn.setAttribute('aria-expanded', String(v)); if (v) p.querySelector('.a11y-x').focus(); else btn.focus(); }
+    btn.addEventListener('click', function () { open(p.hidden); });
+    p.querySelector('.a11y-x').addEventListener('click', function () { open(false); });
+    p.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.stopPropagation(); open(false); } });
+    p.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-a11y]'); if (!b) return;
+      var t = b.getAttribute('data-a11y');
+      if (t === 'plus') st.size = Math.min(3, st.size + 1);
+      else if (t === 'minus') st.size = Math.max(0, st.size - 1);
+      else if (t === 'reset') st = { size: 0, contrast: false, links: false, still: false };
+      else st[t] = !st[t];
+      apply();
+      document.dispatchEvent(new CustomEvent('hm-a11y', { detail: st }));
+    });
+    apply();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
