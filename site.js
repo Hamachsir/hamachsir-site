@@ -210,28 +210,52 @@
   /* מוצרים של קטגוריות מוסתרות לא מופיעים באתר */
   PRODUCTS = PRODUCTS.filter(function (x) { return !HIDDEN[x.c]; });
 
-  /* ---------- מחירים מדף הניהול ----------
-     המחירים, מחירי המבצע ו"אזל מהמלאי" נשמרים בקובץ prices.json ומתעדכנים דרך hamachshir.net/admin.
-     מוצר בלי מחיר שם מוצג "לבירור מחיר". אם הקובץ לא נטען, נשארים הנתונים שבקוד. */
-  (function () {
-    var data = null;
+  /* ---------- מחירים ומוצרים מדף הניהול (hamachshir.net/admin) ----------
+     prices.json: מחיר, מחיר לפני מבצע, אזל מהמלאי והסתרה של המוצרים שבקוד.
+     products.json: מוצרים שנוספו מדף הניהול. מוצר בלי מחיר מוצג "לבירור מחיר". אם קובץ לא נטען, נשארים הנתונים שבקוד. */
+  function loadJSON(url) {
     try {
       var r = new XMLHttpRequest();
-      r.open('GET', 'prices.json?t=' + Math.floor(Date.now() / 60000), false);
+      r.open('GET', url + '?t=' + Math.floor(Date.now() / 60000), false);
       r.send();
-      if (r.status === 200) data = JSON.parse(r.responseText);
-    } catch (e) { data = null; }
-    if (!data) return;
-    var byName = {};
-    Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k].forEach(function (it) { if (it && it.name) byName[it.name] = it; }); });
-    PRODUCTS.forEach(function (x) {
-      var it = byName[x.n]; if (!it) return;
-      var price = Number(it.price) || 0, old = Number(it.old_price) || 0;
-      x.priced = price > 0;
-      if (x.priced) x.p = price;
-      x.o = x.priced && old > price ? old : 0;
-      x.out = !!it.out_of_stock;
+      if (r.status === 200) return JSON.parse(r.responseText);
+    } catch (e) { /* נשארים עם מה שבקוד */ }
+    return null;
+  }
+  function applyAdmin(x, it) {
+    var price = Number(it.price) || 0, old = Number(it.old_price) || 0;
+    x.priced = price > 0;
+    if (x.priced) x.p = price;
+    x.o = x.priced && old > price ? old : 0;
+    x.out = !!it.out_of_stock;
+  }
+  (function () {
+    var data = loadJSON('prices.json');
+    if (data) {
+      var byName = {};
+      Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k].forEach(function (it) { if (it && it.name) byName[it.name] = it; }); });
+      PRODUCTS.forEach(function (x) { var it = byName[x.n]; if (it) { applyAdmin(x, it); if (it.hidden) x.hide = true; } });
+    }
+    var extra = loadJSON('products.json');
+    var list = extra && Array.isArray(extra.products) ? extra.products : [];
+    var TYPE = { kosher: 'kosher', supported: 'kosher', hadran: 'phone', iphone: 'phone', samsung: 'phone', headphones: 'buds', watches: 'watch', accessories: 'acc', storage: 'card', computers: 'laptop', refurbished: 'phone', sim: 'sim' };
+    var TAG = { kosher: ['kosher', 'כשר'], supported: ['supported', 'תומך כשר'] };
+    list.forEach(function (it) {
+      if (!it || !it.name || !it.category || !CATS[it.category] || HIDDEN[it.category] || it.hidden) return;
+      var str = function (v) { return v == null ? '' : String(v).trim(); };
+      var imgs = (it.images || []).map(function (v) { return typeof v === 'string' ? v : v && v.image; }).filter(Boolean);
+      var feats = (it.features || []).map(function (v) { return typeof v === 'string' ? v : v && v.feature; }).filter(Boolean);
+      P(it.category, str(it.sub) || CATS[it.category].subs[0] || '', str(it.brand) || 'המכשיר', str(it.name), TYPE[it.category] || 'acc', 99999 /* בלי מחיר: מוצג 'לבירור מחיר' ונמיין אחרון */, {
+        tag: TAG[it.category] || null, rank: 20,
+        d: { features: feats, pitch: feats.slice(0, 3), colors: null, desc: str(it.desc) || null, gallery: imgs.length ? imgs : null, gift: str(it.gift), warranty: str(it.warranty) || null }
+      });
+      var x = PRODUCTS[PRODUCTS.length - 1];
+      /* מספר קבוע לפי שם המוצר, כדי שקישורים לא ישתנו כשמוסיפים או מוחקים מוצרים אחרים */
+      var h = 0; for (var i = 0; i < x.n.length; i++) h = (h * 31 + x.n.charCodeAt(i)) % 900000;
+      x.id = 100000 + h;
+      applyAdmin(x, it);
     });
+    PRODUCTS = PRODUCTS.filter(function (x) { return !x.hide; });
   })();
 
   /* ---------- עזרים ---------- */

@@ -7,6 +7,16 @@ backend:
 site_url: https://hamachshir.net
 media_folder: img/uploads
 public_folder: /img/uploads
+# תמונות שמעלים מוקטנות אוטומטית ונשמרות כ-WebP, כדי שהאתר יישאר מהיר
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1200
+          height: 1200
 
 collections:
   - name: prices
@@ -24,13 +34,14 @@ collections:
             allow_remove: false
             allow_reorder: false
             collapsed: true
-            summary: "{{name}}  ₪{{price}}"
+            summary: "{{name}} · ₪{{price}}"
             fields:
               - { name: name, label: "שם המוצר", widget: string, readonly: true }
               - { name: brand, label: "מותג", widget: string, readonly: true }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
           - name: supported
             label: "מכשירים תומכי כשר"
             widget: list
@@ -38,13 +49,14 @@ collections:
             allow_remove: false
             allow_reorder: false
             collapsed: true
-            summary: "{{name}}  ₪{{price}}"
+            summary: "{{name}} · ₪{{price}}"
             fields:
               - { name: name, label: "שם המוצר", widget: string, readonly: true }
               - { name: brand, label: "מותג", widget: string, readonly: true }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
           - name: hadran
             label: "מכשירי הדרן"
             widget: list
@@ -52,13 +64,14 @@ collections:
             allow_remove: false
             allow_reorder: false
             collapsed: true
-            summary: "{{name}}  ₪{{price}}"
+            summary: "{{name}} · ₪{{price}}"
             fields:
               - { name: name, label: "שם המוצר", widget: string, readonly: true }
               - { name: brand, label: "מותג", widget: string, readonly: true }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
           - name: watches
             label: "שעונים חכמים"
             widget: list
@@ -66,13 +79,14 @@ collections:
             allow_remove: false
             allow_reorder: false
             collapsed: true
-            summary: "{{name}}  ₪{{price}}"
+            summary: "{{name}} · ₪{{price}}"
             fields:
               - { name: name, label: "שם המוצר", widget: string, readonly: true }
               - { name: brand, label: "מותג", widget: string, readonly: true }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
           - name: iphone
             label: "אייפון"
             widget: list
@@ -80,13 +94,14 @@ collections:
             allow_remove: false
             allow_reorder: false
             collapsed: true
-            summary: "{{name}}  ₪{{price}}"
+            summary: "{{name}} · ₪{{price}}"
             fields:
               - { name: name, label: "שם המוצר", widget: string, readonly: true }
               - { name: brand, label: "מותג", widget: string, readonly: true }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
           - name: accessories
             label: "אביזרים"
             widget: list
@@ -94,13 +109,14 @@ collections:
             allow_remove: false
             allow_reorder: false
             collapsed: true
-            summary: "{{name}}  ₪{{price}}"
+            summary: "{{name}} · ₪{{price}}"
             fields:
               - { name: name, label: "שם המוצר", widget: string, readonly: true }
               - { name: brand, label: "מותג", widget: string, readonly: true }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
           - name: storage
             label: "אחסון נתונים"
             widget: list
@@ -108,10 +124,61 @@ collections:
             allow_remove: false
             allow_reorder: false
             collapsed: true
-            summary: "{{name}}  ₪{{price}}"
+            summary: "{{name}} · ₪{{price}}"
             fields:
               - { name: name, label: "שם המוצר", widget: string, readonly: true }
               - { name: brand, label: "מותג", widget: string, readonly: true }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
+
+      - name: products
+        label: "מוצרים שהוספתי"
+        file: products.json
+        format: json
+        fields:
+          - name: products
+            label: "מוצרים חדשים"
+            label_singular: "מוצר"
+            widget: list
+            collapsed: true
+            summary: "{{name}} · ₪{{price}}"
+            hint: "לחיצה על 'הוספת מוצר' בתחתית. כדי להסיר מוצר: מתג 'הסתר מהאתר' או מחיקה עם סמל הפח"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, hint: "שם ייחודי, לא כמו של מוצר אחר" }
+              - name: category
+                label: "קטגוריה"
+                widget: select
+                options:
+                  - { label: "מכשירים כשרים", value: kosher }
+                  - { label: "מכשירים תומכי כשר", value: supported }
+                  - { label: "מכשירי הדרן", value: hadran }
+                  - { label: "אוזניות", value: headphones }
+                  - { label: "שעונים חכמים", value: watches }
+                  - { label: "אייפון", value: iphone }
+                  - { label: "אביזרים", value: accessories }
+                  - { label: "אחסון נתונים", value: storage }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "לא חובה. למשל: QLYX, Escolls, נוקיה, שיאומי, אייפון 17, כבלים, טעינה, הגנה, כרטיסי זיכרון" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע", widget: number, value_type: int, min: 0, required: false }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "שורה לכל תכונה, למשל: מסך 2.4 אינץ׳"
+                field: { name: feature, label: "תכונה", widget: string }
+              - { name: gift, label: "מתנה עם המוצר", widget: string, required: false }
+              - { name: warranty, label: "אחריות", widget: string, required: false, hint: "למשל: אחריות 12 חודש" }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+              - { name: hidden, label: "הסתר מהאתר", widget: boolean, default: false, required: false }
