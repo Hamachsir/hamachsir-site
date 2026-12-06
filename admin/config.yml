@@ -1,0 +1,117 @@
+# הגדרות דף ניהול המחירים (Sveltia CMS) – hamachshir.net/admin
+backend:
+  name: github
+  repo: Hamachsir/hamachsir-site
+  branch: main
+
+site_url: https://hamachshir.net
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: prices
+    label: מחירים
+    files:
+      - name: prices
+        label: מחירון המוצרים
+        file: prices.json
+        format: json
+        fields:
+          - name: kosher
+            label: "מכשירים כשרים"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{name}}  ₪{{price}}"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, readonly: true }
+              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+          - name: supported
+            label: "מכשירים תומכי כשר"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{name}}  ₪{{price}}"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, readonly: true }
+              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+          - name: hadran
+            label: "מכשירי הדרן"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{name}}  ₪{{price}}"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, readonly: true }
+              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+          - name: watches
+            label: "שעונים חכמים"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{name}}  ₪{{price}}"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, readonly: true }
+              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+          - name: iphone
+            label: "אייפון"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{name}}  ₪{{price}}"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, readonly: true }
+              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+          - name: accessories
+            label: "אביזרים"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{name}}  ₪{{price}}"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, readonly: true }
+              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
+          - name: storage
+            label: "אחסון נתונים"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            allow_reorder: false
+            collapsed: true
+            summary: "{{name}}  ₪{{price}}"
+            fields:
+              - { name: name, label: "שם המוצר", widget: string, readonly: true }
+              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
+              - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
+              - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }

@@ -502,7 +502,9 @@
         '<div class="from">'+(x.from ? 'החל מ־ ' : '')+'<b>'+HM.nis(x.p)+'</b></div><a class="btn sm" href="product.html?id='+x.id+'">להזמנה</a></article>';
     }).join('');
     var visible = HM.PRODUCTS.filter(function(x){ return !x.out; });
-    document.getElementById('dealsGrid').innerHTML = visible.filter(function(x){ return x.o; }).slice(0,4).map(HM.card).join('');
+    var dealList = visible.filter(function(x){ return x.o; }).slice(0,4);
+    document.getElementById('dealsGrid').innerHTML = dealList.map(HM.card).join('');
+    document.getElementById('deals').hidden = !dealList.length;
     var featNames = ['Escolls 4X4','QLYX Q3','Xiaomi Qin F22 Pro','Nokia 200 4G (2026)','Xiaomi Qin K25','Nokia 235 4G 2nd Edition (2026)','Nokia 225 4G (2024)','Xiaomi Qin F25 Pro'];
     document.getElementById('featGrid').innerHTML = featNames.map(byName).filter(Boolean).map(HM.card).join('');
   }

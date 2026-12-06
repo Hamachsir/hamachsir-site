@@ -210,6 +210,30 @@
   /* מוצרים של קטגוריות מוסתרות לא מופיעים באתר */
   PRODUCTS = PRODUCTS.filter(function (x) { return !HIDDEN[x.c]; });
 
+  /* ---------- מחירים מדף הניהול ----------
+     המחירים, מחירי המבצע ו"אזל מהמלאי" נשמרים בקובץ prices.json ומתעדכנים דרך hamachshir.net/admin.
+     מוצר בלי מחיר שם מוצג "לבירור מחיר". אם הקובץ לא נטען, נשארים הנתונים שבקוד. */
+  (function () {
+    var data = null;
+    try {
+      var r = new XMLHttpRequest();
+      r.open('GET', 'prices.json?t=' + Math.floor(Date.now() / 60000), false);
+      r.send();
+      if (r.status === 200) data = JSON.parse(r.responseText);
+    } catch (e) { data = null; }
+    if (!data) return;
+    var byName = {};
+    Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k].forEach(function (it) { if (it && it.name) byName[it.name] = it; }); });
+    PRODUCTS.forEach(function (x) {
+      var it = byName[x.n]; if (!it) return;
+      var price = Number(it.price) || 0, old = Number(it.old_price) || 0;
+      x.priced = price > 0;
+      if (x.priced) x.p = price;
+      x.o = x.priced && old > price ? old : 0;
+      x.out = !!it.out_of_stock;
+    });
+  })();
+
   /* ---------- עזרים ---------- */
   /* מוצר בלי מחיר אמיתי מציג "לבירור מחיר" (לא מספר, כדי שלא ייחשב מחיר מחייב) */
   var PRICE_TBD = true;
@@ -278,7 +302,7 @@
     if (x.out) badges += '<span class="badge out">המלאי אזל</span>';
     if (x.tag) badges += '<span class="badge ' + x.tag[0] + '">' + x.tag[1] + '</span>';
     var price = x.from && (x.priced || !PRICE_TBD) ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
-    if (x.o && !PRICE_TBD) price += '<del>' + nis(x.o) + '</del><span class="save">חוסכים ' + nis(x.o - x.p) + '</span>';
+    if (x.o && (x.priced || !PRICE_TBD)) price += '<del>' + nis(x.o, x.priced) + '</del><span class="save">חוסכים ' + nis(x.o - x.p, x.priced) + '</span>';
     var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
       : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת גרסה</a>'
       : x.p === 0 ? '<button class="btn wa" type="button" data-wa="sim">לתיאום בוואטסאפ</button>'
@@ -290,7 +314,7 @@
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
       '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.d && x.d.features ? keySpecs(x) : st) + dots +
-      '<div class="price">' + price + '</div>' + (x.p >= 500 && !PRICE_TBD ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn + '</div></article>';
+      '<div class="price">' + price + '</div>' + (x.p >= 500 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn + '</div></article>';
   }
 
   /* ---------- כותרת ותחתית ---------- */
