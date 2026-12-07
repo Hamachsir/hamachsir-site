@@ -69,7 +69,7 @@ collections:
                 fields:
                   - { name: name, label: "שם הגרסה", widget: string }
                   - { name: desc, label: "הסבר קצר", widget: text, required: false }
-                  - { name: price, label: "תוספת מחיר בשקלים", hint: "ריק = 'לבירור מחיר'. 0 = 'ללא תוספת'", widget: number, value_type: int, min: 0, required: false }
+                  - { name: price, label: "תוספת מחיר בשקלים", default: 0, hint: "0 = 'ללא תוספת' (ברירת המחדל). ריק = 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
           - name: supported
             label: "מכשירים תומכי כשר"
             widget: list
@@ -110,7 +110,7 @@ collections:
                 fields:
                   - { name: name, label: "שם הגרסה", widget: string }
                   - { name: desc, label: "הסבר קצר", widget: text, required: false }
-                  - { name: price, label: "תוספת מחיר בשקלים", hint: "ריק = 'לבירור מחיר'. 0 = 'ללא תוספת'", widget: number, value_type: int, min: 0, required: false }
+                  - { name: price, label: "תוספת מחיר בשקלים", default: 0, hint: "0 = 'ללא תוספת' (ברירת המחדל). ריק = 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
           - name: hadran
             label: "מכשירי הדרן"
             widget: list
@@ -320,4 +320,4 @@ collections:
                 fields:
                   - { name: name, label: "שם הגרסה", widget: string }
                   - { name: desc, label: "הסבר קצר", widget: text, required: false }
-                  - { name: price, label: "תוספת מחיר בשקלים", hint: "ריק = 'לבירור מחיר'. 0 = 'ללא תוספת'", widget: number, value_type: int, min: 0, required: false }
+                  - { name: price, label: "תוספת מחיר בשקלים", default: 0, hint: "0 = 'ללא תוספת' (ברירת המחדל). ריק = 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
