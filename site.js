@@ -577,7 +577,7 @@
       var a = e.target.closest('[data-add]');
       if (a) { var p = byId(a.dataset.add); if (p) addToCart({ id: p.id, n: p.n, p: p.p, qty: 1, opts: [] }); toast('✓ ' + (p ? p.n : 'המוצר') + ' נוסף לסל'); return; }
       var w = e.target.closest('[data-wa]');
-      if (w) { toast(w.dataset.wa === 'sim' ? 'בגרסה האמיתית ייפתח וואטסאפ לתיאום ניוד קו' : 'בגרסה האמיתית ייפתח וואטסאפ עם אביתר'); return; }
+      if (w) { toast(w.dataset.wa === 'sim' ? 'בגרסה האמיתית ייפתח וואטסאפ לתיאום ניוד קו' : 'בגרסה האמיתית ייפתח וואטסאפ עם החנות'); return; }
       if (e.target.closest('[data-cart]')) { toast(cart ? 'בסל יש ' + cart + ' מוצרים. דף הסל ייבנה בשלב הבא' : 'הסל ריק'); return; }
       var l = e.target.closest('a[href="#"]');
       if (l) { e.preventDefault(); toast('בעיצוב לדוגמה הקישור הזה עוד לא פעיל'); }
@@ -590,7 +590,7 @@
       if (!v) { sg.classList.remove('open'); q.setAttribute('aria-expanded', 'false'); return; }
       var res = PRODUCTS.filter(function (x) { return match(x, v); }).slice(0, 6);
       sg.innerHTML = res.length ? res.map(function (x) { return '<a href="product.html?id=' + x.id + '" data-product="' + x.id + '" role="option"><span class="th">' + ph(x.t, x.n) + '</span><span><span class="nm">' + esc(x.n) + '</span><br><span class="pr">' + (x.from ? 'החל מ־' : '') + nis(x.p, x.priced) + '</span></span></a>'; }).join('')
-        : '<a href="#" role="option"><span>לא נמצאו מוצרים. אפשר לשאול את אביתר בוואטסאפ</span></a>';
+        : '<a href="#" role="option"><span>לא נמצאו מוצרים. אפשר לשאול אותנו בוואטסאפ</span></a>';
       sg.classList.add('open'); q.setAttribute('aria-expanded', 'true');
     });
     q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { location.href = 'category.html?q=' + encodeURIComponent(q.value.trim()); } });

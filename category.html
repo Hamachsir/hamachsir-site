@@ -74,7 +74,7 @@
         <div class="grid g3" id="grid"></div>
         <div class="empty" id="empty" hidden>
           <h3>לא מצאנו מוצרים שמתאימים לסינון</h3>
-          <p>אפשר לנקות חלק מהסינונים, או לשאול את אביתר. הרבה מוצרים נמצאים בחנות גם אם הם עוד לא באתר.</p>
+          <p>אפשר לנקות חלק מהסינונים, או לשאול אותנו. הרבה מוצרים נמצאים בחנות גם אם הם עוד לא באתר.</p>
           <button class="btn ghost" type="button" data-clear>ניקוי הסינונים</button>
           <button class="btn wa" type="button" data-wa="general" style="margin-inline-start:8px">לשאול בוואטסאפ</button>
         </div>
@@ -87,7 +87,7 @@
     </div>
 
     <section class="cat-help">
-      <div><h2>לא מצאתם את מה שחיפשתם?</h2><p>שלחו לאביתר הודעה, ונבדוק בשבילכם מה יש בחנות ומה אפשר להזמין.</p></div>
+      <div><h2>לא מצאתם את מה שחיפשתם?</h2><p>שלחו לנו הודעה, ונבדוק בשבילכם מה יש בחנות ומה אפשר להזמין.</p></div>
       <button class="btn wa" type="button" data-wa="general">שליחת הודעה בוואטסאפ</button>
     </section>
 
@@ -281,7 +281,7 @@
   /* מחלקות נוספות + טקסט על הקטגוריה */
   document.getElementById('moreCats').innerHTML = H.CAT_ORDER.filter(function (k) { return k !== c; }).map(function (k) { return '<li><a class="chip" href="' + H.catUrl(k) + '"><svg class="i" style="width:18px;height:18px;color:var(--brand)"><use href="#' + CATS[k].icon + '"/></svg>' + (CATS[k].short || CATS[k].name) + '</a></li>'; }).join('');
   document.getElementById('aboutTitle').textContent = 'על ' + title + ' בהמכשיר';
-  document.getElementById('aboutText').textContent = 'בחנות המכשיר בהרצל 36 באשקלון תמצאו ' + title + ' במבחר דגמים, עם ייעוץ אישי מאביתר. אפשר להזמין באתר ולאסוף מהחנות בחינם, או לקבל משלוח עד הבית באשקלון והסביבה. על מכשירים אפשר לשלם בתשלומים, ולכל סמארטפון אפשר להוסיף סינון כבר בזמן ההזמנה. (טקסט לדוגמה. הטקסט הזה עוזר לגוגל להבין במה עוסק העמוד.)';
+  document.getElementById('aboutText').textContent = 'בחנות המכשיר בהרצל 36 באשקלון תמצאו ' + title + ' במבחר דגמים, עם ייעוץ אישי בחנות. אפשר להזמין באתר ולאסוף מהחנות בחינם, או לקבל משלוח עד הבית באשקלון והסביבה. על מכשירים אפשר לשלם בתשלומים, ולכל סמארטפון אפשר להוסיף סינון כבר בזמן ההזמנה. (טקסט לדוגמה. הטקסט הזה עוזר לגוגל להבין במה עוסק העמוד.)';
 
   render();
 })();
