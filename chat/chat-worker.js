@@ -1,7 +1,7 @@
 // Cloudflare Worker: "המוח" של הצ'אט באתר hamachshir.net
 // נתיב: hamachshir.net/api/chat  ·  צריך חיבור (Binding) של Workers AI בשם AI.
 // הידע נקרא מהקובץ chat/knowledge.md שבמאגר האתר (אפשר לערוך אותו בלי לגעת בקוד הזה).
-const KNOWLEDGE_URL = "https://raw.githubusercontent.com/Hamachsir/hamachsir-site/main/chat/knowledge.md";
+const KNOWLEDGE_URLS = ["main", "ai-chat"].map(b => `https://raw.githubusercontent.com/Hamachsir/hamachsir-site/${b}/chat/knowledge.md`);
 const MODELS = ["@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b"]; // הראשון, ואם נכשל – השני
 const ORIGINS = ["https://hamachshir.net", "https://www.hamachshir.net", "https://hamachsir.github.io"];
 const MAX_TURNS = 12, MAX_MSG = 800, MAX_CATALOG = 14000, PER_IP_PER_HOUR = 40;
@@ -17,10 +17,12 @@ function limited(ip) {
 let kCache = { text: "", at: 0 };
 async function knowledge() {
   if (kCache.text && Date.now() - kCache.at < 300e3) return kCache.text;
-  try {
-    const r = await fetch(KNOWLEDGE_URL, { cf: { cacheTtl: 300, cacheEverything: true } });
-    if (r.ok) kCache = { text: (await r.text()).replace(/<!--[\s\S]*?-->/g, ""), at: Date.now() };
-  } catch (e) {}
+  for (const url of KNOWLEDGE_URLS) {
+    try {
+      const r = await fetch(url, { cf: { cacheTtl: 300, cacheEverything: true } });
+      if (r.ok) { kCache = { text: (await r.text()).replace(/<!--[\s\S]*?-->/g, ""), at: Date.now() }; break; }
+    } catch (e) {}
+  }
   return kCache.text;
 }
 
