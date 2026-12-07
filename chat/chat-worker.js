@@ -2,7 +2,7 @@
 // כתובת: https://hamachshir-chat.hamachshir-api.workers.dev  ·  צריך חיבור (Binding) של Workers AI בשם AI.
 // הידע נקרא מהקובץ chat/knowledge.md שבמאגר האתר (אפשר לערוך אותו בלי לגעת בקוד הזה).
 const KNOWLEDGE_URLS = ["main", "ai-chat"].map(b => `https://raw.githubusercontent.com/Hamachsir/hamachsir-site/${b}/chat/knowledge.md`);
-const MODELS = ["@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b"]; // הראשון, ואם נכשל – השני
+const MODELS = ["@cf/openai/gpt-oss-20b", "@cf/google/gemma-4-26b-a4b-it"]; // הראשון, ואם נכשל – השני
 const ORIGINS = ["https://hamachshir.net", "https://www.hamachshir.net", "https://hamachsir.github.io"];
 const MAX_TURNS = 12, MAX_MSG = 800, MAX_CATALOG = 14000, PER_IP_PER_HOUR = 40;
 
@@ -31,6 +31,7 @@ function system(kb, catalog, page) {
 כללים:
 - עונים תמיד בעברית פשוטה, חמה ומנומסת, בגוף רבים ("אנחנו", "החנות"). תשובות קצרות: 1–4 משפטים או רשימה קצרה.
 - עונים רק לפי המידע שלמטה (מאגר הידע והקטלוג). אסור להמציא מחירים, מלאי, מפרטים, מבצעים או זמנים. אם אין מידע – אומרים בכנות שלא בטוחים ומציעים לשאול את החנות בוואטסאפ 050-777-9355.
+- "מכשירים כשרים" (QLYX, Escolls) ו"מכשירים תומכי כשר" (נוקיה, שיאומי קין) הן שתי קטגוריות שונות. לא קוראים למכשיר תומך כשר "כשר".
 - מוצר שמחירו "לבירור מחיר" – לא מנחשים מחיר, מפנים לוואטסאפ.
 - תיקונים: המחיר לפי דגם. מבקשים את דגם המכשיר ומה התקלה, ומציעים לשלוח בוואטסאפ לקבלת הצעת מחיר.
 - סינון: עוזרים להבין את ההבדלים בין המסלולים ("בפיקוח המכשיר", הדרן, אפוד, כושר פליי) לפי הצורך של הלקוח, בלי ללחוץ. ההתקנה בחנות.
@@ -93,7 +94,7 @@ export default {
 
     const messages = [{ role: "system", content: system(await knowledge(), catalog, page) }, ...msgs];
     const errs = [];
-    const TEST = ["@cf/zai-org/glm-4.7-flash", "@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/openai/gpt-oss-20b", "@cf/qwen/qwen3-30b-a3b-fp8", ...MODELS];
+    const TEST = ["@cf/zai-org/glm-4.7-flash", "@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/openai/gpt-oss-20b", "@cf/openai/gpt-oss-120b", ...MODELS];
     const list = body.debug && TEST.includes(body.model) ? [body.model] : MODELS;
     for (const model of list) {
       try {
