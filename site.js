@@ -388,14 +388,14 @@
       '<nav class="cats-round" aria-label="קטגוריות"><div class="wrap"><ul>' + round + '</ul></div></nav>' +
       '<div class="drawer" id="drawer" aria-hidden="true"><div class="shade" data-close-menu></div><div class="panel" role="dialog" aria-label="תפריט"><button class="close" type="button" aria-label="סגירת תפריט" data-close-menu>✕</button><div style="clear:both;height:8px"></div>' +
       navItems().map(function (n) { return '<a href="' + catUrl(n[0]) + '"><svg class="i" style="color:var(--brand)"><use href="#' + n[2] + '"/></svg>' + n[1] + '</a>'; }).join('') +
-      '<a href="' + catUrl('deals') + '"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a><a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a></div></div>';
+      '<a href="' + catUrl('deals') + '"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a><a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a></div></div>';
   }
 
   function footer() {
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo.png" alt="המכשיר"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p></div>' +
       '<div><h4>מחלקות</h4><ul>' + navItems().slice(0, 7).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h4>מידע</h4><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li></ul></div>' +
+      '<div><h4>מידע</h4><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>' +
       '<div><h4 id="contact">יצירת קשר</h4><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור)</li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
@@ -567,7 +567,14 @@
     general: 'שלום, הגעתי מהאתר ואשמח לעזרה',
     repair: 'שלום, אשמח לתאם תיקון למכשיר',
     sim: 'שלום, אשמח לתאם ניוד קו',
-    filter: 'שלום, אשמח להתייעץ לגבי סינון למכשיר'
+    filter: 'שלום, אשמח להתייעץ לגבי סינון למכשיר',
+    'hadran-full': 'שלום, אשמח להזמין הדרן – מערכת הגנה מלאה',
+    'hadran-wmx': 'שלום, אשמח להזמין הדרן – וויז מייל מורחב',
+    'hadran-wm': 'שלום, אשמח להזמין הדרן – וויז מייל',
+    'hadran-w': 'שלום, אשמח להזמין הדרן – וויז בלבד',
+    'efod-basic': 'שלום, אשמח להזמין אפוד בסיסי',
+    'efod-full': 'שלום, אשמח להזמין אפוד מלא',
+    myfilter: 'שלום, אשמח לשמוע על הסינון "בפיקוח המכשיר"'
   };
   function wa(text) {
     var url = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(text);
