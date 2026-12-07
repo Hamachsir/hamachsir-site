@@ -93,7 +93,8 @@ export default {
 
     const messages = [{ role: "system", content: system(await knowledge(), catalog, page) }, ...msgs];
     const errs = [];
-    for (const model of MODELS) {
+    const list = body.debug && /^@cf\/[\w.\/-]+$/.test(body.model || "") ? [body.model] : MODELS;
+    for (const model of list) {
       try {
         const out = await env.AI.run(model, { messages, max_tokens: 1200, temperature: 0.3 });
         const reply = textOf(out).replace(/<think>[\s\S]*?<\/think>/g, "").trim();
