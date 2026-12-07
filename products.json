@@ -21,7 +21,7 @@
       "hidden": false
     },
     {
-      "name": "Xiaomi Redmi A7 Pro 4GB/64GB שחור",
+      "name": "Xiaomi Redmi A7 Pro 4GB/64GB",
       "category": "phones",
       "sub": "סמארטפונים",
       "brand": "Xiaomi",
@@ -41,7 +41,7 @@
       "hidden": false
     },
     {
-      "name": "Xiaomi Redmi 17 4GB/128GB שחור",
+      "name": "Xiaomi Redmi 17 4GB/128GB",
       "category": "phones",
       "sub": "סמארטפונים",
       "brand": "Xiaomi",
@@ -124,11 +124,7 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p007.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
       "features": [
         {
@@ -161,7 +157,7 @@
       "hidden": false
     },
     {
-      "name": "אוזניות Nokia Comfort Earbuds Plus לבן",
+      "name": "אוזניות Nokia Comfort Earbuds Plus",
       "category": "headphones",
       "sub": "אלחוטיות",
       "brand": "Nokia",
@@ -321,11 +317,7 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p015.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
       "features": [
         {
@@ -544,11 +536,7 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p024.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
       "features": [
         {
@@ -706,11 +694,7 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p031.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
       "features": [],
       "gift": "",
@@ -770,11 +754,7 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p034.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
       "features": [
         {
@@ -1075,11 +1055,7 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p047.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
       "features": [
         {
@@ -1222,11 +1198,7 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p053.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
       "features": [
         {
@@ -1246,11 +1218,7 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p054.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
       "features": [],
       "gift": "",
@@ -1334,11 +1302,7 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p058.webp"
-        }
-      ],
+      "images": [],
       "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
       "features": [
         {
@@ -1358,11 +1322,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p059.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -1385,11 +1345,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p060.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -1523,11 +1479,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p065.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -1550,11 +1502,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p066.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -1601,11 +1549,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p068.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -1631,11 +1575,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p069.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -1691,11 +1631,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p071.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -2301,11 +2237,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p094.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -2539,11 +2471,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p103.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -2623,11 +2551,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p106.webp"
-        }
-      ],
+      "images": [],
       "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
       "features": [
         {
@@ -2915,11 +2839,7 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p118.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -3385,11 +3305,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p137.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -3472,11 +3388,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p140.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -3604,11 +3516,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p145.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -3697,11 +3605,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p149.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -3861,11 +3765,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p155.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -4018,11 +3918,7 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p161.webp"
-        }
-      ],
+      "images": [],
       "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
       "features": [
         {
@@ -4045,11 +3941,7 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p162.webp"
-        }
-      ],
+      "images": [],
       "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
       "features": [
         {
@@ -4123,11 +4015,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p165.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -4227,11 +4115,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p169.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -4329,11 +4213,7 @@
       "type": "power",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p173.webp"
-        }
-      ],
+      "images": [],
       "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
       "features": [
         {
@@ -4586,11 +4466,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p184.webp"
-        }
-      ],
+      "images": [],
       "desc": "תאורה נוספת לצילום ולשיחות וידאו, בלי צל ובלי חושך.",
       "features": [
         {
@@ -5002,11 +4878,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p202.webp"
-        }
-      ],
+      "images": [],
       "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
       "features": [],
       "gift": "",
@@ -5432,11 +5304,7 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p222.webp"
-        }
-      ],
+      "images": [],
       "desc": "אביזר לרכב שעושה את הנסיעה נוחה ובטוחה יותר.",
       "features": [],
       "gift": "",
@@ -5520,11 +5388,7 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p226.webp"
-        }
-      ],
+      "images": [],
       "desc": "אביזר לרכב שעושה את הנסיעה נוחה ובטוחה יותר.",
       "features": [
         {
@@ -5668,11 +5532,7 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p232.webp"
-        }
-      ],
+      "images": [],
       "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
       "features": [
         {
@@ -5833,11 +5693,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p238.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -5904,11 +5760,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p241.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -5979,11 +5831,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p244.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -6006,11 +5854,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p245.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -6060,11 +5904,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p247.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -6111,11 +5951,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p249.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -6135,11 +5971,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p250.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -6182,11 +6014,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p252.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
@@ -6300,11 +6128,7 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [
-        {
-          "image": "img/imports/p257.webp"
-        }
-      ],
+      "images": [],
       "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
       "features": [
         {
