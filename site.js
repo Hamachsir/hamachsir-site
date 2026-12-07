@@ -734,3 +734,108 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();
+
+/* =========================================================
+   צ'אט AI – "העוזר של המכשיר"
+   החלון שולח שאלות לשרת hamachshir.net/api/chat (Cloudflare Worker, קובץ chat/chat-worker.js).
+   הידע של הצ'אט נמצא בקובץ chat/knowledge.md
+   ========================================================= */
+(function () {
+  'use strict';
+  if (window.HM_NO_CHAT) return;
+  var API = window.HM_CHAT_API || (/(^|\.)hamachshir\.net$/.test(location.hostname) ? '/api/chat' : 'https://hamachshir.net/api/chat');
+  var KEY = 'hm-chat-v1';
+  var HELLO = 'שלום! 👋 אני העוזר הדיגיטלי של המכשיר. אפשר לשאול על מוצרים, מחירים, סינון (הדרן, אפוד ועוד), תיקונים, משלוחים ושעות פתיחה.';
+  var CHIPS = ['מה ההבדל בין הדרן לאפוד?', 'כמה עולה להחליף מסך?', 'איזה מכשיר כשר מומלץ?', 'מה שעות הפתיחה?'];
+  var msgs = [];
+  try { msgs = JSON.parse(sessionStorage.getItem(KEY)) || []; } catch (e) {}
+  var busy = false;
+
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function fmt(t) {
+    return esc(t)
+      .replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>')
+      .replace(/(https:\/\/(?:www\.)?hamachshir\.net\/[^\s<)"']*)/g, function (u) {
+        var label = 'לדף באתר'; return '<a href="' + u + '">' + label + ' ←</a>';
+      })
+      .replace(/\n/g, '<br>');
+  }
+  function save() { try { sessionStorage.setItem(KEY, JSON.stringify(msgs.slice(-20))); } catch (e) {} }
+
+  function catalog() {
+    var HM = window.HM; if (!HM || !HM.PRODUCTS) return '';
+    return HM.PRODUCTS.map(function (x) {
+      var cat = HM.CATS[x.c] ? HM.CATS[x.c].name : x.c;
+      var price = x.p === 0 ? 'חינם' : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : 'לבירור מחיר';
+      return x.id + ' | ' + x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : '') + ' | ' + cat + (x.s ? ' > ' + x.s : '') + ' | ' + price + ' | ' + (x.out ? 'אזל' : 'במלאי');
+    }).join('\n');
+  }
+
+  function build() {
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'chat-btn'; btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'hmChat');
+    btn.setAttribute('aria-label', 'צ׳אט עם העוזר של המכשיר');
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg><span>שאלו אותנו</span>';
+    var p = document.createElement('section');
+    p.id = 'hmChat'; p.className = 'chat-panel'; p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'צ׳אט עם העוזר של המכשיר');
+    p.innerHTML =
+      '<header class="chat-head"><img src="img/logo.png" alt=""><div><b>העוזר של המכשיר</b><small>עונה מיד · מבוסס בינה מלאכותית</small></div><button type="button" class="chat-x" aria-label="סגירת הצ׳אט">✕</button></header>' +
+      '<div class="chat-log" aria-live="polite"></div>' +
+      '<div class="chat-chips"></div>' +
+      '<form class="chat-form"><label class="sr-only" for="hmChatIn">כתבו שאלה</label><textarea id="hmChatIn" rows="1" maxlength="600" placeholder="כתבו שאלה..." autocomplete="off"></textarea><button type="submit" aria-label="שליחה"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5 21 12 3 3.5l2.5 8.5L3 20.5zm2.5-8.5h8"/></svg></button></form>' +
+      '<div class="chat-foot"><button type="button" class="chat-wa">💬 להמשיך עם נציג בוואטסאפ</button><small>העוזר יכול לטעות. מחיר סופי ומלאי מאשרים בחנות.</small></div>';
+    document.body.appendChild(btn); document.body.appendChild(p);
+    var log = p.querySelector('.chat-log'), chips = p.querySelector('.chat-chips'), form = p.querySelector('.chat-form'), input = p.querySelector('textarea');
+
+    function bubble(role, text, cls) {
+      var d = document.createElement('div'); d.className = 'chat-msg ' + (role === 'user' ? 'me' : 'bot') + (cls ? ' ' + cls : '');
+      d.innerHTML = role === 'user' ? esc(text).replace(/\n/g, '<br>') : fmt(text);
+      log.appendChild(d); log.scrollTop = log.scrollHeight; return d;
+    }
+    function render() {
+      log.innerHTML = ''; bubble('assistant', HELLO);
+      msgs.forEach(function (m) { bubble(m.role, m.content); });
+      chips.hidden = msgs.length > 0;
+    }
+    chips.innerHTML = CHIPS.map(function (c) { return '<button type="button">' + esc(c) + '</button>'; }).join('');
+    chips.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) send(b.textContent); });
+
+    function send(text) {
+      text = (text || '').trim(); if (!text || busy) return;
+      busy = true; chips.hidden = true;
+      msgs.push({ role: 'user', content: text }); save(); bubble('user', text);
+      input.value = ''; input.style.height = '';
+      var wait = bubble('assistant', '', 'typing'); wait.innerHTML = '<i></i><i></i><i></i><span class="sr-only">העוזר כותב...</span>';
+      var xhr = new XMLHttpRequest();
+      xhr.open('POST', API); xhr.setRequestHeader('Content-Type', 'application/json'); xhr.timeout = 45000;
+      function done(reply) {
+        wait.remove(); busy = false;
+        msgs.push({ role: 'assistant', content: reply }); save(); bubble('assistant', reply);
+      }
+      xhr.onload = function () {
+        var r = null; try { r = JSON.parse(xhr.responseText); } catch (e) {}
+        if (r && r.reply) done(r.reply);
+        else { wait.remove(); busy = false; bubble('assistant', 'סליחה, הצ׳אט לא זמין כרגע. אפשר לכתוב לנו בוואטסאפ 050-777-9355 🙏', 'err'); }
+      };
+      xhr.onerror = xhr.ontimeout = function () { wait.remove(); busy = false; bubble('assistant', 'אין חיבור כרגע. אפשר לכתוב לנו בוואטסאפ 050-777-9355 🙏', 'err'); };
+      xhr.send(JSON.stringify({ messages: msgs.slice(-12), catalog: catalog(), page: document.title + ' · ' + location.pathname + location.search }));
+    }
+    form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
+    input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input.value); } });
+    input.addEventListener('input', function () { input.style.height = ''; input.style.height = Math.min(input.scrollHeight, 110) + 'px'; });
+
+    function open(v) {
+      p.hidden = !v; btn.setAttribute('aria-expanded', String(v)); document.body.classList.toggle('chat-open', v);
+      if (v) { if (!log.children.length) render(); setTimeout(function () { input.focus(); }, 50); } else btn.focus();
+    }
+    btn.addEventListener('click', function () { open(p.hidden); });
+    p.querySelector('.chat-x').addEventListener('click', function () { open(false); });
+    p.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.stopPropagation(); open(false); } });
+    p.querySelector('.chat-wa').addEventListener('click', function () {
+      var last = msgs.filter(function (m) { return m.role === 'user'; }).slice(-1)[0];
+      var t = 'שלום, הגעתי מהצ׳אט באתר' + (last ? '. השאלה שלי: ' + last.content : ' ואשמח לעזרה');
+      if (window.HM && HM.wa) HM.wa(t); else location.href = 'https://wa.me/972507779355?text=' + encodeURIComponent(t);
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
