@@ -608,6 +608,11 @@ html[data-v="2"] .cat-hero .big{color:#fff;filter:drop-shadow(0 0 14px rgba(255,
 .choice .p{font-weight:800;white-space:nowrap}
 .choice .p.free{color:var(--ok)}
 .choice .p.tbd{font-weight:600;font-size:13px;color:var(--muted)}
+.sim-offer{margin:0 0 18px;padding:14px;border-radius:12px;border:1.5px dashed #a9c7ef;background:rgba(31,139,255,.05)}
+.sim-offer b{display:block;font-size:15px}
+.sim-offer small{display:block;color:var(--muted);font-size:13px;margin:2px 0 10px}
+.sim-acts{display:flex;gap:8px;flex-wrap:wrap}
+.sim-acts .btn{flex:1 1 140px;height:44px;padding:0 14px;font-size:14px}
 .ver-note{margin:8px 2px 0;font-size:13px;color:var(--muted)}
 .buy{display:flex;gap:10px;align-items:stretch;margin:6px 0 12px}
 .qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);overflow:hidden}

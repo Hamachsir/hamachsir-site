@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207g">
+<link rel="stylesheet" href="style.css?v=20261207h">
 </head>
 <body>
 <div id="site-header"></div>
@@ -44,6 +44,7 @@
         <div class="opt" id="optVersion" hidden><h2>בחירת גרסה <span>מה יהיה פתוח במכשיר</span></h2><div class="choice" id="versions" role="radiogroup" aria-label="בחירת גרסה"></div><p class="ver-note" id="verNote" hidden></p></div>
         <div class="opt" id="optFilter" hidden><h2>סינון למכשיר <span>אפשר להתקין כבר בהזמנה</span></h2><div class="choice" id="filters" role="radiogroup" aria-label="בחירת סינון"></div></div>
         <div class="opt" id="optAddons" hidden><h2 id="addonsTitle">תוספות למכשיר</h2><div class="choice" id="addons"></div></div>
+        <div class="sim-offer" id="simOffer" hidden><b>רוצים הצעה לחבילת סים?</b><small>נמצא לכם חבילה משתלמת שמתאימה למכשיר. התקשרו או שלחו לנו הודעה.</small><div class="sim-acts"><a class="btn ghost" href="tel:0507779355">חייגו אלינו</a><button class="btn wa" type="button" id="simWa">שליחת הודעה בוואטסאפ</button></div></div>
 
         <div class="buy" id="buyRow">
           <div class="qty" aria-label="כמות"><button type="button" id="qPlus" aria-label="הוספת יחידה">+</button><output id="qVal" aria-live="polite">1</output><button type="button" id="qMinus" aria-label="הורדת יחידה">−</button></div>
@@ -105,7 +106,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261207g"></script>
+<script src="site.js?v=20261207h"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -151,9 +152,7 @@
   var ADDONS = isKosher ? [
       ['sim', 'כרטיס סים כשר', 'מוכן לשימוש מיד', 25],
       ['case', 'כיסוי למכשיר', 'שומר על המכשיר מנפילות ושריטות', 29],
-      ['charger', 'מטען נוסף', 'לבית, לעבודה או לרכב', 39],
-      ['contacts', 'העברת אנשי קשר', 'מהמכשיר הישן, בחנות', 0],
-      ['port', 'ניוד המספר לקו כשר', 'ייעוץ ותיאום בחנות', 0]]
+      ['charger', 'מטען נוסף', 'לבית, לעבודה או לרכב', 39]]
     : isPhone ? [
       ['glass', 'מגן זכוכית מלא', 'כולל הדבקה בחנות', 29],
       ['case', 'כיסוי סיליקון מתאים', 'במגוון צבעים', 39],
@@ -282,6 +281,14 @@
     document.getElementById('addons').innerHTML = ADDONS.map(function (a) {
       return '<label><input type="checkbox" value="' + a[0] + '"><span class="t"><b>' + a[1] + '</b>' + (a[2] ? '<small>' + a[2] + '</small>' : '') + '</span><span class="p' + (a[3] ? '' : ' free') + '">' + (a[3] ? (H.PRICE_TBD ? 'לבירור מחיר' : '+' + H.nis(a[3])) : 'חינם') + '</span></label>';
     }).join('');
+  }
+
+  /* הצעה לחבילת סים (במקום העברת אנשי קשר וניוד) */
+  if (isKosher) {
+    document.getElementById('simOffer').hidden = false;
+    document.getElementById('simWa').addEventListener('click', function () {
+      H.wa('שלום, אני מתעניין/ת במכשיר ' + p.n + ' ואשמח לקבל הצעה לחבילת סים מתאימה.');
+    });
   }
 
   /* מלאי */
