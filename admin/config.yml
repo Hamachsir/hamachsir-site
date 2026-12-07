@@ -46,13 +46,13 @@ collections:
                 required: false
                 hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
-              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
                 label: "תכונות"
                 label_singular: "תכונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש"
+                hint: "מופיעות בדף המוצר תחת 'מפרט טכני'. שורה לכל תכונה. ריק = התכונות הקיימות באתר"
                 field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
@@ -87,13 +87,13 @@ collections:
                 required: false
                 hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
-              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
                 label: "תכונות"
                 label_singular: "תכונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש"
+                hint: "מופיעות בדף המוצר תחת 'מפרט טכני'. שורה לכל תכונה. ריק = התכונות הקיימות באתר"
                 field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
@@ -128,13 +128,13 @@ collections:
                 required: false
                 hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
-              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
                 label: "תכונות"
                 label_singular: "תכונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש"
+                hint: "מופיעות בדף המוצר תחת 'מפרט טכני'. שורה לכל תכונה. ריק = התכונות הקיימות באתר"
                 field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
@@ -157,13 +157,13 @@ collections:
                 required: false
                 hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
-              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
                 label: "תכונות"
                 label_singular: "תכונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש"
+                hint: "מופיעות בדף המוצר תחת 'מפרט טכני'. שורה לכל תכונה. ריק = התכונות הקיימות באתר"
                 field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
@@ -186,13 +186,13 @@ collections:
                 required: false
                 hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
-              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
                 label: "תכונות"
                 label_singular: "תכונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש"
+                hint: "מופיעות בדף המוצר תחת 'מפרט טכני'. שורה לכל תכונה. ריק = התכונות הקיימות באתר"
                 field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
@@ -215,13 +215,13 @@ collections:
                 required: false
                 hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
-              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
                 label: "תכונות"
                 label_singular: "תכונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש"
+                hint: "מופיעות בדף המוצר תחת 'מפרט טכני'. שורה לכל תכונה. ריק = התכונות הקיימות באתר"
                 field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
@@ -244,13 +244,13 @@ collections:
                 required: false
                 hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
-              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
                 label: "תכונות"
                 label_singular: "תכונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש"
+                hint: "מופיעות בדף המוצר תחת 'מפרט טכני'. שורה לכל תכונה. ריק = התכונות הקיימות באתר"
                 field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }

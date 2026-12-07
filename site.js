@@ -228,6 +228,15 @@
     if (x.priced) x.p = price;
     x.o = x.priced && old > price ? old : 0;
     x.out = !!it.out_of_stock;
+    /* תיאור ותכונות מדף הניהול (גם למוצרים שבקוד): תיאור מחליף את התיאור הכללי, ורשימת תכונות מחליפה את התכונות שבקוד */
+    var desc = String(it.desc || '').trim();
+    var feats = (Array.isArray(it.features) ? it.features : []).map(function (v) { return String(typeof v === 'string' ? v : v && v.feature || '').trim(); }).filter(Boolean);
+    if (desc || feats.length) {
+      x.d = x.d || { colors: null };
+      if (!x.d.src) x.d.src = 'המפרט לפי נתוני היצרן. ייתכנו הבדלים קטנים בין גרסאות, ונשמח לוודא בחנות.';
+      if (desc) x.d.desc = desc;
+      if (feats.length) { x.d.features = feats; x.d.pitch = feats.slice(0, 3); }
+    }
     /* גרסאות / תצורות למכשיר (נערכות בדף הניהול): שם, הסבר קצר ותוספת מחיר */
     x.vers = (Array.isArray(it.versions) ? it.versions : []).filter(function (v) { return v && String(v.name || '').trim(); }).map(function (v) {
       var pr = v.price === '' || v.price == null ? null : Number(v.price);
