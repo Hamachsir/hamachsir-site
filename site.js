@@ -737,13 +737,13 @@
 
 /* =========================================================
    צ'אט AI – "העוזר של המכשיר"
-   החלון שולח שאלות לשרת hamachshir.net/api/chat (Cloudflare Worker, קובץ chat/chat-worker.js).
+   החלון שולח שאלות לשרת hamachshir-chat.hamachshir-api.workers.dev (Cloudflare Worker, קובץ chat/chat-worker.js).
    הידע של הצ'אט נמצא בקובץ chat/knowledge.md
    ========================================================= */
 (function () {
   'use strict';
   if (window.HM_NO_CHAT) return;
-  var API = window.HM_CHAT_API || (/(^|\.)hamachshir\.net$/.test(location.hostname) ? '/api/chat' : 'https://hamachshir.net/api/chat');
+  var API = window.HM_CHAT_API || 'https://hamachshir-chat.hamachshir-api.workers.dev/';
   var KEY = 'hm-chat-v1';
   var HELLO = 'שלום! 👋 אני העוזר הדיגיטלי של המכשיר. אפשר לשאול על מוצרים, מחירים, סינון (הדרן, אפוד ועוד), תיקונים, משלוחים ושעות פתיחה.';
   var CHIPS = ['מה ההבדל בין הדרן לאפוד?', 'כמה עולה להחליף מסך?', 'איזה מכשיר כשר מומלץ?', 'מה שעות הפתיחה?'];

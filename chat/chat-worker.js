@@ -1,5 +1,5 @@
 // Cloudflare Worker: "המוח" של הצ'אט באתר hamachshir.net
-// נתיב: hamachshir.net/api/chat  ·  צריך חיבור (Binding) של Workers AI בשם AI.
+// כתובת: https://hamachshir-chat.hamachshir-api.workers.dev  ·  צריך חיבור (Binding) של Workers AI בשם AI.
 // הידע נקרא מהקובץ chat/knowledge.md שבמאגר האתר (אפשר לערוך אותו בלי לגעת בקוד הזה).
 const KNOWLEDGE_URLS = ["main", "ai-chat"].map(b => `https://raw.githubusercontent.com/Hamachsir/hamachsir-site/${b}/chat/knowledge.md`);
 const MODELS = ["@cf/google/gemma-4-26b-a4b-it", "@cf/openai/gpt-oss-120b"]; // הראשון, ואם נכשל – השני
