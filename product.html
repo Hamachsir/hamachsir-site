@@ -69,7 +69,7 @@
       <details open><summary>מפרט טכני</summary><div class="in"><table class="spec" id="specTable"></table><p class="src" id="specSrc"></p></div></details>
       <details><summary>תיאור המוצר</summary><div class="in" id="pDesc"></div></details>
       <details><summary>משלוח ואיסוף</summary><div class="in"><p>איסוף עצמי מהחנות בהרצל 36, אשקלון – חינם.</p><p>משלוח עד הבית באשקלון והסביבה – 50 ₪. בהזמנה מעל 500 ₪ המשלוח חינם. המשלוח מגיע בדרך כלל באותו יום.</p></div></details>
-      <details><summary>תשלום</summary><div class="in"><p>אפשר לשלם במזומן או באשראי בחנות, בביט, בפייבוקס, או באשראי בטלפון.</p><p>על מכשירים אפשר לשלם בתשלומים. מספר התשלומים יעודכן בקרוב.</p></div></details>
+      <details><summary>תשלום</summary><div class="in"><p>אפשר לשלם במזומן או באשראי בחנות, בביט, בפייבוקס, או באשראי בטלפון.</p><p>על מכשירים אפשר לשלם בתשלומים. מספר התשלומים לפי המכשיר, ונשמח לפרט בחנות או בוואטסאפ.</p></div></details>
       <details><summary>אחריות והחזרות</summary><div class="in"><p id="warrantyLong"></p><p>ביטול עסקה והחזרות לפי חוק הגנת הצרכן. הפרטים המלאים בדף "ביטול עסקה והחזרות".</p></div></details>
     </div>
 
@@ -193,7 +193,6 @@
   var tags = '';
   if (p.o) tags += '<span class="badge sale">מבצע!</span>';
   if (p.tag) tags += '<span class="badge ' + p.tag[0] + '">' + p.tag[1] + '</span>';
-  if (!p.priced) tags += '<span class="sample-note" style="margin:0">מוצר ומחיר לדוגמה</span>';
   document.getElementById('pTags').innerHTML = tags;
   var pitch = d.pitch || (p.stLabel ? [p.stLabel + ': ' + p.st.map(function (s, i) { return s + ' ב־₪' + (p.p + stDelta(i)); }).join(' או '), 'טעינה מהירה ויציבה', 'מתאים לרוב המטענים'] : p.st.length ? ['נפח זיכרון לבחירה: ' + p.st.join(' / '), 'אחריות מלאה', 'אפשר להוסיף סינון כבר בהזמנה'] : ['מוצר מקורי', 'אחריות מלאה', 'איסוף מהחנות כבר היום']);
   document.getElementById('pPitch').innerHTML = pitch.map(function (t) { return '<li>' + H.esc(t) + '</li>'; }).join('');
@@ -202,11 +201,11 @@
   document.getElementById('warrantyTxt').textContent = d.warranty || (p.c === 'refurbished' ? 'אחריות החנות' : 'אחריות יבואן');
   if (d.gift) { var gEl = document.getElementById('pGift'); gEl.hidden = false; gEl.innerHTML = '🎁 <b>מתנה עם המכשיר:</b> ' + H.esc(d.gift); }
   document.getElementById('warrantyLong').textContent = warranty + '. בכל תקלה אפשר לפנות לחנות, ואנחנו נדאג לטפל או להעביר למעבדת היבואן.';
-  document.getElementById('pDesc').innerHTML = '<p>' + H.esc(d.desc || ('מוצר איכותי מבית ' + p.b + ', זמין בחנות המכשיר באשקלון. נשמח לייעץ ולעזור בבחירה.')) + '</p><p><b>הטקסט לדוגמה.</b> תיאור מלא יעודכן לכל מוצר.</p>';
+  document.getElementById('pDesc').innerHTML = '<p>' + H.esc(d.desc || ('מוצר איכותי מבית ' + p.b + ', זמין בחנות המכשיר באשקלון. נשמח לייעץ ולעזור בבחירה.')) + '</p>';
   if (isKosher) document.getElementById('kosherBox').hidden = false;
 
   /* מפרט */
-  var spec = d.spec || [['מותג', p.b], ['קטגוריה', cat.name]].concat(p.st.length ? [['נפחי זיכרון', p.st.join(' / ')]] : []).concat([['מפרט מלא', 'יעודכן בקרוב']]);
+  var spec = d.spec || [['מותג', p.b], ['קטגוריה', cat.name]].concat(p.st.length ? [['נפחי זיכרון', p.st.join(' / ')]] : []);
   if (d.features) {
     var extra = [];
     if (d.colors) extra.push('צבעים: ' + d.colors.map(function (c) { return c[0]; }).join(', '));
@@ -238,7 +237,7 @@
       document.getElementById('gThumbs').innerHTML = d.gallery.length > 1 ? d.gallery.map(function (src, i) { return '<button type="button" aria-label="תמונה ' + (i + 1) + '" aria-pressed="' + (i === gi) + '" data-img="' + i + '"><img class="real" src="' + src + '" alt=""></button>'; }).join('') : '';
       return;
     }
-    document.getElementById('gMain').innerHTML = '<span class="badges">' + badges + '</span>' + H.ph(views[S.img][0], p.n + ' – ' + views[S.img][1], col()) + '<span class="demo-chip">תמונה זמנית</span>';
+    document.getElementById('gMain').innerHTML = '<span class="badges">' + badges + '</span>' + H.ph(views[S.img][0], p.n + ' – ' + views[S.img][1], col());
     document.getElementById('gThumbs').innerHTML = views.length > 1 ? views.map(function (v, i) { return '<button type="button" aria-label="' + v[1] + '" aria-pressed="' + (i === S.img) + '" data-img="' + i + '">' + H.ph(v[0], v[1], col()) + '</button>'; }).join('') : '';
   }
 
@@ -250,13 +249,13 @@
   /* נפחים */
   if (p.st.length > 1) {
     document.getElementById('optStorage').hidden = false;
-    document.getElementById('sizes').innerHTML = p.st.map(function (s, i) { return '<button type="button" aria-pressed="' + (i === 0) + '" data-st="' + i + '">' + s + '<small>' + (H.PRICE_TBD ? 'המחיר יעודכן' : i ? '+' + H.nis(stDelta(i)) : 'המחיר הבסיסי') + '</small></button>'; }).join('');
+    document.getElementById('sizes').innerHTML = p.st.map(function (s, i) { return '<button type="button" aria-pressed="' + (i === 0) + '" data-st="' + i + '">' + s + '<small>' + (H.PRICE_TBD ? 'לבירור מחיר' : i ? '+' + H.nis(stDelta(i)) : 'המחיר הבסיסי') + '</small></button>'; }).join('');
   }
   /* סינון */
   if (FILTERS) {
     document.getElementById('optFilter').hidden = false;
     document.getElementById('filters').innerHTML = FILTERS.map(function (f, i) {
-      var price = f[3] === -1 ? '<span class="p">₪__ לחודש <span class="sample-note" style="margin:0">יעודכן</span></span>' : f[4] === 'free' ? '<span class="p free">חינם</span>' : '<span class="p"></span>';
+      var price = f[3] === -1 ? '<span class="p">לבירור מחיר</span>' : f[4] === 'free' ? '<span class="p free">חינם</span>' : '<span class="p"></span>';
       return '<label><input type="radio" name="filter" value="' + f[0] + '"' + (i === 0 ? ' checked' : '') + '><span class="t"><b>' + f[1] + '</b>' + (f[2] ? '<small>' + f[2] + '</small>' : '') + '</span>' + price + '</label>';
     }).join('');
   }
@@ -265,7 +264,7 @@
     document.getElementById('optAddons').hidden = false;
     if (isKosher) document.getElementById('addonsTitle').textContent = 'תוספות ושירותים';
     document.getElementById('addons').innerHTML = ADDONS.map(function (a) {
-      return '<label><input type="checkbox" value="' + a[0] + '"><span class="t"><b>' + a[1] + '</b>' + (a[2] ? '<small>' + a[2] + '</small>' : '') + '</span><span class="p' + (a[3] ? '' : ' free') + '">' + (a[3] ? (H.PRICE_TBD ? 'יעודכן' : '+' + H.nis(a[3])) : 'חינם') + '</span></label>';
+      return '<label><input type="checkbox" value="' + a[0] + '"><span class="t"><b>' + a[1] + '</b>' + (a[2] ? '<small>' + a[2] + '</small>' : '') + '</span><span class="p' + (a[3] ? '' : ' free') + '">' + (a[3] ? (H.PRICE_TBD ? 'לבירור מחיר' : '+' + H.nis(a[3])) : 'חינם') + '</span></label>';
     }).join('');
   }
 
@@ -284,8 +283,8 @@
     if (p.o && !H.PRICE_TBD) { var oldTot = (p.o + (unitPrice() - p.p)) * S.qty; old.hidden = save.hidden = false; old.innerHTML = H.nis(oldTot); save.innerHTML = 'חוסכים ' + H.nis(oldTot - tot); }
     var notes = [];
     if (S.qty > 1) notes.push(S.qty + ' יחידות × ' + H.nis(u));
-    if (FILTERS && (S.filter === 'hadran' || S.filter === 'netspark')) notes.push('+ תשלום חודשי על הסינון (המחיר יעודכן)');
-    if (H.PRICE_TBD) notes.push('המחיר יעודכן בקרוב');
+    if (FILTERS && (S.filter === 'hadran' || S.filter === 'netspark')) notes.push('+ תשלום חודשי על הסינון');
+    if (H.PRICE_TBD) notes.push('את המחיר הסופי נאשר איתכם לפני התשלום');
     else if (p.p >= 500) notes.push('אפשר לשלם בתשלומים');
     document.getElementById('pNote').innerHTML = notes.join(' · ');
     document.getElementById('pNote').hidden = !notes.length;
@@ -329,9 +328,9 @@
   document.getElementById('sAdd').addEventListener('click', add);
   added.querySelectorAll('[data-close-added]').forEach(function (b) { b.addEventListener('click', closeAdded); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAdded(); });
-  document.getElementById('toCart').addEventListener('click', function () { closeAdded(); H.toast('דף הסל ייבנה בשלב הבא'); });
+  document.getElementById('toCart').addEventListener('click', function () { closeAdded(); H.openCart(); });
   document.getElementById('waBtn').addEventListener('click', function () {
-    H.toast('בגרסה האמיתית ייפתח וואטסאפ עם ההודעה: "שלום, אשמח לשמוע על ' + p.n + (optsText().length ? ' (' + optsText().join(', ') + ')' : '') + '"');
+    H.wa('שלום, אשמח לשמוע על ' + p.n + (optsText().length ? ' (' + optsText().join(', ') + ')' : ''));
   });
 
   /* פס קנייה צמוד בטלפון – מופיע כשכפתור הקנייה הראשי יוצא מהמסך */

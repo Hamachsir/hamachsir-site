@@ -1,6 +1,6 @@
 /* =========================================================
-   המכשיר – קוד משותף לכל העמודים (עיצוב לדוגמה)
-   כותרת, תפריט, תחתית, סל, חיפוש, קטלוג מוצרים לדוגמה
+   המכשיר – קוד משותף לכל העמודים
+   כותרת, תפריט, תחתית, סל, חיפוש, קטלוג המוצרים
    ========================================================= */
 (function (W) {
   'use strict';
@@ -25,7 +25,7 @@
   /* קטגוריות שהוסתרו בינתיים (אפשר להחזיר אחר כך): מחשבים וטאבלטים, משומשים ומחודשים, סים וקווים */
   var HIDDEN = { computers: 1, refurbished: 1, sim: 1, samsung: 1 };
 
-  /* ---------- מוצרים לדוגמה ----------
+  /* ---------- קטלוג המוצרים ----------
      P(קטגוריה, תת-קטגוריה, מותג, שם, סוג תמונה, מחיר, אפשרויות)
      אפשרויות: o=מחיר לפני מבצע, from=יש כמה גרסאות, st=נפחים, out=אזל, tag=תווית, filt=סוג סינון */
   var PRODUCTS = [];
@@ -160,7 +160,7 @@
   T('נוקיה', 'Nokia', 'Nokia 108 4G', 'kosher', 249, [], ['מסך 2.0"', 'סוללה 1450mAh, בלוטות׳ 5.0, טעינה Type-C'], { rank: 12 });
   T('נוקיה', 'Nokia', 'Nokia 110 4G', 'kosher', 229, [], ['מסך 1.8"', 'סוללה 1450mAh, בלוטות׳ 5.0, טעינה Type-C', 'כרטיס זיכרון עד 32GB'], { rank: 5 });
   T('נוקיה', 'Nokia', 'Nokia 105 4G', 'kosher', 199, [], ['מסך 1.8", בלי מצלמה', 'סוללה 1450mAh, בלוטות׳ 5.0, טעינה Type-C', 'כרטיס זיכרון עד 32GB'], { rank: 1 });
-  T('נוקיה', 'Nokia', 'Nokia 225 4G (2020)', 'kosher', 349, [], ['המפרט המלא יעודכן בקרוב'], { rank: 20 });
+  T('נוקיה', 'Nokia', 'Nokia 225 4G (2020)', 'kosher', 349, [], ['מסך 2.4"', 'סוללה 1150mAh, מצלמה VGA', 'כרטיס זיכרון עד 32GB'], { rank: 20 });
   /* שיאומי קין */
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin 3 Ultra', 'phone', 649, ['לבן', 'שחור', 'ורוד'], ['מסך מגע 5", אנדרואיד 12', '128GB אחסון, 6GB RAM', 'מצלמה 8MP + קדמית 5MP, סוללה 2500mAh', 'לוח שנה עברי, זמני היום, סידור ותפילון'], { rank: 4 });
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin F25 Pro', 'halftouch', 689, [], ['חצי טאץ׳, מסך 3.5", אנדרואיד 14', 'מעבד 8 ליבות Helio G85', '128GB אחסון, 6GB RAM', 'מצלמה 8MP + קדמית 2MP, סוללה 2700mAh', '2 סימים במקביל, הקלטת שיחות אוטומטית', 'לוח שנה עברי, זמני היום, סידור ותפילון'], { rank: 2, gallery: ['img/qin-f25-pro-1.jpg', 'img/qin-f25-pro-2.jpg'] });
@@ -266,11 +266,11 @@
   function qs(name) { var m = new RegExp('[?&]' + name + '=([^&#]*)').exec(location.search); return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : ''; }
   function catUrl(c, sub) { return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
 
-  /* ---------- תמונה זמנית מעוצבת ---------- */
+  /* ---------- איור למוצר שעוד אין לו תמונה ---------- */
   var uid = 0;
   function ph(type, label, col) {
     var u = ++uid, g = 'url(#sc' + u + ')';
-    var s = '<svg viewBox="0 0 300 300" role="img" aria-label="תמונה זמנית: ' + esc(label) + '"><defs>' +
+    var s = '<svg viewBox="0 0 300 300" role="img" aria-label="' + esc(label) + '"><defs>' +
       '<linearGradient id="sc' + u + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f8bff"/><stop offset=".55" stop-color="#0b2e6b"/><stop offset="1" stop-color="#050a18"/></linearGradient>' +
       '<radialGradient id="gl' + u + '" cx=".5" cy=".85" r=".5"><stop offset="0" stop-color="#1f8bff" stop-opacity=".55"/><stop offset="1" stop-color="#1f8bff" stop-opacity="0"/></radialGradient></defs>' +
       '<ellipse cx="150" cy="262" rx="110" ry="20" fill="url(#gl' + u + ')"/>';
@@ -299,7 +299,7 @@
       case 'car': s += '<circle cx="150" cy="130" r="46" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><circle cx="150" cy="130" r="18" fill="#1f8bff" opacity=".7"/><path d="M150 176v60M120 236h60" stroke="' + L + '" stroke-width="8" stroke-linecap="round"/>'; break;
       case 'sim': s += '<path d="M104 60h70l24 24v150H104z" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="122" y="140" width="56" height="64" rx="8" fill="' + g + '"/><path d="M150 140v64M122 172h56" stroke="#05070d" stroke-width="3"/><text x="150" y="116" text-anchor="middle" font-family="Heebo" font-weight="900" font-size="24" fill="#fff">SIM</text>'; break;
     }
-    return s + '<text x="150" y="292" text-anchor="middle" font-family="Heebo" font-size="13" fill="#7b88a3">תמונה זמנית</text></svg>';
+    return s + '</svg>';
   }
 
   /* ---------- פרטים עיקריים בכרטיס (תגיות קטנות מתחת לשם) ----------
@@ -334,7 +334,7 @@
     var st = x.st.length ? '<span class="st">' + x.st.join(' · ') + '</span>' : '';
     var photos = x.d && (x.d.photos || (x.d.gallery && { a: x.d.gallery[0] })), cols = x.d && x.d.colors;
     function first(v) { return Array.isArray(v) ? v[0] : v; }
-    var pic = photos ? '<img class="real" src="' + first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]]) + '" alt="' + esc(x.n) + '" decoding="async">' : ph(x.t, x.n) + '<span class="demo-chip">דוגמה</span>';
+    var pic = photos ? '<img class="real" src="' + first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]]) + '" alt="' + esc(x.n) + '" decoding="async">' : ph(x.t, x.n);
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
       '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.d && x.d.features ? keySpecs(x) : st) + dots +
@@ -377,7 +377,6 @@
     var round = navItems().concat([['deals', 'מבצעים', 'i-bolt']]).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt=""></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
     return SPRITE +
       '<a class="skip" href="#main">דלג לתוכן הראשי</a>' +
-      '<div class="demo-bar"><div class="wrap"><span><b>עיצוב לדוגמה</b> · כל המוצרים והמחירים בעמוד הם לדוגמה בלבד</span></div></div>' +
       '<div class="topbar"><div class="wrap"><span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span><span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span></div></div>' +
       '<header class="site"><div class="wrap head-row">' +
       '<button class="icon-btn burger" type="button" aria-label="פתיחת תפריט" data-open-menu><svg class="i"><use href="#i-menu"/></svg></button>' +
@@ -399,7 +398,7 @@
       '<div><h4>מידע</h4><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li></ul></div>' +
       '<div><h4 id="contact">יצירת קשר</h4><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור)</li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
-      '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>עיצוב לדוגמה · לא אתר פעיל</span></div></footer>' +
+      '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
       '<button class="wa-float" type="button" aria-label="שליחת הודעה בוואטסאפ" data-wa="general"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></button>' +
       '<div class="toast" id="toast" role="status" aria-live="polite"></div>';
   }
@@ -542,7 +541,7 @@
   var tt;
   function toast(m) { var t = document.getElementById('toast'); if (!t) return; t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { t.classList.remove('show'); }, 2600); }
 
-  /* ---------- סל (נשמר בדפדפן, רק להדגמה) ---------- */
+  /* ---------- סל (נשמר בדפדפן; ההזמנה נשלחת לחנות בוואטסאפ) ---------- */
   var cart = 0;
   try { cart = parseInt(localStorage.getItem('hm-cart') || '0', 10) || 0; } catch (e) {}
   function setCart(n) { cart = n; var el = document.getElementById('cartCount'); if (el) { el.textContent = n; el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump'); } try { localStorage.setItem('hm-cart', String(n)); } catch (e) {} }
@@ -561,6 +560,74 @@
   }
   function byId(id) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODUCTS[i].id === +id) return PRODUCTS[i]; return null; }
 
+
+  /* ---------- וואטסאפ ---------- */
+  var WA_NUM = '972507779355';
+  var WA_TEXT = {
+    general: 'שלום, הגעתי מהאתר ואשמח לעזרה',
+    repair: 'שלום, אשמח לתאם תיקון למכשיר',
+    sim: 'שלום, אשמח לתאם ניוד קו',
+    filter: 'שלום, אשמח להתייעץ לגבי סינון למכשיר'
+  };
+  function wa(text) {
+    var url = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(text);
+    var w = window.open(url, '_blank', 'noopener');
+    if (!w) location.href = url;
+  }
+
+  /* ---------- חלון הסל ---------- */
+  function saveItems(items) {
+    try { localStorage.setItem('hm-cart-items', JSON.stringify(items)); } catch (e) {}
+    setCart(items.reduce(function (s, x) { return s + (x.qty || 1); }, 0));
+  }
+  function itemPriced(x) { var p = byId(x.id); return !!(p && p.priced && x.p > 0); }
+  function cartBox() {
+    var el = document.getElementById('cartBox');
+    if (el) return el;
+    el = document.createElement('div');
+    el.id = 'cartBox'; el.className = 'added cart-box'; el.setAttribute('aria-hidden', 'true');
+    el.innerHTML = '<div class="shade" data-close-cart></div><div class="box" role="dialog" aria-modal="true" aria-labelledby="cartH">' +
+      '<button class="cart-x" type="button" aria-label="סגירת הסל" data-close-cart>✕</button><h2 id="cartH">הסל שלי</h2><div id="cartBody"></div></div>';
+    document.body.appendChild(el);
+    el.addEventListener('click', function (e) {
+      if (e.target.closest('[data-close-cart]')) { closeCart(); return; }
+      var r = e.target.closest('[data-rm]');
+      if (r) { var items = cartItems(); items.splice(+r.dataset.rm, 1); saveItems(items); renderCart(); return; }
+      if (e.target.closest('[data-clear-cart]')) { saveItems([]); renderCart(); return; }
+      if (e.target.closest('[data-send-order]')) { sendOrder(); }
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeCart(); });
+    return el;
+  }
+  function renderCart() {
+    var items = cartItems(), body = document.getElementById('cartBody');
+    if (!items.length) { body.innerHTML = '<p class="cart-empty">הסל ריק כרגע.</p><div class="acts"><button class="btn" type="button" data-close-cart>להמשך קנייה</button></div>'; return; }
+    var allPriced = items.every(itemPriced);
+    var total = items.reduce(function (s, x) { return s + x.p * (x.qty || 1); }, 0);
+    body.innerHTML = '<ul class="cart-list">' + items.map(function (x, i) {
+      return '<li><div><b>' + esc(x.n) + (x.qty > 1 ? ' × ' + x.qty : '') + '</b>' + (x.opts && x.opts.length ? '<small>' + esc(x.opts.join(' · ')) + '</small>' : '') + '</div>' +
+        '<span class="cp">' + (itemPriced(x) ? nis(x.p * (x.qty || 1), true) : '<span class="nis tbd">לבירור מחיר</span>') + '</span>' +
+        '<button class="cart-rm" type="button" data-rm="' + i + '" aria-label="הסרת ' + esc(x.n) + ' מהסל">✕</button></li>';
+    }).join('') + '</ul>' +
+      (allPriced ? '<p class="cart-total">סה״כ: <b>' + nis(total, true) + '</b></p>' : '<p class="cart-note">את המחיר הסופי נאשר איתכם בוואטסאפ לפני התשלום.</p>') +
+      '<div class="cart-form"><label for="cartName">שם</label><input id="cartName" type="text" autocomplete="name">' +
+      '<fieldset><legend>איך לקבל את ההזמנה?</legend><label><input type="radio" name="cartShip" value="איסוף עצמי מהחנות" checked> איסוף עצמי מהחנות (חינם)</label><label><input type="radio" name="cartShip" value="משלוח עד הבית"> משלוח עד הבית</label></fieldset></div>' +
+      '<div class="acts"><button class="btn ghost" type="button" data-clear-cart>ריקון הסל</button><button class="btn wa" type="button" data-send-order>שליחת ההזמנה בוואטסאפ</button></div>' +
+      '<p class="cart-note">ההזמנה נשלחת אלינו בוואטסאפ, ואנחנו חוזרים אליכם לאישור ולתיאום תשלום.</p>';
+  }
+  function openCart() { var el = cartBox(); renderCart(); el.classList.add('open'); el.setAttribute('aria-hidden', 'false'); var f = el.querySelector('.cart-x'); if (f) f.focus(); }
+  function closeCart() { var el = document.getElementById('cartBox'); if (!el) return; el.classList.remove('open'); el.setAttribute('aria-hidden', 'true'); }
+  function sendOrder() {
+    var items = cartItems(); if (!items.length) return;
+    var name = (document.getElementById('cartName') || {}).value || '';
+    var ship = (document.querySelector('input[name="cartShip"]:checked') || {}).value || '';
+    var lines = ['שלום, אשמח להזמין מהאתר:'];
+    items.forEach(function (x) { lines.push('• ' + x.n + (x.qty > 1 ? ' × ' + x.qty : '') + (x.opts && x.opts.length ? ' (' + x.opts.join(', ') + ')' : '') + (itemPriced(x) ? ' – ₪' + (x.p * (x.qty || 1)) : '')); });
+    if (ship) lines.push('קבלה: ' + ship);
+    if (name.trim()) lines.push('שם: ' + name.trim());
+    wa(lines.join('\n'));
+  }
+
   /* ---------- הפעלה ---------- */
   function mount(opts) {
     opts = opts || {};
@@ -577,10 +644,10 @@
       var a = e.target.closest('[data-add]');
       if (a) { var p = byId(a.dataset.add); if (p) addToCart({ id: p.id, n: p.n, p: p.p, qty: 1, opts: [] }); toast('✓ ' + (p ? p.n : 'המוצר') + ' נוסף לסל'); return; }
       var w = e.target.closest('[data-wa]');
-      if (w) { toast(w.dataset.wa === 'sim' ? 'בגרסה האמיתית ייפתח וואטסאפ לתיאום ניוד קו' : 'בגרסה האמיתית ייפתח וואטסאפ עם החנות'); return; }
-      if (e.target.closest('[data-cart]')) { toast(cart ? 'בסל יש ' + cart + ' מוצרים. דף הסל ייבנה בשלב הבא' : 'הסל ריק'); return; }
+      if (w) { wa(WA_TEXT[w.dataset.wa] || WA_TEXT.general); return; }
+      if (e.target.closest('[data-cart]')) { openCart(); return; }
       var l = e.target.closest('a[href="#"]');
-      if (l) { e.preventDefault(); toast('בעיצוב לדוגמה הקישור הזה עוד לא פעיל'); }
+      if (l) { e.preventDefault(); }
     });
 
     /* חיפוש עם הצעות */
@@ -604,7 +671,7 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
   }
 
-  W.HM = { CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match };
+  W.HM = { CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

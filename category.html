@@ -131,7 +131,7 @@
   document.getElementById('crumbName').textContent = title;
   document.getElementById('catDesc').textContent = desc;
   document.getElementById('catIcon').setAttribute('href', '#' + icon);
-  document.getElementById('catCount').textContent = base.length + ' מוצרים לדוגמה';
+  document.getElementById('catCount').textContent = base.length + ' מוצרים';
 
   /* ---------- מצב הסינון ---------- */
   var S = { sub: H.qs('sub'), brands: {}, min: '', max: '', st: {}, stock: false, sale: false, kosher: false, sort: 'rec', shown: 12 };
@@ -281,7 +281,7 @@
   /* מחלקות נוספות + טקסט על הקטגוריה */
   document.getElementById('moreCats').innerHTML = H.CAT_ORDER.filter(function (k) { return k !== c; }).map(function (k) { return '<li><a class="chip" href="' + H.catUrl(k) + '"><svg class="i" style="width:18px;height:18px;color:var(--brand)"><use href="#' + CATS[k].icon + '"/></svg>' + (CATS[k].short || CATS[k].name) + '</a></li>'; }).join('');
   document.getElementById('aboutTitle').textContent = 'על ' + title + ' בהמכשיר';
-  document.getElementById('aboutText').textContent = 'בחנות המכשיר בהרצל 36 באשקלון תמצאו ' + title + ' במבחר דגמים, עם ייעוץ אישי בחנות. אפשר להזמין באתר ולאסוף מהחנות בחינם, או לקבל משלוח עד הבית באשקלון והסביבה. על מכשירים אפשר לשלם בתשלומים, ולכל סמארטפון אפשר להוסיף סינון כבר בזמן ההזמנה. (טקסט לדוגמה. הטקסט הזה עוזר לגוגל להבין במה עוסק העמוד.)';
+  document.getElementById('aboutText').textContent = 'בחנות המכשיר בהרצל 36 באשקלון תמצאו ' + title + ' במבחר דגמים, עם ייעוץ אישי בחנות. אפשר להזמין באתר ולאסוף מהחנות בחינם, או לקבל משלוח עד הבית באשקלון והסביבה. על מכשירים אפשר לשלם בתשלומים, ולכל סמארטפון אפשר להוסיף סינון כבר בזמן ההזמנה.';
 
   render();
 })();
