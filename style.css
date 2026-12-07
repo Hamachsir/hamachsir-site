@@ -962,3 +962,9 @@ html.a11y-still .chat-msg.typing i{animation:none}
 .store-strip p{color:var(--muted);margin:0 0 14px}
 @media (max-width:860px){.svc-hero.split,.store-strip{grid-template-columns:1fr}.store-strip>div{padding:0 18px 20px}.store-strip img{min-height:0;aspect-ratio:16/9}}
 @media (max-width:520px){.brand-pick{grid-template-columns:1fr}.efod-banner>img{height:130px}.efod-badge img{width:90px}}
+/* דף הדרן במובייל: תמונה אחת, לוגואים קטנים בתוך כרטיסים */
+.bp img{width:64px;height:64px}
+.bp>span{display:block;min-width:0}
+.bp .new-tag{margin-inline-start:6px}
+@media (max-width:860px){.svc-hero.split .hero-img{display:none}.brand-pick{margin-top:4px}}
+@media (max-width:520px){.brand-head img{width:72px;height:54px}.bp{padding:10px 12px}.bp img{width:56px;height:56px}.bp b{font-size:17px}}
