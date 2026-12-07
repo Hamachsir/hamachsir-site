@@ -14,14 +14,15 @@
     hadran:      { name: 'מכשירי הדרן', icon: 'i-shield', desc: 'סמארטפונים עם סינון הדרן מותקן, מוכנים לשימוש. התקנה והגדרה בחנות.', subs: ['סמסונג', 'שיאומי', 'אייפון'] },
     headphones:  { name: 'אוזניות', icon: 'i-head', img: 'img/cat-headphones.png', desc: 'אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.', subs: ['אלחוטיות', 'חוטיות', 'אוזניות קשת'] },
     computers:   { name: 'מחשבים וטאבלטים', icon: 'i-laptop', desc: 'לפטופים, טאבלטים וציוד היקפי לעבודה, ללימודים ולבית.', subs: ['לפטופים', 'טאבלטים', 'ציוד היקפי'] },
+    phones:      { name: 'סמארטפונים ומכשירים', short: 'סמארטפונים', icon: 'i-phone', desc: 'סמארטפונים של סמסונג ושיאומי, ומכשירים פשוטים ונוחים למבוגרים.', subs: ['סמארטפונים', 'מכשירים למבוגרים'] },
     watches:     { name: 'שעונים חכמים', icon: 'i-watch', img: 'img/cat-watches.png', desc: 'שעונים חכמים וצמידי כושר שמתחברים לטלפון.', subs: ['שעונים חכמים', 'צמידי כושר'] },
-    accessories: { name: 'אביזרים', icon: 'i-plug', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב'] },
+    accessories: { name: 'אביזרים', icon: 'i-plug', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב', 'מעמדים וצילום'] },
     storage:     { name: 'אחסון נתונים', icon: 'i-usb', img: 'img/cat-storage.png', desc: 'כרטיסי זיכרון, דיסק און קי, קוראי כרטיסים ומתאמים לכל מכשיר.', subs: ['כרטיסי זיכרון', 'דיסק און קי', 'קוראי כרטיסים ומתאמים'] },
     refurbished: { name: 'משומשים ומחודשים', icon: 'i-recycle', desc: 'מכשירים שנבדקו בחנות, עם אחריות. איכות במחיר נמוך יותר.', subs: ['אייפון מחודש', 'סמסונג מחודש'] },
     sim:         { name: 'סים וקווים', icon: 'i-sim', desc: 'כרטיסי סים לכל המכשירים, וניוד קווים בקלות ובלי כאב ראש.', subs: ['כרטיסי סים', 'ניוד קווים'] },
     deals:       { name: 'מבצעים', icon: 'i-bolt', desc: 'כל המוצרים במחיר מבצע, לזמן מוגבל.', subs: [] }
   };
-  var CAT_ORDER = ['kosher', 'supported', 'hadran', 'headphones', 'watches', 'iphone', 'accessories', 'storage'];
+  var CAT_ORDER = ['kosher', 'supported', 'hadran', 'headphones', 'watches', 'iphone', 'phones', 'accessories', 'storage'];
   /* קטגוריות שהוסתרו בינתיים (אפשר להחזיר אחר כך): מחשבים וטאבלטים, משומשים ומחודשים, סים וקווים */
   var HIDDEN = { computers: 1, refurbished: 1, sim: 1, samsung: 1 };
 
@@ -238,14 +239,14 @@
     }
     var extra = loadJSON('products.json');
     var list = extra && Array.isArray(extra.products) ? extra.products : [];
-    var TYPE = { kosher: 'kosher', supported: 'kosher', hadran: 'phone', iphone: 'phone', samsung: 'phone', headphones: 'buds', watches: 'watch', accessories: 'acc', storage: 'card', computers: 'laptop', refurbished: 'phone', sim: 'sim' };
+    var TYPE = { phones: 'phone', kosher: 'kosher', supported: 'kosher', hadran: 'phone', iphone: 'phone', samsung: 'phone', headphones: 'buds', watches: 'watch', accessories: 'acc', storage: 'card', computers: 'laptop', refurbished: 'phone', sim: 'sim' };
     var TAG = { kosher: ['kosher', 'כשר'], supported: ['supported', 'תומך כשר'] };
     list.forEach(function (it) {
       if (!it || !it.name || !it.category || !CATS[it.category] || HIDDEN[it.category] || it.hidden) return;
       var str = function (v) { return v == null ? '' : String(v).trim(); };
       var imgs = (it.images || []).map(function (v) { return typeof v === 'string' ? v : v && v.image; }).filter(Boolean);
       var feats = (it.features || []).map(function (v) { return typeof v === 'string' ? v : v && v.feature; }).filter(Boolean);
-      P(it.category, str(it.sub) || CATS[it.category].subs[0] || '', str(it.brand) || 'המכשיר', str(it.name), TYPE[it.category] || 'acc', 99999 /* בלי מחיר: מוצג 'לבירור מחיר' ונמיין אחרון */, {
+      P(it.category, str(it.sub) || CATS[it.category].subs[0] || '', str(it.brand) || 'המכשיר', str(it.name), str(it.type) || TYPE[it.category] || 'acc', 99999 /* בלי מחיר: מוצג 'לבירור מחיר' ונמיין אחרון */, {
         tag: TAG[it.category] || null, rank: 20,
         d: { features: feats, pitch: feats.slice(0, 3), colors: null, desc: str(it.desc) || null, gallery: imgs.length ? imgs : null, gift: str(it.gift), warranty: str(it.warranty) || null }
       });

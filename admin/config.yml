@@ -160,6 +160,7 @@ collections:
                   - { label: "אוזניות", value: headphones }
                   - { label: "שעונים חכמים", value: watches }
                   - { label: "אייפון", value: iphone }
+                  - { label: "סמארטפונים ומכשירים", value: phones }
                   - { label: "אביזרים", value: accessories }
                   - { label: "אחסון נתונים", value: storage }
               - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "לא חובה. למשל: QLYX, Escolls, נוקיה, שיאומי, אייפון 17, כבלים, טעינה, הגנה, כרטיסי זיכרון" }
@@ -173,6 +174,7 @@ collections:
                 required: false
                 hint: "התמונה הראשונה היא הראשית"
                 field: { name: image, label: "תמונה", widget: image }
+              - { name: type, label: "סוג איור", widget: hidden, required: false }
               - { name: desc, label: "תיאור קצר", widget: text, required: false }
               - name: features
                 label: "תכונות"

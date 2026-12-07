@@ -1,3 +1,5467 @@
 {
-  "products": []
+  "products": [
+    {
+      "name": "Samsung Galaxy A18 4GB/128GB שחור",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מכשיר חדש באחריות, מגיע בקופסה סגורה. נשמח לעזור בהעברת אנשי קשר והגדרות בחנות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Xiaomi Redmi A7 Pro 4GB/64GB שחור",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Xiaomi",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מכשיר חדש באחריות, מגיע בקופסה סגורה. נשמח לעזור בהעברת אנשי קשר והגדרות בחנות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Xiaomi Redmi 17 4GB/128GB שחור",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Xiaomi",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מכשיר חדש באחריות, מגיע בקופסה סגורה. נשמח לעזור בהעברת אנשי קשר והגדרות בחנות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מכשיר למבוגרים Phoneline F33 עם לחצן SOS ועמדת טעינה",
+      "category": "phones",
+      "sub": "מכשירים למבוגרים",
+      "brand": "Phoneline",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מכשיר פשוט עם מקשים גדולים ושמע חזק, נוח במיוחד למבוגרים.",
+      "features": [
+        {
+          "feature": "לחצן חירום SOS"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מכשיר למבוגרים Phoneline F34 עם לחצן SOS",
+      "category": "phones",
+      "sub": "מכשירים למבוגרים",
+      "brand": "Phoneline",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מכשיר פשוט עם מקשים גדולים ושמע חזק, נוח במיוחד למבוגרים.",
+      "features": [
+        {
+          "feature": "לחצן חירום SOS"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מכשיר למבוגרים Eco Senior דו-סים 4G",
+      "category": "phones",
+      "sub": "מכשירים למבוגרים",
+      "brand": "Eco",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מכשיר פשוט עם מקשים גדולים ושמע חזק, נוח במיוחד למבוגרים.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת אלחוטיות מתקפלות Wesdar עם תאורת RGB",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Wesdar",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "תאורה צבעונית"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניית בלוטוס עם חוט נשלף Wesdar וצג סוללה",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Wesdar",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות Nokia Comfort Earbuds Plus לבן",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Nokia",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות Xiaomi Redmi Buds 6 Play",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Xiaomi",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת בלוטוס Yesido EP10",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Yesido",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג אלחוטיות Onikuma TX616",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Onikuma",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "חיבור אלחוטי"
+        },
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Apple AirPods 5",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Apple",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניית בלוטוס עם חוט נשלף K68 וכניסת כרטיס זיכרון",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות TESNA Free 7 עם ביטול רעשים",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "TESNA",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "ביטול רעשים"
+        },
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות TESNA GT-EA16 פתוחות (Open-Ear)",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "TESNA",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות TESNA Ultra עם ביטול רעשים",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "TESNA",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "ביטול רעשים"
+        },
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת JBL Tune 720BT",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "JBL",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות אלחוטיות TWS Pro",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "חיבור אלחוטי"
+        },
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות אלחוטיות TWS Pro 2 עם טעינת USB-C",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "חיבור אלחוטי"
+        },
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת JBL Tune 730BT",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "JBL",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניית בלוטוס עם חוט נשלף K16 קרבון",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניית בלוטוס עם חוט נשלף K15 וצג סוללה",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות בלוטוס JBL Tune 235BT",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "JBL",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות Lenovo Thinkplus XT83II עם קליפס לאוזן",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Lenovo",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג אלחוטיות Onikuma T27",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Onikuma",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "חיבור אלחוטי"
+        },
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת VJE35 עם ביטול רעשים",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "ביטול רעשים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת PX6 עם ביטול רעשים",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "ביטול רעשים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת Anker Soundcore Space Q45",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Anker",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות Monster Clarity 101 Airlinks",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Monster",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת JBL Tune 680NC",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "JBL",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת JBL Tune 780NC",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "JBL",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות UltraPods Pro",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "זוג אוזניות כפול להאזנה משותפת J17",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma K8",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X92 עם תאורת RGB",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "תאורה צבעונית"
+        },
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Scorpius GHB089V",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Scorpius",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות חוטיות SmarTech A-20",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "SmarTech",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות USB-C SmarTech A-50",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "SmarTech",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X31",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X88 עם תאורת RGB",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "תאורה צבעונית"
+        },
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X33",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X89 עם תאורת RGB",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "תאורה צבעונית"
+        },
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת חוטיות דגם 450",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X29",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת Infinity",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות AKG מקוריות USB-C לבן",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "Samsung",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X25",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X13",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X80",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות USB-C דגם JH-4A",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X12",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג Onikuma X15 Pro ורוד",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות למחשב עם מיקרופון Gold Touch HYG-600",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Gold Touch",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות נוחות לשימוש ארוך, עם סאונד מלא ומיקרופון לשיחות.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות USB-C בסגנון AKG",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות חוטיות לבנות עם מיקרופון",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות לאייפון (לייטנינג) דגם JH-6A",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות מקוריות לסמסונג E1200 / E1050",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "Samsung",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות קלות ונוחות למוזיקה ולשיחות, מתאימות לשימוש יומיומי.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB ל-USB-C לבן",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB-C ל-USB-C לבן",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C של FiT דגם FT100 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C של FiT דגם FT100 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C לאייפון SmarTech ST501 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C ל-USB-C SmarTech ST500 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C לאייפון עם מעמד מתקפל Yesido CA208",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C ל-USB-C עם מעמד מתקפל Yesido CA207",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מסולסל USB-C לאייפון Yesido CA205P",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C לאייפון עם תאורת לד Yesido CA199",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "תאורת לד"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל שזור USB-C ל-USB-C 60W עם תאורת לד Yesido CA198",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "הספק של עד 60W"
+        },
+        {
+          "feature": "תאורת לד"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל שזור USB-C לאייפון 3 מטר Yesido CA193",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 3 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C לאייפון עם צג דיגיטלי Yesido CA180",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מחזיק מפתחות USB-C לאייפון Yesido CA178",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מחזיק מפתחות USB-C ל-USB-C 60W Yesido CA177",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "הספק של עד 60W"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם OTG מאייפון ל-USB-C Yesido GS22",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם USB-C עם 2 יציאות USB וכניסת טעינה Yesido GS17",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם USB-C עם קורא SD ו-microSD Yesido GS16",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "Yesido",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם OTG משולב USB-C, לייטנינג ומיקרו Yesido GS15",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם USB-C לאוזניות 3.5 מ\"מ Yesido YAU38",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם Apple מקורי USB-C לאוזניות 3.5 מ\"מ",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Apple",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB ל-USB-C 1.5 מטר שחור",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1.5 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB ל-USB-C 1.5 מטר לבן",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1.5 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל טעינה 3 ב-1 FiT F500",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל קצר 30 ס\"מ USB-C ל-USB-C Yesido CA188",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם 7 ב-1 לכל המכשירים וכרטיסי הזיכרון",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB-C ל-USB-C שחור",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C לאייפון SmarTech ST501 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C של SmarTech דגם V152 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפצל USB-C ל-4 יציאות USB 3.0",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מוסיף יציאות USB למחשב או לטלפון.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C לאייפון FiT FT210 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C ל-USB-C FiT FT200 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי 45W שחור",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "הספק של עד 45W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי 45W 1.8 מטר שחור",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "הספק של עד 45W"
+        },
+        {
+          "feature": "אורך 1.8 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי 45W 1.8 מטר לבן",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "הספק של עד 45W"
+        },
+        {
+          "feature": "אורך 1.8 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל HDMI לטלפון 3 ב-1 (USB-C, אייפון ומיקרו) ONTEN",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "ONTEN",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        },
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם USB-C ל-HDMI, USB-C ו-USB 3.0",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל טעינה מקורי ל-Apple Watch עם USB-C",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Apple",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB-C ל-USB-C 1.8 מטר לבן",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1.8 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB-C ל-USB-C 1.8 מטר שחור",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1.8 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מגנטי שלא מסתבך USB-C לאייפון WEKOME",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "WEKOME",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל טעינה 6 ב-1 עם צג דיגיטלי Usams SJ736",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Usams",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל טעינה 2 ב-1 100W Usams SJ655",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Usams",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "הספק של עד 100W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מגנטי שלא מסתבך USB-C ל-USB-C WEKOME",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "WEKOME",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C לאייפון עם תאורת לד Hoco U112",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Hoco",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "תאורת לד"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם Apple מקורי USB-C ל-VGA",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "Apple",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB לאייפון SmarTech V151 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל קצר 30 ס\"מ USB-C לאייפון Yesido CA187",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם אייפון לאוזניות 3.5 מ\"מ Yesido YAU37",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם אייפון לאוזניות AUX",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאם קטן ושימושי לחיבור אביזרים למכשיר.",
+      "features": [
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל AUX לאייפון Hoco UPA19",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Hoco",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל אייפון ל-AUX",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB לאייפון FiT FT110 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB לאייפון FiT FT110 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רצועת נשיאה עם כבל USB-C לאייפון",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי מיקרו USB",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מיקרו USB של FiT דגם FT120 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מיקרו USB של FiT דגם FT120 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "FiT",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפצל USB 3.0 ל-4 יציאות UGREEN 20290",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "UGREEN",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מוסיף יציאות USB למחשב או לטלפון.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען מגנטי לשעוני סמסונג Yesido CA161",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Yesido",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפצל USB ל-4 יציאות USB 3.0",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מוסיף יציאות USB למחשב או לטלפון.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפצל USB 2.0 ל-4 יציאות UGREEN 50261",
+      "category": "storage",
+      "sub": "קוראי כרטיסים ומתאמים",
+      "brand": "UGREEN",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מוסיף יציאות USB למחשב או לטלפון.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מיני USB (V3) – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מיני USB (V3) – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל טעינה לנוקיה עם פין דק",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מאריך USB זכר-נקבה 1.5 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1.5 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי לשעוני אפל עם USB",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר 20W GaN SmarTech STTC20W",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 20W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 25W עם כבל USB-C לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען Apple מקורי 20W",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Apple",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 20W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען סמסונג מקורי 25W לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר 12W עם כבל מיקרו USB SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר 12W עם כבל לאייפון SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר 12W עם כבל USB-C SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען 12W SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען כפול 12W FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען כפול 25W GaN SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען כפול 25W GaN עם כבל USB-C SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען כפול 25W GaN עם כבל לאייפון SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען כפול 40W GaN SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 40W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען כפול 40W GaN עם כבל USB-C SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 40W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען כפול 40W GaN עם כבל לאייפון SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 40W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 3 יציאות 65W GaN לטלפון ולמחשב נייד SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 65W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 3 יציאות 65W GaN עם כבל USB-C SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 65W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 3 יציאות 65W GaN עם כבל לאייפון SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 65W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 4 יציאות 100W GaN לטלפון ולמחשב נייד SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 100W"
+        },
+        {
+          "feature": "טכנולוגיית GaN: קטן יותר ומתחמם פחות"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר כפול 12W עם כבל מיקרו USB FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 20W עם כבל USB-C לאייפון FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 20W"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 20W עם כבל USB-C ל-USB-C FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 20W"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "עמדת טעינה שולחנית 6 יציאות 100W Eco",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Eco",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר איכותי שנבחר בקפידה. בחנות נעזור לכם לבחור את הדגם שמתאים בדיוק למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "הספק של עד 100W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען Apple מקורי 40W (עד 60W)",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Apple",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 40W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 45W עם כבל לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 45W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 45W עם כבל שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 45W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 45W עם כבל 1.8 מטר לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 45W"
+        },
+        {
+          "feature": "אורך 1.8 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 45W עם כבל 1.8 מטר שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 45W"
+        },
+        {
+          "feature": "אורך 1.8 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען סמסונג מקורי 25W שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען 20W FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 20W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 15W עם כבל USB-C",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 15W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען סמסונג מקורי 60W שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 60W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען 12W FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 25W עם כבל USB-C שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 25W עם כבל 1.8 מטר שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "אורך 1.8 מטר"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד לרכב עם טעינה אלחוטית 25W לפתח המזגן SmarTech MC200",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד לרכב עם טעינה אלחוטית 25W לשמשה ולדשבורד SmarTech MC210",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב כפול עד 100W Yesido Y65",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Yesido",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 100W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב 30W SmarTech STCC30W",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 30W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב 30W עם כבל USB-C לאייפון SmarTech",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 30W"
+        },
+        {
+          "feature": "חיבור USB-C"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב 30W עם כבל USB-C ל-USB-C SmarTech",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 30W"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב 12W עם כבל לאייפון SmarTech",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        },
+        {
+          "feature": "מתאים לאייפון"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב 12W SmarTech",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב 12W עם כבל USB-C SmarTech",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        },
+        {
+          "feature": "חיבור USB-C"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב 12W FiT",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "FiT",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 12W"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב סמסונג מקורי 40W כפול",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 40W"
+        },
+        {
+          "feature": "מוצר מקורי"
+        }
+      ],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 20,000mAh עם צג SmarTech A336",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
+      "features": [
+        {
+          "feature": "קיבולת 20,000mAh"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 10,000mAh FiT A330",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
+      "features": [
+        {
+          "feature": "קיבולת 10,000mAh"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 5,000mAh Miracase שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Miracase",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
+      "features": [
+        {
+          "feature": "קיבולת 5,000mAh"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת מגנטית 10,000mAh Eco PB-120",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Eco",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
+      "features": [
+        {
+          "feature": "קיבולת 10,000mAh"
+        },
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 10,000mAh Xiaomi 22.5W",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Xiaomi",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
+      "features": [
+        {
+          "feature": "הספק של עד 5W"
+        },
+        {
+          "feature": "קיבולת 10,000mAh"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 20,000mAh 100W עם כבלים מובנים Discovery",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Discovery",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
+      "features": [
+        {
+          "feature": "הספק של עד 100W"
+        },
+        {
+          "feature": "קיבולת 20,000mAh"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 30,000mAh Miracase שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Miracase",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללה ניידת לטעינת הטלפון בדרכים, בטיולים ובמילואים.",
+      "features": [
+        {
+          "feature": "קיבולת 30,000mAh"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מקל סלפי עם חצובה K07",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום יציב של סרטונים, תמונות ושיחות וידאו.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מייצב סלפי חכם (גימבל) Q33",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום עצמי וסרטונים יציבים, בקלות.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מקל סלפי חכם Q51 עם מעקב פנים",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום עצמי וסרטונים יציבים, בקלות.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "חצובת תמנון גמישה Z-01 עם מחזיק לטלפון",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר איכותי שנבחר בקפידה. בחנות נעזור לכם לבחור את הדגם שמתאים בדיוק למכשיר שלכם.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מייצב חכם Q625 עם חצובה 1.8 מטר",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום יציב של סרטונים, תמונות ושיחות וידאו.",
+      "features": [
+        {
+          "feature": "אורך 1.8 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "תאורת לד לצילום בטלפון K-35",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "תאורה נוספת לצילום ולשיחות וידאו, בלי צל ובלי חושך.",
+      "features": [
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "תאורת לד צבעונית MJ-35",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר איכותי שנבחר בקפידה. בחנות נעזור לכם לבחור את הדגם שמתאים בדיוק למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "תאורה צבעונית"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "חצובה מקצועית 3520",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום יציב של סרטונים, תמונות ושיחות וידאו.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "חצובה מקצועית DK-3888",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום יציב של סרטונים, תמונות ושיחות וידאו.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "חצובה 100 ס\"מ לטלפון ולמצלמה 3120",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום יציב של סרטונים, תמונות ושיחות וידאו.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "תאורת לד לסלפי עם תפס לטלפון",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לצילום עצמי וסרטונים יציבים, בקלות.",
+      "features": [
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "טבעת תאורה (רינג לייט) 26 ס\"מ",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "תאורה אחידה לצילום, לשיחות וידאו ולשידורים.",
+      "features": [
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "שלט בלוטוס קטן לצילום",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר איכותי שנבחר בקפידה. בחנות נעזור לכם לבחור את הדגם שמתאים בדיוק למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "טבעת תאורה צבעונית 33 ס\"מ MJ33",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "תאורה אחידה לצילום, לשיחות וידאו ולשידורים.",
+      "features": [
+        {
+          "feature": "תאורה צבעונית"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ידית צילום לטלפון Ulanzi CapGrip II",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "Ulanzi",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר איכותי שנבחר בקפידה. בחנות נעזור לכם לבחור את הדגם שמתאים בדיוק למכשיר שלכם.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ידית צילום לטלפון Ulanzi CapGrip",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "Ulanzi",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר איכותי שנבחר בקפידה. בחנות נעזור לכם לבחור את הדגם שמתאים בדיוק למכשיר שלכם.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי לדשבורד SmarTech C700",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי לפתח המזגן SmarTech C710",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי עם וואקום לשמשה ולדשבורד SmarTech C740",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד MagSafe לדשבורד SmarTech M100",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד MagSafe לפתח המזגן SmarTech M110",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי לפתח המזגן SmarTech C720",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי עם זרוע לשמשה ולדשבורד SmarTech C730",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד שולחני מתכוונן לטלפון Yesido C141",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "Yesido",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "פלטת מתכת עגולה למעמדים מגנטיים Yesido C208",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Yesido",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד טלפון לכידון עם כיסוי עמיד במים Yesido C333",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Yesido",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "עמיד במים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד טעינה מגנטי לרכב עם מאוורר Yesido C315",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Yesido",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד טעינה מגנטי 15W לפתח המזגן Yesido C308",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Yesido",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "הספק של עד 15W"
+        },
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי 3 ב-1: חצובה, מקל סלפי ותופסן Yesido C233",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "Yesido",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מגנט חזק למעמד SmarTech C1",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד לשמשה עם זרוע ארוכה למשאיות ואוטובוסים",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד תופסנים לטלפון ולטאבלט לרכב גדול A2C IP3-S50",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "A2C",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד MagSafe לטלפון ולטאבלט לרכב גדול A2C M43-S50",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "A2C",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד ONE-LOCK לאופניים A2C Q1M-MB09",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "A2C",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד ONE-LOCK לאופניים A2C Q1M-MB07",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "A2C",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סט לוחיות מתכת למעמדים מגנטיים SmarTech C5",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד שולחני לטלפון בצורת כיסא – ארנב",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד שולחני לטלפון בצורת כיסא – כתר",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי מתקפל לרכב G158",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד לדשבורד Hoco H55",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Hoco",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד אלומיניום למראת אופנוע Motowolf",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Motowolf",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד טלפון למראת הרכב",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד טלפון למראת אופנוע 3312",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד יציב שמחזיק את הטלפון במקום, לנסיעה בטוחה ולצפייה נוחה.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מדחס אוויר נייד עם צג Yesido VC17",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Yesido",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר לרכב שעושה את הנסיעה נוחה ובטוחה יותר.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל AUX של SmarTech A-1 – 1 מטר",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 1 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל AUX של SmarTech A-2 – 2 מטר",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל איכותי לטעינה ולהעברת נתונים. אפשר לבוא לחנות ונוודא שהוא מתאים למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "אורך 2 מטר"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מצלמת דרך לרכב Discovery DS 940",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Discovery",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר לרכב שעושה את הנסיעה נוחה ובטוחה יותר.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "דיבורית בלוטוס לקסדה K21S",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר לרכב שעושה את הנסיעה נוחה ובטוחה יותר.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מחזיר אור חכם לאופניים עם מקום ל-AirTag",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר לרכב שעושה את הנסיעה נוחה ובטוחה יותר.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפיץ ריח חשמלי MoodoGo לרכב ולבית",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "MoodoGo",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר לרכב שעושה את הנסיעה נוחה ובטוחה יותר.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי מגנטי 3 ב-1 Wesdar WX688",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Wesdar",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        },
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי מגנטי Qi2.2 25W Yesido DS41",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Yesido",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 25W"
+        },
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "עמדת טעינה אלחוטית עם שעון מעורר Yesido DS37",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Yesido",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אביזר איכותי שנבחר בקפידה. בחנות נעזור לכם לבחור את הדגם שמתאים בדיוק למכשיר שלכם.",
+      "features": [
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי מתקפל 3 ב-1 Yesido DS27",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Yesido",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        },
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי מגנטי 15W Yesido DS21",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Yesido",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "הספק של עד 15W"
+        },
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי מגנטי 3 ב-1 Eco WCH-490",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Eco",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        },
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי 5 ב-1 עם רמקול ותאורת לילה Eco WCH-520",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Eco",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען איכותי לטעינה בטוחה ומהירה של הטלפון. נעזור לבחור את ההספק והחיבור המתאימים.",
+      "features": [
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        },
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס עם תאורת לד",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס FLIP נייד",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס 70W Miccell VQ-SP45",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "Miccell",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "הספק של עד 70W"
+        },
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול קריוקי נייד עם מיקרופון K12",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מיקרופון קריוקי אלחוטי עם רמקול C200",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקולים למחשב HP DHE-6004C",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "HP",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "מתחבר למחשב"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס CHARGE",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס BOOMBOX עם תאורת לד",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס NewRixing NR-197 עמיד במים",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "NewRixing",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "עמיד במים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס NewRixing NR-195 עמיד במים",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "NewRixing",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "עמיד במים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס NewRixing NR-8838 עמיד במים",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "NewRixing",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "עמיד במים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס ומעמד MagSafe NewRixing NR-157",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "NewRixing",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "חיבור מגנטי"
+        },
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס קובייה NewRixing HYS-204D",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "NewRixing",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקולים למחשב HP DHS-2111",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "HP",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "מתחבר למחשב"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקולים למחשב HP DHE-6000 עם תאורת RGB",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "HP",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "תאורה צבעונית"
+        },
+        {
+          "feature": "מתחבר למחשב"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקולים וסאבוופר למחשב HP DHS-2111S",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "HP",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "מתחבר למחשב"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מיקרופון קריוקי אלחוטי עם רמקול C600",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול JBL Wind 3 לאופניים ולאופנוע",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "JBL",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [],
+      "gift": "",
+      "warranty": "אחריות יבואן רשמי",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מיקרופון קריוקי אלחוטי עם רמקול C500",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "חיבור אלחוטי"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקולי גיימינג Onikuma L6",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "Onikuma",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "מתאים למשחקים"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס שולחני 6 ב-1 עם מנורה, טעינה אלחוטית ושעון",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "טעינה או חיבור אלחוטי"
+        },
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "כמה פונקציות במוצר אחד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מקרן קול למחשב HP WS10",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "HP",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "מתחבר למחשב"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס Pulse עם אורות",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [
+        {
+          "feature": "Bluetooth"
+        },
+        {
+          "feature": "תאורת לד"
+        }
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול ופנס קמפינג נטען Wekome Beluga D21",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "WEKOME",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סאונד חזק ונקי בגודל נוח, לבית, לטיולים ולאירועים.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "דיסק און קי SanDisk 16GB",
+      "category": "storage",
+      "sub": "דיסק און קי",
+      "brand": "SanDisk",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "פתרון פשוט לחיבור, העברה ושמירה של קבצים בין מכשירים.",
+      "features": [],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    }
+  ]
 }
