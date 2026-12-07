@@ -53,40 +53,40 @@
     {
       "name": "Nokia 210 4G (2026)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Nokia 200 4G (2026)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Nokia 3210 4G (2024)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 400,
+      "old_price": 450,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Nokia 225 4G (2024)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Nokia 235 4G (2024)",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 400,
       "out_of_stock": false,
       "hidden": false
     },
@@ -101,24 +101,24 @@
     {
       "name": "Nokia 108 4G",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 350,
+      "old_price": 300,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Nokia 110 4G",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 300,
+      "old_price": 350,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Nokia 105 4G",
       "brand": "Nokia",
-      "price": null,
-      "old_price": null,
+      "price": 300,
+      "old_price": 350,
       "out_of_stock": false,
       "hidden": false
     },
@@ -149,32 +149,32 @@
     {
       "name": "Xiaomi Qin F22 Pro",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
+      "price": 650,
+      "old_price": 700,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Xiaomi Qin K25",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
+      "price": 600,
+      "old_price": 750,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Xiaomi Qin J36",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
+      "price": 550,
+      "old_price": 650,
       "out_of_stock": false,
       "hidden": false
     },
     {
       "name": "Xiaomi Qin S1+",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
+      "price": 450,
+      "old_price": 540,
       "out_of_stock": false,
       "hidden": false
     },
@@ -197,9 +197,9 @@
     {
       "name": "Xiaomi Qin QF9",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
-      "out_of_stock": true,
+      "price": 400,
+      "old_price": 500,
+      "out_of_stock": false,
       "hidden": false
     }
   ],
