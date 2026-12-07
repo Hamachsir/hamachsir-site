@@ -5,28 +5,32 @@
       "brand": "QLYX",
       "price": 450,
       "old_price": 500,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "QLYX Q3",
       "brand": "QLYX",
       "price": 350,
       "old_price": 400,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Escolls 5X5",
       "brand": "Escolls",
       "price": 400,
       "old_price": 450,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Escolls 4X4",
       "brand": "Escolls",
       "price": 350,
       "old_price": 400,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     }
   ],
   "supported": [
@@ -35,147 +39,168 @@
       "brand": "Nokia",
       "price": 350,
       "old_price": 400,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 215 4G 2nd Edition (2026)",
       "brand": "Nokia",
       "price": 300,
       "old_price": 350,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 210 4G (2026)",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 200 4G (2026)",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 3210 4G (2024)",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 225 4G (2024)",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 235 4G (2024)",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 215 4G (2024)",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 108 4G",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 110 4G",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 105 4G",
       "brand": "Nokia",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Nokia 225 4G (2020)",
       "brand": "Nokia",
       "price": 350,
       "old_price": 400,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin 3 Ultra",
       "brand": "Xiaomi",
       "price": 750,
       "old_price": 850,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin F25 Pro",
       "brand": "Xiaomi",
       "price": 750,
       "old_price": 800,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin F22 Pro",
       "brand": "Xiaomi",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin K25",
       "brand": "Xiaomi",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin J36",
       "brand": "Xiaomi",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin S1+",
       "brand": "Xiaomi",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin F21 Pro",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
-      "out_of_stock": false
+      "price": 500,
+      "old_price": 550,
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin F22 Mini",
       "brand": "Xiaomi",
-      "price": null,
-      "old_price": null,
-      "out_of_stock": false
+      "price": 500,
+      "old_price": 580,
+      "out_of_stock": true,
+      "hidden": false
     },
     {
       "name": "Xiaomi Qin QF9",
       "brand": "Xiaomi",
       "price": null,
       "old_price": null,
-      "out_of_stock": true
+      "out_of_stock": true,
+      "hidden": false
     }
   ],
   "hadran": [
@@ -184,35 +209,40 @@
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Galaxy A36 עם הדרן",
       "brand": "Samsung",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Galaxy A16 עם הדרן",
       "brand": "Samsung",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Galaxy A26 עם הדרן",
       "brand": "Samsung",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Redmi Note 14 עם הדרן",
       "brand": "Xiaomi",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     }
   ],
   "watches": [
@@ -221,28 +251,32 @@
       "brand": "Samsung",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Galaxy Watch 7",
       "brand": "Samsung",
       "price": null,
       "old_price": null,
-      "out_of_stock": true
+      "out_of_stock": true,
+      "hidden": false
     },
     {
       "name": "Apple Watch SE",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "Xiaomi Smart Band 9",
       "brand": "Xiaomi",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     }
   ],
   "iphone": [
@@ -251,70 +285,80 @@
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 17 Pro",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 17",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone Air",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 16 Pro",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 16",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 16 Plus",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 16e",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 15",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "iPhone 14",
       "brand": "Apple",
       "price": null,
       "old_price": null,
-      "out_of_stock": true
+      "out_of_stock": true,
+      "hidden": false
     }
   ],
   "accessories": [
@@ -323,119 +367,136 @@
       "brand": "Anker",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "ראש מטען 20W",
       "brand": "Anker",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כבל USB-C ל-USB-C",
       "brand": "Anker",
       "price": 30,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כבל USB-C לאייפון (לייטנינג)",
       "brand": "Anker",
       "price": 30,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "סוללה ניידת 10,000mAh",
       "brand": "Anker",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "סוללה ניידת 20,000mAh",
       "brand": "Anker",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "מגן זכוכית מלא לאייפון",
       "brand": "כללי",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "מגן זכוכית לסמסונג",
       "brand": "כללי",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כיסוי סיליקון לאייפון",
       "brand": "כללי",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כיסוי שקוף מחוזק",
       "brand": "כללי",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "רמקול בלוטות׳ נייד",
       "brand": "JBL",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "מעמד מגנטי לרכב",
       "brand": "כללי",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "מטען לרכב כפול",
       "brand": "Anker",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כבל USB רגיל ל-USB-C",
       "brand": "כללי",
       "price": 30,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כבל USB רגיל לאייפון (לייטנינג)",
       "brand": "כללי",
       "price": 30,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כבל USB רגיל למיקרו USB",
       "brand": "כללי",
       "price": 30,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כבל 3 ב-1 (USB-C, לייטנינג ומיקרו)",
       "brand": "כללי",
       "price": 30,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     }
   ],
   "storage": [
@@ -444,63 +505,72 @@
       "brand": "SanDisk",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כרטיס זיכרון 64GB",
       "brand": "SanDisk",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "דיסק און קי 64GB",
       "brand": "SanDisk",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כרטיס זיכרון 256GB",
       "brand": "SanDisk",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "כרטיס זיכרון 32GB",
       "brand": "SanDisk",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "דיסק און קי 128GB",
       "brand": "SanDisk",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "דיסק און קי 32GB",
       "brand": "SanDisk",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "קורא כרטיסים USB-C ו-USB",
       "brand": "כללי",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     },
     {
       "name": "מתאם USB-C ל-HDMI ו-USB",
       "brand": "כללי",
       "price": null,
       "old_price": null,
-      "out_of_stock": false
+      "out_of_stock": false,
+      "hidden": false
     }
   ]
 }
