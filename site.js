@@ -753,10 +753,12 @@
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(t) {
-    return esc(t)
+    return esc(String(t).replace(/<(https?:\/\/[^\s>]+)>/g, '$1'))
       .replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>')
-      .replace(/(https:\/\/(?:www\.)?hamachshir\.net\/[^\s<)"']*)/g, function (u) {
-        var label = 'לדף באתר'; return '<a href="' + u + '">' + label + ' ←</a>';
+      .replace(/https:\/\/(?:www\.)?hamachshir\.net\/[\w.\/?=%-]*/g, function (u) {
+        u = u.replace(/[.)]+$/, '');
+        var label = /product\.html/.test(u) ? 'לדף המוצר' : /hadran/.test(u) ? 'לדף הדרן ואפוד' : /filter/.test(u) ? 'לדף הסינון שלנו' : /category/.test(u) ? 'לקטגוריה באתר' : 'לדף באתר';
+        return '<a href="' + u + '">' + label + ' ←</a>';
       })
       .replace(/\n/g, '<br>');
   }
