@@ -888,3 +888,8 @@ html.a11y-contrast .a11y-panel a.a11y-link{color:#0a4fb0}
 .svc-hero.own p{color:#b9c6de}
 @media (max-width:1000px){.plan-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.svw-grid,.plan-grid,.plan-grid.two{grid-template-columns:1fr}.svc-hero.own{flex-direction:column;text-align:center}.svc-hero.own img{width:130px;height:130px}}
+.own-plan{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:16px;align-items:start}
+.svw-grid.two{grid-template-columns:1fr 1fr}
+.bonus.burn{margin:0 0 16px}
+.price-sub s,.bonus s{opacity:.7}
+@media (max-width:760px){.own-plan,.svw-grid.two{grid-template-columns:1fr}}

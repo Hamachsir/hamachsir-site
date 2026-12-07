@@ -574,7 +574,7 @@
     'hadran-w': 'שלום, אשמח להזמין הדרן – וויז בלבד',
     'efod-basic': 'שלום, אשמח להזמין אפוד בסיסי',
     'efod-full': 'שלום, אשמח להזמין אפוד מלא',
-    myfilter: 'שלום, אשמח לשמוע על הסינון "בפיקוח המכשיר"'
+    myfilter: 'שלום, אשמח להזמין את הסינון של המכשיר'
   };
   function wa(text) {
     var url = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(text);
