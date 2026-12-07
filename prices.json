@@ -205,14 +205,6 @@
   ],
   "hadran": [
     {
-      "name": "iPhone 16e עם הדרן",
-      "brand": "Apple",
-      "price": null,
-      "old_price": null,
-      "out_of_stock": false,
-      "hidden": false
-    },
-    {
       "name": "Galaxy A36 עם הדרן",
       "brand": "Samsung",
       "price": null,

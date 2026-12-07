@@ -32,14 +32,28 @@ collections:
           - name: kosher
             label: "מכשירים כשרים"
             widget: list
-            allow_add: false
-            allow_remove: false
-            allow_reorder: false
+            label_singular: "מוצר"
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
             fields:
-              - { name: name, label: "שם המוצר", widget: string, readonly: true }
-              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: name, label: "שם המוצר", widget: string, hint: "שינוי שם של מוצר קיים הופך אותו למוצר חדש בלי התמונות שלו" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "רק למוצר חדש. לא חובה" }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש"
+                field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
@@ -47,14 +61,28 @@ collections:
           - name: supported
             label: "מכשירים תומכי כשר"
             widget: list
-            allow_add: false
-            allow_remove: false
-            allow_reorder: false
+            label_singular: "מוצר"
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
             fields:
-              - { name: name, label: "שם המוצר", widget: string, readonly: true }
-              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: name, label: "שם המוצר", widget: string, hint: "שינוי שם של מוצר קיים הופך אותו למוצר חדש בלי התמונות שלו" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "רק למוצר חדש. לא חובה" }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש"
+                field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
@@ -62,14 +90,28 @@ collections:
           - name: hadran
             label: "מכשירי הדרן"
             widget: list
-            allow_add: false
-            allow_remove: false
-            allow_reorder: false
+            label_singular: "מוצר"
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
             fields:
-              - { name: name, label: "שם המוצר", widget: string, readonly: true }
-              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: name, label: "שם המוצר", widget: string, hint: "שינוי שם של מוצר קיים הופך אותו למוצר חדש בלי התמונות שלו" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "רק למוצר חדש. לא חובה" }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש"
+                field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
@@ -77,14 +119,28 @@ collections:
           - name: watches
             label: "שעונים חכמים"
             widget: list
-            allow_add: false
-            allow_remove: false
-            allow_reorder: false
+            label_singular: "מוצר"
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
             fields:
-              - { name: name, label: "שם המוצר", widget: string, readonly: true }
-              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: name, label: "שם המוצר", widget: string, hint: "שינוי שם של מוצר קיים הופך אותו למוצר חדש בלי התמונות שלו" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "רק למוצר חדש. לא חובה" }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש"
+                field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
@@ -92,14 +148,28 @@ collections:
           - name: iphone
             label: "אייפון"
             widget: list
-            allow_add: false
-            allow_remove: false
-            allow_reorder: false
+            label_singular: "מוצר"
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
             fields:
-              - { name: name, label: "שם המוצר", widget: string, readonly: true }
-              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: name, label: "שם המוצר", widget: string, hint: "שינוי שם של מוצר קיים הופך אותו למוצר חדש בלי התמונות שלו" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "רק למוצר חדש. לא חובה" }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש"
+                field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
@@ -107,14 +177,28 @@ collections:
           - name: accessories
             label: "אביזרים"
             widget: list
-            allow_add: false
-            allow_remove: false
-            allow_reorder: false
+            label_singular: "מוצר"
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
             fields:
-              - { name: name, label: "שם המוצר", widget: string, readonly: true }
-              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: name, label: "שם המוצר", widget: string, hint: "שינוי שם של מוצר קיים הופך אותו למוצר חדש בלי התמונות שלו" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "רק למוצר חדש. לא חובה" }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש"
+                field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
@@ -122,14 +206,28 @@ collections:
           - name: storage
             label: "אחסון נתונים"
             widget: list
-            allow_add: false
-            allow_remove: false
-            allow_reorder: false
+            label_singular: "מוצר"
             collapsed: true
             summary: "{{name}} · ₪{{price}}"
             fields:
-              - { name: name, label: "שם המוצר", widget: string, readonly: true }
-              - { name: brand, label: "מותג", widget: string, readonly: true }
+              - { name: name, label: "שם המוצר", widget: string, hint: "שינוי שם של מוצר קיים הופך אותו למוצר חדש בלי התמונות שלו" }
+              - { name: brand, label: "מותג", widget: string, required: false }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "רק למוצר חדש. לא חובה" }
+              - name: images
+                label: "תמונות"
+                label_singular: "תמונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                field: { name: image, label: "תמונה", widget: image }
+              - { name: desc, label: "תיאור קצר", widget: text, required: false, hint: "רק למוצר חדש" }
+              - name: features
+                label: "תכונות"
+                label_singular: "תכונה"
+                widget: list
+                required: false
+                hint: "רק למוצר חדש"
+                field: { name: feature, label: "תכונה", widget: string }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }

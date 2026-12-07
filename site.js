@@ -54,7 +54,6 @@
   P('samsung', 'Galaxy Z מתקפלים', 'Samsung', 'Galaxy Z Fold 7', 'phone', 6990, { out: 1, st: ['256GB', '512GB'], rank: 50 });
 
 
-  P('hadran', 'אייפון', 'Apple', 'iPhone 16e עם הדרן', 'phone', 2590, { tag: ['filtered', 'מסונן'], filt: 'הדרן', rank: 10 });
   P('hadran', 'סמסונג', 'Samsung', 'Galaxy A36 עם הדרן', 'phone', 1190, { tag: ['filtered', 'מסונן'], filt: 'הדרן', rank: 12 });
 
   P('computers', 'לפטופים', 'Lenovo', 'Lenovo IdeaPad Slim 3', 'laptop', 2490, { rank: 10 });
@@ -232,13 +231,28 @@
   }
   (function () {
     var data = loadJSON('prices.json');
+    var fromPrices = [];
     if (data) {
-      var byName = {};
-      Object.keys(data).forEach(function (k) { if (Array.isArray(data[k])) data[k].forEach(function (it) { if (it && it.name) byName[it.name] = it; }); });
-      PRODUCTS.forEach(function (x) { var it = byName[x.n]; if (it) { applyAdmin(x, it); if (it.hidden) x.hide = true; } });
+      var byName = {}, inCode = {};
+      PRODUCTS.forEach(function (x) { inCode[x.n] = 1; });
+      Object.keys(data).forEach(function (k) {
+        if (!Array.isArray(data[k])) return;
+        data[k].forEach(function (it) {
+          if (!it || !it.name) return;
+          byName[it.name] = it;
+          /* מוצר שנוסף ברשימה בדף הניהול (לא קיים בקוד) נבנה כמו מוצר חדש בקטגוריה של הרשימה */
+          if (!inCode[it.name]) { var c = {}; for (var f in it) c[f] = it[f]; c.category = k; fromPrices.push(c); }
+        });
+      });
+      PRODUCTS.forEach(function (x) {
+        var it = byName[x.n];
+        if (it) { applyAdmin(x, it); if (it.hidden) x.hide = true; }
+        /* מוצר שנמחק מהרשימה שלו בדף הניהול לא מופיע באתר */
+        else if (Array.isArray(data[x.c])) x.hide = true;
+      });
     }
     var extra = loadJSON('products.json');
-    var list = extra && Array.isArray(extra.products) ? extra.products : [];
+    var list = fromPrices.concat(extra && Array.isArray(extra.products) ? extra.products : []);
     var TYPE = { phones: 'phone', kosher: 'kosher', supported: 'kosher', hadran: 'phone', iphone: 'phone', samsung: 'phone', headphones: 'buds', watches: 'watch', accessories: 'acc', storage: 'card', computers: 'laptop', refurbished: 'phone', sim: 'sim' };
     var TAG = { kosher: ['kosher', 'כשר'], supported: ['supported', 'תומך כשר'] };
     list.forEach(function (it) {
