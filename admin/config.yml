@@ -58,6 +58,18 @@ collections:
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
               - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
+              - name: versions
+                label: "גרסאות לבחירה"
+                label_singular: "גרסה"
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{name}}"
+                hint: "רק למכשירים שיש להם כמה גרסאות (תצורות). הלקוח בוחר גרסה בדף המוצר. אפשר להוסיף, למחוק ולשנות סדר. בלי גרסאות = לא תופיע בחירה"
+                fields:
+                  - { name: name, label: "שם הגרסה", widget: string }
+                  - { name: desc, label: "הסבר קצר", widget: text, required: false }
+                  - { name: price, label: "תוספת מחיר בשקלים", hint: "ריק = 'לבירור מחיר'. 0 = 'ללא תוספת'", widget: number, value_type: int, min: 0, required: false }
           - name: supported
             label: "מכשירים תומכי כשר"
             widget: list
@@ -87,6 +99,18 @@ collections:
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע. גבוה מהמחיר הרגיל, והמוצר יסומן 'מבצע!'", widget: number, value_type: int, min: 0, required: false }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
               - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
+              - name: versions
+                label: "גרסאות לבחירה"
+                label_singular: "גרסה"
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{name}}"
+                hint: "רק למכשירים שיש להם כמה גרסאות (תצורות). הלקוח בוחר גרסה בדף המוצר. אפשר להוסיף, למחוק ולשנות סדר. בלי גרסאות = לא תופיע בחירה"
+                fields:
+                  - { name: name, label: "שם הגרסה", widget: string }
+                  - { name: desc, label: "הסבר קצר", widget: text, required: false }
+                  - { name: price, label: "תוספת מחיר בשקלים", hint: "ריק = 'לבירור מחיר'. 0 = 'ללא תוספת'", widget: number, value_type: int, min: 0, required: false }
           - name: hadran
             label: "מכשירי הדרן"
             widget: list
@@ -285,3 +309,15 @@ collections:
               - { name: warranty, label: "אחריות", widget: string, required: false, hint: "למשל: אחריות 12 חודש" }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
               - { name: hidden, label: "הסתר מהאתר", widget: boolean, default: false, required: false }
+              - name: versions
+                label: "גרסאות לבחירה"
+                label_singular: "גרסה"
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{name}}"
+                hint: "רק למכשירים שיש להם כמה גרסאות (תצורות). הלקוח בוחר גרסה בדף המוצר. אפשר להוסיף, למחוק ולשנות סדר. בלי גרסאות = לא תופיע בחירה"
+                fields:
+                  - { name: name, label: "שם הגרסה", widget: string }
+                  - { name: desc, label: "הסבר קצר", widget: text, required: false }
+                  - { name: price, label: "תוספת מחיר בשקלים", hint: "ריק = 'לבירור מחיר'. 0 = 'ללא תוספת'", widget: number, value_type: int, min: 0, required: false }

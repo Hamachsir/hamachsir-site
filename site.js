@@ -228,6 +228,11 @@
     if (x.priced) x.p = price;
     x.o = x.priced && old > price ? old : 0;
     x.out = !!it.out_of_stock;
+    /* גרסאות / תצורות למכשיר (נערכות בדף הניהול): שם, הסבר קצר ותוספת מחיר */
+    x.vers = (Array.isArray(it.versions) ? it.versions : []).filter(function (v) { return v && String(v.name || '').trim(); }).map(function (v) {
+      var pr = v.price === '' || v.price == null ? null : Number(v.price);
+      return { n: String(v.name).trim(), d: String(v.desc || '').trim(), p: isNaN(pr) ? null : pr };
+    });
   }
   (function () {
     var data = loadJSON('prices.json');

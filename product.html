@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207f">
+<link rel="stylesheet" href="style.css?v=20261207g">
 </head>
 <body>
 <div id="site-header"></div>
@@ -41,6 +41,7 @@
 
         <div class="opt" id="optColor" hidden><h2>צבע: <span id="colorName"></span></h2><div class="swatches" id="swatches" role="group" aria-label="בחירת צבע"></div></div>
         <div class="opt" id="optStorage" hidden><h2>נפח זיכרון</h2><div class="sizes" id="sizes" role="group" aria-label="בחירת נפח זיכרון"></div></div>
+        <div class="opt" id="optVersion" hidden><h2>בחירת גרסה <span>מה יהיה פתוח במכשיר</span></h2><div class="choice" id="versions" role="radiogroup" aria-label="בחירת גרסה"></div><p class="ver-note" id="verNote" hidden></p></div>
         <div class="opt" id="optFilter" hidden><h2>סינון למכשיר <span>אפשר להתקין כבר בהזמנה</span></h2><div class="choice" id="filters" role="radiogroup" aria-label="בחירת סינון"></div></div>
         <div class="opt" id="optAddons" hidden><h2 id="addonsTitle">תוספות למכשיר</h2><div class="choice" id="addons"></div></div>
 
@@ -104,7 +105,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261207f"></script>
+<script src="site.js?v=20261207g"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -169,15 +170,20 @@
   if (p.c === 'supported' || p.c === 'hadran') FILTERS = null;   /* מכשיר שכבר מגיע מסונן */
 
   /* ---------- מצב ---------- */
-  var S = { color: 0, st: 0, filter: 'none', addons: {}, qty: 1, img: 0 };
+  /* גרסאות / תצורות של המכשיר (מגיעות מדף הניהול) */
+  var VERS = p.vers && p.vers.length ? p.vers : null;
+  function verPrice(v) { return v.p == null ? 'לבירור מחיר' : v.p === 0 ? 'ללא תוספת' : '+₪' + v.p.toLocaleString('en-US'); }
+  var S = { ver: 0, color: 0, st: 0, filter: 'none', addons: {}, qty: 1, img: 0 };
   function stDelta(i) { return p.stD ? (p.stD[i] || 0) : [0, 400, 900, 1600][i] || 0; }
   function unitPrice() {
     var u = p.p + (p.st.length > 1 ? stDelta(S.st) : 0);
+    if (VERS && VERS[S.ver].p > 0) u += VERS[S.ver].p;
     ADDONS.forEach(function (a) { if (S.addons[a[0]]) u += a[3]; });
     return u;
   }
   function optsText() {
     var o = [];
+    if (VERS) o.push('גרסה: ' + VERS[S.ver].n);
     if (colors) o.push('צבע: ' + colors[S.color][0]);
     if (p.st.length) o.push('זיכרון: ' + p.st[S.st]);
     if (FILTERS && S.filter !== 'none') o.push('סינון: ' + FILTERS.filter(function (f) { return f[0] === S.filter; })[0][1]);
@@ -251,6 +257,16 @@
     document.getElementById('optStorage').hidden = false;
     document.getElementById('sizes').innerHTML = p.st.map(function (s, i) { return '<button type="button" aria-pressed="' + (i === 0) + '" data-st="' + i + '">' + s + '<small>' + (H.PRICE_TBD ? 'לבירור מחיר' : i ? '+' + H.nis(stDelta(i)) : 'המחיר הבסיסי') + '</small></button>'; }).join('');
   }
+  /* גרסאות */
+  if (VERS) {
+    document.getElementById('optVersion').hidden = false;
+    document.getElementById('versions').innerHTML = VERS.map(function (v, i) {
+      return '<label><input type="radio" name="ver" value="' + i + '"' + (i === 0 ? ' checked' : '') + '><span class="t"><b>' + H.esc(v.n) + '</b>' + (v.d ? '<small>' + H.esc(v.d) + '</small>' : '') + '</span><span class="p' + (v.p === 0 ? ' free' : v.p == null ? ' tbd' : '') + '">' + verPrice(v) + '</span></label>';
+    }).join('');
+    var vn = document.getElementById('verNote');
+    vn.hidden = false;
+    vn.textContent = (p.c === 'supported' ? 'כל הגרסאות עובדות עם סים כשר וגם עם סים רגיל. ' : '') + 'לא בטוחים איזו גרסה מתאימה לכם? נשמח לייעץ בוואטסאפ או בחנות.';
+  }
   /* סינון */
   if (FILTERS) {
     document.getElementById('optFilter').hidden = false;
@@ -297,6 +313,7 @@
   /* ---------- אירועים ---------- */
   document.getElementById('swatches').addEventListener('click', function (e) { var b = e.target.closest('[data-color]'); if (!b) return; S.color = +b.dataset.color; S.img = 0; [].forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', x === b); }); update(); });
   document.getElementById('sizes').addEventListener('click', function (e) { var b = e.target.closest('[data-st]'); if (!b) return; S.st = +b.dataset.st; [].forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', x === b); }); update(); });
+  document.getElementById('versions').addEventListener('change', function (e) { S.ver = +e.target.value; update(); });
   document.getElementById('filters').addEventListener('change', function (e) { S.filter = e.target.value; update(); });
   document.getElementById('addons').addEventListener('change', function (e) { if (e.target.checked) S.addons[e.target.value] = 1; else delete S.addons[e.target.value]; update(); });
   document.getElementById('gThumbs').addEventListener('click', function (e) {

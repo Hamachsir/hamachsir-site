@@ -607,6 +607,8 @@ html[data-v="2"] .cat-hero .big{color:#fff;filter:drop-shadow(0 0 14px rgba(255,
 .choice .t small{color:var(--muted);font-size:13px}
 .choice .p{font-weight:800;white-space:nowrap}
 .choice .p.free{color:var(--ok)}
+.choice .p.tbd{font-weight:600;font-size:13px;color:var(--muted)}
+.ver-note{margin:8px 2px 0;font-size:13px;color:var(--muted)}
 .buy{display:flex;gap:10px;align-items:stretch;margin:6px 0 12px}
 .qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);overflow:hidden}
 .qty button{width:44px;height:52px;border:0;background:transparent;color:var(--text);font-size:22px;font-weight:700}
