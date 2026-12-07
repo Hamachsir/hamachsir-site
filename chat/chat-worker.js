@@ -93,7 +93,8 @@ export default {
 
     const messages = [{ role: "system", content: system(await knowledge(), catalog, page) }, ...msgs];
     const errs = [];
-    const list = body.debug && /^@cf\/[\w.\/-]+$/.test(body.model || "") ? [body.model] : MODELS;
+    const TEST = ["@cf/zai-org/glm-4.7-flash", "@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/openai/gpt-oss-20b", "@cf/qwen/qwen3-30b-a3b-fp8", ...MODELS];
+    const list = body.debug && TEST.includes(body.model) ? [body.model] : MODELS;
     for (const model of list) {
       try {
         const out = await env.AI.run(model, { messages, max_tokens: 1200, temperature: 0.3 });
