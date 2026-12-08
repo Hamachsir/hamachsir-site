@@ -21,8 +21,9 @@
 <meta name="description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. ייעוץ אישי, אחריות ותיקונים באותו יום.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261208a">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap"></noscript>
+<link rel="stylesheet" href="style.css?v=20261208c">
 </head>
 <body>
 <div id="site-header"></div>
@@ -103,7 +104,7 @@
 </main>
 
 <!-- פס קנייה צמוד בטלפון -->
-<div class="sticky-buy" id="stickyBuy" aria-hidden="true">
+<div class="sticky-buy" id="stickyBuy" aria-hidden="true" inert>
   <div class="pp" id="sPrice"></div>
   <button class="btn" type="button" id="sAdd">הוספה לסל</button>
 </div>
@@ -121,7 +122,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261208a"></script>
+<script src="site.js?v=20261208c"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -379,17 +380,26 @@
     ticking = false;
     var show = buyRow.getBoundingClientRect().bottom < 0;
     if (show === sbOn) return;
-    sbOn = show; sb.classList.toggle('show', show); sb.setAttribute('aria-hidden', String(!show)); document.body.classList.toggle('has-sticky', show);
+    sbOn = show; sb.classList.toggle('show', show); sb.setAttribute('aria-hidden', String(!show)); sb.inert = !show; document.body.classList.toggle('has-sticky', show);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(checkSticky); } }, { passive: true });
   window.addEventListener('resize', checkSticky);
 
   /* מוצרים קשורים */
-  var rel = H.PRODUCTS.filter(function (x) { return x.c === p.c && x.id !== p.id; }).sort(function (a, b) { return (a.out - b.out) || (a.rank - b.rank); }).slice(0, 4);
+  var rel = H.PRODUCTS.filter(function (x) { return x.c === p.c && x.id !== p.id; }).sort(function (a, b) { return (a.out - b.out) || (H.hasPhoto(b) - H.hasPhoto(a)) || (a.rank - b.rank); }).slice(0, 4);
   document.getElementById('related').innerHTML = rel.map(H.card).join('');
   var accNames = isKosher ? ['כרטיס סים כשר', 'מטען לרכב כפול', 'סוללה ניידת 10,000mAh', 'כבל USB-C ל-USB-C']
     : isPhone ? ['מגן זכוכית מלא לאייפון', 'כיסוי סיליקון לאייפון', 'מטען קיר מהיר 25W', 'אוזניות אלחוטיות'] : [];
-  var acc = H.PRODUCTS.filter(function (x) { return accNames.indexOf(x.n) > -1; });
+  /* לכל אביזר מוצע: מעדיפים מוצר דומה שיש לו תמונה אמיתית */
+  var accRx = { 'מטען לרכב כפול': /מטען לרכב/, 'סוללה ניידת 10,000mAh': /סוללה ניידת/, 'כבל USB-C ל-USB-C': /^כבל .*USB-C ל-USB-C/, 'מגן זכוכית מלא לאייפון': /מגן (זכוכית|מסך).*אייפון/, 'כיסוי סיליקון לאייפון': /כיסוי.*אייפון/, 'מטען קיר מהיר 25W': /^(מטען|ראש מטען)/, 'אוזניות אלחוטיות': /^אוזניות (בלוטוס|אלחוטיות)|Buds|Earbuds/ };
+  var used = {};
+  var acc = accNames.map(function (nm) {
+    var rx = accRx[nm], pick = null;
+    if (rx) pick = H.PRODUCTS.filter(function (x) { return !x.out && !used[x.id] && (x.c === 'accessories' || x.c === 'headphones') && H.hasPhoto(x) && rx.test(x.n); })[0];
+    if (!pick) pick = H.PRODUCTS.filter(function (x) { return x.n === nm && !used[x.id]; })[0];
+    if (pick) used[pick.id] = 1;
+    return pick;
+  }).filter(Boolean);
   if (acc.length) document.getElementById('accGrid').innerHTML = acc.map(H.card).join(''); else document.getElementById('accSec').hidden = true;
 
   update();

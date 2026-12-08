@@ -23,14 +23,15 @@
 <meta name="description" content="חנות המכשיר, הרצל 36 אשקלון: מכשירים כשרים ותומכי כשר, סמארטפונים, שעונים, אביזרים, תיקון מכשירים באותו יום וסינון תוכן לכל מכשיר.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap"></noscript>
 <script>
 /* פתיח: מוצג רק בכניסה הראשונה (ואחר כך פעם ב־3 ימים), לא כשנכנסים לקישור פנימי ולא למי שביקש פחות תנועה */
 (function(){try{var k='hm-intro',t=+localStorage.getItem(k)||0,now=Date.now();
 if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){document.documentElement.classList.add('intro');localStorage.setItem(k,now);}}catch(e){}})();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobilePhoneStore", "name": "המכשיר", "alternateName": "המכשיר – הבית לסלולר ומחשבים", "url": "https://hamachshir.net/", "logo": "https://hamachshir.net/img/icons/icon-512.png", "image": "https://hamachshir.net/img/og-image.jpg", "telephone": "+972-50-777-9355", "address": {"@type": "PostalAddress", "streetAddress": "הרצל 36", "addressLocality": "אשקלון", "addressCountry": "IL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Wednesday", "Thursday"], "opens": "10:30", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "10:30", "closes": "15:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "10:30", "closes": "12:30"}], "priceRange": "₪₪", "currenciesAccepted": "ILS", "paymentAccepted": "מזומן, אשראי, ביט, פייבוקס"}</script>
-<link rel="stylesheet" href="style.css?v=20261208a">
+<link rel="stylesheet" href="style.css?v=20261208c">
 </head>
 <body>
 <div class="intro-splash" id="introSplash" aria-hidden="true">
@@ -66,11 +67,13 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
   <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></symbol>
   <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-usb" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="7" rx="1"/><rect x="6" y="9" width="12" height="13" rx="2"/><path d="M10 5h.01M14 5h.01"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
   <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
   <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
 </svg>
 
-<div class="topbar">
+<div class="topbar" role="region" aria-label="משלוחים ויצירת קשר">
   <div class="wrap">
     <span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span>
     <span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span>
@@ -88,8 +91,8 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
       <div class="suggest" id="suggest" role="listbox" aria-label="תוצאות חיפוש"></div>
     </div>
     <div class="head-actions">
-      <a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>
-      <button class="icon-btn" type="button" aria-label="סל הקניות" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button>
+      <a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו 050-777-9355"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>
+      <button class="icon-btn" type="button" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button>
     </div>
   </div>
 </header>
@@ -104,6 +107,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 </div>
 
 <main id="main">
+  <h1 class="sr">המכשיר – הבית לסלולר ומחשבים באשקלון: מכשירים כשרים, סמארטפונים, אביזרים, תיקונים וסינון</h1>
 
   <!-- עיגולי קטגוריות -->
   <div class="cats-round"><div class="wrap"><ul id="roundCats"></ul></div></div>
@@ -207,14 +211,14 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
       <div class="sec-head"><div><h2>קונים לפי מותג<span class="dot">.</span></h2></div></div>
       <ul>
         <!-- לוגואים של המותגים (Simple Icons, שמורים בתיקייה img/brands). כל לוגו בצבע המותג, ו-Anker כטקסט כי אין לו קובץ שם -->
-        <li><a href="category.html?brand=Apple" aria-label="Apple"><img loading="lazy" decoding="async" class="blogo-img" src="img/brands/apple.svg" alt=""></a></li>
-        <li><a href="category.html?brand=Samsung" aria-label="Samsung"><img loading="lazy" decoding="async" class="blogo-img wide" src="img/brands/samsung.svg" alt=""></a></li>
-        <li><a href="category.html?brand=Xiaomi" aria-label="Xiaomi"><img loading="lazy" decoding="async" class="blogo-img" src="img/brands/xiaomi.svg" alt=""></a></li>
-        <li><a href="category.html?brand=Nokia" aria-label="Nokia"><img loading="lazy" decoding="async" class="blogo-img wide" src="img/brands/nokia.svg" alt=""></a></li>
-        <li><a href="category.html?brand=JBL" aria-label="JBL"><img loading="lazy" decoding="async" class="blogo-img" src="img/brands/jbl.svg" alt=""></a></li>
-        <li><a href="category.html?brand=QLYX" aria-label="QLYX"><img loading="lazy" decoding="async" class="blogo-img wide" src="img/brands/qlyx.svg" alt=""></a></li>
-        <li><a href="category.html?brand=SanDisk" aria-label="SanDisk"><img loading="lazy" decoding="async" class="blogo-img wide" src="img/brands/sandisk.svg" alt=""></a></li>
-        <li><a href="category.html?brand=Anker" aria-label="Anker"><img loading="lazy" decoding="async" class="blogo-img wide" src="img/brands/anker.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Apple" aria-label="Apple"><img loading="lazy" decoding="async" class="blogo-img" width="62" height="62" src="img/brands/apple.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Samsung" aria-label="Samsung"><img loading="lazy" decoding="async" class="blogo-img wide" width="160" height="44" src="img/brands/samsung.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Xiaomi" aria-label="Xiaomi"><img loading="lazy" decoding="async" class="blogo-img" width="62" height="62" src="img/brands/xiaomi.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Nokia" aria-label="Nokia"><img loading="lazy" decoding="async" class="blogo-img wide" width="160" height="44" src="img/brands/nokia.svg" alt=""></a></li>
+        <li><a href="category.html?brand=JBL" aria-label="JBL"><img loading="lazy" decoding="async" class="blogo-img" width="62" height="62" src="img/brands/jbl.svg" alt=""></a></li>
+        <li><a href="category.html?brand=QLYX" aria-label="QLYX"><img loading="lazy" decoding="async" class="blogo-img wide" width="160" height="44" src="img/brands/qlyx.svg" alt=""></a></li>
+        <li><a href="category.html?brand=SanDisk" aria-label="SanDisk"><img loading="lazy" decoding="async" class="blogo-img wide" width="160" height="44" src="img/brands/sandisk.svg" alt=""></a></li>
+        <li><a href="category.html?brand=Anker" aria-label="Anker"><img loading="lazy" decoding="async" class="blogo-img wide" width="160" height="44" src="img/brands/anker.svg" alt=""></a></li>
       </ul>
     </div>
   </section>
@@ -376,10 +380,24 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
             <li><svg class="i"><use href="#i-store"/></svg>ליד בניין גור, הרצל 36, אשקלון</li>
             <li><svg class="i"><use href="#i-call"/></svg><a class="ltr" href="tel:0507779355">050-777-9355</a></li>
             <li><svg class="i"><use href="#i-tools"/></svg>תיקונים במקום, רוב התיקונים באותו יום</li>
+            <li><svg class="i"><use href="#i-clock"/></svg>א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30</li>
           </ul>
           <div class="v-btns">
-            <a class="btn" href="https://waze.com/ul?ll=31.6647076,34.5859952&navigate=yes" target="_blank" rel="noopener">ניווט ב־Waze</a>
+            <a class="btn waze" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener"><svg class="wz-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.2 2.5c-4.9 0-9 3.6-9 8.3 0 1.6.5 3 1.3 4.2-.3.9-.9 1.6-1.8 2 .9.9 2.6 1.3 4 .9a3 3 0 0 0 5.6.9h2.1a3 3 0 0 0 5.7-1.1c1.9-1.4 3.1-3.7 3.1-6.3 0-4.9-4.4-8.9-11-8.9zm-3 7.2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zm6.2 0a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zm-7 4.4h1.3c.4 1 1.4 1.6 2.6 1.6s2.2-.6 2.6-1.6h1.3c-.5 1.7-2 2.9-3.9 2.9s-3.4-1.2-3.9-2.9z"/></svg>ניווט ב־Waze</a>
             <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%9B%D7%A9%D7%99%D7%A8+%D7%94%D7%A8%D7%A6%D7%9C+36+%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F" target="_blank" rel="noopener">פתיחה בגוגל מפות</a>
+          </div>
+        </div>
+        <div class="v-map">
+          <div class="v-map-frame" id="vMap" data-src="https://maps.google.com/maps?q=%D7%94%D7%9E%D7%9B%D7%A9%D7%99%D7%A8+%D7%94%D7%A8%D7%A6%D7%9C+36+%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F&z=17&hl=iw&output=embed">
+            <button type="button" class="v-map-load"><span class="pin" aria-hidden="true"></span><b>הצגת המפה</b><small>הרצל 36, אשקלון</small></button>
+          </div>
+          <div class="v-map-card">
+            <b>המכשיר</b>
+            <span>הרצל 36, אשקלון · ליד בניין גור</span>
+            <div class="v-map-btns">
+              <a class="btn waze sm" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener"><svg class="wz-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.2 2.5c-4.9 0-9 3.6-9 8.3 0 1.6.5 3 1.3 4.2-.3.9-.9 1.6-1.8 2 .9.9 2.6 1.3 4 .9a3 3 0 0 0 5.6.9h2.1a3 3 0 0 0 5.7-1.1c1.9-1.4 3.1-3.7 3.1-6.3 0-4.9-4.4-8.9-11-8.9zm-3 7.2a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zm6.2 0a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zm-7 4.4h1.3c.4 1 1.4 1.6 2.6 1.6s2.2-.6 2.6-1.6h1.3c-.5 1.7-2 2.9-3.9 2.9s-3.4-1.2-3.9-2.9z"/></svg>Waze</a>
+              <a class="btn ghost sm" href="https://www.google.com/maps/search/?api=1&query=%D7%94%D7%9E%D7%9B%D7%A9%D7%99%D7%A8+%D7%94%D7%A8%D7%A6%D7%9C+36+%D7%90%D7%A9%D7%A7%D7%9C%D7%95%D7%9F" target="_blank" rel="noopener">Google Maps</a>
+            </div>
           </div>
         </div>
       </div>
@@ -408,17 +426,17 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
       <p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p>
     </div>
     <div>
-      <h4>מחלקות</h4>
-      <ul><li><a href="category.html?c=kosher">מכשירים כשרים</a></li><li><a href="category.html?c=supported">תומכי כשר</a></li><li><a href="category.html?c=hadran">מכשירי הדרן</a></li><li><a href="category.html?c=headphones">אוזניות</a></li><li><a href="category.html?c=watches">שעונים חכמים</a></li><li><a href="category.html?c=accessories">אביזרים</a></li><li><a href="category.html?c=storage">אחסון נתונים</a></li></ul>
+      <h2 class="fh">מחלקות</h2>
+      <ul><li><a href="category.html?c=kosher">מכשירים כשרים</a></li><li><a href="category.html?c=supported">תומכי כשר</a></li><li><a href="category.html?c=hadran">מכשירי הדרן</a></li><li><a href="category.html?c=headphones">אוזניות</a></li><li><a href="category.html?c=watches">שעונים חכמים</a></li><li><a href="category.html?c=iphone">אייפון</a></li><li><a href="category.html?c=phones">סמארטפונים</a></li><li><a href="category.html?c=accessories">אביזרים</a></li><li><a href="category.html?c=storage">אחסון נתונים</a></li></ul>
     </div>
     <div>
-      <h4>מידע</h4>
+      <h2 class="fh">מידע</h2>
       <ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="#faq">שאלות נפוצות</a></li></ul>
     </div>
     <div>
-      <h4 id="contact">יצירת קשר</h4>
+      <h2 class="fh" id="contact">יצירת קשר</h2>
       <ul>
-        <li>📍 הרצל 36, אשקלון (ליד בניין גור)</li>
+        <li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li>
         <li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li>
         <li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li>
         <li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li>
@@ -434,7 +452,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 </button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="site.js?v=20261208a"></script>
+<script src="site.js?v=20261208c"></script>
 <script>
 (function(){
   document.documentElement.setAttribute('data-v', '2');
@@ -443,14 +461,14 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
   function cu(c, sub){ return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
   var cats = [
     ['מכשירים כשרים','i-kosher',cu('kosher'),'img/cat-kosher.webp'],['תומכי כשר','i-shield',cu('supported')],['מכשירי הדרן','i-shield',cu('hadran')],['אוזניות','i-head',cu('headphones'),'img/cat-headphones.webp'],
-    ['שעונים חכמים','i-watch',cu('watches'),'img/cat-watches.webp'],['אייפון','i-phone',cu('iphone')],
-    ['אביזרים','i-plug',cu('accessories')],['אחסון נתונים','i-plug',cu('storage'),'img/cat-storage.webp'],['לרכב','i-car',cu('accessories','לרכב')]
+    ['שעונים חכמים','i-watch',cu('watches'),'img/cat-watches.webp'],['אייפון','i-phone',cu('iphone')],['סמארטפונים','i-phone',cu('phones')],
+    ['אביזרים','i-plug',cu('accessories')],['אחסון נתונים','i-usb',cu('storage'),'img/cat-storage.webp'],['לרכב','i-car',cu('accessories','לרכב')]
   ];
   var nav = [['מכשירים כשרים',cu('kosher')],['תומכי כשר',cu('supported')],['מכשירי הדרן',cu('hadran')],['אוזניות',cu('headphones')],['שעונים חכמים',cu('watches')],['אייפון',cu('iphone')],['אביזרים',cu('accessories')],['אחסון נתונים',cu('storage')],['תיקונים','#repair'],['מבצעים',cu('deals')]];
   (document.getElementById('navList')||{}).innerHTML = nav.map(function(n){ return '<li><a href="'+n[1]+'"'+(n[0]==='מבצעים'?' class="hl"':'')+'>'+n[0]+'</a></li>'; }).join('');
-  document.getElementById('roundCats').innerHTML = cats.map(function(c){ return '<li><a href="'+c[2]+'">'+(c[3] ? '<span class="ic photo"><img src="'+c[3]+'" alt=""></span>' : '<span class="ic"><svg class="i"><use href="#'+c[1]+'"/></svg></span>')+c[0]+'</a></li>'; }).join('');
+  document.getElementById('roundCats').innerHTML = cats.map(function(c){ return '<li><a href="'+c[2]+'">'+(c[3] ? '<span class="ic photo"><img src="'+c[3]+'" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#'+c[1]+'"/></svg></span>')+c[0]+'</a></li>'; }).join('');
   if (window.HM) HM.autoRow(document.getElementById('roundCats'));  /* העיגולים זזים לבד */
-  document.getElementById('drawerList').innerHTML = cats.map(function(c){ return '<a href="'+c[2]+'"><svg class="i" style="color:var(--brand)"><use href="#'+c[1]+'"/></svg>'+c[0]+'</a>'; }).join('') + '<a href="'+cu('deals')+'">מבצעים</a><a href="#faq">שאלות נפוצות</a><a href="#contact">יצירת קשר</a>';
+  document.getElementById('drawerList').innerHTML = cats.map(function(c){ return '<a href="'+c[2]+'"><svg class="i" style="color:var(--brand)"><use href="#'+c[1]+'"/></svg>'+c[0]+'</a>'; }).join('') + '<a href="'+cu('deals')+'"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a><a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="#faq">שאלות נפוצות</a><a href="#contact">יצירת קשר</a>';
 
   /* ---------- איור למוצר שעוד אין לו תמונה ---------- */
   function ph(type, label){
@@ -484,7 +502,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
     document.getElementById('hotGrid').innerHTML = hotPick.map(function(h){
       var x = byName(h[0]); if (!x) return '';
       var src = firstPhoto(x), pitch = (x.d && x.d.pitch) || [];
-      return '<article class="hot-card"><span class="tag">'+h[1]+'</span><a class="pic" href="product.html?id='+x.id+'">'+(src ? '<img class="real" src="'+src+'" alt="'+HM.esc(x.n)+'" loading="lazy" decoding="async">' : ph(x.t,x.n))+'</a><h3>'+HM.esc(x.n)+'</h3><div class="hot-specs">'+HM.keySpecs(x)+'</div>'+
+      return '<article class="hot-card"><span class="tag">'+h[1]+'</span><a class="pic" href="product.html?id='+x.id+'">'+(src ? HM.thumbImg(src)+' alt="'+HM.esc(x.n)+'" loading="lazy" decoding="async">' : ph(x.t,x.n))+'</a><h3>'+HM.esc(x.n)+'</h3><div class="hot-specs">'+HM.keySpecs(x)+'</div>'+
         '<div class="from">'+(x.from && x.priced ? 'החל מ־ ' : '')+'<b>'+HM.nis(x.p, x.priced)+'</b></div><a class="btn sm" href="product.html?id='+x.id+'">להזמנה</a></article>';
     }).join('');
     var visible = HM.PRODUCTS.filter(function(x){ return !x.out; });
@@ -592,7 +610,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
   sl.addEventListener('focusin', function(){ clearInterval(timer); });
   sl.addEventListener('focusout', function(e){ if(!sl.contains(e.relatedTarget)) restart(); });
   var pb = document.getElementById('heroPause');
-  function syncPause(){ var s = still(); pb.setAttribute('aria-pressed', String(s)); pb.textContent = s ? '▶ הפעלה' : '❚❚ עצירה'; pb.setAttribute('aria-label', s ? 'הפעלת החלפת הבאנרים' : 'עצירת החלפת הבאנרים'); }
+  function syncPause(){ var s = still(); pb.setAttribute('aria-pressed', String(s)); pb.textContent = s ? '▶ הפעלה' : '❚❚ עצירה'; pb.setAttribute('aria-label', s ? 'הפעלה – הפעלת החלפת הבאנרים' : 'עצירה – עצירת החלפת הבאנרים'); }
   pb.addEventListener('click', function(){ if(still()){ stopped = false; reduce = false; document.documentElement.classList.remove('a11y-still'); } else stopped = true; syncPause(); restart(); });
   document.addEventListener('hm-a11y', function(){ syncPause(); restart(); });
   go(0); restart(); syncPause();
@@ -627,6 +645,13 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
     }); }, { threshold: .6 });
     nums.forEach(function(n){ io2.observe(n); });
   })();
+</script>
+<script>
+/* מפת החנות: נטענת רק כשמתקרבים אליה (כדי לא להאט את הדף), או בלחיצה */
+(function(){var box=document.getElementById('vMap');if(!box)return;var done=false;
+function load(){if(done)return;done=true;var f=document.createElement('iframe');f.src=box.getAttribute('data-src');f.title='מפה: המכשיר, הרצל 36 אשקלון';f.loading='lazy';f.referrerPolicy='no-referrer-when-downgrade';f.setAttribute('allowfullscreen','');box.appendChild(f);var b=box.querySelector('.v-map-load');if(b)b.remove();}
+box.querySelector('.v-map-load').addEventListener('click',load);
+if('IntersectionObserver'in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();load();}},{rootMargin:'400px'});io.observe(box);}})();
 </script>
 </body>
 </html>

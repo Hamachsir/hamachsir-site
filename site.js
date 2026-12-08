@@ -348,6 +348,12 @@
     return out.length ? '<ul class="kspecs">' + out.slice(0, 4).map(function (s) { return /[֐-׿]/.test(s[1]) ? '<li>' + esc(s[1]) + '</li>' : '<li><span class="ltr">' + esc(s[1]) + '</span></li>'; }).join('') + '</ul>' : '';
   }
 
+  /* ---------- תמונה מוקטנת לכרטיסים ----------
+     לכל תמונת מוצר ב־img/devices, img/supported, img/imports יש עותק קטן (480px) ב־img/t/ – פי 2–3 פחות משקל.
+     אם אין עותק קטן (למשל תמונה חדשה), הדפדפן עובר אוטומטית לתמונה המקורית. */
+  function thumb(src) { return /^img\/(devices|supported|imports)\/[^?]+\.webp$/.test(src) ? 'img/t/' + src.slice(4) : src; }
+  function thumbImg(src) { var t = thumb(src); return '<img class="real" src="' + t + '"' + (t !== src ? ' onerror="this.onerror=null;this.src=\'' + src + '\'"' : ''); }
+
   /* ---------- כרטיס מוצר ---------- */
   function card(x) {
     var badges = '';
@@ -363,7 +369,7 @@
     var st = x.st.length ? '<span class="st">' + x.st.join(' · ') + '</span>' : '';
     var photos = x.d && (x.d.photos || (x.d.gallery && { a: x.d.gallery[0] })), cols = x.d && x.d.colors;
     function first(v) { return Array.isArray(v) ? v[0] : v; }
-    var pic = photos ? '<img class="real" src="' + first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]]) + '" alt="' + esc(x.n) + '" loading="lazy" decoding="async">' : ph(x.t, x.n) + '<span class="illus">איור להמחשה</span>';
+    var pic = photos ? thumbImg(first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]])) + ' alt="' + esc(x.n) + '" loading="lazy" decoding="async">' : ph(x.t, x.n) + '<span class="illus">איור להמחשה</span>';
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
       '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.d && x.d.features ? keySpecs(x) : st) + dots +
@@ -403,16 +409,16 @@
 
   function header(active) {
     /* שורת העיגולים של הקטגוריות – במקום תפריט טקסט */
-    var round = navItems().concat([['deals', 'מבצעים', 'i-bolt']]).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt=""></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
+    var round = navItems().concat([['deals', 'מבצעים', 'i-bolt']]).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
     return SPRITE +
       '<a class="skip" href="#main">דלג לתוכן הראשי</a>' +
-      '<div class="topbar"><div class="wrap"><span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span><span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span></div></div>' +
+      '<div class="topbar" role="region" aria-label="משלוחים ויצירת קשר"><div class="wrap"><span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span><span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span></div></div>' +
       '<header class="site"><div class="wrap head-row">' +
       '<button class="icon-btn burger" type="button" aria-label="פתיחת תפריט" data-open-menu><svg class="i"><use href="#i-menu"/></svg></button>' +
       '<a class="logo" href="index.html" aria-label="המכשיר – לעמוד הבית"><img src="img/logo-light.webp" alt="המכשיר – הבית לסלולר ומחשבים" width="360" height="175"></a>' +
       '<div class="search" role="search"><label class="sr" for="q">חיפוש מוצרים</label><input id="q" type="search" role="combobox" aria-autocomplete="list" placeholder="מה מחפשים? אייפון, מטען, נוקיה…" autocomplete="off" aria-controls="suggest" aria-expanded="false"><svg class="i"><use href="#i-search"/></svg><div class="suggest" id="suggest" role="listbox" aria-label="תוצאות חיפוש"></div></div>' +
-      '<div class="head-actions"><a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>' +
-      '<button class="icon-btn" type="button" aria-label="סל הקניות" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button></div>' +
+      '<div class="head-actions"><a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו 050-777-9355"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>' +
+      '<button class="icon-btn" type="button" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button></div>' +
       '</div></header>' +
       '<nav class="cats-round" aria-label="קטגוריות"><div class="wrap"><ul>' + round + '</ul></div></nav>' +
       '<div class="drawer" id="drawer" aria-hidden="true"><div class="shade" data-close-menu></div><div class="panel" role="dialog" aria-label="תפריט"><button class="close" type="button" aria-label="סגירת תפריט" data-close-menu>✕</button><div style="clear:both;height:8px"></div>' +
@@ -423,9 +429,9 @@
   function footer() {
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p></div>' +
-      '<div><h4>מחלקות</h4><ul>' + navItems().slice(0, 7).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h4>מידע</h4><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>' +
-      '<div><h4 id="contact">יצירת קשר</h4><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור)</li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
+      '<div><h2 class="fh">מחלקות</h2><ul>' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
+      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>' +
+      '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
       '<button class="wa-float" type="button" aria-label="שליחת הודעה בוואטסאפ" data-wa="general"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></button>' +
@@ -708,7 +714,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery[0]))); }
-  W.HM = { hasPhoto: hasPhoto, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { hasPhoto: hasPhoto, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====
@@ -806,7 +812,7 @@
   function build() {
     var btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'chat-btn'; btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'hmChat');
-    btn.setAttribute('aria-label', 'צ׳אט עם העוזר של המכשיר');
+    btn.setAttribute('aria-label', 'שאלו אותנו – צ׳אט עם העוזר של המכשיר');
     btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg><span>שאלו אותנו</span>';
     var p = document.createElement('section');
     p.id = 'hmChat'; p.className = 'chat-panel'; p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'צ׳אט עם העוזר של המכשיר');

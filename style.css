@@ -293,7 +293,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.08);padding:16px;font-size
   .head-row{flex-wrap:wrap;gap:10px;min-height:0;padding-block:10px}
   .logo img{height:40px}
   .burger{display:inline-flex;padding:0 12px}
-  .icon-btn .lbl{display:none}
+  .icon-btn .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .icon-btn{height:42px;padding:0 11px}
   .search{order:5;flex-basis:100%;max-width:none}
   .search input{height:44px}
@@ -847,7 +847,7 @@ html.a11y-contrast .a11y-panel a.a11y-link{color:#0a4fb0}
 .cart-form fieldset label{display:flex;gap:8px;align-items:center;font-size:15px}
 .cart-box .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
 .cart-box .acts .btn{flex:1;min-width:140px}
-@media (max-width:520px){.cart-box .acts{flex-direction:column-reverse}.cart-box .acts .btn{width:100%}}
+@media (max-width:520px){.cart-box .acts{flex-direction:column-reverse}.cart-box .acts .btn{width:100%;flex:none;height:48px}}
 /* הטקסט בבאנר לא נכנס מתחת לחץ הימני */
 @media (min-width:761px){.slide .txt{padding-inline-start:76px}}
 /* ===== דפי שירות: הדרן ואפוד, בפיקוח המכשיר ===== */
@@ -1064,3 +1064,40 @@ footer ul{gap:10px}
   footer .cols>div:first-child,footer .cols>div:last-child{grid-column:1/-1}
   footer .bottom{justify-content:center;text-align:center;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
 }
+
+/* ===== מפה בביקור בחנות ===== */
+.btn.waze{background:#33ccff;color:#06263a}.btn.waze:hover{background:#1fb8ef;box-shadow:none}
+.btn .wz-ic{width:22px;height:22px;flex:none}
+.btn.sm .wz-ic{width:18px;height:18px}
+.visit .v-map{grid-column:1/-1;position:relative;height:380px;border-top:1px solid var(--line-soft)}
+.v-map-frame{position:absolute;inset:0;background:#e8eef6 linear-gradient(90deg,rgba(10,111,224,.06) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(rgba(10,111,224,.06) 1px,transparent 1px) 0 0/40px 40px}
+.v-map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(1.05)}
+.v-map-load{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:4px;border:0;background:none;font:inherit;color:var(--text);cursor:pointer}
+.v-map-load b{font-size:17px}.v-map-load small{color:var(--muted)}
+.v-map-load .pin{width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--btn);box-shadow:0 6px 16px rgba(10,111,224,.4);margin-bottom:10px;position:relative}
+.v-map-load .pin:after{content:"";position:absolute;inset:10px;border-radius:50%;background:#fff}
+.v-map-card{position:absolute;top:16px;right:16px;z-index:2;background:var(--surface);border-radius:14px;padding:14px 16px;box-shadow:0 10px 30px rgba(15,23,42,.18);display:grid;gap:4px;max-width:300px}
+.v-map-card b{font-size:18px;font-weight:900}.v-map-card span{color:var(--muted);font-size:14px}
+.v-map-btns{display:flex;gap:8px;margin-top:8px}
+.v-map-btns .btn.ghost{color:var(--text)}
+@media (max-width:760px){
+  .visit .v-map{height:auto;display:flex;flex-direction:column}
+  .v-map-frame{position:relative;height:280px}
+  .v-map-card{position:static;max-width:none;border-radius:0;box-shadow:none;border-top:1px solid var(--line-soft);padding:16px 22px 20px}
+  .v-map-btns .btn{flex:1}
+}
+.v-map-btns{display:none}
+@media (max-width:760px){.v-map-card{display:none}}
+
+/* ===== נגישות: כותרות התחתית, נקודות הבאנר, ניגודיות ===== */
+footer h2.fh{color:#fff;margin:0 0 12px;font-size:16px;font-weight:800}
+.slider .dots{gap:0}
+.slider .dots button{width:24px;height:24px;background:none!important;box-shadow:none!important;display:grid;place-items:center;cursor:pointer}
+.slider .dots button:before{content:"";width:10px;height:10px;border-radius:99px;background:rgba(255,255,255,.5);transition:width .3s}
+.slider .dots button[aria-current="true"]{width:36px}
+.slider .dots button[aria-current="true"]:before{width:28px;background:#fff}
+.new-tag{background:#c8102e}
+.price-sub s,.bonus s{opacity:1;color:#566275}
+footer ul a.ul{text-decoration:underline;text-underline-offset:3px}
+.plan h3,.plan h2.plan-t{margin:0;font-size:20px;font-weight:900;padding-inline-end:70px}
+.bp .new-tag,.new-tag{color:#fff}

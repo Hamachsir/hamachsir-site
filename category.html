@@ -21,8 +21,9 @@
 <meta name="description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. איסוף עצמי חינם, משלוח באשקלון והסביבה.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261208a">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap"></noscript>
+<link rel="stylesheet" href="style.css?v=20261208c">
 </head>
 <body>
 <div id="site-header"></div>
@@ -86,6 +87,7 @@
           <div class="sortbox"><label for="sort">מיון לפי</label><select id="sort"></select></div>
           <div class="active-chips" id="activeChips" aria-label="סינונים פעילים"></div>
         </div>
+        <h2 class="sr">רשימת המוצרים</h2>
         <div class="grid g3" id="grid"></div>
         <div class="empty" id="empty" hidden>
           <h3>לא מצאנו מוצרים שמתאימים לסינון</h3>
@@ -114,7 +116,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261208a"></script>
+<script src="site.js?v=20261208c"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
