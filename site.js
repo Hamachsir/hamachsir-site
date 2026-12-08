@@ -562,6 +562,8 @@
     if (!img.naturalWidth) return;
     var b = FIT[img.src] || (FIT[img.src] = bbox(img));
     if (!b) { img.classList.add('fitted'); return; }
+    /* תמונת אווירה (רקע צבעוני עד הקצוות): בכרטיסים ממלאים את כל המסגרת במקום ריבוע קטן באמצע */
+    if (b.w > 0.94 && b.h > 0.94 && img.closest('.card, .hot-card')) { img.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none'; img.classList.add('fitted', 'full'); return; }
     /* הגודל שבו המכשיר יוצג, ביחס למסגרת הריבועית */
     var bw = b.w * b.iw, bh = b.h * b.ih, s = FILL / Math.max(bw, bh);       /* s: כמה חלקים של המסגרת לכל פיקסל */
     var W = b.iw * s, H = b.ih * s;
