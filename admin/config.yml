@@ -44,7 +44,7 @@ collections:
                 label_singular: "תמונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                hint: "התמונה הראשונה היא הראשית. למוצר שכבר יש לו תמונות צבעים באתר, התמונות כאן לא מחליפות אותן"
                 field: { name: image, label: "תמונה", widget: image }
               - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
@@ -85,7 +85,7 @@ collections:
                 label_singular: "תמונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                hint: "התמונה הראשונה היא הראשית. למוצר שכבר יש לו תמונות צבעים באתר, התמונות כאן לא מחליפות אותן"
                 field: { name: image, label: "תמונה", widget: image }
               - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
@@ -126,7 +126,7 @@ collections:
                 label_singular: "תמונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                hint: "התמונה הראשונה היא הראשית. למוצר שכבר יש לו תמונות צבעים באתר, התמונות כאן לא מחליפות אותן"
                 field: { name: image, label: "תמונה", widget: image }
               - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
@@ -155,7 +155,7 @@ collections:
                 label_singular: "תמונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                hint: "התמונה הראשונה היא הראשית. למוצר שכבר יש לו תמונות צבעים באתר, התמונות כאן לא מחליפות אותן"
                 field: { name: image, label: "תמונה", widget: image }
               - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
@@ -184,7 +184,7 @@ collections:
                 label_singular: "תמונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                hint: "התמונה הראשונה היא הראשית. למוצר שכבר יש לו תמונות צבעים באתר, התמונות כאן לא מחליפות אותן"
                 field: { name: image, label: "תמונה", widget: image }
               - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
@@ -213,7 +213,7 @@ collections:
                 label_singular: "תמונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                hint: "התמונה הראשונה היא הראשית. למוצר שכבר יש לו תמונות צבעים באתר, התמונות כאן לא מחליפות אותן"
                 field: { name: image, label: "תמונה", widget: image }
               - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features
@@ -242,7 +242,7 @@ collections:
                 label_singular: "תמונה"
                 widget: list
                 required: false
-                hint: "רק למוצר חדש. התמונה הראשונה היא הראשית"
+                hint: "התמונה הראשונה היא הראשית. למוצר שכבר יש לו תמונות צבעים באתר, התמונות כאן לא מחליפות אותן"
                 field: { name: image, label: "תמונה", widget: image }
               - { name: desc, label: "תיאור המוצר", widget: text, required: false, hint: "מופיע בדף המוצר תחת 'תיאור המוצר'. ריק = תיאור כללי" }
               - name: features

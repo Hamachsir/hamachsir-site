@@ -229,6 +229,9 @@
     x.o = x.priced && old > price ? old : 0;
     x.out = !!it.out_of_stock;
     /* תיאור ותכונות מדף הניהול (גם למוצרים שבקוד): תיאור מחליף את התיאור הכללי, ורשימת תכונות מחליפה את התכונות שבקוד */
+    /* תמונות מדף הניהול: למוצר שבקוד שאין לו תמונה אמיתית (למוצר חדש הן נקבעות כשהוא נבנה) */
+    var aImgs = (Array.isArray(it.images) ? it.images : []).map(function (v) { return typeof v === 'string' ? v : v && v.image; }).filter(Boolean);
+    if (aImgs.length && !(x.d && (x.d.photos || x.d.gallery))) { x.d = x.d || { colors: null }; x.d.gallery = aImgs; x.d.photos = null; }
     var desc = String(it.desc || '').trim();
     var feats = (Array.isArray(it.features) ? it.features : []).map(function (v) { return String(typeof v === 'string' ? v : v && v.feature || '').trim(); }).filter(Boolean);
     if (desc || feats.length) {

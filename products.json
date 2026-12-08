@@ -141,7 +141,9 @@
       "type": "phone",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x047.webp"
+      ],
       "desc": "טלפון פשוט למבוגרים עם מקשים גדולים ושמע חזק, בלי תפריטים מסובכים. תומך בשני כרטיסי סים ובדור 4, כך שהוא מתאים לרשתות של היום.",
       "features": [
         "מקשים גדולים ונוחים",
@@ -163,7 +165,9 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x048.webp"
+      ],
       "desc": "אוזניות קשת אלחוטיות בעיצוב צבעוני עם תאורת RGB. מתקפלות לגודל קטן, נוחות לשימוש ארוך ומתאימות למוזיקה, לסרטים ולשיחות.",
       "features": [
         "חיבור בלוטות׳ אלחוטי",
@@ -363,7 +367,9 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x050.webp"
+      ],
       "desc": "אוזניות אלחוטיות של TESNA עם ביטול רעשים, ששקטות את הרעש מסביב כדי ליהנות מהמוזיקה ומהשיחות. מגיעות עם קופסת טעינה קומפקטית.",
       "features": [
         "ביטול רעשים",
@@ -589,7 +595,9 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x051.webp"
+      ],
       "desc": "אוזניות בלוטות׳ של JBL עם כבל שטוח שלא מסתבך בין שתי האוזניות, וסוללה של עד 25 שעות. עמידות להתזות ומגיעות עם שלט ומיקרופון לשיחות.",
       "features": [
         "עד 25 שעות האזנה",
@@ -757,7 +765,9 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x054.webp"
+      ],
       "desc": "אוזניות און-אר קלות של JBL עם ביטול רעשים אקטיבי, בלוטות׳ 6.0 וסוללה של עד 76 שעות. קומפקטיות, מתקפלות ומתאימות לכל היום.",
       "features": [
         "ביטול רעשים אקטיבי",
@@ -833,7 +843,9 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x055.webp"
+      ],
       "desc": "שני זוגות אוזניות שמתחברים לאותו טלפון, כדי ששניים יקשיבו יחד לאותה מוזיקה או לאותו סרט. מושלם לנסיעות ולזוגות.",
       "features": [
         "שני זוגות אוזניות להאזנה משותפת",
@@ -903,7 +915,9 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x056.webp"
+      ],
       "desc": "אוזניות גיימינג עם מיקרופון וכריות מרופדות, לסאונד ברור במשחקים ובשיחות.",
       "features": [
         "אוזניות קשת לגיימינג",
@@ -1141,7 +1155,9 @@
       "type": "buds",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x057.webp"
+      ],
       "desc": "אוזניות מקוריות של סמסונג בכיוון סאונד של AKG, בחיבור USB-C. סאונד נקי ומאוזן, שלט עם מיקרופון לשיחות ומתאימות לכל מכשיר עם שקע USB-C.",
       "features": [
         "מוצר מקורי של סמסונג, כיוון סאונד AKG",
@@ -1282,7 +1298,9 @@
       "type": "head",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x058.webp"
+      ],
       "desc": "אוזניות גיימינג בצבע ורוד של Onikuma, עם מיקרופון וכריות מרופדות. נראות מעולה ונשמעות חזק.",
       "features": [
         "צבע ורוד",
@@ -1436,7 +1454,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x062.webp"
+      ],
       "desc": "כבל מקורי של סמסונג USB-C בשני הצדדים, לטעינה מהירה מסוג Super Fast Charging (עד 25W) עם מטען סמסונג מתאים.",
       "features": [
         "מוצר מקורי של סמסונג",
@@ -1555,7 +1575,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x063.webp"
+      ],
       "desc": "כבל טעינה מ-USB-C לאייפון עם מעמד קטן ומתקפל בראש הכבל, כך שאפשר להעמיד את הטלפון ולצפות בסרטון בזמן שהוא נטען.",
       "features": [
         "USB-C ללייטנינג (אייפון)",
@@ -1575,7 +1597,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x064.webp"
+      ],
       "desc": "כבל USB-C בשני הצדדים עם מעמד מתקפל מובנה, להעמדת הטלפון לצפייה בזמן טעינה.",
       "features": [
         "USB-C ל-USB-C",
@@ -1684,7 +1708,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x067.webp"
+      ],
       "desc": "כבל מ-USB-C לאייפון עם צג קטן שמראה את הספק הטעינה בזמן אמת, כך שרואים אם הטלפון באמת נטען מהר.",
       "features": [
         "USB-C ללייטנינג (אייפון)",
@@ -1728,7 +1754,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x068.webp"
+      ],
       "desc": "כבל קצר בצורת מחזיק מפתחות עם USB-C בשני הצדדים, תומך עד 60W. תמיד על הצרור לטעינה מהירה בדרכים.",
       "features": [
         "USB-C ל-USB-C",
@@ -1771,7 +1799,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x069.webp"
+      ],
       "desc": "מתאם שמוסיף לטלפון או למחשב עם USB-C שתי יציאות USB רגילות, וכניסת טעינה כדי להטעין במקביל.",
       "features": [
         "חיבור USB-C",
@@ -2230,7 +2260,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x070.webp"
+      ],
       "desc": "כבל שמחבר את הטלפון לטלוויזיה או למסך דרך HDMI, עם ראשים ל-USB-C, לאייפון ולמיקרו USB. מציגים תמונות, סרטונים ומצגות על המסך הגדול.",
       "features": [
         "חיבור HDMI לטלוויזיה או למסך",
@@ -2349,7 +2381,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x071.webp"
+      ],
       "desc": "כבל חכם של WEKOME עם מגנטים לאורך הכבל, שנאסף לגליל מסודר בלי להסתבך. מ-USB-C לאייפון.",
       "features": [
         "USB-C ללייטנינג (אייפון)",
@@ -2418,7 +2452,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x072.webp"
+      ],
       "desc": "כבל USB-C חכם של WEKOME עם מגנטים לאורך הכבל, שמתגלגל לגליל מסודר ולא מסתבך בתיק.",
       "features": [
         "USB-C ל-USB-C",
@@ -2438,7 +2474,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x073.webp"
+      ],
       "desc": "כבל של Hoco מ-USB-C לאייפון עם תאורת לד, שמראה שהטעינה פועלת.",
       "features": [
         "USB-C ללייטנינג (אייפון)",
@@ -2506,7 +2544,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x074.webp"
+      ],
       "desc": "כבל קצר של 30 ס״מ מ-USB-C לאייפון. מושלם לסוללה ניידת ולרכב, בלי כבלים מיותרים.",
       "features": [
         "USB-C ללייטנינג (אייפון)",
@@ -2782,7 +2822,9 @@
       "type": "cable",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x076.webp"
+      ],
       "desc": "מטען מגנטי של Yesido לשעונים החכמים של סמסונג. מניחים את השעון והוא נצמד ונטען.",
       "features": [
         "ראש טעינה מגנטי לשעוני Galaxy Watch",
@@ -3293,7 +3335,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x079.webp"
+      ],
       "desc": "מטען כפול של SmarTech בטכנולוגיית GaN, 40W, עם כבל USB-C לאייפון. טעינה מהירה לאייפון ומכשיר נוסף במקביל.",
       "features": [
         "הספק עד 40W",
@@ -3314,7 +3358,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x080.webp"
+      ],
       "desc": "מטען חזק של SmarTech עם שלוש יציאות ו-65W, מספיק גם למחשב נייד שנטען ב-USB-C. מטען אחד לכל המכשירים בתיק.",
       "features": [
         "הספק עד 65W",
@@ -3335,7 +3381,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x081.webp"
+      ],
       "desc": "מטען 65W של SmarTech עם שלוש יציאות וכבל USB-C כלול. טוען טלפון, טאבלט ומחשב נייד.",
       "features": [
         "הספק עד 65W",
@@ -3356,7 +3404,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x082.webp"
+      ],
       "desc": "מטען 65W של SmarTech עם שלוש יציאות וכבל USB-C לאייפון. טעינה מהירה לאייפון ולעוד מכשירים במקביל.",
       "features": [
         "הספק עד 65W",
@@ -3461,7 +3511,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x086.webp"
+      ],
       "desc": "עמדת טעינה שולחנית של Eco עם שש יציאות והספק כולל של 100W. כל המכשירים של הבית נטענים במקום אחד מסודר.",
       "features": [
         "הספק כולל עד 100W",
@@ -3481,7 +3533,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x087.webp"
+      ],
       "desc": "המטען החדש של אפל, 40W עם הספק דינמי שיכול לעלות עד 60W. טוען אייפון 17 עד 50% בכ-20 דקות.",
       "features": [
         "מוצר מקורי של Apple",
@@ -3503,7 +3557,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x088.webp"
+      ],
       "desc": "ערכת טעינה מקורית של סמסונג: ראש מטען 45W עם כבל USB-C של 5A, לטעינה המהירה ביותר (Super Fast Charging 2.0) בגלקסי שתומכים בה.",
       "features": [
         "מוצר מקורי של סמסונג",
@@ -3627,7 +3683,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x089.webp"
+      ],
       "desc": "ראש מטען של FiT עם יציאת USB-C ו-20W, לטעינה מהירה של אייפון ושל טלפונים עם USB-C.",
       "features": [
         "הספק 20W",
@@ -3670,7 +3728,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x090.webp"
+      ],
       "desc": "ראש המטען החזק של סמסונג, 60W בחיבור USB-C. תומך ב-Super Fast Charging 2.0 בטלפונים, ומטעין גם טאבלטים ומחשבים ניידים של גלקסי.",
       "features": [
         "מוצר מקורי של סמסונג",
@@ -3763,7 +3823,9 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x092.webp"
+      ],
       "desc": "מעמד של SmarTech שמתחבר לפתח המזגן ומטעין את הטלפון באלחוט בזמן הנסיעה, עד 25W. הטלפון מול העיניים ותמיד טעון.",
       "features": [
         "טעינה אלחוטית עד 25W",
@@ -3783,7 +3845,9 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x093.webp"
+      ],
       "desc": "מעמד של SmarTech עם טעינה אלחוטית עד 25W, שמתקינים על השמשה או על לוח המחוונים. טעינה ונסיעה בטוחה עם ניווט מול העיניים.",
       "features": [
         "טעינה אלחוטית עד 25W",
@@ -3852,7 +3916,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x094.webp"
+      ],
       "desc": "מטען לרכב של SmarTech, 30W, עם כבל USB-C לאייפון. טעינה מהירה לאייפון בזמן הנסיעה.",
       "features": [
         "הספק עד 30W",
@@ -4295,7 +4361,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x098.webp"
+      ],
       "desc": "תאורת לד קטנה לצילום בטלפון, שמאירה את הפנים בצורה אחידה בסלפי, בשיחות וידאו ובצילום בלילה.",
       "features": [
         "תאורת לד",
@@ -4315,7 +4383,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x099.webp"
+      ],
       "desc": "תאורת לד עם צבעים לבחירה, ליצירת אווירה בצילום, בסרטונים ובשידורים.",
       "features": [
         "תאורת לד צבעונית",
@@ -4715,7 +4785,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x101.webp"
+      ],
       "desc": "מעמד שולחני של Yesido עם זווית מתכווננת, לצפייה בסרטונים, לשיחות וידאו ולעבודה ליד המחשב.",
       "features": [
         "זווית מתכווננת",
@@ -4735,7 +4807,9 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x102.webp"
+      ],
       "desc": "פלטת מתכת עגולה של Yesido שמדביקים על הכיסוי או על גב הטלפון, כדי שייצמד לכל מעמד מגנטי.",
       "features": [
         "פלטת מתכת עגולה עם דבק",
@@ -4993,7 +5067,9 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x103.webp"
+      ],
       "desc": "סט לוחיות מתכת של SmarTech שמדביקים על הכיסוי או על הטלפון, כדי שייצמד למעמד מגנטי.",
       "features": [
         "כמה לוחיות בסט",
@@ -5083,7 +5159,9 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x104.webp"
+      ],
       "desc": "מעמד של Hoco ללוח המחוונים, עם אחיזה יציבה של הטלפון בזמן הנסיעה.",
       "features": [
         "התקנה על הדשבורד",
@@ -5172,7 +5250,9 @@
       "type": "car",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x105.webp"
+      ],
       "desc": "מדחס אוויר נייד ונטען של Yesido עם צג דיגיטלי. מנפחים צמיגים של רכב, אופניים וכדורים, והוא נעצר לבד בלחץ שבחרתם.",
       "features": [
         "צג דיגיטלי ללחץ האוויר",
@@ -5402,7 +5482,9 @@
       "type": "acc",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x107.webp"
+      ],
       "desc": "מטען אלחוטי מתקפל של Yesido שמטעין שלושה מכשירים בבת אחת, ומתקפל לגודל קטן לנסיעות.",
       "features": [
         "טעינה של 3 מכשירים במקביל",
@@ -5542,7 +5624,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x108.webp"
+      ],
       "desc": "רמקול בלוטות׳ חזק של Miccell בהספק 70W. סאונד גדול ובס עמוק לאירועים, לחצר ולמסיבות.",
       "features": [
         "הספק 70W",
@@ -5611,7 +5695,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x109.webp"
+      ],
       "desc": "זוג רמקולים של HP למחשב, לסאונד ברור בסרטים, בשיעורים ובמוזיקה.",
       "features": [
         "זוג רמקולים למחשב",
@@ -5743,7 +5829,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x112.webp"
+      ],
       "desc": "רמקול בלוטות׳ קטן של NewRixing שמשמש גם כמעמד מגנטי לטלפון. מצמידים את האייפון, צופים ושומעים.",
       "features": [
         "רמקול בלוטות׳",
@@ -5787,7 +5875,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x113.webp"
+      ],
       "desc": "זוג רמקולים של HP למחשב, פשוטים להתקנה ועם סאונד נקי.",
       "features": [
         "זוג רמקולים למחשב",
@@ -5825,7 +5915,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x115.webp"
+      ],
       "desc": "מערכת רמקולים של HP למחשב עם סאבוופר לבס עמוק, לסרטים, למשחקים ולמוזיקה.",
       "features": [
         "שני רמקולים וסאבוופר",
@@ -5845,7 +5937,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x116.webp"
+      ],
       "desc": "מיקרופון קריוקי אלחוטי עם רמקול מובנה, מתחבר לטלפון בבלוטות׳. כיף לשירה בבית ובאירועים.",
       "features": [
         "מיקרופון עם רמקול מובנה",
@@ -5865,7 +5959,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x117.webp"
+      ],
       "desc": "רמקול של JBL שמותקן על הכידון של אופניים או אופנוע. עמיד במים ובאבק, עם רדיו FM, כרטיס זיכרון ודיבורית לשיחות.",
       "features": [
         "הספק 5W",
@@ -5961,7 +6057,9 @@
       "type": "speaker",
       "price": null,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/x118.webp"
+      ],
       "desc": "מקרן קול (סאונדבר) קטן של HP שמניחים מתחת למסך המחשב, לסאונד מלא בלי שני רמקולים על השולחן.",
       "features": [
         "סאונדבר למחשב",
