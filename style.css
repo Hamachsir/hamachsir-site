@@ -27,7 +27,7 @@ html[data-v="2"]{
   --glow:none;
   --img-bg:linear-gradient(180deg,#f1f5fb 0%,#e6edf8 100%);
   --hero-bg:#070b15; --radius:14px;
-  --logo-filter:invert(1) hue-rotate(180deg) saturate(1.4);
+  --logo-filter:none;
 }
 
 *{box-sizing:border-box}
@@ -263,7 +263,7 @@ footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:28px;pad
 footer h4{color:#fff;margin:0 0 12px;font-size:16px;font-weight:800}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14px}
 footer a:hover{color:#1f8bff}
-footer .logo img{height:56px;filter:none;mix-blend-mode:screen}
+footer .logo img{height:56px;width:auto;filter:none}
 footer .pay{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 footer .pay span{font-size:12px;font-weight:700;border:1px solid rgba(255,255,255,.2);border-radius:6px;padding:3px 8px}
 footer .bottom{border-top:1px solid rgba(255,255,255,.08);padding:16px;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1240px;margin:0 auto}
@@ -955,7 +955,7 @@ html.a11y-still .chat-msg.typing i{animation:none}
 .bp span{font-size:13px;color:var(--muted);line-height:1.4}
 .bp b{display:block;font-size:18px;color:var(--text);font-weight:900}
 .brand-head{display:flex;align-items:center;gap:16px;margin-bottom:20px}
-.brand-head img{width:96px;height:72px;object-fit:cover;border-radius:12px;background:#000}
+.brand-head img{width:96px;height:72px;object-fit:contain;border-radius:12px;background:#000;flex:none}
 .brand-head h2{margin:0;font-size:clamp(24px,3vw,34px);font-weight:900}
 .brand-head .sub{color:var(--muted);margin:4px 0 0}
 .efod-banner{position:relative;border-radius:var(--radius);overflow:hidden;margin-bottom:22px}
@@ -1026,3 +1026,41 @@ html.a11y-still #main>.ru{opacity:1;transform:none}
 .slide .img img[src*="hero-store"]{object-position:50% 0}
 @media (prefers-reduced-motion:reduce){html.intro .intro-splash{display:none}html.intro{overflow:auto}#main>.ru{opacity:1;transform:none}}
 .intro-splash p small{display:block;font-size:.82em;font-weight:500;color:#8fb4e6;margin-top:4px}
+
+/* ===== דף 404 ===== */
+.nf{text-align:center;padding:56px 20px 72px;max-width:640px}
+.nf-code{font-size:clamp(84px,22vw,150px);font-weight:900;line-height:1;letter-spacing:-.04em;background:linear-gradient(135deg,var(--brand),#0a3f8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nf h1{font-size:clamp(24px,5vw,34px);margin:10px 0 12px}
+.nf p{color:var(--muted);font-size:17px;line-height:1.6;margin:0 auto 26px}
+.nf-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.nf-actions .btn{min-width:150px}
+
+/* ===== כפתורים צפים במובייל: קטנים ומסודרים, ונעלמים בזמן גלילה למטה כדי לא להסתיר תוכן ===== */
+.wa-float,.chat-btn,.a11y-btn{transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .28s,bottom .25s}
+@media (max-width:760px){
+  .wa-float{width:52px;height:52px;left:14px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .wa-float svg{width:28px;height:28px}
+  .chat-btn,body .chat-btn{width:52px;height:52px;left:76px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .chat-btn svg{width:22px;height:22px}
+  .a11y-btn{width:44px;height:44px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));border-width:1.5px}
+  .a11y-btn svg{width:24px;height:24px}
+  body.has-sticky .wa-float,body.has-sticky .a11y-btn{bottom:calc(84px + env(safe-area-inset-bottom))}
+  body.has-sticky .chat-btn{bottom:calc(84px + env(safe-area-inset-bottom))}
+  body.fab-away .wa-float,body.fab-away .chat-btn{transform:translateX(-150px);opacity:0;pointer-events:none}
+  body.fab-away .a11y-btn{transform:translateX(70px);opacity:0;pointer-events:none}
+}
+@media (prefers-reduced-motion:reduce){.wa-float,.chat-btn,.a11y-btn{transition:none}}
+
+/* תווית קטנה על מוצר שמוצג באיור במקום תמונה */
+.card .pic .illus{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);font-size:11px;font-weight:600;color:#64748b;background:rgba(255,255,255,.85);border:1px solid #e2e8f0;padding:2px 9px;border-radius:999px;white-space:nowrap;pointer-events:none}
+.g-main .illus{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);font-size:12.5px;font-weight:600;color:#64748b;background:rgba(255,255,255,.9);border:1px solid #e2e8f0;padding:4px 12px;border-radius:999px;white-space:nowrap}
+
+/* ===== תחתית: רשימות קישורים נקיות, ובמובייל שתי עמודות במקום רשימה ארוכה ===== */
+footer ul a{text-decoration:none;opacity:.92}
+footer ul a:hover,footer ul a:focus-visible{text-decoration:underline;opacity:1}
+footer ul{gap:10px}
+@media (max-width:760px){
+  footer .cols{grid-template-columns:1fr 1fr;gap:26px 18px;padding:36px 18px 24px}
+  footer .cols>div:first-child,footer .cols>div:last-child{grid-column:1/-1}
+  footer .bottom{justify-content:center;text-align:center;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+}

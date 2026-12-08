@@ -9,15 +9,15 @@
   var CATS = {
     iphone:      { name: 'אייפון', icon: 'i-phone', desc: 'כל דגמי האייפון החדשים, עם אפשרות להוסיף סינון כבר בהזמנה.', subs: ['אייפון 17', 'אייפון 16', 'אייפון 15 ומטה'] },
     samsung:     { name: 'סמסונג', icon: 'i-phone', desc: 'סמארטפונים של סמסונג לכל תקציב: סדרת S, סדרת A והמתקפלים.', subs: ['Galaxy S', 'Galaxy A', 'Galaxy Z מתקפלים'] },
-    kosher:      { name: 'מכשירים כשרים', icon: 'i-kosher', img: 'img/cat-kosher.png', desc: 'מכשירים כשרים של ועדת הרבנים, דור 4: QLYX ו-Escolls. אחריות 12 חודש ומגנים מתנה.', subs: ['QLYX', 'Escolls'] },
+    kosher:      { name: 'מכשירים כשרים', icon: 'i-kosher', img: 'img/cat-kosher.webp', desc: 'מכשירים כשרים של ועדת הרבנים, דור 4: QLYX ו-Escolls. אחריות 12 חודש ומגנים מתנה.', subs: ['QLYX', 'Escolls'] },
     supported:   { name: 'מכשירים תומכי כשר', short: 'תומכי כשר', icon: 'i-shield', desc: 'מכשירים שעובדים עם סים כשר וגם עם סים רגיל: נוקיה ושיאומי קין.', subs: ['נוקיה', 'שיאומי'] },
     hadran:      { name: 'מכשירי הדרן', icon: 'i-shield', desc: 'סמארטפונים עם סינון הדרן מותקן, מוכנים לשימוש. התקנה והגדרה בחנות.', subs: ['סמסונג', 'שיאומי', 'אייפון'] },
-    headphones:  { name: 'אוזניות', icon: 'i-head', img: 'img/cat-headphones.png', desc: 'אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.', subs: ['אלחוטיות', 'חוטיות', 'אוזניות קשת'] },
+    headphones:  { name: 'אוזניות', icon: 'i-head', img: 'img/cat-headphones.webp', desc: 'אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.', subs: ['אלחוטיות', 'חוטיות', 'אוזניות קשת'] },
     computers:   { name: 'מחשבים וטאבלטים', icon: 'i-laptop', desc: 'לפטופים, טאבלטים וציוד היקפי לעבודה, ללימודים ולבית.', subs: ['לפטופים', 'טאבלטים', 'ציוד היקפי'] },
     phones:      { name: 'סמארטפונים ומכשירים', short: 'סמארטפונים', icon: 'i-phone', desc: 'סמארטפונים של סמסונג ושיאומי, ומכשירים פשוטים ונוחים למבוגרים.', subs: ['סמארטפונים', 'מכשירים למבוגרים'] },
-    watches:     { name: 'שעונים חכמים', icon: 'i-watch', img: 'img/cat-watches.png', desc: 'שעונים חכמים וצמידי כושר שמתחברים לטלפון.', subs: ['שעונים חכמים', 'צמידי כושר'] },
+    watches:     { name: 'שעונים חכמים', icon: 'i-watch', img: 'img/cat-watches.webp', desc: 'שעונים חכמים וצמידי כושר שמתחברים לטלפון.', subs: ['שעונים חכמים', 'צמידי כושר'] },
     accessories: { name: 'אביזרים', icon: 'i-plug', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב', 'מעמדים וצילום'] },
-    storage:     { name: 'אחסון נתונים', icon: 'i-usb', img: 'img/cat-storage.png', desc: 'כרטיסי זיכרון, דיסק און קי, קוראי כרטיסים ומתאמים לכל מכשיר.', subs: ['כרטיסי זיכרון', 'דיסק און קי', 'קוראי כרטיסים ומתאמים'] },
+    storage:     { name: 'אחסון נתונים', icon: 'i-usb', img: 'img/cat-storage.webp', desc: 'כרטיסי זיכרון, דיסק און קי, קוראי כרטיסים ומתאמים לכל מכשיר.', subs: ['כרטיסי זיכרון', 'דיסק און קי', 'קוראי כרטיסים ומתאמים'] },
     refurbished: { name: 'משומשים ומחודשים', icon: 'i-recycle', desc: 'מכשירים שנבדקו בחנות, עם אחריות. איכות במחיר נמוך יותר.', subs: ['אייפון מחודש', 'סמסונג מחודש'] },
     sim:         { name: 'סים וקווים', icon: 'i-sim', desc: 'כרטיסי סים לכל המכשירים, וניוד קווים בקלות ובלי כאב ראש.', subs: ['כרטיסי סים', 'ניוד קווים'] },
     deals:       { name: 'מבצעים', icon: 'i-bolt', desc: 'כל המוצרים במחיר מבצע, לזמן מוגבל.', subs: [] }
@@ -126,10 +126,10 @@
     P('kosher', s, b, n, 'kosher', p, x);
   }
   var W12 = 'אחריות 12 חודש';
-  K('QLYX', 'QLYX', 'QLYX Q8', 399, ['אפרסק', 'ירוק בהיר', 'לבנדר', 'אפור'], ['מסך 2.4 אינץ׳', 'עמיד במים ואבק IP54, זכוכית מחוסמת', '3000 אנשי קשר, חיפוש חכם', 'סינון רעשים אקטיבי, סינון שיחות מתקדם', 'לוח שנה עברי-לועזי, תזכורות זמני הלכה', 'טעינה Type-C, גרסה V4.5 כולל חיפוש בנגן', 'הכי הרבה תדרים בדור 4'], 'מגן מסך + סיליקון', W12, { rank: 2, photos: { 'אפור': ['img/devices/qlyx-q8-gray.jpg', 'img/devices/qlyx-q8-gray-2.webp'], 'אפרסק': ['img/devices/qlyx-q8-peach.webp'], 'ירוק בהיר': ['img/devices/qlyx-q8-green.jpg', 'img/devices/qlyx-q8-green-2.webp'], 'לבנדר': ['img/devices/qlyx-q8-lavender.webp'] } });
-  K('QLYX', 'QLYX', 'QLYX Q3', 299, ['שחור', 'לבן'], ['קליטה ושמיעה חזקות במיוחד', 'משיבון קולי מובנה, רמקול משודרג', 'מקשים פנורמיים, מקש כיבוי מובלט', 'טעינה Type-C'], '', W12, { rank: 10, photos: { 'שחור': ['img/devices/qlyx-q3-black.jpg'], 'לבן': ['img/devices/qlyx-q3-white.jpg'] }, extra: ['img/devices/qlyx-q3-extra.jpg'] });
-  K('Escolls', 'Escolls', 'Escolls 5X5', 369, ['שחור', 'ורוד'], ['מכשיר הדגל של אסקולס', 'מסך 2.4 אינץ׳, עמיד במים IP54', '3000 אנשי קשר, הקלטת שיחות + גיבוי', 'דיבורית, סינון שיחות, בייביסיטר חכם', 'טעינה Type-C, גרסה V4.2 כולל חיפוש בנגן'], 'ערכת מגנים', W12, { rank: 1, photos: { 'שחור': ['img/devices/escolls-5x5-black.jpg'], 'ורוד': ['img/devices/escolls-5x5-pink.jpg'] }, extra: ['img/devices/escolls-5x5-extra.jpg'] });
-  K('Escolls', 'Escolls', 'Escolls 4X4', 319, ['לבן', 'שחור', 'טורקיז', 'סגול'], ['קליטה ושמע חזקים במיוחד', 'משיבון קולי מובנה, בלוטות׳', 'גרסה V14.5 כולל חיפוש בנגן'], 'ערכת מגנים', '', { rank: 8, photos: { 'לבן': ['img/devices/escolls-4x4-white.webp'], 'שחור': ['img/devices/escolls-4x4-black.webp'], 'טורקיז': ['img/devices/escolls-4x4-turquoise.webp'], 'סגול': ['img/devices/escolls-4x4-purple.webp'] }, extra: ['img/devices/escolls-4x4-extra-1.jpg', 'img/devices/escolls-4x4-extra-2.jpg'] });
+  K('QLYX', 'QLYX', 'QLYX Q8', 399, ['אפרסק', 'ירוק בהיר', 'לבנדר', 'אפור'], ['מסך 2.4 אינץ׳', 'עמיד במים ואבק IP54, זכוכית מחוסמת', '3000 אנשי קשר, חיפוש חכם', 'סינון רעשים אקטיבי, סינון שיחות מתקדם', 'לוח שנה עברי-לועזי, תזכורות זמני הלכה', 'טעינה Type-C, גרסה V4.5 כולל חיפוש בנגן', 'הכי הרבה תדרים בדור 4'], 'מגן מסך + סיליקון', W12, { rank: 2, photos: { 'אפור': ['img/devices/qlyx-q8-gray.webp', 'img/devices/qlyx-q8-gray-2.webp'], 'אפרסק': ['img/devices/qlyx-q8-peach.webp'], 'ירוק בהיר': ['img/devices/qlyx-q8-green.webp', 'img/devices/qlyx-q8-green-2.webp'], 'לבנדר': ['img/devices/qlyx-q8-lavender.webp'] } });
+  K('QLYX', 'QLYX', 'QLYX Q3', 299, ['שחור', 'לבן'], ['קליטה ושמיעה חזקות במיוחד', 'משיבון קולי מובנה, רמקול משודרג', 'מקשים פנורמיים, מקש כיבוי מובלט', 'טעינה Type-C'], '', W12, { rank: 10, photos: { 'שחור': ['img/devices/qlyx-q3-black.webp'], 'לבן': ['img/devices/qlyx-q3-white.webp'] }, extra: ['img/devices/qlyx-q3-extra.webp'] });
+  K('Escolls', 'Escolls', 'Escolls 5X5', 369, ['שחור', 'ורוד'], ['מכשיר הדגל של אסקולס', 'מסך 2.4 אינץ׳, עמיד במים IP54', '3000 אנשי קשר, הקלטת שיחות + גיבוי', 'דיבורית, סינון שיחות, בייביסיטר חכם', 'טעינה Type-C, גרסה V4.2 כולל חיפוש בנגן'], 'ערכת מגנים', W12, { rank: 1, photos: { 'שחור': ['img/devices/escolls-5x5-black.webp'], 'ורוד': ['img/devices/escolls-5x5-pink.webp'] }, extra: ['img/devices/escolls-5x5-extra.webp'] });
+  K('Escolls', 'Escolls', 'Escolls 4X4', 319, ['לבן', 'שחור', 'טורקיז', 'סגול'], ['קליטה ושמע חזקים במיוחד', 'משיבון קולי מובנה, בלוטות׳', 'גרסה V14.5 כולל חיפוש בנגן'], 'ערכת מגנים', '', { rank: 8, photos: { 'לבן': ['img/devices/escolls-4x4-white.webp'], 'שחור': ['img/devices/escolls-4x4-black.webp'], 'טורקיז': ['img/devices/escolls-4x4-turquoise.webp'], 'סגול': ['img/devices/escolls-4x4-purple.webp'] }, extra: ['img/devices/escolls-4x4-extra-1.webp', 'img/devices/escolls-4x4-extra-2.webp'] });
 
   /* ---------- מכשירים תומכי כשר – עובדים עם סים כשר וגם עם סים רגיל ----------
      T(תת-קטגוריה, מותג, שם, סוג תמונה, מחיר, צבעים, תכונות, אפשרויות) */
@@ -163,41 +163,41 @@
   T('נוקיה', 'Nokia', 'Nokia 225 4G (2020)', 'kosher', 349, [], ['מסך 2.4"', 'סוללה 1150mAh, מצלמה VGA', 'כרטיס זיכרון עד 32GB'], { rank: 20 });
   /* שיאומי קין */
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin 3 Ultra', 'phone', 649, ['לבן', 'שחור', 'ורוד'], ['מסך מגע 5", אנדרואיד 12', '128GB אחסון, 6GB RAM', 'מצלמה 8MP + קדמית 5MP, סוללה 2500mAh', 'לוח שנה עברי, זמני היום, סידור ותפילון'], { rank: 4 });
-  T('שיאומי', 'Xiaomi', 'Xiaomi Qin F25 Pro', 'halftouch', 689, [], ['חצי טאץ׳, מסך 3.5", אנדרואיד 14', 'מעבד 8 ליבות Helio G85', '128GB אחסון, 6GB RAM', 'מצלמה 8MP + קדמית 2MP, סוללה 2700mAh', '2 סימים במקביל, הקלטת שיחות אוטומטית', 'לוח שנה עברי, זמני היום, סידור ותפילון'], { rank: 2, gallery: ['img/qin-f25-pro-1.jpg', 'img/qin-f25-pro-2.jpg'] });
+  T('שיאומי', 'Xiaomi', 'Xiaomi Qin F25 Pro', 'halftouch', 689, [], ['חצי טאץ׳, מסך 3.5", אנדרואיד 14', 'מעבד 8 ליבות Helio G85', '128GB אחסון, 6GB RAM', 'מצלמה 8MP + קדמית 2MP, סוללה 2700mAh', '2 סימים במקביל, הקלטת שיחות אוטומטית', 'לוח שנה עברי, זמני היום, סידור ותפילון'], { rank: 2, gallery: ['img/qin-f25-pro-1.webp', 'img/qin-f25-pro-2.webp'] });
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin F22 Pro', 'halftouch', 579, ['לבן', 'שחור'], ['חצי טאץ׳, מסך 3.5", אנדרואיד 12', '64GB אחסון, 4GB RAM', 'מצלמה 8MP + קדמית 2MP, סוללה 2150mAh', 'לוח שנה עברי, זמני היום, תפילון'], { rank: 1 });
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin K25', 'phone', 549, ['שחור', 'תכלת'], ['מסך 3.5", אנדרואיד 14', 'מעבד 8 ליבות Helio G85', '128GB אחסון, 4GB RAM', 'מצלמה 8MP + קדמית 2MP, סוללה 2150mAh'], { rank: 6 });
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin J36', 'halftouch', 499, [], ['חצי טאץ׳, מסך 2.8", אנדרואיד 13', '32GB אחסון, 3GB RAM', 'מצלמה 13MP + קדמית 2MP, סוללה 2600mAh', '2 סימים במקביל, הקלטת שיחות אוטומטית', 'לוח שנה עברי, זמני היום, סידור ותפילון'], { rank: 5 });
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin S1+', 'kosher', 479, ['שחור'], ['מקשים, אנדרואיד', '8GB אחסון + כרטיס זיכרון, סוללה 1480mAh', '2 סימים, בלוטות׳ 5.0', 'בלי הגבלת אנשי קשר', 'לוח שנה עברי, זמני היום, תפילון'], { rank: 7 });
-  T('שיאומי', 'Xiaomi', 'Xiaomi Qin F21 Pro', 'halftouch', 449, ['שחור', 'לבן'], ['חצי טאץ׳, מסך 2.8", אנדרואיד 11', '32GB אחסון, 3GB RAM', 'מצלמה 5MP + קדמית 2MP, סוללה 2120mAh', 'לוח שנה עברי, זמני היום, תפילון'], { rank: 3, photos: { 'שחור': 'img/qin-f21-pro-black.jpg', 'לבן': 'img/qin-f21-pro-white.jpg' } });
+  T('שיאומי', 'Xiaomi', 'Xiaomi Qin F21 Pro', 'halftouch', 449, ['שחור', 'לבן'], ['חצי טאץ׳, מסך 2.8", אנדרואיד 11', '32GB אחסון, 3GB RAM', 'מצלמה 5MP + קדמית 2MP, סוללה 2120mAh', 'לוח שנה עברי, זמני היום, תפילון'], { rank: 3, photos: { 'שחור': 'img/qin-f21-pro-black.webp', 'לבן': 'img/qin-f21-pro-white.webp' } });
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin F22 Mini', 'halftouch', 419, [], ['חצי טאץ׳, מסך 2.8", אנדרואיד 11', '32GB אחסון, 3GB RAM', 'סוללה 1700mAh, בלי מצלמה', 'לוח שנה עברי'], { rank: 8 });
   T('שיאומי', 'Xiaomi', 'Xiaomi Qin QF9', 'kosher', 349, [], ['מקשים, מסך 2.4"', 'סוללה 1820mAh, 2 סימים', 'הקלטת שיחות, פנס, כרטיס זיכרון'], { out: 1, rank: 9 });
 
   /* ---------- תמונות אמיתיות – מכשירים תומכי כשר (מהתיקייה 'תמונות למכשירי תומכי כשר') ----------
      photos = תמונה לכל צבע (מחליפים בעיגולי הצבע), extra = תמונות נוספות */
   var SUPPORTED_PHOTOS = {
-    'Nokia 105 4G': { photos: {}, extra: ['img/supported/nokia-105-4g-extra-1.jpg', 'img/supported/nokia-105-4g-extra-2.webp', 'img/supported/nokia-105-4g-extra-3.webp', 'img/supported/nokia-105-4g-extra-4.webp'] },
-    'Nokia 108 4G': { photos: {}, extra: ['img/supported/nokia-108-4g-extra-1.jpg', 'img/supported/nokia-108-4g-extra-2.jpg', 'img/supported/nokia-108-4g-extra-3.jpg'] },
-    'Nokia 110 4G': { photos: {}, extra: ['img/supported/nokia-110-4g-extra-1.jpg', 'img/supported/nokia-110-4g-extra-2.webp', 'img/supported/nokia-110-4g-extra-3.webp', 'img/supported/nokia-110-4g-extra-4.webp'] },
-    'Nokia 200 4G (2026)': { photos: {'כחול': ['img/supported/nokia-200-4g-2026-blue.jpg'], 'צהוב': ['img/supported/nokia-200-4g-2026-yellow.jpg'], 'שחור': ['img/supported/nokia-200-4g-2026-black.jpg']}, extra: [] },
-    'Nokia 210 4G (2026)': { photos: {'כחול': ['img/supported/nokia-210-4g-2026-blue.jpg'], 'כסוף': ['img/supported/nokia-210-4g-2026-silver.jpg']}, extra: [] },
-    'Nokia 215 4G (2024)': { photos: {'כתום': ['img/supported/nokia-215-4g-2024-orange.jpg'], 'שחור': ['img/supported/nokia-215-4g-2024-black.webp']}, extra: ['img/supported/nokia-215-4g-2024-extra-1.jpg'] },
-    'Nokia 215 4G 2nd Edition (2026)': { photos: {}, extra: ['img/supported/nokia-215-4g-2nd-edition-2026-extra-1.jpg', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-2.png', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-3.png', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-4.jpg'] },
-    'Nokia 225 4G (2020)': { photos: {}, extra: ['img/supported/nokia-225-4g-2020-extra-1.webp', 'img/supported/nokia-225-4g-2020-extra-2.jpg', 'img/supported/nokia-225-4g-2020-extra-3.jpg', 'img/supported/nokia-225-4g-2020-extra-4.jpg'] },
-    'Nokia 225 4G (2024)': { photos: {'ורוד': ['img/supported/nokia-225-4g-2024-pink.jpg'], 'כחול כהה': ['img/supported/nokia-225-4g-2024-navy.jpg']}, extra: [] },
-    'Nokia 235 4G (2024)': { photos: {'סגול': ['img/supported/nokia-235-4g-2024-purple.jpg'], 'שחור': ['img/supported/nokia-235-4g-2024-black.jpg']}, extra: [] },
-    'Nokia 235 4G 2nd Edition (2026)': { photos: {'כחול טורקיז': ['img/supported/nokia-235-4g-2nd-edition-2026-turquoise.jpg'], 'שחור': ['img/supported/nokia-235-4g-2nd-edition-2026-black.jpg']}, extra: ['img/supported/nokia-235-4g-2nd-edition-2026-extra-1.jpg'] },
-    'Nokia 2660 Flip 4G (הדגם הישן)': { photos: {}, extra: ['img/supported/nokia-2660-flip-4g-old-extra-1.png', 'img/supported/nokia-2660-flip-4g-old-extra-2.png', 'img/supported/nokia-2660-flip-4g-old-extra-3.png'] },
-    'Nokia 2660 Flip 4G (2025)': { photos: {'ורוד': ['img/supported/nokia-2660-flip-4g-2025-pink.jpg'], 'סגול': ['img/supported/nokia-2660-flip-4g-2025-purple.jpg'], 'שחור': ['img/supported/nokia-2660-flip-4g-2025-black.jpg']}, extra: [] },
-    'Nokia 3210 4G (2024)': { photos: {'זהב': ['img/supported/nokia-3210-4g-2024-gold.webp'], 'כחול': ['img/supported/nokia-3210-4g-2024-blue.webp'], 'שחור': ['img/supported/nokia-3210-4g-2024-black.webp']}, extra: ['img/supported/nokia-3210-4g-2024-extra-1.jpg', 'img/supported/nokia-3210-4g-2024-extra-2.webp', 'img/supported/nokia-3210-4g-2024-extra-3.webp', 'img/supported/nokia-3210-4g-2024-extra-4.webp'] },
-    'Xiaomi Qin F21 Pro': { photos: {'לבן': ['img/supported/xiaomi-qin-f21-pro-white.jpg'], 'שחור': ['img/supported/xiaomi-qin-f21-pro-black.jpg']}, extra: [] },
-    'Xiaomi Qin F22 Mini': { photos: {}, extra: ['img/supported/xiaomi-qin-f22-mini-extra-1.jpg', 'img/supported/xiaomi-qin-f22-mini-extra-2.jpg', 'img/supported/xiaomi-qin-f22-mini-extra-3.jpg'] },
-    'Xiaomi Qin F22 Pro': { photos: {'לבן': ['img/supported/xiaomi-qin-f22-pro-white.jpg'], 'שחור': ['img/supported/xiaomi-qin-f22-pro-black.jpg']}, extra: [] },
-    'Xiaomi Qin F25 Pro': { photos: {}, extra: ['img/supported/xiaomi-qin-f25-pro-extra-1.jpg', 'img/supported/xiaomi-qin-f25-pro-extra-2.jpg', 'img/supported/xiaomi-qin-f25-pro-extra-3.jpg'] },
-    'Xiaomi Qin J36': { photos: {}, extra: ['img/supported/xiaomi-qin-j36-extra-1.jpg', 'img/supported/xiaomi-qin-j36-extra-2.jpg'] },
-    'Xiaomi Qin K25': { photos: {'שחור': ['img/supported/xiaomi-qin-k25-front2.jpg', 'img/supported/xiaomi-qin-k25-front.jpg'], 'תכלת': ['img/supported/xiaomi-qin-k25-lightblue.webp']}, extra: ['img/supported/xiaomi-qin-k25-extra-1.webp', 'img/supported/xiaomi-qin-k25-extra-2.webp', 'img/supported/xiaomi-qin-k25-extra-3.jpg', 'img/supported/xiaomi-qin-k25-extra-4.jpg'] },
-    'Xiaomi Qin QF9': { photos: {}, extra: ['img/supported/xiaomi-qin-qf9-extra-1.jpg'] },
-    'Xiaomi Qin S1+': { photos: {}, extra: ['img/supported/xiaomi-qin-s1-extra-1.jpg', 'img/supported/xiaomi-qin-s1-extra-2.jpg', 'img/supported/xiaomi-qin-s1-extra-3.jpg'] },
-    'Xiaomi Qin 3 Ultra': { photos: {'ורוד': ['img/supported/xiaomi-qin-3-ultra-pink.jpg'], 'לבן': ['img/supported/xiaomi-qin-3-ultra-white.png'], 'שחור': ['img/supported/xiaomi-qin-3-ultra-black.webp']}, extra: ['img/supported/xiaomi-qin-3-ultra-extra-1.jpg'] },
+    'Nokia 105 4G': { photos: {}, extra: ['img/supported/nokia-105-4g-extra-1.webp', 'img/supported/nokia-105-4g-extra-2.webp', 'img/supported/nokia-105-4g-extra-3.webp', 'img/supported/nokia-105-4g-extra-4.webp'] },
+    'Nokia 108 4G': { photos: {}, extra: ['img/supported/nokia-108-4g-extra-1.webp', 'img/supported/nokia-108-4g-extra-2.webp', 'img/supported/nokia-108-4g-extra-3.webp'] },
+    'Nokia 110 4G': { photos: {}, extra: ['img/supported/nokia-110-4g-extra-1.webp', 'img/supported/nokia-110-4g-extra-2.webp', 'img/supported/nokia-110-4g-extra-3.webp', 'img/supported/nokia-110-4g-extra-4.webp'] },
+    'Nokia 200 4G (2026)': { photos: {'כחול': ['img/supported/nokia-200-4g-2026-blue.webp'], 'צהוב': ['img/supported/nokia-200-4g-2026-yellow.webp'], 'שחור': ['img/supported/nokia-200-4g-2026-black.webp']}, extra: [] },
+    'Nokia 210 4G (2026)': { photos: {'כחול': ['img/supported/nokia-210-4g-2026-blue.webp'], 'כסוף': ['img/supported/nokia-210-4g-2026-silver.webp']}, extra: [] },
+    'Nokia 215 4G (2024)': { photos: {'כתום': ['img/supported/nokia-215-4g-2024-orange.webp'], 'שחור': ['img/supported/nokia-215-4g-2024-black.webp']}, extra: ['img/supported/nokia-215-4g-2024-extra-1.webp'] },
+    'Nokia 215 4G 2nd Edition (2026)': { photos: {}, extra: ['img/supported/nokia-215-4g-2nd-edition-2026-extra-1.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-2.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-3.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-4.webp'] },
+    'Nokia 225 4G (2020)': { photos: {}, extra: ['img/supported/nokia-225-4g-2020-extra-1.webp', 'img/supported/nokia-225-4g-2020-extra-2.webp', 'img/supported/nokia-225-4g-2020-extra-3.webp', 'img/supported/nokia-225-4g-2020-extra-4.webp'] },
+    'Nokia 225 4G (2024)': { photos: {'ורוד': ['img/supported/nokia-225-4g-2024-pink.webp'], 'כחול כהה': ['img/supported/nokia-225-4g-2024-navy.webp']}, extra: [] },
+    'Nokia 235 4G (2024)': { photos: {'סגול': ['img/supported/nokia-235-4g-2024-purple.webp'], 'שחור': ['img/supported/nokia-235-4g-2024-black.webp']}, extra: [] },
+    'Nokia 235 4G 2nd Edition (2026)': { photos: {'כחול טורקיז': ['img/supported/nokia-235-4g-2nd-edition-2026-turquoise.webp'], 'שחור': ['img/supported/nokia-235-4g-2nd-edition-2026-black.webp']}, extra: ['img/supported/nokia-235-4g-2nd-edition-2026-extra-1.webp'] },
+    'Nokia 2660 Flip 4G (הדגם הישן)': { photos: {}, extra: ['img/supported/nokia-2660-flip-4g-old-extra-1.webp', 'img/supported/nokia-2660-flip-4g-old-extra-2.webp', 'img/supported/nokia-2660-flip-4g-old-extra-3.webp'] },
+    'Nokia 2660 Flip 4G (2025)': { photos: {'ורוד': ['img/supported/nokia-2660-flip-4g-2025-pink.webp'], 'סגול': ['img/supported/nokia-2660-flip-4g-2025-purple.webp'], 'שחור': ['img/supported/nokia-2660-flip-4g-2025-black.webp']}, extra: [] },
+    'Nokia 3210 4G (2024)': { photos: {'זהב': ['img/supported/nokia-3210-4g-2024-gold.webp'], 'כחול': ['img/supported/nokia-3210-4g-2024-blue.webp'], 'שחור': ['img/supported/nokia-3210-4g-2024-black.webp']}, extra: ['img/supported/nokia-3210-4g-2024-extra-1.webp', 'img/supported/nokia-3210-4g-2024-extra-2.webp', 'img/supported/nokia-3210-4g-2024-extra-3.webp', 'img/supported/nokia-3210-4g-2024-extra-4.webp'] },
+    'Xiaomi Qin F21 Pro': { photos: {'לבן': ['img/supported/xiaomi-qin-f21-pro-white.webp'], 'שחור': ['img/supported/xiaomi-qin-f21-pro-black.webp']}, extra: [] },
+    'Xiaomi Qin F22 Mini': { photos: {}, extra: ['img/supported/xiaomi-qin-f22-mini-extra-1.webp', 'img/supported/xiaomi-qin-f22-mini-extra-2.webp', 'img/supported/xiaomi-qin-f22-mini-extra-3.webp'] },
+    'Xiaomi Qin F22 Pro': { photos: {'לבן': ['img/supported/xiaomi-qin-f22-pro-white.webp'], 'שחור': ['img/supported/xiaomi-qin-f22-pro-black.webp']}, extra: [] },
+    'Xiaomi Qin F25 Pro': { photos: {}, extra: ['img/supported/xiaomi-qin-f25-pro-extra-1.webp', 'img/supported/xiaomi-qin-f25-pro-extra-2.webp', 'img/supported/xiaomi-qin-f25-pro-extra-3.webp'] },
+    'Xiaomi Qin J36': { photos: {}, extra: ['img/supported/xiaomi-qin-j36-extra-1.webp', 'img/supported/xiaomi-qin-j36-extra-2.webp'] },
+    'Xiaomi Qin K25': { photos: {'שחור': ['img/supported/xiaomi-qin-k25-front2.webp', 'img/supported/xiaomi-qin-k25-front.webp'], 'תכלת': ['img/supported/xiaomi-qin-k25-lightblue.webp']}, extra: ['img/supported/xiaomi-qin-k25-extra-1.webp', 'img/supported/xiaomi-qin-k25-extra-2.webp', 'img/supported/xiaomi-qin-k25-extra-3.webp', 'img/supported/xiaomi-qin-k25-extra-4.webp'] },
+    'Xiaomi Qin QF9': { photos: {}, extra: ['img/supported/xiaomi-qin-qf9-extra-1.webp'] },
+    'Xiaomi Qin S1+': { photos: {}, extra: ['img/supported/xiaomi-qin-s1-extra-1.webp', 'img/supported/xiaomi-qin-s1-extra-2.webp', 'img/supported/xiaomi-qin-s1-extra-3.webp'] },
+    'Xiaomi Qin 3 Ultra': { photos: {'ורוד': ['img/supported/xiaomi-qin-3-ultra-pink.webp'], 'לבן': ['img/supported/xiaomi-qin-3-ultra-white.webp'], 'שחור': ['img/supported/xiaomi-qin-3-ultra-black.webp']}, extra: ['img/supported/xiaomi-qin-3-ultra-extra-1.webp'] },
   };
   PRODUCTS.forEach(function (x) {
     var ph = SUPPORTED_PHOTOS[x.n]; if (!ph || !x.d) return;
@@ -363,7 +363,7 @@
     var st = x.st.length ? '<span class="st">' + x.st.join(' · ') + '</span>' : '';
     var photos = x.d && (x.d.photos || (x.d.gallery && { a: x.d.gallery[0] })), cols = x.d && x.d.colors;
     function first(v) { return Array.isArray(v) ? v[0] : v; }
-    var pic = photos ? '<img class="real" src="' + first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]]) + '" alt="' + esc(x.n) + '" decoding="async">' : ph(x.t, x.n);
+    var pic = photos ? '<img class="real" src="' + first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]]) + '" alt="' + esc(x.n) + '" loading="lazy" decoding="async">' : ph(x.t, x.n) + '<span class="illus">איור להמחשה</span>';
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
       '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.d && x.d.features ? keySpecs(x) : st) + dots +
@@ -409,7 +409,7 @@
       '<div class="topbar"><div class="wrap"><span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span><span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span></div></div>' +
       '<header class="site"><div class="wrap head-row">' +
       '<button class="icon-btn burger" type="button" aria-label="פתיחת תפריט" data-open-menu><svg class="i"><use href="#i-menu"/></svg></button>' +
-      '<a class="logo" href="index.html" aria-label="המכשיר – לעמוד הבית"><img src="img/logo.png" alt="המכשיר – הבית לסלולר ומחשבים"></a>' +
+      '<a class="logo" href="index.html" aria-label="המכשיר – לעמוד הבית"><img src="img/logo-light.webp" alt="המכשיר – הבית לסלולר ומחשבים" width="360" height="175"></a>' +
       '<div class="search" role="search"><label class="sr" for="q">חיפוש מוצרים</label><input id="q" type="search" role="combobox" aria-autocomplete="list" placeholder="מה מחפשים? אייפון, מטען, נוקיה…" autocomplete="off" aria-controls="suggest" aria-expanded="false"><svg class="i"><use href="#i-search"/></svg><div class="suggest" id="suggest" role="listbox" aria-label="תוצאות חיפוש"></div></div>' +
       '<div class="head-actions"><a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>' +
       '<button class="icon-btn" type="button" aria-label="סל הקניות" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button></div>' +
@@ -422,7 +422,7 @@
 
   function footer() {
     return '<footer><div class="wrap cols">' +
-      '<div><a class="logo" href="index.html"><img src="img/logo.png" alt="המכשיר"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p></div>' +
+      '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא ניתן להזמין.</p></div>' +
       '<div><h4>מחלקות</h4><ul>' + navItems().slice(0, 7).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h4>מידע</h4><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>' +
       '<div><h4 id="contact">יצירת קשר</h4><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור)</li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
@@ -707,7 +707,8 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
   }
 
-  W.HM = { CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
+  function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery[0]))); }
+  W.HM = { hasPhoto: hasPhoto, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====
@@ -810,7 +811,7 @@
     var p = document.createElement('section');
     p.id = 'hmChat'; p.className = 'chat-panel'; p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'צ׳אט עם העוזר של המכשיר');
     p.innerHTML =
-      '<header class="chat-head"><img src="img/logo.png" alt=""><div><b>העוזר של המכשיר</b><small>עונה מיד · מבוסס בינה מלאכותית</small></div><button type="button" class="chat-x" aria-label="סגירת הצ׳אט">✕</button></header>' +
+      '<header class="chat-head"><img src="img/logo-light.webp" alt="" width="360" height="175"><div><b>העוזר של המכשיר</b><small>עונה מיד · מבוסס בינה מלאכותית</small></div><button type="button" class="chat-x" aria-label="סגירת הצ׳אט">✕</button></header>' +
       '<div class="chat-log" aria-live="polite"></div>' +
       '<div class="chat-chips"></div>' +
       '<form class="chat-form"><label class="sr-only" for="hmChatIn">כתבו שאלה</label><textarea id="hmChatIn" rows="1" maxlength="600" placeholder="כתבו שאלה..." autocomplete="off"></textarea><button type="submit" aria-label="שליחה"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5 21 12 3 3.5l2.5 8.5L3 20.5zm2.5-8.5h8"/></svg></button></form>' +
@@ -869,4 +870,19 @@
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
+
+/* ---------- כפתורים צפים במובייל: מתחבאים בזמן גלילה למטה וחוזרים כשעוצרים או גוללים למעלה ---------- */
+(function () {
+  if (!window.matchMedia || !window.addEventListener) return;
+  var mq = matchMedia('(max-width:760px)'), last = window.pageYOffset || 0, idle, away = false;
+  function set(v) { if (v !== away) { away = v; document.body.classList.toggle('fab-away', v); } }
+  window.addEventListener('scroll', function () {
+    if (!mq.matches || document.body.classList.contains('chat-open')) return set(false);
+    var y = window.pageYOffset || 0, d = y - last;
+    if (Math.abs(d) < 8) return;
+    set(d > 0 && y > 320);
+    last = y;
+    clearTimeout(idle); idle = setTimeout(function () { set(false); }, 1100);
+  }, { passive: true });
 })();

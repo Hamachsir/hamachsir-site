@@ -3,11 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a6fe0">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icons/icon-32.png">
+<link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="המכשיר">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="קטגוריה – המכשיר">
+<meta property="og:description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. איסוף עצמי חינם, משלוח באשקלון והסביבה.">
+<meta property="og:image" content="https://hamachshir.net/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <title>קטגוריה – המכשיר</title>
+<meta name="description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. איסוף עצמי חינם, משלוח באשקלון והסביבה.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207i">
+<link rel="stylesheet" href="style.css?v=20261208a">
 </head>
 <body>
 <div id="site-header"></div>
@@ -99,7 +114,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261207i"></script>
+<script src="site.js?v=20261208a"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -194,7 +209,7 @@
       if (S.sort === 'high') return b.p - a.p;
       if (S.sort === 'sale') return (b.o ? 1 : 0) - (a.o ? 1 : 0) || a.rank - b.rank;
       if (S.sort === 'name') return a.n.localeCompare(b.n, 'he');
-      return a.rank - b.rank;
+      return (H.hasPhoto(b) - H.hasPhoto(a)) || a.rank - b.rank;   /* מומלצים: מוצרים עם תמונה אמיתית קודם */
     });
   }
 

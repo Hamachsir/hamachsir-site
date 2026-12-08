@@ -3,11 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a6fe0">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icons/icon-32.png">
+<link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="המכשיר">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="מוצר – המכשיר">
+<meta property="og:description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. ייעוץ אישי, אחריות ותיקונים באותו יום.">
+<meta property="og:image" content="https://hamachshir.net/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <title>מוצר – המכשיר</title>
+<meta name="description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. ייעוץ אישי, אחריות ותיקונים באותו יום.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261207i">
+<link rel="stylesheet" href="style.css?v=20261208a">
 </head>
 <body>
 <div id="site-header"></div>
@@ -106,7 +121,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261207i"></script>
+<script src="site.js?v=20261208a"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -242,7 +257,7 @@
       document.getElementById('gThumbs').innerHTML = d.gallery.length > 1 ? d.gallery.map(function (src, i) { return '<button type="button" aria-label="תמונה ' + (i + 1) + '" aria-pressed="' + (i === gi) + '" data-img="' + i + '"><img class="real" src="' + src + '" alt=""></button>'; }).join('') : '';
       return;
     }
-    document.getElementById('gMain').innerHTML = '<span class="badges">' + badges + '</span>' + H.ph(views[S.img][0], p.n + ' – ' + views[S.img][1], col());
+    document.getElementById('gMain').innerHTML = '<span class="badges">' + badges + '</span>' + H.ph(views[S.img][0], p.n + ' – ' + views[S.img][1], col()) + '<span class="illus">איור להמחשה</span>';
     document.getElementById('gThumbs').innerHTML = views.length > 1 ? views.map(function (v, i) { return '<button type="button" aria-label="' + v[1] + '" aria-pressed="' + (i === S.img) + '" data-img="' + i + '">' + H.ph(v[0], v[1], col()) + '</button>'; }).join('') : '';
   }
 
