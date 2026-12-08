@@ -1101,4 +1101,4 @@ footer h2.fh{color:#fff;margin:0 0 12px;font-size:16px;font-weight:800}
 footer ul a.ul{text-decoration:underline;text-underline-offset:3px}
 .plan h3,.plan h2.plan-t{margin:0;font-size:20px;font-weight:900;padding-inline-end:70px}
 .bp .new-tag,.new-tag{color:#fff}
-html[data-v="2"] img.real.full{mix-blend-mode:normal}
+html[data-v="2"] img.real.edge{mix-blend-mode:normal}

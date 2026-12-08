@@ -544,7 +544,7 @@
      כל תמונה מגיעה עם כמות אחרת של רקע לבן מסביב, ולכן מכשירים נראו בגדלים שונים.
      כשתמונה נטענת, מוצאים איפה המכשיר עצמו נמצא בתוכה ומגדילים/ממרכזים אותו
      כך שכל המכשירים יתפסו בערך אותו חלק מהמסגרת. */
-  var FIT = {}, FILL = 0.74;
+  var FIT = {}, FILL = 0.8;
   function bbox(img) {
     var N = 120, w = img.naturalWidth, h = img.naturalHeight, k = N / Math.max(w, h);
     var cw = Math.max(1, Math.round(w * k)), ch = Math.max(1, Math.round(h * k));
@@ -565,14 +565,17 @@
     if (!img.naturalWidth) return;
     var b = FIT[img.src] || (FIT[img.src] = bbox(img));
     if (!b) { img.classList.add('fitted'); return; }
-    /* תמונת אווירה (רקע צבעוני עד הקצוות): בכרטיסים ממלאים את כל המסגרת במקום ריבוע קטן באמצע */
-    if (b.w > 0.94 && b.h > 0.94 && img.closest('.card, .hot-card')) { img.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none'; img.classList.add('fitted', 'full'); return; }
+    /* תמונה עם רקע עד הקצוות: מוצגת שלמה וממורכזת, עם פינות מעוגלות, באותו גודל כמו כל השאר */
+    var edge = b.w > 0.94 && b.h > 0.94;
+    var inCard = !!img.closest('.card, .hot-card');
     /* הגודל שבו המכשיר יוצג, ביחס למסגרת הריבועית */
     var bw = b.w * b.iw, bh = b.h * b.ih, s = FILL / Math.max(bw, bh);       /* s: כמה חלקים של המסגרת לכל פיקסל */
     var W = b.iw * s, H = b.ih * s;
     var L = 0.5 - s * (b.x + b.w / 2) * b.iw, T = 0.5 - s * (b.y + b.h / 2) * b.ih;
-    img.style.cssText = 'position:absolute;object-fit:fill;max-width:none;width:' + (W * 100) + '%;height:' + (H * 100) + '%;left:' + (L * 100) + '%;top:' + (T * 100) + '%';
+    if (inCard) T += 0.03;   /* קצת למטה, כדי לא להיתקע בתגיות שבפינה */
+    img.style.cssText = 'position:absolute;object-fit:fill;max-width:none;width:' + (W * 100) + '%;height:' + (H * 100) + '%;left:' + (L * 100) + '%;top:' + (T * 100) + '%' + (edge ? ';border-radius:10px' : '');
     img.classList.add('fitted');
+    if (edge) img.classList.add('edge');
   }
   document.addEventListener('load', function (e) { var t = e.target; if (t && t.tagName === 'IMG' && t.classList.contains('real')) fitImg(t); }, true);
   function fitAll() { document.querySelectorAll('img.real').forEach(function (im) { if (im.complete) fitImg(im); }); }
