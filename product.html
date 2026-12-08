@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261208h">
+<link rel="stylesheet" href="style.css?v=20261208i">
 </head>
 <body>
 <div id="site-header"></div>
@@ -53,7 +53,7 @@
           <span class="note" id="pNote"></span>
         </div>
         <div class="stock" id="pStock"><span class="dot"></span><span id="pStockTxt"></span></div>
-        <p class="proof"><a href="index.html#reviews"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 בגוגל · לקוחות ממליצים</a><span>🏪 איסוף עצמי חינם</span><span>🚚 משלוח חינם מעל 500 ₪</span></p>
+        <p class="proof"><a href="index.html#reviews"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 בגוגל · לקוחות ממליצים</a><span>🏪 איסוף עצמי חינם</span></p>
         <div class="gift" id="pGift" hidden></div>
 
         <div class="opt" id="optColor" hidden><h2>צבע: <span id="colorName"></span></h2><div class="swatches" id="swatches" role="group" aria-label="בחירת צבע"></div></div>
@@ -87,7 +87,7 @@
     <div class="pd-sections">
       <details open><summary>תיאור המוצר</summary><div class="in" id="pDesc"></div></details>
       <details open><summary>מפרט טכני</summary><div class="in"><table class="spec" id="specTable"></table><p class="src" id="specSrc"></p></div></details>
-      <details><summary>משלוח ואיסוף</summary><div class="in"><p>איסוף עצמי מהחנות בהרצל 36, אשקלון – חינם.</p><p>משלוח עד הבית באשקלון והסביבה – 50 ₪. בהזמנה מעל 500 ₪ המשלוח חינם. המשלוח מגיע בדרך כלל באותו יום.</p></div></details>
+      <details><summary>משלוח ואיסוף</summary><div class="in"><p>איסוף עצמי מהחנות בהרצל 36, אשקלון – חינם.</p><p>משלוח עד הבית באשקלון והסביבה – 50 ₪. המשלוח מגיע בדרך כלל באותו יום.</p></div></details>
       <details><summary>תשלום</summary><div class="in"><p>אפשר לשלם במזומן או באשראי בחנות, בביט, בפייבוקס, או באשראי בטלפון.</p><p>על מכשירים אפשר לשלם בתשלומים. מספר התשלומים לפי המכשיר, ונשמח לפרט בחנות או בוואטסאפ.</p></div></details>
       <details><summary>אחריות והחזרות</summary><div class="in"><p id="warrantyLong"></p><p>ביטול עסקה והחזרות לפי חוק הגנת הצרכן. הפרטים המלאים בדף "ביטול עסקה והחזרות".</p></div></details>
     </div>
@@ -123,7 +123,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261208h"></script>
+<script src="site.js?v=20261208i"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -361,7 +361,7 @@
     document.getElementById('aOpts').textContent = item.opts.join(' · ');
     var total = H.cartItems().reduce(function (s, x) { return s + x.p * x.qty; }, 0);
     var fs = document.getElementById('freeShip');
-    fs.innerHTML = H.PRICE_TBD ? 'משלוח חינם בהזמנה מעל 500 ₪. איסוף עצמי מהחנות תמיד חינם.' : total >= 500 ? '🎉 ההזמנה שלכם זכאית למשלוח חינם!' : 'עוד ' + H.nis(500 - total) + ' ומקבלים משלוח חינם<div class="bar"><span style="width:' + Math.round(total / 5) + '%"></span></div>';
+    fs.textContent = 'איסוף עצמי מהחנות תמיד חינם.';
     added.classList.add('open'); added.setAttribute('aria-hidden', 'false');
     document.getElementById('toCart').focus();
   }

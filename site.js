@@ -415,7 +415,6 @@
     var round = navItems().concat([['deals', 'מבצעים', 'i-bolt', 'img/cat-deals.webp']]).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
     return SPRITE +
       '<a class="skip" href="#main">דלג לתוכן הראשי</a>' +
-      '<div class="topbar" role="region" aria-label="משלוחים ויצירת קשר"><div class="wrap"><span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span><span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span></div></div>' +
       '<header class="site"><div class="wrap head-row">' +
       '<button class="icon-btn burger" type="button" aria-label="פתיחת תפריט" data-open-menu><svg class="i"><use href="#i-menu"/></svg></button>' +
       '<a class="logo" href="index.html" aria-label="המכשיר – לעמוד הבית"><img src="img/logo-light.webp" alt="המכשיר – הבית לסלולר ומחשבים" width="360" height="175"></a>' +
@@ -659,8 +658,6 @@
         '<span class="cp">' + (itemPriced(x) ? nis(x.p * (x.qty || 1), true) : '<span class="nis tbd">לבירור מחיר</span>') + '</span>' +
         '<button class="cart-rm" type="button" data-rm="' + i + '" aria-label="הסרת ' + esc(x.n) + ' מהסל">✕</button></li>';
     }).join('') + '</ul>' +
-      (function () { var pt = items.reduce(function (s, x) { return s + (itemPriced(x) ? x.p * (x.qty || 1) : 0); }, 0), left = 500 - pt, pc = Math.max(4, Math.min(100, Math.round(pt / 5)));
-        if (!pt) return ''; return '<div class="ship-bar' + (left <= 0 ? ' ok' : '') + '"><p>' + (left <= 0 ? '🎉 יש לכם משלוח חינם עד הבית!' : '🚚 עוד <b>' + nis(left, true) + '</b> ומקבלים משלוח חינם עד הבית') + '</p><div class="sb-track" aria-hidden="true"><i style="width:' + (left <= 0 ? 100 : pc) + '%"></i></div></div>'; })() +
       (allPriced ? '<p class="cart-total">סה״כ: <b>' + nis(total, true) + '</b></p>' : '<p class="cart-note">את המחיר הסופי נאשר איתכם בוואטסאפ לפני התשלום.</p>') +
       '<div class="cart-form"><label for="cartName">שם</label><input id="cartName" type="text" autocomplete="name">' +
       '<fieldset><legend>איך לקבל את ההזמנה?</legend><label><input type="radio" name="cartShip" value="איסוף עצמי מהחנות" checked> איסוף עצמי מהחנות (חינם)</label><label><input type="radio" name="cartShip" value="משלוח עד הבית"> משלוח עד הבית</label></fieldset></div>' +
