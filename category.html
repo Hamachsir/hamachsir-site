@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261208g">
+<link rel="stylesheet" href="style.css?v=20261208h">
 </head>
 <body>
 <div id="site-header"></div>
@@ -40,6 +40,13 @@
       </div>
       <svg class="i big" aria-hidden="true"><use id="catIcon" href="#i-phone"/></svg>
     </section>
+
+    <div class="trust-row" role="list" aria-label="למה לקנות אצלנו">
+      <div role="listitem"><span class="ti" aria-hidden="true">🏪</span><span><b>איסוף עצמי חינם</b>הרצל 36, אשקלון</span></div>
+      <div role="listitem"><span class="ti" aria-hidden="true">🚚</span><span><b>משלוח חינם</b>בהזמנה מעל 500 ₪</span></div>
+      <div role="listitem"><span class="ti" aria-hidden="true">⭐</span><span><b>5.0 בגוגל</b>לקוחות ממליצים</span></div>
+      <div role="listitem"><span class="ti" aria-hidden="true">🛡️</span><span><b>מוצרים מקוריים</b>עם אחריות</span></div>
+    </div>
 
     <div class="subchips" id="subchips" role="group" aria-label="תתי קטגוריות"></div>
 
@@ -116,7 +123,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261208g"></script>
+<script src="site.js?v=20261208h"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -149,6 +156,17 @@
   document.getElementById('catDesc').textContent = desc;
   document.getElementById('catIcon').setAttribute('href', '#' + icon);
   document.getElementById('catCount').textContent = base.length + ' מוצרים';
+  /* בראש המחלקה: שלושה מוצרים אמיתיים מהמחלקה (עם תמונה) במקום אייקון */
+  (function () {
+    var picks = base.filter(function (x) { return !x.out && H.hasPhoto(x); }).sort(function (a, b) { return a.rank - b.rank; }), seen = {}, out = [];
+    picks.forEach(function (x) { var k = x.b + (x.s || ''); if (out.length < 3 && !seen[k]) { seen[k] = 1; out.push(x); } });
+    picks.forEach(function (x) { if (out.length < 3 && out.indexOf(x) < 0) out.push(x); });
+    if (!out.length) return;
+    var src = function (x) { var p = x.d.photos, cols = x.d.colors; var v = p ? p[(cols && cols[0] && p[cols[0][0]]) ? cols[0][0] : Object.keys(p)[0]] : x.d.gallery[0]; return Array.isArray(v) ? v[0] : v; };
+    var fan = document.createElement('div'); fan.className = 'cat-fan n' + out.length; fan.setAttribute('aria-hidden', 'true');
+    fan.innerHTML = out.map(function (x) { return '<span><img src="' + H.thumb(src(x)) + '" alt="" decoding="async"></span>'; }).join('');
+    var ic = document.querySelector('.cat-hero .big'); ic.parentNode.replaceChild(fan, ic);
+  })();
 
   /* ---------- מצב הסינון ---------- */
   var S = { sub: H.qs('sub'), brands: {}, min: '', max: '', st: {}, stock: false, sale: false, kosher: false, sort: 'rec', shown: 12 };

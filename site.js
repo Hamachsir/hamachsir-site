@@ -7,20 +7,20 @@
 
   /* ---------- קטגוריות ---------- */
   var CATS = {
-    iphone:      { name: 'אייפון', icon: 'i-phone', desc: 'כל דגמי האייפון החדשים, עם אפשרות להוסיף סינון כבר בהזמנה.', subs: ['אייפון 17', 'אייפון 16', 'אייפון 15 ומטה'] },
+    iphone:      { name: 'אייפון', icon: 'i-phone', img: 'img/cat-iphone.webp', desc: 'כל דגמי האייפון החדשים, עם אפשרות להוסיף סינון כבר בהזמנה.', subs: ['אייפון 17', 'אייפון 16', 'אייפון 15 ומטה'] },
     samsung:     { name: 'סמסונג', icon: 'i-phone', desc: 'סמארטפונים של סמסונג לכל תקציב: סדרת S, סדרת A והמתקפלים.', subs: ['Galaxy S', 'Galaxy A', 'Galaxy Z מתקפלים'] },
     kosher:      { name: 'מכשירים כשרים', icon: 'i-kosher', img: 'img/cat-kosher.webp', desc: 'מכשירים כשרים של ועדת הרבנים, דור 4: QLYX ו-Escolls. אחריות 12 חודש ומגנים מתנה.', subs: ['QLYX', 'Escolls'] },
-    supported:   { name: 'מכשירים תומכי כשר', short: 'תומכי כשר', icon: 'i-shield', desc: 'מכשירים שעובדים עם סים כשר וגם עם סים רגיל: נוקיה ושיאומי קין.', subs: ['נוקיה', 'שיאומי'] },
-    hadran:      { name: 'מכשירי הדרן', icon: 'i-shield', desc: 'סמארטפונים עם סינון הדרן מותקן, מוכנים לשימוש. התקנה והגדרה בחנות.', subs: ['סמסונג', 'שיאומי', 'אייפון'] },
+    supported:   { name: 'מכשירים תומכי כשר', short: 'תומכי כשר', icon: 'i-shield', img: 'img/cat-supported.webp', desc: 'מכשירים שעובדים עם סים כשר וגם עם סים רגיל: נוקיה ושיאומי קין.', subs: ['נוקיה', 'שיאומי'] },
+    hadran:      { name: 'מכשירי הדרן', icon: 'i-shield', img: 'img/cat-hadran.webp', desc: 'סמארטפונים עם סינון הדרן מותקן, מוכנים לשימוש. התקנה והגדרה בחנות.', subs: ['סמסונג', 'שיאומי', 'אייפון'] },
     headphones:  { name: 'אוזניות', icon: 'i-head', img: 'img/cat-headphones.webp', desc: 'אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.', subs: ['אלחוטיות', 'חוטיות', 'אוזניות קשת'] },
     computers:   { name: 'מחשבים וטאבלטים', icon: 'i-laptop', desc: 'לפטופים, טאבלטים וציוד היקפי לעבודה, ללימודים ולבית.', subs: ['לפטופים', 'טאבלטים', 'ציוד היקפי'] },
-    phones:      { name: 'סמארטפונים ומכשירים', short: 'סמארטפונים', icon: 'i-phone', desc: 'סמארטפונים של סמסונג ושיאומי, ומכשירים פשוטים ונוחים למבוגרים.', subs: ['סמארטפונים', 'מכשירים למבוגרים'] },
+    phones:      { name: 'סמארטפונים ומכשירים', short: 'סמארטפונים', icon: 'i-phone', img: 'img/cat-phones.webp', desc: 'סמארטפונים של סמסונג ושיאומי, ומכשירים פשוטים ונוחים למבוגרים.', subs: ['סמארטפונים', 'מכשירים למבוגרים'] },
     watches:     { name: 'שעונים חכמים', icon: 'i-watch', img: 'img/cat-watches.webp', desc: 'שעונים חכמים וצמידי כושר שמתחברים לטלפון.', subs: ['שעונים חכמים', 'צמידי כושר'] },
-    accessories: { name: 'אביזרים', icon: 'i-plug', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב', 'מעמדים וצילום'] },
+    accessories: { name: 'אביזרים', icon: 'i-plug', img: 'img/cat-accessories.webp', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב', 'מעמדים וצילום'] },
     storage:     { name: 'אחסון נתונים', icon: 'i-usb', img: 'img/cat-storage.webp', desc: 'כרטיסי זיכרון, דיסק און קי, קוראי כרטיסים ומתאמים לכל מכשיר.', subs: ['כרטיסי זיכרון', 'דיסק און קי', 'קוראי כרטיסים ומתאמים'] },
     refurbished: { name: 'משומשים ומחודשים', icon: 'i-recycle', desc: 'מכשירים שנבדקו בחנות, עם אחריות. איכות במחיר נמוך יותר.', subs: ['אייפון מחודש', 'סמסונג מחודש'] },
     sim:         { name: 'סים וקווים', icon: 'i-sim', desc: 'כרטיסי סים לכל המכשירים, וניוד קווים בקלות ובלי כאב ראש.', subs: ['כרטיסי סים', 'ניוד קווים'] },
-    deals:       { name: 'מבצעים', icon: 'i-bolt', desc: 'כל המוצרים במחיר מבצע, לזמן מוגבל.', subs: [] }
+    deals:       { name: 'מבצעים', icon: 'i-bolt', img: 'img/cat-deals.webp', desc: 'כל המוצרים במחיר מבצע, לזמן מוגבל.', subs: [] }
   };
   var CAT_ORDER = ['kosher', 'supported', 'hadran', 'headphones', 'watches', 'iphone', 'phones', 'accessories', 'storage'];
   /* קטגוריות שהוסתרו בינתיים (אפשר להחזיר אחר כך): מחשבים וטאבלטים, משומשים ומחודשים, סים וקווים */
@@ -412,7 +412,7 @@
 
   function header(active) {
     /* שורת העיגולים של הקטגוריות – במקום תפריט טקסט */
-    var round = navItems().concat([['deals', 'מבצעים', 'i-bolt']]).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
+    var round = navItems().concat([['deals', 'מבצעים', 'i-bolt', 'img/cat-deals.webp']]).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
     return SPRITE +
       '<a class="skip" href="#main">דלג לתוכן הראשי</a>' +
       '<div class="topbar" role="region" aria-label="משלוחים ויצירת קשר"><div class="wrap"><span class="hide-sm">איסוף עצמי חינם מהחנות · הרצל 36, אשקלון</span><span>🚚 משלוח חינם בהזמנה מעל 500 ₪ · <a href="tel:0507779355">050-777-9355</a></span></div></div>' +
@@ -659,6 +659,8 @@
         '<span class="cp">' + (itemPriced(x) ? nis(x.p * (x.qty || 1), true) : '<span class="nis tbd">לבירור מחיר</span>') + '</span>' +
         '<button class="cart-rm" type="button" data-rm="' + i + '" aria-label="הסרת ' + esc(x.n) + ' מהסל">✕</button></li>';
     }).join('') + '</ul>' +
+      (function () { var pt = items.reduce(function (s, x) { return s + (itemPriced(x) ? x.p * (x.qty || 1) : 0); }, 0), left = 500 - pt, pc = Math.max(4, Math.min(100, Math.round(pt / 5)));
+        if (!pt) return ''; return '<div class="ship-bar' + (left <= 0 ? ' ok' : '') + '"><p>' + (left <= 0 ? '🎉 יש לכם משלוח חינם עד הבית!' : '🚚 עוד <b>' + nis(left, true) + '</b> ומקבלים משלוח חינם עד הבית') + '</p><div class="sb-track" aria-hidden="true"><i style="width:' + (left <= 0 ? 100 : pc) + '%"></i></div></div>'; })() +
       (allPriced ? '<p class="cart-total">סה״כ: <b>' + nis(total, true) + '</b></p>' : '<p class="cart-note">את המחיר הסופי נאשר איתכם בוואטסאפ לפני התשלום.</p>') +
       '<div class="cart-form"><label for="cartName">שם</label><input id="cartName" type="text" autocomplete="name">' +
       '<fieldset><legend>איך לקבל את ההזמנה?</legend><label><input type="radio" name="cartShip" value="איסוף עצמי מהחנות" checked> איסוף עצמי מהחנות (חינם)</label><label><input type="radio" name="cartShip" value="משלוח עד הבית"> משלוח עד הבית</label></fieldset></div>' +

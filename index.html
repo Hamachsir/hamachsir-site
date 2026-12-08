@@ -31,7 +31,7 @@
 if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){document.documentElement.classList.add('intro');localStorage.setItem(k,now);}}catch(e){}})();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobilePhoneStore", "name": "המכשיר", "alternateName": "המכשיר – הבית לסלולר ומחשבים", "url": "https://hamachshir.net/", "logo": "https://hamachshir.net/img/icons/icon-512.png", "image": "https://hamachshir.net/img/og-image.jpg", "telephone": "+972-50-777-9355", "address": {"@type": "PostalAddress", "streetAddress": "הרצל 36", "addressLocality": "אשקלון", "addressCountry": "IL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Wednesday", "Thursday"], "opens": "10:30", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "10:30", "closes": "15:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "10:30", "closes": "12:30"}], "priceRange": "₪₪", "currenciesAccepted": "ILS", "paymentAccepted": "מזומן, אשראי, ביט, פייבוקס"}</script>
-<link rel="stylesheet" href="style.css?v=20261208g">
+<link rel="stylesheet" href="style.css?v=20261208h">
 </head>
 <body>
 <div class="intro-splash" id="introSplash" aria-hidden="true">
@@ -452,7 +452,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 </button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="site.js?v=20261208g"></script>
+<script src="site.js?v=20261208h"></script>
 <script>
 (function(){
   document.documentElement.setAttribute('data-v', '2');
@@ -460,9 +460,9 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
   /* ---------- קטגוריות ---------- */
   function cu(c, sub){ return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
   var cats = [
-    ['מכשירים כשרים','i-kosher',cu('kosher'),'img/cat-kosher.webp'],['תומכי כשר','i-shield',cu('supported')],['מכשירי הדרן','i-shield',cu('hadran')],['אוזניות','i-head',cu('headphones'),'img/cat-headphones.webp'],
-    ['שעונים חכמים','i-watch',cu('watches'),'img/cat-watches.webp'],['אייפון','i-phone',cu('iphone')],['סמארטפונים','i-phone',cu('phones')],
-    ['אביזרים','i-plug',cu('accessories')],['אחסון נתונים','i-usb',cu('storage'),'img/cat-storage.webp'],['לרכב','i-car',cu('accessories','לרכב')]
+    ['מכשירים כשרים','i-kosher',cu('kosher'),'img/cat-kosher.webp'],['תומכי כשר','i-shield',cu('supported'),'img/cat-supported.webp'],['מכשירי הדרן','i-shield',cu('hadran'),'img/cat-hadran.webp'],['אוזניות','i-head',cu('headphones'),'img/cat-headphones.webp'],
+    ['שעונים חכמים','i-watch',cu('watches'),'img/cat-watches.webp'],['אייפון','i-phone',cu('iphone'),'img/cat-iphone.webp'],['סמארטפונים','i-phone',cu('phones'),'img/cat-phones.webp'],
+    ['אביזרים','i-plug',cu('accessories'),'img/cat-accessories.webp'],['אחסון נתונים','i-usb',cu('storage'),'img/cat-storage.webp'],['לרכב','i-car',cu('accessories','לרכב'),'img/cat-car.webp'],['מבצעים','i-bolt',cu('deals'),'img/cat-deals.webp']
   ];
   var nav = [['מכשירים כשרים',cu('kosher')],['תומכי כשר',cu('supported')],['מכשירי הדרן',cu('hadran')],['אוזניות',cu('headphones')],['שעונים חכמים',cu('watches')],['אייפון',cu('iphone')],['אביזרים',cu('accessories')],['אחסון נתונים',cu('storage')],['תיקונים','#repair'],['מבצעים',cu('deals')]];
   (document.getElementById('navList')||{}).innerHTML = nav.map(function(n){ return '<li><a href="'+n[1]+'"'+(n[0]==='מבצעים'?' class="hl"':'')+'>'+n[0]+'</a></li>'; }).join('');
@@ -621,11 +621,35 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
     var el = document.getElementById('introSplash'), root = document.documentElement;
     if (!el) return;
     if (!root.classList.contains('intro')) { el.remove(); return; }
-    var done = false;
+    var done = false, played = false, ac = null;
+    /* צליל פתיחה עדין: נוצר בדפדפן (בלי קובץ), שני צלילי פעמון רכים.
+       דפדפנים לא מרשים צליל לפני שהגולש נוגע בדף, ולכן אם נחסם – הצליל מתנגן בנגיעה הראשונה בפתיח */
+    function chime(){
+      if (played) return;
+      try {
+        var A = window.AudioContext || window.webkitAudioContext; if (!A) return;
+        ac = ac || new A();
+        if (ac.state === 'suspended') { ac.resume(); if (ac.state === 'suspended') return; }
+        played = true;
+        var now = ac.currentTime, out = ac.createGain(); out.gain.value = 0.16; out.connect(ac.destination);
+        [[659.25, 0], [987.77, 0.16], [1318.5, 0.32]].forEach(function(n){
+          [1, 2.01].forEach(function(h, i){
+            var o = ac.createOscillator(), g = ac.createGain();
+            o.type = 'sine'; o.frequency.value = n[0] * h;
+            g.gain.setValueAtTime(0.0001, now + n[1]);
+            g.gain.exponentialRampToValueAtTime(i ? 0.12 : 0.5, now + n[1] + 0.02);
+            g.gain.exponentialRampToValueAtTime(0.0001, now + n[1] + 1.4);
+            o.connect(g); g.connect(out); o.start(now + n[1]); o.stop(now + n[1] + 1.5);
+          });
+        });
+      } catch (e) {}
+    }
     function close(){ if (done) return; done = true; el.classList.add('out'); setTimeout(function(){ root.classList.remove('intro'); el.remove(); }, 650); }
-    el.addEventListener('click', close);
-    addEventListener('keydown', close, { once: true });
-    setTimeout(close, 1900);
+    el.addEventListener('pointerdown', chime);
+    el.addEventListener('click', function(){ chime(); setTimeout(close, played ? 450 : 0); });
+    addEventListener('keydown', function(){ chime(); close(); }, { once: true });
+    chime();
+    setTimeout(close, 2200);
   })();
 
   /* ---------- אנימציה עדינה כשגוללים: הבלוקים עולים פנימה, והמספרים סופרים ---------- */
