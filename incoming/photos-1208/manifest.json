@@ -1,0 +1,520 @@
+{
+ "001": {
+  "file": "001.jpg",
+  "source": "https://www.apple.com/shop/buy-iphone/iphone-17-pro",
+  "match": "exact"
+ },
+ "002": {
+  "file": "002.jpg",
+  "source": "https://www.apple.com/shop/buy-iphone/iphone-17-pro",
+  "match": "exact"
+ },
+ "003": {
+  "file": "003.jpg",
+  "source": "https://www.apple.com/shop/buy-iphone/iphone-17",
+  "match": "exact"
+ },
+ "004": {
+  "file": "004.jpg",
+  "source": "https://www.apple.com/shop/buy-iphone/iphone-air",
+  "match": "exact"
+ },
+ "005": {
+  "file": "005.jpg",
+  "source": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-finish-select-202409-6-3inch-deserttitanium",
+  "match": "exact"
+ },
+ "006": {
+  "file": "006.jpg",
+  "source": "https://www.apple.com/shop/buy-iphone/iphone-16",
+  "match": "exact"
+ },
+ "007": {
+  "file": "007.jpg",
+  "source": "https://www.apple.com/shop/buy-iphone/iphone-16",
+  "match": "exact"
+ },
+ "008": {
+  "file": "008.jpg",
+  "source": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16e-white-select-202502",
+  "match": "exact"
+ },
+ "009": {
+  "file": "009.jpg",
+  "source": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-15-black-select-202309",
+  "match": "exact"
+ },
+ "010": {
+  "file": "010.jpg",
+  "source": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-14-midnight-select-202209",
+  "match": "exact"
+ },
+ "011": {
+  "file": "011.jpg",
+  "source": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-128gb-sm-a366bzkaats/",
+  "match": "exact"
+ },
+ "012": {
+  "file": "012.jpg",
+  "source": "https://www.samsung.com/au/watches/galaxy-watch/galaxy-watch8-40mm-graphite-bluetooth-sm-l320ndaaxsa/",
+  "match": "exact"
+ },
+ "013": {
+  "file": "013.jpg",
+  "source": "https://www.samsung.com/ae/watches/galaxy-watch/galaxy-watch7-44mm-green-bluetooth-sm-l310nzgamea/",
+  "match": "exact"
+ },
+ "014": {
+  "file": "014.jpg",
+  "source": "https://www.apple.com/shop/buy-watch/apple-watch-se",
+  "match": "exact"
+ },
+ "015": {
+  "file": "015.jpg",
+  "source": "https://www.mi.com/global/product/xiaomi-smart-band-9/",
+  "match": "exact"
+ },
+ "016": {
+  "file": "016.jpg",
+  "source": "https://www.anker.com/eu-en/products/a2058",
+  "match": "exact",
+  "note": "Anker 312 Charger (Ace, 25W), EU plug; shop item model not specified"
+ },
+ "017": {
+  "file": "017.jpg",
+  "source": "https://www.anker.com/eu-en/products/a2637",
+  "match": "exact",
+  "note": "Anker 511 Nano Pro 20W, EU plug; model not specified in list; image only 447px wide source"
+ },
+ "018": {
+  "file": "018.jpg",
+  "source": "https://www.anker.com/products/a8752",
+  "match": "exact",
+  "note": "Anker nylon USB-C to USB-C 60W; model not specified in list"
+ },
+ "019": {
+  "file": "019.jpg",
+  "source": "https://www.anker.com/products/a8623",
+  "match": "exact",
+  "note": "Anker 331 USB-C to Lightning; model not specified in list"
+ },
+ "020": {
+  "file": "020.jpg",
+  "source": "https://www.anker.com/products/a1229",
+  "match": "exact",
+  "note": "Anker 313 PowerCore 10K; model not specified in list"
+ },
+ "021": {
+  "file": "021.jpg",
+  "source": "https://www.anker.com/eu-en/products/a1268",
+  "match": "exact",
+  "note": "Anker 325 PowerCore 20K; model not specified in list"
+ },
+ "026": {
+  "file": "026.jpg",
+  "source": "https://mm.jbl.com/bluetooth-portables/GO-4.html",
+  "match": "exact",
+  "note": "JBL Go 4 black"
+ },
+ "027": {
+  "file": "027.jpg",
+  "source": "https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-ultra-uhs-i-microsd",
+  "match": "exact",
+  "note": "SanDisk Ultra microSDXC 128GB"
+ },
+ "028": {
+  "file": "028.jpg",
+  "source": "https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-ultra-uhs-i-microsd",
+  "match": "exact",
+  "note": "SanDisk Ultra microSDXC 64GB"
+ },
+ "029": {
+  "file": "029.jpg",
+  "source": "https://www.sandisk.com/products/usb-flash-drives/sandisk-ultra-flair-usb-3-0",
+  "match": "exact",
+  "note": "SanDisk Ultra Flair USB 3.0 (no capacity on image); shop model not specified"
+ },
+ "031": {
+  "file": "031.jpg",
+  "source": "https://www.anker.com/eu-en/products/a2229",
+  "match": "exact",
+  "note": "Anker PowerDrive Speed+ 2 (USB-C + USB-A); model not specified in list"
+ },
+ "032": {
+  "file": "032.jpg",
+  "source": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a16-black-128gb-sm-a165fzkaats/",
+  "match": "exact"
+ },
+ "033": {
+  "file": "033.jpg",
+  "source": "https://www.samsung.com/au/smartphones/galaxy-a/galaxy-a26-5g-black-128gb-sm-a266bzkdxsa/",
+  "match": "exact"
+ },
+ "034": {
+  "file": "034.jpg",
+  "source": "https://www.mi.com/global/product/redmi-note-14/",
+  "match": "exact"
+ },
+ "035": {
+  "file": "035.jpg",
+  "source": "https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-ultra-uhs-i-microsd",
+  "match": "exact",
+  "note": "SanDisk Ultra microSDXC 256GB"
+ },
+ "036": {
+  "file": "036.jpg",
+  "source": "https://www.sandisk.com/products/memory-cards/microsd-cards/sandisk-ultra-uhs-i-microsd",
+  "match": "exact",
+  "note": "SanDisk Ultra microSDHC 32GB"
+ },
+ "037": {
+  "file": "037.jpg",
+  "source": "https://www.sandisk.com/products/usb-flash-drives/sandisk-ultra-flair-usb-3-0",
+  "match": "exact",
+  "note": "SanDisk Ultra Flair USB 3.0 (no capacity on image); shop model not specified"
+ },
+ "038": {
+  "file": "038.jpg",
+  "source": "https://www.sandisk.com/products/usb-flash-drives/sandisk-ultra-flair-usb-3-0",
+  "match": "exact",
+  "note": "SanDisk Ultra Flair USB 3.0 (no capacity on image); shop model not specified"
+ },
+ "047": {
+  "file": "047.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260453_0505202615260830943.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il), small source image"
+ },
+ "048": {
+  "file": "048.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260569_1607202611340431240.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "050": {
+  "file": "050.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260645_2909202611085831512.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il), left box front cropped"
+ },
+ "051": {
+  "file": "051.jpg",
+  "source": "https://mm.jbl.com/in-ear-headphones/TUNE235BT.html",
+  "match": "exact",
+  "note": "black"
+ },
+ "053": {
+  "file": "053.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260617_2008202611145431348.jpg",
+  "match": "generic",
+  "note": "supplier photo (mobile-plus.co.il), shows several colours on grey display"
+ },
+ "054": {
+  "file": "054.jpg",
+  "source": "https://www.jbl.com/TUNE680NC.html",
+  "match": "exact",
+  "note": "white"
+ },
+ "055": {
+  "file": "055.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/259579_02022025155131.jpg",
+  "match": "generic",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "056": {
+  "file": "056.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260583_2207202614320831260.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il), small source image"
+ },
+ "057": {
+  "file": "057.jpg",
+  "source": "https://www.samsung.com/sg/mobile-accessories/samsung-type-c-earphones-white-eo-ic100bwegww/",
+  "match": "exact"
+ },
+ "058": {
+  "file": "058.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/259893_0806202513315528293.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "061": {
+  "file": "061.jpg",
+  "source": "https://www.samsung.com/ca/mobile-accessories/cable-2016-power-ep-dg930ibegca/",
+  "match": "same model other color",
+  "note": "Samsung EP-DG930 USB-A to USB-C, shown in black"
+ },
+ "062": {
+  "file": "062.jpg",
+  "source": "https://www.samsung.com/ae/mobile-accessories/usb-c-to-usb-c-cable-1m-white-ep-da705bwegww/",
+  "match": "exact"
+ },
+ "063": {
+  "file": "063.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260699_1410202612344031749.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "064": {
+  "file": "064.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260700_1410202613090731760.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "067": {
+  "file": "067.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260710_1510202613492631794.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "068": {
+  "file": "068.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260714_1611202613583032043.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "069": {
+  "file": "069.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260730_2211202609520732113.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "070": {
+  "file": "070.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/247506_13032024121443.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "071": {
+  "file": "071.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/259442_27022025094810.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "072": {
+  "file": "072.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/259443_27022025094855.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "073": {
+  "file": "073.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/259652_01032025102553.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il), left box front cropped"
+ },
+ "074": {
+  "file": "074.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260110_2608202512295929075.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "076": {
+  "file": "076.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260698_1111202610363932018.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "079": {
+  "file": "079.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260530_2406202611294231158.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "080": {
+  "file": "080.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260525_2406202611395131159.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "081": {
+  "file": "081.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260526_2406202611411231160.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "082": {
+  "file": "082.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260527_2406202611415431161.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "086": {
+  "file": "086.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260497_1705202612475431021.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "087": {
+  "file": "087.jpg",
+  "source": "https://www.apple.com/fr/shop/product/mgtu4zm/a/adaptateur-secteur-dynamique-40-w-avec-puissance-maximale-de-60-w",
+  "match": "exact"
+ },
+ "088": {
+  "file": "088.jpg",
+  "source": "https://www.samsung.com/au/mobile-accessories/45w-power-adapter-white-ep-t4511xwegau/",
+  "match": "exact",
+  "note": "front view (plug not visible); Samsung 45W EP-T4511 white with cable"
+ },
+ "089": {
+  "file": "089.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/258567_30012025111915.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "090": {
+  "file": "090.jpg",
+  "source": "https://www.samsung.com/levant/mobile-accessories/60w-power-adapter-black-2pin-ep-t6010nbegww/",
+  "match": "exact"
+ },
+ "092": {
+  "file": "092.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260538_1507202613175831238.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "093": {
+  "file": "093.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260539_1507202613491731239.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "094": {
+  "file": "094.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/257486_02032025144740.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "098": {
+  "file": "098.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260338_2503202613384630565.jpg",
+  "match": "generic",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "099": {
+  "file": "099.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260339_2503202614032030566.jpg",
+  "match": "generic",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "101": {
+  "file": "101.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/258047_211020231439011.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "102": {
+  "file": "102.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/259038_04092024214707.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "103": {
+  "file": "103.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/254913_2704202614314620597.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "104": {
+  "file": "104.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/259660_01032025110033.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il), left box front cropped"
+ },
+ "105": {
+  "file": "105.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260672_2311202610105432134.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "107": {
+  "file": "107.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260749_2010202616431431877.jpg",
+  "match": "exact",
+  "note": "retail box front, cropped from supplier (mobile-plus.co.il) photo; model number visible on box"
+ },
+ "108": {
+  "file": "108.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260306_1502202614095930379.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "109": {
+  "file": "109.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260125_2509202513153929773.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "112": {
+  "file": "112.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260661_3009202616283331647.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "113": {
+  "file": "113.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/251345_09082024075327.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "115": {
+  "file": "115.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/258945_09082024081126.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "116": {
+  "file": "116.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260347_2503202612244730552.jpg",
+  "match": "generic",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "117": {
+  "file": "117.jpg",
+  "source": "https://www.jbl.com/WIND3-.html",
+  "match": "exact",
+  "note": "grey, shown without handlebar mount"
+ },
+ "118": {
+  "file": "118.jpg",
+  "source": "https://www.mobile-plus.co.il/images/itempics/260126_2509202513205529777.jpg",
+  "match": "exact",
+  "note": "supplier photo (mobile-plus.co.il)"
+ },
+ "skipped": {
+  "022": "generic item: no clean logo-free photo found in time",
+  "023": "generic item: no clean logo-free photo found in time",
+  "024": "generic item: no clean logo-free photo found in time",
+  "025": "generic item: no clean logo-free photo found in time",
+  "030": "generic item: no clean logo-free photo found in time",
+  "039": "generic item: no clean logo-free photo found in time",
+  "040": "generic item: no clean logo-free photo found in time",
+  "041": "generic item: no clean logo-free photo found in time",
+  "042": "generic item: no clean logo-free photo found in time",
+  "043": "generic item: no clean logo-free photo found in time",
+  "044": "generic item: no clean logo-free photo found in time",
+  "045": "supplier page has no photo",
+  "046": "supplier page has no photo",
+  "049": "supplier page has no photo",
+  "052": "only supplier image is a collage (box + colour row)",
+  "059": "supplier page has no photo",
+  "060": "model E1200/E1050 unclear; not sure of exact model",
+  "065": "supplier page has no photo",
+  "066": "supplier page has no photo",
+  "075": "generic item: no clean logo-free photo found in time",
+  "077": "generic item: no clean logo-free photo found in time",
+  "078": "supplier page has no photo",
+  "083": "supplier page has no photo",
+  "084": "supplier page has no photo",
+  "085": "supplier page has no photo",
+  "091": "supplier page has no photo",
+  "095": "supplier page has no photo",
+  "096": "supplier page has no photo",
+  "097": "supplier page has no photo",
+  "100": "supplier page has no photo",
+  "106": "supplier image shows 3 units with another brand mark",
+  "110": "only lifestyle image with 4 colours (not plain)",
+  "111": "only lifestyle collage of 4 colours (not plain)",
+  "114": "supplier image has a MOBILE+ watermark"
+ }
+}
