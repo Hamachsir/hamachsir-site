@@ -12,18 +12,18 @@
 <meta property="og:site_name" content="המכשיר">
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="מוצר – המכשיר">
-<meta property="og:description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. ייעוץ אישי, אחריות ותיקונים באותו יום.">
+<meta property="og:description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. ייעוץ אישי, אחריות ומעבדת תיקונים בחנות.">
 <meta property="og:image" content="https://hamachshir.net/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <title>מוצר – המכשיר</title>
-<meta name="description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. ייעוץ אישי, אחריות ותיקונים באותו יום.">
+<meta name="description" content="מכשירים כשרים, סמארטפונים, אוזניות, שעונים ואביזרים בחנות המכשיר, הרצל 36 אשקלון. ייעוץ אישי, אחריות ומעבדת תיקונים בחנות.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261208i">
+<link rel="stylesheet" href="style.css?v=20261208j">
 </head>
 <body>
 <div id="site-header"></div>
@@ -52,6 +52,12 @@
           <span class="save" id="pSave" hidden></span>
           <span class="note" id="pNote"></span>
         </div>
+        <div class="inst-calc" id="instCalc" hidden>
+          <label for="instN">מחשבון תשלומים</label>
+          <select id="instN"><option value="1">תשלום אחד</option><option value="2">2 תשלומים</option><option value="3">3 תשלומים</option><option value="4">4 תשלומים</option><option value="5">5 תשלומים</option><option value="6">6 תשלומים</option><option value="7">7 תשלומים</option><option value="8">8 תשלומים</option><option value="9">9 תשלומים</option><option value="10">10 תשלומים</option><option value="11">11 תשלומים</option><option value="12" selected>12 תשלומים</option></select>
+          <output id="instOut" for="instN" aria-live="polite"></output>
+          <small>בתשלומים מתווספת ריבית של 1% לכל תשלום (למשל 12 תשלומים = 12%).</small>
+        </div>
         <div class="stock" id="pStock"><span class="dot"></span><span id="pStockTxt"></span></div>
         <p class="proof"><a href="index.html#reviews"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 בגוגל · לקוחות ממליצים</a><span>🏪 איסוף עצמי חינם</span></p>
         <div class="gift" id="pGift" hidden></div>
@@ -76,8 +82,8 @@
 
         <ul class="perks">
           <li><span class="ic"><svg class="i"><use href="#i-store"/></svg></span><div><b>איסוף עצמי חינם</b>מהחנות, הרצל 36</div></li>
-          <li><span class="ic"><svg class="i"><use href="#i-truck"/></svg></span><div><b>משלוח באותו יום</b>באשקלון והסביבה</div></li>
-          <li><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><div><b>אחריות</b><span id="warrantyTxt">אחריות יבואן</span></div></li>
+          <li><span class="ic"><svg class="i"><use href="#i-truck"/></svg></span><div><b>משלוח עד 3 ימי עסקים</b>באשקלון והסביבה</div></li>
+          <li><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><div><b>אחריות</b><span id="warrantyTxt">לפי המוצר</span></div></li>
           <li><span class="ic"><svg class="i"><use href="#i-card"/></svg></span><div><b>תשלום נוח</b>מזומן, אשראי, ביט</div></li>
         </ul>
       </div>
@@ -87,8 +93,8 @@
     <div class="pd-sections">
       <details open><summary>תיאור המוצר</summary><div class="in" id="pDesc"></div></details>
       <details open><summary>מפרט טכני</summary><div class="in"><table class="spec" id="specTable"></table><p class="src" id="specSrc"></p></div></details>
-      <details><summary>משלוח ואיסוף</summary><div class="in"><p>איסוף עצמי מהחנות בהרצל 36, אשקלון – חינם.</p><p>משלוח עד הבית באשקלון והסביבה – 50 ₪. המשלוח מגיע בדרך כלל באותו יום.</p></div></details>
-      <details><summary>תשלום</summary><div class="in"><p>אפשר לשלם במזומן או באשראי בחנות, בביט, בפייבוקס, או באשראי בטלפון.</p><p>על מכשירים אפשר לשלם בתשלומים. מספר התשלומים לפי המכשיר, ונשמח לפרט בחנות או בוואטסאפ.</p></div></details>
+      <details><summary>משלוח ואיסוף</summary><div class="in"><p>איסוף עצמי מהחנות בהרצל 36, אשקלון – חינם.</p><p>משלוח עד הבית באשקלון והסביבה – 50 ₪. המשלוח מגיע תוך עד 3 ימי עסקים.</p></div></details>
+      <details><summary>תשלום</summary><div class="in"><p>אפשר לשלם במזומן או באשראי בחנות, בביט, בפייבוקס, או באשראי בטלפון.</p><p>אפשר לשלם בתשלומים על כל סכום, עד 12 תשלומים, בתוספת ריבית של 1% לכל תשלום (למשל 12 תשלומים = 12%). נשמח לפרט בחנות או בוואטסאפ.</p></div></details>
       <details><summary>אחריות והחזרות</summary><div class="in"><p id="warrantyLong"></p><p>ביטול עסקה והחזרות לפי חוק הגנת הצרכן. הפרטים המלאים בדף "ביטול עסקה והחזרות".</p></div></details>
     </div>
 
@@ -123,7 +129,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261208i"></script>
+<script src="site.js?v=20261208j"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -167,14 +173,17 @@
 
   /* ---------- תוספות לפי סוג המוצר ---------- */
   var ADDONS = isKosher ? [
-      ['sim', 'כרטיס סים כשר', 'מוכן לשימוש מיד', 25],
-      ['case', 'כיסוי למכשיר', 'שומר על המכשיר מנפילות ושריטות', 29],
-      ['charger', 'מטען נוסף', 'לבית, לעבודה או לרכב', 39]]
+      ['sim', 'כרטיס סים ריק, מחובר למכשיר', 'בלי חבילה. את החבילה בוחרים בנפרד', 20],
+      ['case', 'כיסוי למכשיר', 'שומר על המכשיר מנפילות ושריטות', 30],
+      ['cable', 'כבל טעינה נוסף', '', 30],
+      ['charger', 'ראש טעינה', 'לבית או לעבודה', 40]]
     : isPhone ? [
-      ['glass', 'מגן זכוכית מלא', 'כולל הדבקה בחנות', 29],
-      ['case', 'כיסוי סיליקון מתאים', 'במגוון צבעים', 39],
-      ['charger', 'מטען מהיר', 'טעינה מהירה ובטוחה', 59],
-      ['transfer', 'העברת נתונים מהמכשיר הישן', 'אנשי קשר, תמונות וואטסאפ', 0]]
+      ['glass', 'מגן זכוכית', '', 30],
+      ['case', 'כיסוי רגיל', '', 30],
+      ['silicone', 'כיסוי סיליקון', '', 80],
+      ['cable', 'כבל טעינה נוסף', '', 30],
+      ['charger', 'ראש טעינה פשוט', '', 40],
+      ['fast', 'ראש טעינה מהיר', 'טעינה מהירה ובטוחה', 80]]
     : p.c === 'computers' && p.t === 'laptop' ? [
       ['bag', 'תיק ללפטופ', 'מרופד ועמיד', 79], ['mouse', 'עכבר אלחוטי', '', 49], ['setup', 'התקנה והגדרה ראשונית', 'בחנות', 0]]
     : [];
@@ -219,10 +228,10 @@
   var pitch = d.pitch || (p.stLabel ? [p.stLabel + ': ' + p.st.map(function (s, i) { return s + ' ב־₪' + (p.p + stDelta(i)); }).join(' או '), 'טעינה מהירה ויציבה', 'מתאים לרוב המטענים'] : p.st.length ? ['נפח זיכרון לבחירה: ' + p.st.join(' / '), 'אחריות מלאה', 'אפשר להוסיף סינון כבר בהזמנה'] : ['מוצר מקורי', 'אחריות מלאה', 'איסוף מהחנות כבר היום']);
   document.getElementById('pPitch').innerHTML = pitch.map(function (t) { return '<li>' + H.esc(t) + '</li>'; }).join('');
 
-  var warranty = d.warranty || (p.c === 'refurbished' ? 'אחריות החנות למכשיר מחודש (התקופה תעודכן)' : 'אחריות יבואן רשמי');
-  document.getElementById('warrantyTxt').textContent = d.warranty || (p.c === 'refurbished' ? 'אחריות החנות' : 'אחריות יבואן');
+  var warranty = d.warranty || (p.c === 'refurbished' ? 'אחריות החנות למכשיר מחודש' : 'אחריות לפי המוצר, נפרט לפני התשלום');
+  document.getElementById('warrantyTxt').textContent = d.warranty || (p.c === 'refurbished' ? 'אחריות החנות' : 'לפי המוצר');
   if (d.gift) { var gEl = document.getElementById('pGift'); gEl.hidden = false; gEl.innerHTML = '🎁 <b>מתנה עם המכשיר:</b> ' + H.esc(d.gift); }
-  document.getElementById('warrantyLong').textContent = warranty + '. בכל תקלה אפשר לפנות לחנות, ואנחנו נדאג לטפל או להעביר למעבדת היבואן.';
+  document.getElementById('warrantyLong').textContent = warranty + '. בכל תקלה אפשר לפנות לחנות, ואנחנו נדאג לטפל או להעביר למעבדה המתאימה.';
   document.getElementById('pDesc').innerHTML = '<p>' + H.esc(d.desc || ('מוצר איכותי מבית ' + p.b + ', זמין בחנות המכשיר באשקלון. נשמח לייעץ ולעזור בבחירה.')) + '</p>';
   if (isKosher) document.getElementById('kosherBox').hidden = false;
 
@@ -296,7 +305,7 @@
     document.getElementById('optAddons').hidden = false;
     if (isKosher) document.getElementById('addonsTitle').textContent = 'תוספות ושירותים';
     document.getElementById('addons').innerHTML = ADDONS.map(function (a) {
-      return '<label><input type="checkbox" value="' + a[0] + '"><span class="t"><b>' + a[1] + '</b>' + (a[2] ? '<small>' + a[2] + '</small>' : '') + '</span><span class="p' + (a[3] ? '' : ' free') + '">' + (a[3] ? (H.PRICE_TBD ? 'לבירור מחיר' : '+' + H.nis(a[3])) : 'חינם') + '</span></label>';
+      return '<label><input type="checkbox" value="' + a[0] + '"><span class="t"><b>' + a[1] + '</b>' + (a[2] ? '<small>' + a[2] + '</small>' : '') + '</span><span class="p' + (a[3] ? '' : ' free') + '">' + (a[3] ? '+' + H.nis(a[3], true) : 'חינם') + '</span></label>';
     }).join('');
   }
 
@@ -325,14 +334,27 @@
     if (S.qty > 1) notes.push(S.qty + ' יחידות × ' + H.nis(u));
     if (FILTERS && (S.filter === 'hadran' || S.filter === 'netspark')) notes.push('+ תשלום חודשי על הסינון');
     if (H.PRICE_TBD) notes.push('את המחיר הסופי נאשר איתכם לפני התשלום');
-    else if (p.p >= 500) notes.push('אפשר לשלם בתשלומים');
+    else notes.push('אפשר לשלם בתשלומים');
     document.getElementById('pNote').innerHTML = notes.join(' · ');
     document.getElementById('pNote').hidden = !notes.length;
+    instCalc(tot);
     document.getElementById('sPrice').innerHTML = H.nis(tot) + '<small>' + H.esc(optsText().slice(0, 2).join(' · ') || p.n) + '</small>';
     document.getElementById('colorName').textContent = colors ? colors[S.color][0] : '';
     document.getElementById('qVal').textContent = S.qty;
     drawGallery();
   }
+
+  /* מחשבון תשלומים: 1% ריבית לכל תשלום (12 תשלומים = 12%) */
+  var lastTot = 0;
+  function instCalc(tot) {
+    lastTot = tot; var box = document.getElementById('instCalc');
+    if (H.PRICE_TBD || !(tot > 0)) { box.hidden = true; return; }
+    box.hidden = false;
+    var n = +document.getElementById('instN').value, all = n > 1 ? tot * (1 + n / 100) : tot, per = all / n;
+    var f = function (x) { return '₪' + (Math.round(x * 100) / 100).toLocaleString('en-US', { maximumFractionDigits: 2 }); };
+    document.getElementById('instOut').innerHTML = n > 1 ? '<b>' + n + ' × ' + f(per) + '</b> · סה״כ ' + f(all) + ' (כולל ריבית ' + n + '%)' : '<b>' + f(all) + '</b> בתשלום אחד, בלי ריבית';
+  }
+  document.getElementById('instN').addEventListener('change', function () { instCalc(lastTot); });
 
   /* ---------- אירועים ---------- */
   document.getElementById('swatches').addEventListener('click', function (e) { var b = e.target.closest('[data-color]'); if (!b) return; S.color = +b.dataset.color; S.img = 0; [].forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', x === b); }); update(); });

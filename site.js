@@ -9,7 +9,7 @@
   var CATS = {
     iphone:      { name: 'אייפון', icon: 'i-phone', img: 'img/cat-iphone.webp', desc: 'כל דגמי האייפון החדשים, עם אפשרות להוסיף סינון כבר בהזמנה.', subs: ['אייפון 17', 'אייפון 16', 'אייפון 15 ומטה'] },
     samsung:     { name: 'סמסונג', icon: 'i-phone', desc: 'סמארטפונים של סמסונג לכל תקציב: סדרת S, סדרת A והמתקפלים.', subs: ['Galaxy S', 'Galaxy A', 'Galaxy Z מתקפלים'] },
-    kosher:      { name: 'מכשירים כשרים', icon: 'i-kosher', img: 'img/cat-kosher.webp', desc: 'מכשירים כשרים של ועדת הרבנים, דור 4: QLYX ו-Escolls. אחריות 12 חודש ומגנים מתנה.', subs: ['QLYX', 'Escolls'] },
+    kosher:      { name: 'מכשירים כשרים', icon: 'i-kosher', img: 'img/cat-kosher.webp', desc: 'מכשירים כשרים של ועדת הרבנים, דור 4: QLYX ו-Escolls. אחריות 12 חודש.', subs: ['QLYX', 'Escolls'] },
     supported:   { name: 'מכשירים תומכי כשר', short: 'תומכי כשר', icon: 'i-shield', img: 'img/cat-supported.webp', desc: 'מכשירים שעובדים עם סים כשר וגם עם סים רגיל: נוקיה ושיאומי קין.', subs: ['נוקיה', 'שיאומי'] },
     hadran:      { name: 'מכשירי הדרן', icon: 'i-shield', img: 'img/cat-hadran.webp', desc: 'סמארטפונים עם סינון הדרן מותקן, מוכנים לשימוש. התקנה והגדרה בחנות.', subs: ['סמסונג', 'שיאומי', 'אייפון'] },
     headphones:  { name: 'אוזניות', icon: 'i-head', img: 'img/cat-headphones.webp', desc: 'אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.', subs: ['אלחוטיות', 'חוטיות', 'אוזניות קשת'] },
@@ -122,7 +122,7 @@
   function K(s, b, n, p, colors, feats, gift, warranty, x) {
     x = x || {};
     x.tag = ['kosher', 'כשר'];
-    x.d = { features: feats, pitch: feats.slice(0, 3), colors: colors.length ? colors.map(function (c) { return [c, COL[c] || '#1b1f27']; }) : null, gift: gift, warranty: warranty, src: 'המפרט לפי מידע שפורסם על הדגם. מומלץ לוודא מול החנות.', photos: x.photos || null, extra: x.extra || null };
+    x.d = { features: feats, pitch: feats.slice(0, 3), colors: colors.length ? colors.map(function (c) { return [c, COL[c] || '#1b1f27']; }) : null, gift: '', warranty: warranty, src: 'המפרט לפי מידע שפורסם על הדגם. מומלץ לוודא מול החנות.', photos: x.photos || null, extra: x.extra || null };
     P('kosher', s, b, n, 'kosher', p, x);
   }
   var W12 = 'אחריות 12 חודש';
@@ -137,9 +137,9 @@
   for (var ck in COL2) COL[ck] = COL2[ck];
   var NOTE = {
     'נוקיה': 'בלי דפדפן ובלי אינטרנט, דור 4',
-    'שיאומי': 'יבואן רשמי, דור 4',
-    'פיג': 'בקו כשר – שיחות בלבד. בקו רגיל – גם SMS ו-Waze. בלי אינטרנט ובלי התקנת אפליקציות. יבואן רשמי',
-    'יוניהרץ': '2 סימים, יבואן רשמי'
+    'שיאומי': 'דור 4',
+    'פיג': 'בקו כשר – שיחות בלבד. בקו רגיל – גם SMS ו-Waze. בלי אינטרנט ובלי התקנת אפליקציות.',
+    'יוניהרץ': '2 סימים'
   };
   function T(s, b, n, t, p, colors, feats, x) {
     x = x || {};
@@ -376,7 +376,7 @@
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
       '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.d && x.d.features ? keySpecs(x) : st) + dots +
-      '<div class="price">' + price + '</div>' + (x.p >= 500 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn + '</div></article>';
+      '<div class="price">' + price + '</div>' + (x.p > 0 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn + '</div></article>';
   }
 
   /* ---------- כותרת ותחתית ---------- */
