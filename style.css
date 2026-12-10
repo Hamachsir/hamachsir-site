@@ -1139,3 +1139,223 @@ html[data-v="2"] img.real.edge{mix-blend-mode:normal}
 .inst-calc select{font:inherit;padding:6px 8px;border:1px solid #c9d3e6;border-radius:8px;background:#fff}
 .inst-calc output{flex-basis:100%;color:#1d2a44}
 .inst-calc small{flex-basis:100%;color:#5a6378;font-size:.78rem}
+
+/* ==========================================================================
+   זהות 2026-12: פחות "גנרי", יותר חנות אמיתית
+   נייר חם, דיו שחור כמו בלוגו, כחול הלוגו כמבטא, צהוב של תווית מחיר.
+   כותרות ב-Secular One (שלט חנות), טקסט ב-Assistant. בלי צללים ובלי זוהר.
+   ========================================================================== */
+html[data-v="2"]{
+  --bg:#f6f3ee; --bg-alt:#ffffff; --surface:#ffffff; --surface-2:#f1ede6;
+  --text:#16181d; --muted:#585e68; --line:#e2dcd2; --line-soft:#ebe6de;
+  --brand:#0067ba; --btn:#16181d; --btn-hover:#000; --btn-text:#fff;
+  --head-bg:#ffffff; --nav-bg:#ffffff;
+  --sale:#d21f3c; --ok:#11804f; --star:#f2a900;
+  --card-shadow:none; --card-hover:none; --glow:none;
+  --img-bg:#f1eee8; --hero-bg:#ebe5da; --radius:10px;
+  --tag:#ffd23f; --ink:#16181d;
+  --display:"Secular One","Assistant",system-ui,sans-serif;
+}
+html[data-v="2"] body{font-family:"Assistant",system-ui,Arial,sans-serif;font-size:16.5px}
+html[data-v="2"] :focus-visible{outline-color:var(--brand)}
+
+/* כותרות בפונט "שלט" – משקל אחד בלבד, בלי הדגשה מלאכותית */
+html[data-v="2"] .sec-head h2,html[data-v="2"] .slide h2,html[data-v="2"] .tile h3,html[data-v="2"] .repair h2,
+html[data-v="2"] .visit h2,html[data-v="2"] .svc-hero h1,html[data-v="2"] .brand-head h2,html[data-v="2"] .rv-score .num,
+html[data-v="2"] .fcard h3,html[data-v="2"] .store-strip h3,html[data-v="2"] .price .now,html[data-v="2"] .hot-card .from b,
+html[data-v="2"] .page-head h1,html[data-v="2"] .cat-hero h1,html[data-v="2"] .p-info h1,html[data-v="2"] .f-lead-h{
+  font-family:var(--display);font-weight:400;letter-spacing:0}
+html[data-v="2"] .sec-head h2{font-size:clamp(26px,3.2vw,38px);padding-bottom:0;background:none;line-height:1.15}
+html[data-v="2"] .sec-head h2 .dot{display:none}
+html[data-v="2"] .sec-head .sub{font-size:16px}
+html[data-v="2"] .sec-head .more{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--tag)}
+
+/* כפתורים: מלבן עם פינות קטנות, לא "גלולה" */
+html[data-v="2"] .btn{border-radius:8px;font-weight:700;box-shadow:none}
+html[data-v="2"] .btn:hover{box-shadow:none}
+html[data-v="2"] .btn.ghost{border-width:1.5px}
+html[data-v="2"] .badge,html[data-v="2"] .hot-card .tag{border-radius:4px;font-weight:700}
+html[data-v="2"] .badge.kosher{background:var(--ink);border:0}
+html[data-v="2"] .badge.supported{background:var(--brand)}
+
+/* כותרת האתר */
+html[data-v="2"] header.site{backdrop-filter:none;border-bottom:1px solid var(--line)}
+html[data-v="2"] .search input{border-radius:8px;background:var(--bg);border-color:var(--line)}
+html[data-v="2"] .icon-btn{border-radius:8px;border-color:var(--line)}
+html[data-v="2"] .cart-count{background:var(--ink)}
+html[data-v="2"] nav.main a:hover{color:var(--ink);border-bottom-color:var(--tag)}
+
+/* עיגולי מחלקות: בלי צל */
+html[data-v="2"] .cats-round .ic{box-shadow:none;border:1px solid var(--line);background:#fff}
+html[data-v="2"] .cats-round a:hover .ic{box-shadow:none;border-color:var(--ink);transform:none}
+html[data-v="2"] .cats-round a[aria-current="page"] .ic{box-shadow:none}
+
+/* ===== באנר: רקע שטוח, תמונות מוצרים אמיתיות ===== */
+html[data-v="2"] .slider{background:var(--hero-bg);box-shadow:none;border-radius:var(--radius)}
+html[data-v="2"] .slide{color:var(--ink)}
+html[data-v="2"] .slide:nth-child(2){background:#e4e9ee}
+html[data-v="2"] .slide:nth-child(3){background:#ebe5da}
+html[data-v="2"] .slide:nth-child(4){background:#e9e4ec}
+html[data-v="2"] .slide:nth-child(5){background:#e6e9e1}
+html[data-v="2"] .slide .kicker{background:none;border:0;padding:0;color:var(--ink);font-size:15px;font-weight:700;border-radius:0;border-bottom:2px solid var(--ink);padding-bottom:2px}
+html[data-v="2"] .slide h2{font-weight:400;font-size:clamp(34px,4.6vw,60px);line-height:1.08}
+html[data-v="2"] .slide h2 em{color:inherit;text-shadow:none;background:linear-gradient(transparent 58%,var(--tag) 58%,var(--tag) 90%,transparent 90%);padding:0 4px}
+html[data-v="2"] .slide p{color:#3c414a}
+html[data-v="2"] .slide .img{display:flex;align-items:center;justify-content:center;padding:28px 28px 28px 70px}
+html[data-v="2"] .slide .img::after{display:none}
+html[data-v="2"] .slide .img img{width:100%;height:auto;max-height:100%;object-fit:contain}
+html[data-v="2"] .slider .arrow{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+html[data-v="2"] .slider .dots button:before{background:rgba(22,24,29,.25)}
+html[data-v="2"] .slider .dots button[aria-current="true"]:before{background:var(--ink)}
+html[data-v="2"] .slider .pause{background:#fff;color:var(--ink);border-color:var(--line)}
+
+/* פס אמון: שורה פשוטה עם קווים מפרידים, בלי קופסאות */
+html[data-v="2"] .trust{padding:6px 0 10px}
+html[data-v="2"] .trust ul{gap:0;border-block:1px solid var(--line)}
+html[data-v="2"] .trust li{background:none;box-shadow:none;border-radius:0;padding:14px 16px}
+html[data-v="2"] .trust li+li{border-inline-start:1px solid var(--line)}
+html[data-v="2"] .trust .ic{background:none;color:var(--ink);width:auto;height:auto}
+
+/* ===== כרטיסי מוצר: בלי מסגרת ובלי צל. רקע תמונה אחיד ===== */
+html[data-v="2"] .card,html[data-v="2"] .hot-card{background:transparent;box-shadow:none;border-radius:0}
+html[data-v="2"] .card:hover,html[data-v="2"] .hot-card:hover{box-shadow:none;transform:none}
+html[data-v="2"] .hot-card{padding:0}
+html[data-v="2"] .card .pic,html[data-v="2"] .hot-card .pic,html[data-v="2"] .card .pic:has(img.real),html[data-v="2"] .hot-card .pic:has(img.real){background:var(--img-bg);border-radius:var(--radius)}
+html[data-v="2"] .card .pic img.real,html[data-v="2"] .hot-card .pic img.real{background:transparent;mix-blend-mode:multiply}
+html[data-v="2"] .card:hover .pic img.real,html[data-v="2"] .hot-card:hover .pic img.real{transform:scale(1.03);transition:transform .3s}
+html[data-v="2"] .card .body{padding:12px 2px 6px}
+html[data-v="2"] .card h3 a:hover,html[data-v="2"] .hot-card h3 a:hover{text-decoration:underline;color:inherit}
+html[data-v="2"] .card .brand{color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
+html[data-v="2"] .price .now{font-size:24px}
+html[data-v="2"] .card .btn{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+html[data-v="2"] .card .btn:hover{background:var(--ink);color:#fff}
+html[data-v="2"] .hot,html[data-v="2"] .filter-sec{background:var(--bg-alt);border-block:1px solid var(--line)}
+html[data-v="2"] .pcar-btn{box-shadow:none;border-radius:8px}
+html[data-v="2"] .pcar-bar i{background:var(--ink)}
+
+/* מותגים: שורת לוגואים עם קווים, בלי ריבועים */
+html[data-v="2"] .brands ul{gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+html[data-v="2"] .brands li{border-inline-start:1px solid var(--line);border-top:1px solid var(--line);margin:-1px 0 0 -1px}
+html[data-v="2"] .brands a,html[data-v="2"] .brands a:hover{box-shadow:none;border-radius:0;background:#fff;height:96px}
+
+/* ריבועי מחלקות: רקע בהיר, תמונות מוצרים אמיתיות */
+html[data-v="2"] .tile{box-shadow:none;background:var(--img-bg);color:var(--ink);padding:18px 20px}
+html[data-v="2"] .tile:hover{box-shadow:none;transform:none;background:#ebe7df}
+html[data-v="2"] .tile.shot img{position:absolute;top:14px;left:14px;height:calc(100% - 28px);width:auto;max-width:58%;object-fit:contain;z-index:-1;transition:transform .3s}
+html[data-v="2"] .tile.shot:not(.wide) img{max-width:70%;top:10px;height:calc(100% - 64px);left:50%;transform:translateX(-50%)}
+html[data-v="2"] .tile.shot.wide:hover img{transform:scale(1.04)}
+html[data-v="2"] .tile h3{font-size:24px}
+html[data-v="2"] .tile span{color:var(--muted)}
+
+/* ===== סינון: טקסט של חנות במקום "שלבים" של אפליקציה ===== */
+html[data-v="2"] .f-intro.f-store{display:block;max-width:820px;margin:0 0 26px;padding-inline-start:18px;border-inline-start:4px solid var(--tag)}
+html[data-v="2"] .f-lead{font-size:18px;line-height:1.7;margin:0 0 10px;color:#2c3038}
+html[data-v="2"] .filter-grid{gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+html[data-v="2"] .fcard{box-shadow:none;border-radius:0;background:#fff}
+html[data-v="2"] .fcard+.fcard{border-inline-start:1px solid var(--line)}
+html[data-v="2"] .fcard .ic{background:none;width:auto;height:auto;justify-content:start;color:var(--ink)}
+html[data-v="2"] .fcard h3{font-size:24px}
+html[data-v="2"] .fcard.pop{outline:0;background:#fffbea}
+html[data-v="2"] .fcard .pop-tag{border-radius:4px;background:var(--tag);color:var(--ink)}
+html[data-v="2"] .fcard .fl li::before{color:var(--ink)}
+html[data-v="2"] .fcard.soon{background:var(--ink);border:0;box-shadow:none}
+html[data-v="2"] .fcard.soon .soon-tag{border-radius:4px}
+html[data-v="2"] .f-cta{box-shadow:none;background:transparent;border-bottom:1px solid var(--line);border-radius:0;padding:18px 0}
+
+/* ===== תיקונים: לוח מחירים כמו בחנות ===== */
+html[data-v="2"] .repair{display:block;background:var(--ink);box-shadow:none}
+html[data-v="2"] .repair .txt{padding:36px 40px;display:grid;grid-template-columns:1fr 1fr;column-gap:48px;align-items:start}
+html[data-v="2"] .repair .txt>h2,html[data-v="2"] .repair .txt>p{grid-column:1}
+html[data-v="2"] .repair .txt>.plist{grid-column:2;grid-row:1/span 3;margin:0}
+html[data-v="2"] .repair .txt>.btn{grid-column:1;justify-self:start}
+html[data-v="2"] .repair h2 em{color:var(--tag)}
+html[data-v="2"] .repair .plist li{background:none;border:0;border-bottom:1px dashed rgba(255,255,255,.25);border-radius:0;padding:14px 0}
+html[data-v="2"] .repair .plist b{color:var(--tag)}
+
+/* למה אצלנו: רשימה פשוטה */
+html[data-v="2"] .why{gap:0;border-block:1px solid var(--line)}
+html[data-v="2"] .why div{box-shadow:none;background:none;border-radius:0;text-align:start;padding:20px 18px}
+html[data-v="2"] .why div+div{border-inline-start:1px solid var(--line)}
+html[data-v="2"] .why .ic{margin:0 0 8px;width:auto;height:auto;background:none;color:var(--ink);justify-content:start}
+
+/* ביקורות: ציטוטים בלי קופסאות */
+html[data-v="2"] .rv-score{box-shadow:none;background:#fff;border:1px solid var(--line)}
+html[data-v="2"] .rv-list{gap:0}
+html[data-v="2"] .rv{box-shadow:none;background:none;border-radius:0;padding:6px 22px}
+html[data-v="2"] .rv+.rv{border-inline-start:1px solid var(--line)}
+html[data-v="2"] .rv blockquote{font-size:16.5px}
+html[data-v="2"] .rv blockquote::before{content:"”";display:block;font-family:var(--display);font-size:54px;line-height:.6;color:var(--tag);margin-bottom:4px}
+
+/* ביקור בחנות: טקסט ומפה, בלי תמונה מומצאת */
+html[data-v="2"] .visit{box-shadow:none;border:1px solid var(--line);grid-template-columns:1fr 1.2fr}
+html[data-v="2"] .visit .v-map{grid-column:auto;height:auto;min-height:380px;border-top:0;border-inline-start:1px solid var(--line)}
+html[data-v="2"] .visit .exp-badge{background:var(--tag);color:var(--ink);border-radius:4px;box-shadow:none}
+html[data-v="2"] .v-list svg{color:var(--ink)}
+html[data-v="2"] .v-map-card{box-shadow:0 2px 0 rgba(0,0,0,.06);border:1px solid var(--line);border-radius:8px}
+
+/* שאלות נפוצות: שורות עם קו */
+html[data-v="2"] .faq{gap:0;border-top:1px solid var(--line)}
+html[data-v="2"] .faq details{box-shadow:none;background:none;border-radius:0;border-bottom:1px solid var(--line);padding:0 4px}
+html[data-v="2"] .faq summary{font-size:17px}
+html[data-v="2"] .faq summary::after{color:var(--ink)}
+
+/* פוטר */
+html[data-v="2"] footer{background:var(--ink);border-top:0}
+html[data-v="2"] footer a:hover{color:var(--tag)}
+
+/* עמודי שירות (הדרן / הסינון שלנו) */
+html[data-v="2"] .svc-hero.split .hero-img{object-fit:contain;background:var(--hero-bg);padding:20px}
+html[data-v="2"] .svc-hero.own{background:var(--ink)}
+html[data-v="2"] .store-strip{display:block;box-shadow:none;background:#fff;border:1px solid var(--line);border-inline-start:4px solid var(--tag)}
+html[data-v="2"] .store-strip>div{padding:22px 24px}
+
+@media (max-width:860px){
+  html[data-v="2"] .slide .img{padding:10px 18px 4px}
+  html[data-v="2"] .trust li+li{border-inline-start:0}
+  html[data-v="2"] .filter-grid,html[data-v="2"] .rv-list{border:0;background:none;gap:0}
+  html[data-v="2"] .fcard+.fcard{border-inline-start:0;border-top:1px solid var(--line)}
+  html[data-v="2"] .rv+.rv{border-inline-start:0;border-top:1px solid var(--line)}
+  html[data-v="2"] .rv{padding:16px 2px}
+  html[data-v="2"] .why div+div{border-inline-start:0}
+  html[data-v="2"] .repair .txt{display:block;padding:26px 20px}
+  html[data-v="2"] .repair .plist{margin:16px 0 18px!important}
+  html[data-v="2"] .visit{grid-template-columns:1fr}
+  html[data-v="2"] .visit .v-map{border-inline-start:0;border-top:1px solid var(--line);min-height:320px}
+  html[data-v="2"] .tile.shot img{max-width:50%}
+}
+html[data-v="2"] .slide .btn{background:var(--ink);color:#fff}
+html[data-v="2"] .slide .btn:hover{background:#000;color:#fff}
+html[data-v="2"] .fcard.soon .btn{background:var(--tag);color:var(--ink)}
+html[data-v="2"] .fcard.soon .btn:hover{background:#ffdf6b}
+@media (max-width:860px){
+  html[data-v="2"] .tile.shot:not(.wide) img{height:calc(100% - 84px);max-width:80%;top:8px}
+  html[data-v="2"] .tile:not(.wide) h3{font-size:19px;line-height:1.15}
+}
+/* עמוד מחלקה: כותרת שטוחה, מוצרים בשורה (לא "מניפה" עם צללים) */
+html[data-v="2"] .cat-hero{background:var(--hero-bg);box-shadow:none;border:0;color:var(--ink)}
+html[data-v="2"] .cat-hero h1{color:var(--ink);font-family:var(--display);font-weight:400}
+html[data-v="2"] .cat-hero p{color:#3c414a}
+html[data-v="2"] .cat-hero .count{background:none;border:0;border-bottom:2px solid var(--tag);border-radius:0;color:var(--ink);padding:0 0 2px}
+html[data-v="2"] .cat-hero .big{color:var(--ink);filter:none}
+html[data-v="2"] .cat-fan{display:flex;align-items:flex-end;justify-content:center;gap:6px;width:auto!important}
+html[data-v="2"] .cat-fan span{position:static;transform:none!important;box-shadow:none;background:transparent;border-radius:0;width:96px;height:120px}
+html[data-v="2"] .cat-fan img{max-width:100%;max-height:100%;mix-blend-mode:multiply}
+html[data-v="2"] .trust-row div{background:none;border:0;border-inline-start:3px solid var(--tag);border-radius:0}
+html[data-v="2"] .chip{border-radius:8px}
+html[data-v="2"] .chip[aria-pressed="true"]{box-shadow:none}
+html[data-v="2"] .filters{box-shadow:none;border:1px solid var(--line)}
+html[data-v="2"] .svc-hero.split .hero-img{aspect-ratio:auto}
+@media (max-width:860px){html[data-v="2"] .cat-fan span{width:52px;height:72px}}
+html[data-v="2"] .cat-fan span{background:transparent!important}
+html[data-v="2"] .g-main,html[data-v="2"] .g-main:has(img.real){background:var(--img-bg)!important;box-shadow:none}
+html[data-v="2"] .g-main img{mix-blend-mode:multiply}
+html[data-v="2"] .cat-fan{mix-blend-mode:multiply}
+html[data-v="2"] .cat-fan span{width:110px;height:150px}
+html[data-v="2"] .cat-fan{gap:0}
+@media (max-width:860px){html[data-v="2"] .cat-fan span{width:56px;height:80px}}
+/* פתיחה: שחור של הלוגו, קו צהוב, בלי זוהר */
+html[data-v="2"] .intro-splash .is-glow{display:none}
+html[data-v="2"] .intro-splash .is-line{background:var(--tag);box-shadow:none;border-radius:0}
+html[data-v="2"] .intro-splash p{color:#fff;font-family:var(--display);font-weight:400}
+html[data-v="2"] .intro-splash p small{color:#c9c4bb;font-family:"Assistant",sans-serif}
+html[data-v="2"].intro .intro-splash{background:#111215}
