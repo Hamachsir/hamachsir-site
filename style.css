@@ -1389,3 +1389,14 @@ html[data-v="2"] .store-strip img{min-height:240px}
 html[data-v="2"] .f-intro.f-store .f-pic img{height:300px;aspect-ratio:auto;position:static}
 html[data-v="2"] .slide:nth-child(1) .img.photo img{object-position:50% 12%}
 @media (max-width:860px){html[data-v="2"] .f-intro.f-store .f-pic img{height:220px}}
+/* 2026-12-13: בלי תמונות חנות; מראה של רשת */
+html[data-v="2"] .store-strip{display:block}
+html[data-v="2"] .visit{grid-template-columns:1fr 1.2fr}
+html[data-v="2"] .visit .v-map{grid-column:auto;border-top:0;border-inline-start:1px solid var(--line)}
+html[data-v="2"] nav.main{background:var(--ink);border-top:0}
+html[data-v="2"] nav.main a{color:#fff}
+html[data-v="2"] nav.main a:hover{color:#fff;border-bottom-color:var(--tag)}
+@media (max-width:860px){
+  html[data-v="2"] .visit{grid-template-columns:1fr}
+  html[data-v="2"] .visit .v-map{border-inline-start:0;border-top:1px solid var(--line)}
+}

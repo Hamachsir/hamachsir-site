@@ -31,7 +31,7 @@
 if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){document.documentElement.classList.add('intro');localStorage.setItem(k,now);}}catch(e){}})();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobilePhoneStore", "name": "המכשיר", "alternateName": "המכשיר – הבית לסלולר ומחשבים", "url": "https://hamachshir.net/", "logo": "https://hamachshir.net/img/icons/icon-512.png", "image": "https://hamachshir.net/img/og-image.jpg", "telephone": "+972-50-777-9355", "address": {"@type": "PostalAddress", "streetAddress": "הרצל 36", "addressLocality": "אשקלון", "addressCountry": "IL"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Wednesday", "Thursday"], "opens": "10:30", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "10:30", "closes": "15:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "10:30", "closes": "12:30"}], "priceRange": "₪₪", "currenciesAccepted": "ILS", "paymentAccepted": "מזומן, אשראי, ביט, פייבוקס"}</script>
-<link rel="stylesheet" href="style.css?v=20261210b">
+<link rel="stylesheet" href="style.css?v=20261213a">
 </head>
 <body>
 <div class="intro-splash" id="introSplash" aria-hidden="true">
@@ -113,12 +113,12 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
         <div class="slides" id="slides">
           <div class="slide" role="group" aria-roledescription="slide" aria-label="1 מתוך 5">
             <div class="txt">
-              <span class="kicker">המכשיר · אשקלון</span>
+              <span class="kicker">המכשיר · הבית לסלולר ומחשבים</span>
               <h2>הכל <em>במקום אחד</em></h2>
-              <p>סמארטפונים, טלפונים כשרים, מחשבים, אביזרים, תיקונים וסינון. שירות אישי ואמין.</p>
+              <p>סמארטפונים, טלפונים כשרים, מחשבים, אביזרים, תיקונים וסינון. שירות מקצועי ואחריות על כל מוצר.</p>
               <a class="btn" href="#hot">לדגמים החמים</a>
             </div>
-            <div class="img photo"><img src="img/store/storefront.webp" srcset="img/store/storefront-s.webp 700w, img/store/storefront.webp 1400w" sizes="(max-width:860px) 100vw, 640px" alt="חזית חנות המכשיר, הרצל 36 אשקלון" fetchpriority="high" width="1400" height="1120"></div>
+            <div class="img"><img src="img/hero2/all.webp" alt="" fetchpriority="high" width="1000" height="434"></div>
           </div>
           <div class="slide" role="group" aria-roledescription="slide" aria-label="2 מתוך 5">
             <div class="txt">
@@ -133,7 +133,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
             <div class="txt">
               <span class="kicker">לציבור הדתי והחרדי</span>
               <h2>טלפונים <em>כשרים</em></h2>
-              <p>נוקיה ומכשירים כשרים במגוון דגמים. ייעוץ אישי ומחירים הוגנים.</p>
+              <p>נוקיה ומכשירים כשרים במגוון דגמים. ייעוץ מקצועי ומחירים הוגנים.</p>
               <a class="btn" href="#featured">להזמנה</a>
             </div>
             <div class="img"><img src="img/hero2/kosher.webp" alt="" loading="lazy" decoding="async" width="1000" height="434"></div>
@@ -145,7 +145,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
               <p>החלפת מסך עם חלקים איכותיים ועבודה נקייה. משתדלים לסיים באותו יום.</p>
               <a class="btn" href="#repair">לתיאום תיקון</a>
             </div>
-            <div class="img photo"><img src="img/store/repair-bench.webp" srcset="img/store/repair-bench-s.webp 700w, img/store/repair-bench.webp 1400w" sizes="(max-width:860px) 100vw, 640px" alt="עמדת התיקונים בחנות: מיקרוסקופ וכלי עבודה" loading="lazy" decoding="async" width="1400" height="1120"></div>
+            <div class="img"><img src="img/hero2/repair.webp" alt="" loading="lazy" decoding="async" width="761" height="546"></div>
           </div>
           <div class="slide" role="group" aria-roledescription="slide" aria-label="5 מתוך 5">
             <div class="txt">
@@ -154,7 +154,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
               <p>כל מה שצריך למכשיר, עם התאמה מדויקת לדגם שלכם.</p>
               <a class="btn" href="#deals">למבצעים</a>
             </div>
-            <div class="img photo"><img src="img/store/wall.webp" srcset="img/store/wall-s.webp 700w, img/store/wall.webp 1400w" sizes="(max-width:860px) 100vw, 640px" alt="קיר האביזרים בחנות" loading="lazy" decoding="async" width="1400" height="1120"></div>
+            <div class="img"><img src="img/hero2/acc.webp" alt="" loading="lazy" decoding="async" width="1000" height="268"></div>
           </div>
         </div>
         <button class="arrow prev" type="button" aria-label="הבאנר הקודם"><svg class="i"><use href="#i-arrow-r"/></svg></button>
@@ -249,9 +249,8 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
       <div class="sec-head"><div><h2>סינון תוכן לכל מכשיר<span class="dot">.</span></h2><p class="sub">מתקינים סינון על כל סמארטפון, כולל אייפון. אפשר להוסיף כבר בזמן ההזמנה, או להביא מכשיר קיים לחנות.</p></div></div>
 
       <div class="f-intro f-store">
-        <figure class="f-pic"><img loading="lazy" decoding="async" src="img/store/counter-s.webp" alt="הדלפק בחנות המכשיר, שם מתקינים את הסינון" width="700" height="560"><figcaption>כאן, ליד הדלפק, מתקינים ומסבירים</figcaption></figure>
-        <p class="f-lead">אצלנו סינון לא מתקינים מרחוק. <b>מגיעים לחנות עם המכשיר</b>, חדש מהחנות או מכשיר שכבר יש לכם, יושבים איתנו כמה דקות ובוחרים יחד מה מתאים: לכל המשפחה, לילדים או לעבודה. אנחנו מתקינים, ובודקים איתכם שהכל עובד לפני שאתם יוצאים.</p>
-        <p class="f-lead">ואחרי זה? צריכים לפתוח אתר או אפליקציה, או שיש שאלה, <b>שולחים הודעה בוואטסאפ</b> ומקבלים מענה מהחנות עצמה, לא ממוקד.</p>
+        <p class="f-lead"><b>התקנה מקצועית בחנות.</b> מביאים מכשיר חדש או קיים, ואנשי הצוות מתאימים את מסלול הסינון לצורך: משפחה, ילדים או עבודה. ההתקנה כוללת בדיקה מלאה לפני היציאה.</p>
+        <p class="f-lead"><b>תמיכה גם אחרי ההתקנה.</b> בקשה לפתיחת אתר או אפליקציה, או כל שאלה, נשלחות בוואטסאפ ומטופלות על ידי הצוות שלנו.</p>
       </div>
 
       <div class="filter-grid">
@@ -289,7 +288,6 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
           </ul>
           <button class="btn wa" type="button" data-wa="repair">לתיאום תיקון בוואטסאפ</button>
         </div>
-        <figure class="r-photo"><img loading="lazy" decoding="async" src="img/store/repair-bench.webp" srcset="img/store/repair-bench-s.webp 700w, img/store/repair-bench.webp 1400w" sizes="(max-width:860px) 100vw, 1200px" alt="עמדת התיקונים בחנות המכשיר" width="1400" height="1120"><figcaption>עמדת התיקונים שלנו, בחנות</figcaption></figure>
       </div>
     </div>
   </section>
@@ -299,7 +297,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
     <div class="wrap">
       <div class="sec-head"><div><h2>למה המכשיר<span class="dot">?</span></h2></div></div>
       <div class="why">
-        <div><span class="ic"><svg class="i"><use href="#i-hand"/></svg></span><h3>שירות אישי</h3><p>זמינים בשבילכם בטלפון ובוואטסאפ</p></div>
+        <div><span class="ic"><svg class="i"><use href="#i-hand"/></svg></span><h3>שירות מקצועי</h3><p>זמינים בשבילכם בטלפון ובוואטסאפ</p></div>
         <div><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><h3>אמינות מעל הכל</h3><p>מוצרים איכותיים עם אחריות</p></div>
         <div><span class="ic"><svg class="i"><use href="#i-bolt"/></svg></span><h3>פתרונות מהירים</h3><p>מעבדת תיקונים בחנות</p></div>
         <div><span class="ic"><svg class="i"><use href="#i-kosher"/></svg></span><h3>מותאם לציבור הדתי</h3><p>מכשירים כשרים וסינון לכל מכשיר</p></div>
@@ -345,11 +343,10 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
   <section class="block" id="visit" aria-label="ביקור בחנות">
     <div class="wrap">
       <div class="visit">
-        <div class="v-img"><img src="img/store/storefront-1-s.webp" srcset="img/store/storefront-1-s.webp 700w, img/store/storefront-1.webp 1400w" sizes="(max-width:860px) 100vw, 620px" alt="חזית חנות המכשיר, הרצל 36 אשקלון" loading="lazy" width="1400" height="1120"></div>
         <div class="v-txt">
           <span class="exp-badge">📍 הרצל 36, אשקלון</span>
           <h2>בואו לבקר בחנות</h2>
-          <p>מבחר גדול של מוצרים במלאי, מעבדת תיקונים במקום, וייעוץ אישי. הרבה מוצרים נמצאים בחנות גם אם הם עוד לא באתר.</p>
+          <p>מבחר גדול של מוצרים במלאי, מעבדת תיקונים במקום וצוות מכירות מקצועי. הרבה מוצרים נמצאים בחנות גם אם הם עוד לא באתר.</p>
           <ul class="v-list">
             <li><svg class="i"><use href="#i-store"/></svg>ליד בניין גור, הרצל 36, אשקלון</li>
             <li><svg class="i"><use href="#i-call"/></svg><a class="ltr" href="tel:0507779355">050-777-9355</a></li>
@@ -426,7 +423,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 </button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="site.js?v=20261210b"></script>
+<script src="site.js?v=20261213a"></script>
 <script>
 (function(){
   document.documentElement.setAttribute('data-v', '2');
