@@ -1,0 +1,8 @@
+# Code gate in front of hamachshir.net. Secret in Cloudflare only: SITE_CODE.
+# The route that puts this Worker in front of the site was set in the Cloudflare dashboard
+# and is not written here yet. Until it is, the deploy workflow only checks this Worker
+# and refuses to deploy it, so a deploy can't change or drop the live route.
+name = "hamachshir-gate"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+keep_vars = true

@@ -1,0 +1,54 @@
+# Check or deploy the site's Cloudflare Workers from GitHub, so no computer is needed.
+# Run it from the GitHub app: Actions > Deploy workers > Run workflow.
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+# "check" builds the Worker without uploading anything (wrangler --dry-run).
+name: Deploy workers
+
+on:
+  workflow_dispatch:
+    inputs:
+      worker:
+        description: Which Worker
+        type: choice
+        options: [chat, cms-auth, gate]
+        default: chat
+      mode:
+        description: check = build only, deploy = upload to Cloudflare
+        type: choice
+        options: [check, deploy]
+        default: check
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-worker-${{ inputs.worker }}
+  cancel-in-progress: false
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: workers/${{ inputs.worker }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Refuse to deploy the gate until its route is in wrangler.toml
+        if: inputs.worker == 'gate' && inputs.mode == 'deploy'
+        run: |
+          if ! grep -qE '^\s*(route|routes)\s*=' wrangler.toml; then
+            echo "::error::The gate's route is not in workers/gate/wrangler.toml yet, so deploying could change the live site. Add the route first."
+            exit 1
+          fi
+      - name: Check (build only)
+        if: inputs.mode == 'check'
+        run: npx --yes wrangler@4 deploy --dry-run --outdir dist
+      - name: Deploy
+        if: inputs.mode == 'deploy'
+        run: npx --yes wrangler@4 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

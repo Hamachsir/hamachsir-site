@@ -1,0 +1,10 @@
+# Chat window on the site (hamachshir-chat.hamachshir-api.workers.dev). Code: chat/chat-worker.js
+name = "hamachshir-chat"
+main = "../../chat/chat-worker.js"
+compatibility_date = "2024-09-23"
+workers_dev = true
+# Keep variables that were set in the Cloudflare dashboard.
+keep_vars = true
+
+[ai]
+binding = "AI"
