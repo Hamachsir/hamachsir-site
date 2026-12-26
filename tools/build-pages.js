@@ -199,7 +199,7 @@ out['llms.txt'] = '# המכשיר – הבית לסלולר ומחשבים, אש
   '## מדריכים\n' + guideList.map(g => '- [' + g.h1 + '](' + SITE + g.file + '): ' + g.desc).join('\n') + '\n\n' +
   cats.filter(c => all.some(x => x.c === c && HM.isDevice(x))).map(c => '## ' + HM.CATS[c].name + '\n' + mdList(c)).join('\n\n') + '\n\n' +
   '## מחלקות נוספות\n' + cats.filter(c => !all.some(x => x.c === c && HM.isDevice(x))).map(c => '- [' + HM.CATS[c].name + '](' + SITE + HM.catPage(c) + '): ' + HM.CATS[c].desc).join('\n') + '\n\n' +
-  '## שירותים\n- [סינון הדרן ואפוד, מסלולים ומחירים](' + SITE + 'hadran.html)\n- [בפיקוח המכשיר, הסינון של החנות](' + SITE + 'filter.html)\n' + repairs.map(r => '- [' + r.h1 + '](' + SITE + r.file + '): ' + r.desc).join('\n') + '\n- [תקנון](' + SITE + 'terms.html)\n';
+  '## שירותים\n- [סינון הדרן ואפוד, מסלולים ומחירים](' + SITE + 'hadran.html)\n- [בפיקוח המכשיר, הסינון של החנות, לאייפון ולאנדרואיד](' + SITE + 'filter.html)\n' + repairs.map(r => '- [' + r.h1 + '](' + SITE + r.file + '): ' + r.desc).join('\n') + '\n- [תקנון](' + SITE + 'terms.html)\n';
 
 /* ---------- write only what changed, drop pages of removed products, update the sitemap ---------- */
 const old = {};

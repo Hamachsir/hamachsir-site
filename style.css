@@ -1474,3 +1474,9 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .rp-form .btn{justify-self:start}
 @media (max-width:560px){.rp-row{grid-template-columns:1fr}.rp-form{padding:16px}.rp-form .btn{width:100%}}
 .repair .plist li a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+
+/* שורת "גם לאייפון" בדף הסינון שלנו */
+.os-line{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.os-line b,.os-line span{padding:6px 14px;border-radius:8px;font-size:17px;font-weight:800;border:2px solid currentColor}
+.os-line b{background:#fff;color:#16181d;border-color:#fff}
+@media (max-width:760px){.os-line{justify-content:center}}
