@@ -25,3 +25,37 @@ test('gate adds browser protections to pages and leaves other files as they are'
     assert.equal((await w.fetch(new Request(ORIGIN + '/'), { SITE_CODE: 'test' })).status, 401, 'the code still closes the site');
   } finally { globalThis.fetch = old; }
 });
+test('the admin worker opens /admin and the costs only for the owner', async () => {
+  const w = await load('workers/admin/worker.js'), old = globalThis.fetch, sessions = new Map();
+  const DB = {
+    prepare: sql => ({ bind: (...a) => ({
+      first: async () => (sessions.get(a[0]) > a[1] ? { id: a[0] } : null),
+      run: async () => { if (sql.startsWith('INSERT INTO sessions')) sessions.set(a[0], a[1]); if (sql.startsWith('DELETE FROM sessions WHERE id')) sessions.delete(a[0]); },
+    }), all: async () => ({ results: [{ name: 'x', cost: 1 }] }) }),
+    batch: async list => { for (const s of list) await s.run(); },
+  };
+  const tokens = { owner_token_0000000000: [352660742, 'hamachshir-admin-login'], stranger_token_00000000: [5, 'hamachshir-admin-login'], other_app_token_0000000: [352660742, 'other'] };
+  globalThis.fetch = async (u, o) => {
+    const url = new URL(u.url || u);
+    if (url.hostname !== 'api.github.com') return new Response('the page', { headers: { 'Content-Type': 'text/html' } });
+    const t = tokens[o.headers.Authorization.slice(7)];
+    return !t ? new Response('{}', { status: 401 }) : Response.json(url.pathname === '/user' ? { id: t[0] } : { installations: [{ app_slug: t[1] }] });
+  };
+  const go = (p, o = {}) => w.fetch(new Request(ORIGIN + p, o), { DB });
+  const login = (token, origin = ORIGIN) => go('/admin/api/login', { method: 'POST', body: JSON.stringify({ token }), headers: { Origin: origin } });
+  try {
+    for (const p of ['/admin', '/admin/', '/admin/config.yml', '/admin/prices/prices.js', '/admin/api/costs']) assert.equal((await go(p)).status, 401, p);
+    assert.equal((await go('/admin/api/costs', { headers: { Cookie: 'hm_admin=' + '0'.repeat(64) } })).status, 401, 'made-up cookie');
+    for (const t of ['stranger_token_00000000', 'other_app_token_0000000', 'made_up_token_000000000']) assert.equal((await login(t)).status, 403, t);
+    assert.equal((await login('owner_token_0000000000', 'https://evil.test')).status, 403, 'another site');
+    const set = (await login('owner_token_0000000000')).headers.get('Set-Cookie');
+    assert.match(set, /HttpOnly; Secure; SameSite=Lax/);
+    const Cookie = set.split(';')[0];
+    assert.equal(await (await go('/admin/prices/', { headers: { Cookie } })).text(), 'the page');
+    assert.equal((await (await go('/admin/api/costs', { headers: { Cookie } })).json()).items.length, 1);
+    assert.equal((await go('/admin/api/costs', { method: 'PUT', body: '{}', headers: { Cookie, Origin: 'https://evil.test' } })).status, 403);
+    await go('/admin/api/logout', { method: 'POST', headers: { Cookie, Origin: ORIGIN } });
+    assert.equal((await go('/admin/', { headers: { Cookie } })).status, 401, 'signed out');
+    assert.equal((await w.fetch(new Request(ORIGIN + '/admin/', { headers: { Cookie } }), {})).status, 500, 'a fault keeps it closed');
+  } finally { globalThis.fetch = old; }
+});
