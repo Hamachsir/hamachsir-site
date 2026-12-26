@@ -1,5 +1,5 @@
 // Cloudflare Worker: code gate for hamachshir.net. The code is stored as a Secret named SITE_CODE.
-// Copied from the deployed Worker "hamachshir-gate" on 2026-12-12 (logic unchanged, only indentation added).
+// Copied from the deployed Worker "hamachshir-gate" on 2026-12-12, then extended here.
 // To open the site to everyone: delete the SITE_CODE secret (the gate then passes every request through),
 // or remove the Worker's route in Cloudflare.
 const COOKIE = "hm_gate";
@@ -18,6 +18,13 @@ const HEADERS = {
   "Referrer-Policy": "strict-origin-when-cross-origin",
   "Permissions-Policy": "microphone=(self), camera=(), geolocation=(), payment=(), usb=()",
 };
+// /admin is served only by the hamachshir-admin Worker, which asks for the owner's sign-in. An address that reaches
+// this Worker but means /admin once decoded (such as /x/..%2fadmin/) is a way around that sign-in, so it is refused.
+function hiddenAdmin(url) {
+  let path = url.pathname;
+  try { path = decodeURIComponent(path); } catch (e) { /* not decodable: checked as it is */ }
+  return /^\/admin/i.test(new URL(url.origin + path.replace(/[\\/]+/g, "/")).pathname);
+}
 async function site(request) {
   const r = await fetch(request);
   if (!(r.headers.get("Content-Type") || "").includes("text/html")) return r;
@@ -28,6 +35,7 @@ async function site(request) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (hiddenAdmin(url)) return new Response("Not found", { status: 404, headers: { "Content-Type": "text/plain", "Cache-Control": "no-store" } });
     const code = env.SITE_CODE;
     if (!code) return site(request);
     const good = await token(code);

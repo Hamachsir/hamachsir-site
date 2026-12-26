@@ -25,6 +25,14 @@ test('gate adds browser protections to pages and leaves other files as they are'
     assert.equal((await w.fetch(new Request(ORIGIN + '/'), { SITE_CODE: 'test' })).status, 401, 'the code still closes the site');
   } finally { globalThis.fetch = old; }
 });
+test('gate refuses encoded addresses that lead to /admin', async () => {
+  const old = globalThis.fetch; globalThis.fetch = async () => new Response('x');
+  try {
+    const w = await load('workers/gate/worker.js'), status = async p => (await w.fetch(new Request(ORIGIN + p), {})).status;
+    for (const p of ['/x/..%2fadmin/prices/', '/x%2f..%2fadmin/', '/%2fadmin/', '/..%5cadmin/', '/%61dmin/', '/x/%2e%2e%2fadmin/']) assert.equal(await status(p), 404, p);
+    for (const p of ['/', '/product.html?p=admin', '/img/%D7%90%20b.webp', '/bad%zz', '/guides/admin/']) assert.equal(await status(p), 200, p);
+  } finally { globalThis.fetch = old; }
+});
 test('the admin worker opens /admin and the costs only for the owner', async () => {
   const w = await load('workers/admin/worker.js'), old = globalThis.fetch, sessions = new Map();
   const DB = {
