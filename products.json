@@ -342,9 +342,7 @@
       "price": 150,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p014.webp"
-        }
+        "img/illus/clip-earphone.webp"
       ],
       "desc": "אוזניית בלוטות׳ עם חוט נשלף שנגלל לגוף האוזנייה, ועם כניסה לכרטיס זיכרון לשמיעת מוזיקה גם בלי טלפון. נוחה לשיחות בנסיעה ובעבודה.",
       "features": [
@@ -937,9 +935,7 @@
       "price": 50,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p038.webp"
-        }
+        "img/imports/f-smartech-a20.webp"
       ],
       "desc": "אוזניות חוטיות פשוטות ואמינות של SmarTech עם מיקרופון, לשיחות ולמוזיקה. בלי סוללה ובלי חיבור, פשוט מחברים ומשתמשים.",
       "features": [
@@ -1432,7 +1428,11 @@
       "type": "cable",
       "price": 60,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/cable-usbc.webp",
+        "img/imports/f-samsung-a-c-black-1.webp",
+        "img/imports/f-samsung-a-c-black-2.webp"
+      ],
       "desc": "כבל מקורי של סמסונג מחיבור USB רגיל ל-USB-C. מתאים למטענים ולמחשבים עם יציאת USB רגילה, לטעינה ולהעברת קבצים בכל מכשיר עם USB-C. זמין בלבן ובשחור.",
       "features": [
         "מוצר מקורי של סמסונג",
@@ -2066,9 +2066,7 @@
       "price": 60,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p084.webp"
-        }
+        "img/illus/adapter-7in1.webp"
       ],
       "desc": "מתאם אוניברסלי שמחבר כרטיסי זיכרון ואביזרי USB לטלפון, לטאבלט ולמחשב. פתרון אחד להעברת תמונות וקבצים בין כל המכשירים.",
       "features": [
@@ -2778,9 +2776,7 @@
       "price": 60,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p114.webp"
-        }
+        "img/imports/f-samsung-micro.webp"
       ],
       "desc": "כבל מקורי של סמסונג בחיבור מיקרו USB, למכשירים ואביזרים ישנים יותר, לטעינה ולהעברת נתונים.",
       "features": [
@@ -2909,7 +2905,9 @@
       "type": "usb",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-usb-hub4.webp"
+      ],
       "desc": "מפצל שהופך יציאת USB אחת לארבע יציאות USB 3.0, לחיבור עכבר, מקלדת, דיסק און קי ועוד בבת אחת.",
       "features": [
         "חיבור USB-A",
@@ -3082,9 +3080,7 @@
       "price": 80,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p126.webp"
-        }
+        "img/imports/n-sttc20w-cc-1.webp"
       ],
       "desc": "מטען קיר קטן של SmarTech בטכנולוגיית GaN, עם יציאת USB-C ו-20W. טוען אייפון במהירות וגם כל טלפון אחר עם USB-C.",
       "features": [
@@ -3106,12 +3102,8 @@
       "price": 150,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p127.webp"
-        },
-        {
-          "image": "img/imports/p159.webp"
-        }
+        "img/imports/p127.webp",
+        "img/imports/f-samsung25-black-cable.webp"
       ],
       "desc": "ערכת טעינה מקורית של סמסונג: ראש מטען 25W וכבל USB-C, לטעינה מהירה מסוג Super Fast Charging בטלפוני גלקסי. זמין בלבן ובשחור.",
       "features": [
@@ -3171,12 +3163,8 @@
       "price": 80,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p129.webp"
-        },
-        {
-          "image": "img/imports/p154.webp"
-        }
+        "img/imports/f-samsung25-white.webp",
+        "img/imports/p154.webp"
       ],
       "desc": "ראש מטען מקורי של סמסונג, 25W בחיבור USB-C, לטעינה מהירה מסוג Super Fast Charging. הכבל לא כלול. זמין בלבן ובשחור.",
       "features": [
@@ -3303,9 +3291,7 @@
       "price": 40,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p134.webp"
-        }
+        "img/imports/f-fit-dual.webp"
       ],
       "desc": "ראש מטען של FiT עם שתי יציאות USB, לטעינה של שני מכשירים בבת אחת.",
       "features": [
@@ -3561,7 +3547,9 @@
       "type": "acc",
       "price": 40,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-fit-dual-micro.webp"
+      ],
       "desc": "מטען קיר של FiT עם שתי יציאות USB וכבל מיקרו USB כלול.",
       "features": [
         "הספק 12W",
@@ -3668,9 +3656,7 @@
       "old_price": null,
       "images": [
         "img/imports/x088.webp",
-        {
-          "image": "img/imports/p151.webp"
-        }
+        "img/imports/n-samsung45-black-1.webp"
       ],
       "desc": "ערכת טעינה מקורית של סמסונג: ראש מטען 45W עם כבל USB-C של 5A, לטעינה המהירה ביותר (Super Fast Charging 2.0) בגלקסי שתומכים בה. זמין בלבן ובשחור.",
       "features": [
@@ -3875,7 +3861,9 @@
       "type": "acc",
       "price": 30,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/charger-a.webp"
+      ],
       "desc": "ראש מטען של FiT עם יציאת USB רגילה, 12W. מתאים לכל כבל USB.",
       "features": [
         "הספק 12W",
@@ -4016,9 +4004,7 @@
       "price": 80,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p164.webp"
-        }
+        "img/imports/f-car30.webp"
       ],
       "desc": "מטען לרכב של SmarTech בהספק 30W, לטעינה מהירה של הטלפון בזמן הנסיעה.",
       "features": [
@@ -5048,9 +5034,7 @@
       "price": 40,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p208.webp"
-        }
+        "img/illus/magnet.webp"
       ],
       "desc": "מגנט חזק של SmarTech להוספה למעמד, לאחיזה יציבה יותר של הטלפון.",
       "features": [
@@ -5840,9 +5824,7 @@
       "price": 150,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p242.webp"
-        }
+        "img/imports/f-charge.webp"
       ],
       "desc": "רמקול בלוטות׳ נייד עם סאונד עוצמתי וסוללה נטענת, לבית ולטיולים.",
       "features": [
@@ -5864,9 +5846,7 @@
       "price": 150,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p243.webp"
-        }
+        "img/imports/f-boombox.webp"
       ],
       "desc": "רמקול בלוטות׳ גדול עם ידית נשיאה ותאורת לד, לסאונד חזק במסיבות ובמפגשים.",
       "features": [
@@ -6924,7 +6904,9 @@
       "type": "camera",
       "price": 150,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/camera.webp"
+      ],
       "desc": "מצלמה דיגיטלית לצילום תמונות. לפרטים מלאים על הדגם אפשר לשאול אותנו בוואטסאפ או בחנות.",
       "features": [
         "מצלמה דיגיטלית"
@@ -6942,7 +6924,9 @@
       "type": "kidcam",
       "price": 180,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/kids-camera.webp"
+      ],
       "desc": "מצלמה פשוטה לילדים ולבני נוער. לפרטים מלאים על הדגם אפשר לשאול אותנו בוואטסאפ או בחנות.",
       "features": [
         "מצלמה לילדים ולנוער"
@@ -7620,7 +7604,9 @@
       "type": "glass",
       "price": 50,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-glass-samsung.webp"
+      ],
       "desc": "מגן מסך מזכוכית מחוסמת, ששומר על המסך משריטות ומכות.",
       "features": [
         "זכוכית מחוסמת"
@@ -8351,7 +8337,9 @@
       "type": "buds",
       "price": 180,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-pro5.webp"
+      ],
       "desc": "אוזניות בלוטוס קטנות לשימוש יומיומי, עם קייס שמטעין אותן.",
       "features": [
         "קייס טעינה",
@@ -8420,9 +8408,8 @@
       "price": 120,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/n-sttc20w-cc-1.webp"
-        }
+        "img/imports/n-sttc20w-cc-1.webp",
+        "img/imports/p064.webp"
       ],
       "desc": "מטען קיר מהיר עם כבל, לטלפונים עם שקע USB-C.",
       "features": [
@@ -8519,15 +8506,9 @@
       "price": 150,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/n-samsung25-180-white-1.webp"
-        },
-        {
-          "image": "img/imports/n-samsung25-180-white-2.webp"
-        },
-        {
-          "image": "img/imports/p160.webp"
-        }
+        "img/imports/n-samsung25-180-white-1.webp",
+        "img/imports/f-samsung25-black-cable.webp",
+        "img/imports/n-samsung25-180-white-2.webp"
       ],
       "desc": "מטען מהיר של סמסונג עם כבל ארוך. זמין בלבן ובשחור.",
       "features": [
@@ -8560,7 +8541,9 @@
       "type": "charger",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/charger-c.webp"
+      ],
       "desc": "ראש מטען מהיר לקיר. הכבל נמכר בנפרד.",
       "features": [
         "הספק 20W",
@@ -8579,7 +8562,9 @@
       "type": "charger",
       "price": 120,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/charger-c-lightning.webp"
+      ],
       "desc": "מטען קיר מהיר עם כבל לאייפון עם שקע לייטנינג.",
       "features": [
         "הספק 20W",
@@ -8598,7 +8583,9 @@
       "type": "charger",
       "price": 120,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/charger-c-c.webp"
+      ],
       "desc": "מטען קיר מהיר עם כבל, לטלפונים עם שקע USB-C.",
       "features": [
         "הספק 25W",
@@ -8713,7 +8700,9 @@
       "type": "acc",
       "price": 40,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/car-charger-2.webp"
+      ],
       "desc": "מטען רכב פשוט לשני מכשירים.",
       "features": [
         "2 יציאות",
@@ -8760,7 +8749,9 @@
       "type": "car",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/vent-mount.webp"
+      ],
       "desc": "מעמד לרכב עם שישה מגנטים ואחיזה כפולה בפתח המזגן.",
       "features": [
         "6 מגנטים",
@@ -8779,7 +8770,9 @@
       "type": "car",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/dash-mount.webp"
+      ],
       "desc": "מעמד קטן שנדבק לדשבורד ומחזיק את הטלפון במגנט.",
       "features": [
         "מיועד לדשבורד",
@@ -8844,7 +8837,9 @@
       "type": "car",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/long-arm.webp"
+      ],
       "desc": "זרוע ארוכה עם מגנט שמביאה את הטלפון בדיוק לגובה הנוח.",
       "features": [
         "זרוע ארוכה ומתכווננת",
@@ -8988,9 +8983,7 @@
       "price": 30,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p087.webp"
-        }
+        "img/illus/cable-usbc.webp"
       ],
       "desc": "כבל טעינה וסנכרון לטלפונים עם שקע USB-C. זמין באורך 1 מטר או 2 מטר.",
       "features": [
@@ -9023,9 +9016,7 @@
       "price": 30,
       "old_price": null,
       "images": [
-        {
-          "image": "img/imports/p105.webp"
-        }
+        "img/illus/cable-lightning.webp"
       ],
       "desc": "כבל טעינה וסנכרון לאייפון עם שקע לייטנינג. זמין באורך 1 מטר או 2 מטר.",
       "features": [
@@ -9057,7 +9048,9 @@
       "type": "cable",
       "price": 30,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/cable-micro.webp"
+      ],
       "desc": "כבל טעינה למכשירים עם שקע מיקרו USB. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "חיבור USB למיקרו USB",
@@ -9215,7 +9208,9 @@
       "type": "cable",
       "price": 40,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-hdmi-flat.webp"
+      ],
       "desc": "כבל HDMI שטוח שקל להעביר מאחורי רהיטים. זמין באורך 1.5 מטר או 5 מטר.",
       "features": [
         "כבל שטוח",
@@ -9616,7 +9611,9 @@
       "type": "keyboard",
       "price": 300,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-onikuma-tz5008.webp"
+      ],
       "desc": "כל מה שצריך לעמדת משחק בקופסה אחת.",
       "features": [
         "מקלדת מוארת",
@@ -9761,7 +9758,9 @@
       "type": "usb",
       "price": 60,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-usb-lan.webp"
+      ],
       "desc": "מוסיף שקע רשת למחשב נייד שאין לו.",
       "features": [
         "מהירות עד 1 ג׳יגה",
@@ -9780,7 +9779,9 @@
       "type": "camera",
       "price": 180,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/webcam.webp"
+      ],
       "desc": "מצלמה למחשב לשיחות וידאו וללמידה מרחוק.",
       "features": [
         "איכות 4K",
@@ -9799,7 +9800,10 @@
       "type": "router",
       "price": 350,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-lblink-1.webp",
+        "img/imports/f-lblink-2.webp"
+      ],
       "desc": "ראוטר שעובד עם כרטיס סים, לבית או למשרד בלי קו אינטרנט.",
       "features": [
         "עובד עם כרטיס סים",
@@ -9946,7 +9950,9 @@
       "type": "holder",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-shower.webp"
+      ],
       "desc": "קופסה לקיר שמגינה על הטלפון ממים ומאפשרת לראות את המסך.",
       "features": [
         "עמיד במים",
@@ -9966,7 +9972,9 @@
       "type": "holder",
       "price": 30,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-sticky.webp"
+      ],
       "desc": "כרית ואקום שנדבקת לטלפון ומצמידה אותו למשטחים חלקים.",
       "features": [
         "כריות ואקום",
@@ -10008,7 +10016,9 @@
       "type": "strap",
       "price": 60,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/neck-strap.webp"
+      ],
       "desc": "שרוך שמחזיק את הטלפון קרוב ומונע נפילות.",
       "features": [
         "שרוך לצוואר"
@@ -10026,7 +10036,9 @@
       "type": "tripod",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/tripod.webp"
+      ],
       "desc": "חצובה גבוהה לטלפון, לצילום עצמי ולקבוצות.",
       "features": [
         "גובה עד 1.8 מטר",
@@ -10099,7 +10111,9 @@
       "type": "sim",
       "price": 40,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-sim-adapters.webp"
+      ],
       "desc": "מתאמים שמאפשרים להכניס סים קטן למכשיר עם חריץ גדול.",
       "features": [
         "לנאנו סים ולמיקרו סים"
@@ -10141,7 +10155,9 @@
       "type": "speaker",
       "price": 800,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/party-speaker.webp"
+      ],
       "desc": "רמקול למסיבות ולאירועים. לפרטים נוספים שאלו אותנו.",
       "features": [
         "צבע שחור"
@@ -10383,7 +10399,9 @@
       "type": "radio",
       "price": 120,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/illus/radio.webp"
+      ],
       "desc": "רדיו נייד על סוללות.",
       "features": [
         "FM ו-AM",
@@ -10402,7 +10420,9 @@
       "type": "tag",
       "price": 80,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-micard.webp"
+      ],
       "desc": "כרטיס דק לארנק שעוזר למצוא אותו מהטלפון. לא מתאים לאייפון.",
       "features": [
         "לאנדרואיד בלבד",
@@ -10539,7 +10559,9 @@
       "type": "battery",
       "price": 12,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-toshiba-aa.webp"
+      ],
       "desc": "רביעיית סוללות לשלטים, לצעצועים ולרדיו.",
       "features": [
         "גודל AA",
@@ -10605,7 +10627,9 @@
       "type": "battery",
       "price": 35,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-cr2032.webp"
+      ],
       "desc": "סוללות שטוחות לשלטים של רכב, למשקלים ולמכשירים קטנים.",
       "features": [
         "סוג CR2032",
@@ -10721,7 +10745,9 @@
       "type": "ball",
       "price": 30,
       "old_price": null,
-      "images": [],
+      "images": [
+        "img/imports/f-gyro.webp"
+      ],
       "desc": "כדור מסתובב לחיזוק כף היד והזרוע.",
       "features": [
         "תאורה אוטומטית בזמן סיבוב"

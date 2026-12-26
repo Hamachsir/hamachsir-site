@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226j">
+<link rel="stylesheet" href="style.css?v=20261226k">
 </head>
 <body>
 <div id="site-header"></div>
@@ -122,7 +122,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226j"></script>
+<script src="site.js?v=20261226k"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -163,7 +163,7 @@
     picks.forEach(function (x) { var k = x.b + (x.s || ''); if (out.length < 3 && !seen[k]) { seen[k] = 1; out.push(x); } });
     picks.forEach(function (x) { if (out.length < 3 && out.indexOf(x) < 0) out.push(x); });
     if (!out.length) return;
-    var src = function (x) { var p = x.d.photos, cols = x.d.colors; var v = p ? p[(cols && cols[0] && p[cols[0][0]]) ? cols[0][0] : Object.keys(p)[0]] : x.d.gallery[0]; return Array.isArray(v) ? v[0] : v; };
+    var src = function (x) { var p = x.d.photos, cols = x.d.colors; var v = p ? p[(cols && cols[0] && p[cols[0][0]]) ? cols[0][0] : Object.keys(p)[0]] : H.mainPic(x.d.gallery); return Array.isArray(v) ? v[0] : v; };
     var fan = document.createElement('div'); fan.className = 'cat-fan n' + out.length; fan.setAttribute('aria-hidden', 'true');
     fan.innerHTML = out.map(function (x) { return '<span><img src="' + H.thumb(src(x)) + '" alt="" decoding="async"></span>'; }).join('');
     var ic = document.querySelector('.cat-hero .big'); ic.parentNode.replaceChild(fan, ic);

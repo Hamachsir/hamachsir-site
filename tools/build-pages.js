@@ -38,7 +38,7 @@ const first = v => Array.isArray(v) ? v[0] : v;
 function image(x) {
   const d = x.d || {};
   if (d.photos) { const k = d.colors && d.colors[0] && d.photos[d.colors[0][0]] ? d.colors[0][0] : Object.keys(d.photos)[0]; return first(d.photos[k]); }
-  return d.gallery ? d.gallery[0] : null;
+  return d.gallery ? d.gallery.find((s) => !s.startsWith('img/illus/')) || d.gallery[0] : null;
 }
 const jsonLd = o => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, '\\u003c') + '</script>';
 const crumbsLd = list => ({ '@type': 'BreadcrumbList', itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c[0], item: SITE + c[1] })) });

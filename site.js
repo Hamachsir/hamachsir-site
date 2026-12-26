@@ -127,9 +127,9 @@
   }
   var W12 = 'אחריות 12 חודש';
   K('QLYX', 'QLYX', 'QLYX Q8', 399, ['אפרסק', 'ירוק בהיר', 'לבנדר', 'אפור'], ['מסך 2.4 אינץ׳', 'עמיד במים ואבק IP54, זכוכית מחוסמת', '3000 אנשי קשר, חיפוש חכם', 'סינון רעשים אקטיבי, סינון שיחות מתקדם', 'לוח שנה עברי-לועזי, תזכורות זמני הלכה', 'טעינה Type-C, גרסה V4.5 כולל חיפוש בנגן', 'הכי הרבה תדרים בדור 4'], 'מגן מסך + סיליקון', W12, { rank: 2, photos: { 'אפור': ['img/devices/qlyx-q8-gray.webp', 'img/devices/qlyx-q8-gray-2.webp'], 'אפרסק': ['img/devices/qlyx-q8-peach.webp'], 'ירוק בהיר': ['img/devices/qlyx-q8-green.webp', 'img/devices/qlyx-q8-green-2.webp'], 'לבנדר': ['img/devices/qlyx-q8-lavender.webp'] } });
-  K('QLYX', 'QLYX', 'QLYX Q3', 299, ['שחור', 'לבן'], ['קליטה ושמיעה חזקות במיוחד', 'משיבון קולי מובנה, רמקול משודרג', 'מקשים פנורמיים, מקש כיבוי מובלט', 'טעינה Type-C'], '', W12, { rank: 10, photos: { 'שחור': ['img/devices/qlyx-q3-black.webp'], 'לבן': ['img/devices/qlyx-q3-white.webp'] }, extra: ['img/devices/qlyx-q3-extra.webp'] });
-  K('Escolls', 'Escolls', 'Escolls 5X5', 369, ['שחור', 'ורוד'], ['מכשיר הדגל של אסקולס', 'מסך 2.4 אינץ׳, עמיד במים IP54', '3000 אנשי קשר, הקלטת שיחות + גיבוי', 'דיבורית, סינון שיחות, בייביסיטר חכם', 'טעינה Type-C, גרסה V4.2 כולל חיפוש בנגן'], 'ערכת מגנים', W12, { rank: 1, photos: { 'שחור': ['img/devices/escolls-5x5-black.webp'], 'ורוד': ['img/devices/escolls-5x5-pink.webp'] }, extra: ['img/devices/escolls-5x5-extra.webp'] });
-  K('Escolls', 'Escolls', 'Escolls 4X4', 319, ['לבן', 'שחור', 'טורקיז', 'סגול'], ['קליטה ושמע חזקים במיוחד', 'משיבון קולי מובנה, בלוטות׳', 'גרסה V14.5 כולל חיפוש בנגן'], 'ערכת מגנים', '', { rank: 8, photos: { 'לבן': ['img/devices/escolls-4x4-white.webp'], 'שחור': ['img/devices/escolls-4x4-black.webp'], 'טורקיז': ['img/devices/escolls-4x4-turquoise.webp'], 'סגול': ['img/devices/escolls-4x4-purple.webp'] }, extra: ['img/devices/escolls-4x4-extra-1.webp', 'img/devices/escolls-4x4-extra-2.webp'] });
+  K('QLYX', 'QLYX', 'QLYX Q3', 299, ['שחור', 'לבן'], ['קליטה ושמיעה חזקות במיוחד', 'משיבון קולי מובנה, רמקול משודרג', 'מקשים פנורמיים, מקש כיבוי מובלט', 'טעינה Type-C'], '', W12, { rank: 10, photos: { 'שחור': ['img/devices/qlyx-q3-black.webp'], 'לבן': ['img/devices/qlyx-q3-white.webp'] } });
+  K('Escolls', 'Escolls', 'Escolls 5X5', 369, ['שחור', 'ורוד'], ['מכשיר הדגל של אסקולס', 'מסך 2.4 אינץ׳, עמיד במים IP54', '3000 אנשי קשר, הקלטת שיחות + גיבוי', 'דיבורית, סינון שיחות, בייביסיטר חכם', 'טעינה Type-C, גרסה V4.2 כולל חיפוש בנגן'], 'ערכת מגנים', W12, { rank: 1, photos: { 'שחור': ['img/devices/escolls-5x5-black.webp'], 'ורוד': ['img/devices/escolls-5x5-pink.webp'] } });
+  K('Escolls', 'Escolls', 'Escolls 4X4', 319, ['לבן', 'שחור', 'טורקיז', 'סגול'], ['קליטה ושמע חזקים במיוחד', 'משיבון קולי מובנה, בלוטות׳', 'גרסה V14.5 כולל חיפוש בנגן'], 'ערכת מגנים', '', { rank: 8, photos: { 'לבן': ['img/devices/escolls-4x4-white.webp'], 'שחור': ['img/devices/escolls-4x4-black.webp'], 'טורקיז': ['img/devices/escolls-4x4-turquoise.webp'], 'סגול': ['img/devices/escolls-4x4-purple.webp'] }, extra: ['img/devices/escolls-4x4-extra-1.webp'] });
 
   /* ---------- מכשירים תומכי כשר – עובדים עם סים כשר וגם עם סים רגיל ----------
      T(תת-קטגוריה, מותג, שם, סוג תמונה, מחיר, צבעים, תכונות, אפשרויות) */
@@ -181,11 +181,11 @@
     'Nokia 200 4G (2026)': { photos: {'כחול': ['img/supported/nokia-200-4g-2026-blue.webp'], 'צהוב': ['img/supported/nokia-200-4g-2026-yellow.webp'], 'שחור': ['img/supported/nokia-200-4g-2026-black.webp']}, extra: [] },
     'Nokia 210 4G (2026)': { photos: {'כחול': ['img/supported/nokia-210-4g-2026-blue.webp'], 'כסוף': ['img/supported/nokia-210-4g-2026-silver.webp']}, extra: [] },
     'Nokia 215 4G (2024)': { photos: {'כתום': ['img/supported/nokia-215-4g-2024-orange.webp'], 'שחור': ['img/supported/nokia-215-4g-2024-black.webp']}, extra: ['img/supported/nokia-215-4g-2024-extra-1.webp'] },
-    'Nokia 215 4G 2nd Edition (2026)': { photos: {}, extra: ['img/supported/nokia-215-4g-2nd-edition-2026-extra-1.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-2.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-3.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-4.webp'] },
+    'Nokia 215 4G 2nd Edition (2026)': { photos: {}, extra: ['img/supported/nokia-215-4g-2nd-edition-2026-extra-1.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-2.webp', 'img/supported/nokia-215-4g-2nd-edition-2026-extra-3.webp'] },
     'Nokia 225 4G (2020)': { photos: {}, extra: ['img/supported/nokia-225-4g-2020-extra-1.webp', 'img/supported/nokia-225-4g-2020-extra-2.webp', 'img/supported/nokia-225-4g-2020-extra-3.webp', 'img/supported/nokia-225-4g-2020-extra-4.webp'] },
     'Nokia 225 4G (2024)': { photos: {'ורוד': ['img/supported/nokia-225-4g-2024-pink.webp'], 'כחול כהה': ['img/supported/nokia-225-4g-2024-navy.webp']}, extra: [] },
     'Nokia 235 4G (2024)': { photos: {'סגול': ['img/supported/nokia-235-4g-2024-purple.webp'], 'שחור': ['img/supported/nokia-235-4g-2024-black.webp']}, extra: [] },
-    'Nokia 235 4G 2nd Edition (2026)': { photos: {'כחול טורקיז': ['img/supported/nokia-235-4g-2nd-edition-2026-turquoise.webp'], 'שחור': ['img/supported/nokia-235-4g-2nd-edition-2026-black.webp']}, extra: ['img/supported/nokia-235-4g-2nd-edition-2026-extra-1.webp'] },
+    'Nokia 235 4G 2nd Edition (2026)': { photos: {'כחול טורקיז': ['img/supported/nokia-235-4g-2nd-edition-2026-turquoise.webp'], 'שחור': ['img/imports/f-nokia235-black.webp']}, extra: [] },
     'Nokia 2660 Flip 4G (הדגם הישן)': { photos: {}, extra: ['img/supported/nokia-2660-flip-4g-old-extra-1.webp', 'img/supported/nokia-2660-flip-4g-old-extra-2.webp', 'img/supported/nokia-2660-flip-4g-old-extra-3.webp'] },
     'Nokia 2660 Flip 4G (2025)': { photos: {'ורוד': ['img/supported/nokia-2660-flip-4g-2025-pink.webp'], 'סגול': ['img/supported/nokia-2660-flip-4g-2025-purple.webp'], 'שחור': ['img/supported/nokia-2660-flip-4g-2025-black.webp']}, extra: [] },
     'Nokia 3210 4G (2024)': { photos: {'זהב': ['img/supported/nokia-3210-4g-2024-gold.webp'], 'כחול': ['img/supported/nokia-3210-4g-2024-blue.webp'], 'שחור': ['img/supported/nokia-3210-4g-2024-black.webp']}, extra: ['img/supported/nokia-3210-4g-2024-extra-1.webp', 'img/supported/nokia-3210-4g-2024-extra-2.webp', 'img/supported/nokia-3210-4g-2024-extra-3.webp', 'img/supported/nokia-3210-4g-2024-extra-4.webp'] },
@@ -194,7 +194,7 @@
     'Xiaomi Qin F22 Pro': { photos: {'לבן': ['img/supported/xiaomi-qin-f22-pro-white.webp'], 'שחור': ['img/supported/xiaomi-qin-f22-pro-black.webp']}, extra: [] },
     'Xiaomi Qin F25 Pro': { photos: {}, extra: ['img/supported/xiaomi-qin-f25-pro-extra-1.webp', 'img/supported/xiaomi-qin-f25-pro-extra-2.webp', 'img/supported/xiaomi-qin-f25-pro-extra-3.webp'] },
     'Xiaomi Qin J36': { photos: {}, extra: ['img/supported/xiaomi-qin-j36-extra-1.webp', 'img/supported/xiaomi-qin-j36-extra-2.webp'] },
-    'Xiaomi Qin K25': { photos: {'שחור': ['img/supported/xiaomi-qin-k25-front2.webp', 'img/supported/xiaomi-qin-k25-front.webp'], 'תכלת': ['img/supported/xiaomi-qin-k25-lightblue.webp']}, extra: ['img/supported/xiaomi-qin-k25-extra-1.webp', 'img/supported/xiaomi-qin-k25-extra-2.webp', 'img/supported/xiaomi-qin-k25-extra-3.webp', 'img/supported/xiaomi-qin-k25-extra-4.webp'] },
+    'Xiaomi Qin K25': { photos: {'שחור': ['img/supported/xiaomi-qin-k25-front2.webp'], 'תכלת': ['img/supported/xiaomi-qin-k25-lightblue.webp']}, extra: ['img/supported/xiaomi-qin-k25-extra-1.webp', 'img/supported/xiaomi-qin-k25-extra-2.webp'] },
     'Xiaomi Qin QF9': { photos: {}, extra: ['img/supported/xiaomi-qin-qf9-extra-1.webp'] },
     'Xiaomi Qin S1+': { photos: {}, extra: ['img/supported/xiaomi-qin-s1-extra-1.webp', 'img/supported/xiaomi-qin-s1-extra-2.webp', 'img/supported/xiaomi-qin-s1-extra-3.webp'] },
     'Xiaomi Qin 3 Ultra': { photos: {'ורוד': ['img/supported/xiaomi-qin-3-ultra-pink.webp'], 'לבן': ['img/supported/xiaomi-qin-3-ultra-white.webp'], 'שחור': ['img/supported/xiaomi-qin-3-ultra-black.webp']}, extra: ['img/supported/xiaomi-qin-3-ultra-extra-1.webp'] },
@@ -411,6 +411,12 @@
     return src ? thumbImg(src).replace('class="real" ', '') + ' alt="" style="width:100%;height:100%;object-fit:contain">' : ph(x.t, x.n);
   }
 
+  /* איורים שהכנו (img/illus/): מוצגים עם התווית "איור להמחשה" ולא נחשבים תמונה אמיתית */
+  function isIllus(src) { return /^img\/illus\//.test(src || ''); }
+  var ILLUS = '<span class="illus">איור להמחשה</span>';
+  /* התמונה הראשית מתוך כמה: עדיף תמונה אמיתית לפני איור */
+  function mainPic(list) { return list.filter(function (s) { return !isIllus(s); })[0] || list[0]; }
+
   /* ---------- כרטיס מוצר ---------- */
   function card(x) {
     var badges = '';
@@ -427,9 +433,10 @@
       : x.p === 0 ? '<button class="btn wa" type="button" data-wa="sim">לתיאום בוואטסאפ</button>'
       : '<button class="btn" type="button" data-add="' + x.id + '">הוספה לסל</button>';
     var st = x.st.length ? '<span class="st">' + x.st.join(' · ') + '</span>' : '';
-    var photos = x.d && (x.d.photos || (x.d.gallery && { a: x.d.gallery[0] })), cols = x.d && x.d.colors;
+    var photos = x.d && (x.d.photos || (x.d.gallery && x.d.gallery.length && { a: mainPic(x.d.gallery) })), cols = x.d && x.d.colors;
     function first(v) { return Array.isArray(v) ? v[0] : v; }
-    var pic = photos ? thumbImg(first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]])) + ' alt="' + esc(x.n) + '" loading="lazy" decoding="async">' : ph(x.t, x.n) + '<span class="illus">איור להמחשה</span>';
+    var psrc = photos && first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]]);
+    var pic = photos ? thumbImg(psrc) + ' alt="' + esc(x.n) + '" loading="lazy" decoding="async">' + (isIllus(psrc) ? ILLUS : '') : ph(x.t, x.n) + ILLUS;
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
       '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.models && x.models.length ? '<span class="st">' + (x.models.length > 1 ? x.models.length + ' דגמים לבחירה' : 'ל־' + esc(x.models[0])) + '</span>' : x.d && x.d.features ? keySpecs(x) : st) + dots +
@@ -792,8 +799,8 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
   }
 
-  function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery[0]))); }
-  W.HM = { isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
+  function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery.length && !isIllus(mainPic(x.d.gallery))))); }
+  W.HM = { isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

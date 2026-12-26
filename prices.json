@@ -969,7 +969,11 @@
       "price": 80,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "images": [
+        "img/imports/f-silicone-iphone-1.webp",
+        "img/imports/f-silicone-iphone-2.webp"
+      ]
     },
     {
       "name": "כיסוי שקוף מחוזק",
@@ -1086,7 +1090,10 @@
       "price": 30,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "images": [
+        "img/imports/f-cable-3in1.webp"
+      ]
     }
   ],
   "storage": [
@@ -1222,7 +1229,10 @@
       "price": 80,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "images": [
+        "img/imports/f-cardreader.webp"
+      ]
     },
     {
       "name": "מתאם USB-C ל-HDMI ו-USB",
@@ -1236,7 +1246,10 @@
       "price": 120,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "images": [
+        "img/imports/f-c-hdmi-usb.webp"
+      ]
     }
   ]
 }
