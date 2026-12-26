@@ -53,3 +53,5 @@
 | g500-1.webp | 228x320 | https://hmagen.co.il/wp-content/uploads/2025/11/Cat_479062_2129.webp |
 | g500-plus-1.webp | 450x284 | https://hmagen.co.il/wp-content/uploads/2025/11/Cat_479062_2131.webp |
 | f35-1.jpg | 749x1000 | https://magenenay.co.il/wp-content/uploads/2026/11/cc9b31fbb5ece6daa5289c1171960144.jpeg |
+| hamilton-atlas-1.png | 380x868 | https://zicomp.co.il/phones/atlas-t9.png |
+| hamilton-atlas-2.jpg | 275x560 | https://kavyashir.co.il/images/itempics/607_02052025123832_large.jpg |
