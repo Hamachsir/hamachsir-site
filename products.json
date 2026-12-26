@@ -6791,6 +6791,89 @@
       "warranty": "",
       "out_of_stock": false,
       "hidden": false
+    },
+    {
+      "name": "מצלמה דיגיטלית Cam",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "",
+      "type": "camera",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מצלמה דיגיטלית לצילום תמונות. לפרטים מלאים על הדגם אפשר לשאול אותנו בוואטסאפ או בחנות.",
+      "features": [
+        "מצלמה דיגיטלית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מצלמה לילדים ולנוער",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "",
+      "type": "kidcam",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מצלמה פשוטה לילדים ולבני נוער. לפרטים מלאים על הדגם אפשר לשאול אותנו בוואטסאפ או בחנות.",
+      "features": [
+        "מצלמה לילדים ולנוער"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניית בלוטוס קפיץ",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "",
+      "type": "clip",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניית בלוטות׳ עם חוט קפיצי, לשיחות ביומיום. לפרטים מלאים על הדגם אפשר לשאול אותנו בוואטסאפ או בחנות.",
+      "features": [
+        "חיבור בלוטות׳",
+        "חוט קפיצי"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Hemilton Atlas T9 כשר",
+      "category": "kosher",
+      "sub": "Hemilton",
+      "brand": "Hemilton",
+      "type": "kosher",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hamilton-atlas-1.webp"
+        }
+      ],
+      "desc": "מכשיר כשר קשוח מבית המילטון, באישור ועדת הרבנים. בנוי לעמוד במים, באבק ובזעזועים, ומתאים לעבודה בשטח.",
+      "features": [
+        "באישור ועדת הרבנים",
+        "עמידות למים ולאבק בתקן IP68/IP69",
+        "מוגן מפני נפילות וזעזועים",
+        "טעינה בחיבור USB-C",
+        "פנס ונגן מוזיקה",
+        "חריץ לכרטיס זיכרון",
+        "לוח שנה עברי עם זמני היום"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
     }
   ]
 }

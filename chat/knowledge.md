@@ -24,7 +24,7 @@
 - אחריות על תיקון: לפי סוג התיקון, ניתנת בכתב.
 
 ## קטגוריות באתר
-- מכשירים כשרים (ועדת הרבנים, דור 4: QLYX, Escolls, ZTE, First Phone, Cyclone ו-TerraX, אחריות 12 חודש, בלי מתנות): https://hamachshir.net/category.html?c=kosher
+- מכשירים כשרים (ועדת הרבנים, דור 4: QLYX, Escolls, ZTE, First Phone, Cyclone, TerraX ו-Hemilton, אחריות 12 חודש, בלי מתנות): https://hamachshir.net/category.html?c=kosher
 - מכשירים תומכי כשר (נוקיה, שיאומי קין וקובוט, עובדים עם סים כשר וגם רגיל): https://hamachshir.net/category.html?c=supported
 - מכשירי הדרן (סמארטפונים עם הדרן מותקן): https://hamachshir.net/category.html?c=hadran
 - סמארטפונים של סמסונג: https://hamachshir.net/category.html?c=phones
