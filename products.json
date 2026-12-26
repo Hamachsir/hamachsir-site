@@ -2303,7 +2303,7 @@
       "sub": "טעינה",
       "brand": "Apple",
       "type": "cable",
-      "price": null,
+      "price": 140,
       "old_price": null,
       "images": [
         {
@@ -2974,7 +2974,7 @@
       "sub": "טעינה",
       "brand": "",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2997,7 +2997,7 @@
       "sub": "טעינה",
       "brand": "SmarTech",
       "type": "acc",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -3021,7 +3021,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "acc",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -3047,7 +3047,7 @@
       "sub": "טעינה",
       "brand": "Apple",
       "type": "acc",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -3072,7 +3072,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "acc",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -3190,7 +3190,7 @@
       "sub": "טעינה",
       "brand": "FiT",
       "type": "acc",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -3449,7 +3449,7 @@
       "sub": "טעינה",
       "brand": "FiT",
       "type": "acc",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [],
       "desc": "מטען קיר של FiT עם שתי יציאות USB וכבל מיקרו USB כלול.",
@@ -3554,7 +3554,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "acc",
-      "price": null,
+      "price": 160,
       "old_price": null,
       "images": [
         "img/imports/x088.webp"
@@ -3577,7 +3577,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "acc",
-      "price": null,
+      "price": 160,
       "old_price": null,
       "images": [
         {
@@ -3654,7 +3654,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "acc",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
