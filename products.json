@@ -10877,6 +10877,162 @@
           "price": 90
         }
       ]
+    },
+    {
+      "name": "iPhone 18 Pro",
+      "category": "iphone",
+      "sub": "אייפון 18",
+      "brand": "Apple",
+      "type": "phone",
+      "price": 5650,
+      "old_price": null,
+      "images": [
+        "img/imports/ip18-pro-black-1.webp"
+      ],
+      "desc": "אייפון 18 פרו עם מסך 6.3 אינץ׳, שבב A20 Pro ושלוש מצלמות 48MP. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע. שימו לב: הדגם הזה עובד עם eSIM בלבד, בלי כרטיס סים פיזי. לפני הקנייה כדאי לוודא שחברת הסלולר שלכם תומכת ב-eSIM.",
+      "features": [
+        "eSIM בלבד, בלי מקום לכרטיס סים פיזי",
+        "מסך 6.3 אינץ׳ OLED עם ProMotion עד 120Hz",
+        "שבב A20 Pro",
+        "שלוש מצלמות אחוריות 48MP: ראשית עם צמצם משתנה, רחבה וטלפוטו בזום אופטי 4x",
+        "מצלמה קדמית 18MP Center Stage",
+        "עמידות במים ובאבק בתקן IP68",
+        "טעינה ב-USB-C וטעינה אלחוטית MagSafe עד 25W"
+      ],
+      "gift": "",
+      "warranty": "פרטי האחריות נמסרים בטלפון לפני הקנייה",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "256GB",
+          "price": 0
+        },
+        {
+          "name": "512GB",
+          "price": 850
+        },
+        {
+          "name": "1TB",
+          "price": 2750
+        }
+      ],
+      "colors": [
+        {
+          "name": "שחור",
+          "hex": "#3c3c3c",
+          "price": 0,
+          "images": [
+            "img/imports/ip18-pro-black-1.webp",
+            "img/imports/ip18-pro-black-2.webp"
+          ]
+        },
+        {
+          "name": "כסוף",
+          "hex": "#eceded",
+          "price": 0,
+          "images": [
+            "img/imports/ip18-pro-silver-1.webp",
+            "img/imports/ip18-pro-silver-2.webp"
+          ]
+        },
+        {
+          "name": "תכלת",
+          "hex": "#b9c8dd",
+          "price": 0,
+          "images": [
+            "img/imports/ip18-pro-glacier-1.webp",
+            "img/imports/ip18-pro-glacier-2.webp"
+          ]
+        },
+        {
+          "name": "בורדו",
+          "hex": "#5a2029",
+          "price": 100,
+          "images": [
+            "img/imports/ip18-pro-burgundy-1.webp",
+            "img/imports/ip18-pro-burgundy-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "iPhone 18 Pro Max",
+      "category": "iphone",
+      "sub": "אייפון 18",
+      "brand": "Apple",
+      "type": "phone",
+      "price": 6100,
+      "old_price": null,
+      "images": [
+        "img/imports/ip18-promax-black-1.webp"
+      ],
+      "desc": "אייפון 18 פרו מקס עם המסך הגדול, 6.9 אינץ׳, שבב A20 Pro ושלוש מצלמות 48MP. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע. שימו לב: הדגם הזה עובד עם eSIM בלבד, בלי כרטיס סים פיזי. לפני הקנייה כדאי לוודא שחברת הסלולר שלכם תומכת ב-eSIM.",
+      "features": [
+        "eSIM בלבד, בלי מקום לכרטיס סים פיזי",
+        "מסך 6.9 אינץ׳ OLED עם ProMotion עד 120Hz",
+        "שבב A20 Pro",
+        "שלוש מצלמות אחוריות 48MP: ראשית עם צמצם משתנה, רחבה וטלפוטו בזום אופטי 4x",
+        "מצלמה קדמית 18MP Center Stage",
+        "עמידות במים ובאבק בתקן IP68",
+        "טעינה ב-USB-C וטעינה אלחוטית MagSafe עד 25W"
+      ],
+      "gift": "",
+      "warranty": "פרטי האחריות נמסרים בטלפון לפני הקנייה",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "256GB",
+          "price": 0
+        },
+        {
+          "name": "512GB",
+          "price": 900
+        },
+        {
+          "name": "1TB",
+          "price": 2900
+        }
+      ],
+      "colors": [
+        {
+          "name": "שחור",
+          "hex": "#3c3c3c",
+          "price": 0,
+          "images": [
+            "img/imports/ip18-promax-black-1.webp",
+            "img/imports/ip18-promax-black-2.webp"
+          ]
+        },
+        {
+          "name": "כסוף",
+          "hex": "#eceded",
+          "price": 0,
+          "images": [
+            "img/imports/ip18-promax-silver-1.webp",
+            "img/imports/ip18-promax-silver-2.webp"
+          ]
+        },
+        {
+          "name": "תכלת",
+          "hex": "#b9c8dd",
+          "price": 0,
+          "images": [
+            "img/imports/ip18-promax-glacier-1.webp",
+            "img/imports/ip18-promax-glacier-2.webp"
+          ]
+        },
+        {
+          "name": "בורדו",
+          "hex": "#5a2029",
+          "price": 100,
+          "images": [
+            "img/imports/ip18-promax-burgundy-1.webp",
+            "img/imports/ip18-promax-burgundy-2.webp"
+          ]
+        }
+      ]
     }
   ]
 }

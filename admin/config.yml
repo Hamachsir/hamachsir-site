@@ -309,6 +309,35 @@ collections:
               - { name: warranty, label: "אחריות", widget: string, required: false, hint: "למשל: אחריות 12 חודש" }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
               - { name: hidden, label: "הסתר מהאתר", widget: boolean, default: false, required: false }
+              - name: storage
+                label: "נפחים לבחירה (לטלפונים)"
+                label_singular: "נפח"
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{name}}"
+                hint: "המחיר למעלה הוא של הנפח הראשון. בכל נפח אחר כותבים כמה להוסיף עליו"
+                fields:
+                  - { name: name, label: "נפח", widget: string, hint: "למשל: 256GB" }
+                  - { name: price, label: "תוספת מחיר בשקלים", default: 0, widget: number, value_type: int, min: 0, required: false }
+              - name: colors
+                label: "צבעים לבחירה"
+                label_singular: "צבע"
+                widget: list
+                required: false
+                collapsed: true
+                summary: "{{name}}"
+                hint: "הלקוח בוחר צבע והתמונה מתחלפת"
+                fields:
+                  - { name: name, label: "שם הצבע", widget: string }
+                  - { name: hex, label: "גוון העיגול", widget: color, required: false }
+                  - { name: price, label: "תוספת מחיר בשקלים", default: 0, widget: number, value_type: int, min: 0, required: false }
+                  - name: images
+                    label: "תמונות בצבע הזה"
+                    label_singular: "תמונה"
+                    widget: list
+                    required: false
+                    field: { name: image, label: "תמונה", widget: image }
               - name: models
                 label: "דגמים מתאימים (לכיסויים ולמגנים)"
                 label_singular: "דגם"

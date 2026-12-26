@@ -92,11 +92,11 @@ for (const x of devices) {
   let h = productShell;
   h = head(h, {
     file, image: img, title: x.n + ' – ' + (x.priced ? 'מחיר ומפרט' : 'מפרט') + ' | המכשיר אשקלון',
-    desc: short(x.n + (x.priced ? ' ב־₪' + x.p.toLocaleString('en-US') : '') + ' בחנות המכשיר, הרצל 36 אשקלון. ' + (d.desc || ''), 250),
+    desc: short(x.n + (x.priced ? (x.stD ? ' החל מ־₪' : ' ב־₪') + x.p.toLocaleString('en-US') : '') + ' בחנות המכשיר, הרצל 36 אשקלון. ' + (d.desc || ''), 250),
     ld: { '@context': 'https://schema.org', '@graph': [
       Object.assign({ '@type': 'Product', name: x.n, brand: { '@type': 'Brand', name: x.b }, category: cat.name, url: SITE + file, description: d.desc || cat.desc },
         img ? { image: SITE + img } : {},
-        x.priced ? { offers: { '@type': 'Offer', price: x.p, priceCurrency: 'ILS', url: SITE + file, seller: { '@id': SITE + '#store' } } } : {}),
+        x.priced ? { offers: { ...(x.stD ? { '@type': 'AggregateOffer', lowPrice: x.p, highPrice: x.p + Math.max(...x.stD) + Math.max(0, ...(x.colD || [])), offerCount: x.st.length * ((x.colD || []).length || 1) } : { '@type': 'Offer', price: x.p }), priceCurrency: 'ILS', url: SITE + file, seller: { '@id': SITE + '#store' } } } : {}),
       crumbsLd([['דף הבית', ''], [cat.name, HM.catPage(x.c)], [x.n, file]])] }
   });
   h = fill(h, 'crumbs', '<li><a href="index.html">דף הבית</a></li><li><a href="' + HM.catPage(x.c) + '">' + cat.name + '</a></li><li aria-current="page">' + esc(x.n) + '</li>');
