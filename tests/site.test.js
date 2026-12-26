@@ -167,6 +167,33 @@ test('filter form: device is needed, exact message, sent once', async () => {
   await p.context().close();
 });
 
+test('quick order: from a card, from a product page and for a product that is not on the site', async () => {
+  let p = await open('category.html?c=phones');
+  const x = await p.evaluate(() => { const b = document.querySelector('[data-quick]:not([data-quick=""])'); const y = HM.byId(b.dataset.quick); return { id: y.id, n: y.n, p: y.p }; });
+  await p.click(`[data-quick="${x.id}"]`); await p.click('#quickForm [type=submit]');
+  assert.ok(await p.isVisible('#qNameErr')); assert.equal((await p.evaluate(() => window.sent)).length, 0);
+  await p.fill('#qName', 'בדיקה'); await p.fill('#qTel', '12'); await p.click('#quickForm [type=submit]'); assert.ok(await p.isVisible('#qTelErr'));
+  await p.fill('#qTel', '050-1234567'); await p.selectOption('#qFilt', 'הדרן'); await p.fill('#qMore', 'כחול'); await p.dblclick('#quickForm [type=submit]');
+  let sent = await p.evaluate(() => window.sent); assert.equal(sent.length, 1);
+  assert.equal(sent[0].split('?text=')[1], `שלום, אשמח להזמין מהאתר:\nמוצר: ${x.n}\nמחיר לפי האתר: ₪${x.p.toLocaleString('en-US')}\nסינון: הדרן\nשם: בדיקה\nטלפון: 050-1234567\nהערות: כחול\nhttps://hamachshir.net/product.html?id=${x.id}`);
+  await p.keyboard.press('Escape'); assert.equal(await p.evaluate(() => document.activeElement.dataset.quick), String(x.id), 'the focus goes back');
+  await p.click('[data-quick=""]'); await p.click('#quickForm [type=submit]'); assert.ok(await p.isVisible('#qProdErr')); assert.deepEqual(p.errors, []);
+  await p.context().close();
+  p = await open('product.html?id=70');
+  await p.click('#qPlus'); await p.click('#quickBtn'); await p.fill('#qName', 'בדיקה'); await p.press('#qName', 'Enter');
+  sent = await p.evaluate(() => window.sent); assert.match(sent[0], /QLYX Q8 × 2\nבחירה: צבע: [^\n]+\nמחיר לפי האתר: ₪/); assert.equal(await p.locator('#qFilt').count(), 0);
+  await p.context().close();
+});
+
+test('filter panel on a phone keeps the keyboard inside and gives the focus back', async () => {
+  const p = await open('category.html?c=accessories');
+  await p.click('[data-open-filters]');
+  for (let i = 0; i < 30; i++) { await p.keyboard.press('Tab'); assert.ok(await p.evaluate(() => !!document.activeElement.closest('#filters'))); }
+  await p.keyboard.press('Escape'); assert.ok(await p.evaluate(() => document.activeElement.hasAttribute('data-open-filters')));
+  assert.equal(await p.locator('#fSale').isVisible(), false); assert.deepEqual(p.errors, []);
+  await p.context().close();
+});
+
 test('repair pages show no prices', () => {
   const root = path.join(__dirname, '..');
   for (const f of fs.readdirSync(root).filter(x => /^repair.*\.html$/.test(x))) assert.doesNotMatch(fs.readFileSync(path.join(root, f), 'utf8').match(/<main[\s\S]*<\/main>/)[0], /₪|ש"ח/, f);

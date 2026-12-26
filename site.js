@@ -421,7 +421,7 @@
   function mainPic(list) { return list.filter(function (s) { return !isIllus(s); })[0] || list[0]; }
 
   /* ---------- כרטיס מוצר ---------- */
-  function card(x) {
+  function card(x, o) {
     var badges = '';
     if (x.o) badges += '<span class="badge sale">מבצע!</span>';
     if (x.out) badges += '<span class="badge out">המלאי אזל</span>';
@@ -444,7 +444,8 @@
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
       '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.models && x.models.length ? '<span class="st">' + (x.models.length > 1 ? x.models.length + ' דגמים לבחירה' : 'ל־' + esc(x.models[0])) + '</span>' : x.d && x.d.features ? keySpecs(x) : st) + dots +
-      '<div class="price">' + price + '</div>' + (x.p > 0 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn + '</div></article>';
+      '<div class="price">' + price + '</div>' + (x.p > 0 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn +
+      (o && o.quick && !x.out && x.p > 0 ? '<button class="qo" type="button" data-quick="' + x.id + '" aria-label="הזמנה מהירה בוואטסאפ: ' + esc(x.n) + '">הזמנה מהירה בוואטסאפ</button>' : '') + '</div></article>';
   }
 
   /* ---------- כותרת ותחתית ---------- */
@@ -500,7 +501,7 @@
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא מטפלים בהזמנות.</p><p style="font-size:13px;margin:10px 0 0">התמונות באתר להמחשה בלבד ואינן מחייבות. הדגם והמפרט שבדף המוצר הם הקובעים. הופעת מוצר באתר אינה התחייבות שהוא במלאי, וההזמנה סופית רק אחרי שנאשר אותה. <a class="ul" href="terms.html#order">פרטים בתקנון</a></p></div>' +
       '<div><h2 class="fh">מחלקות</h2><ul>' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
+      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">הדרן ואפוד (משווק מורשה של הדרן)</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
       '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
@@ -778,6 +779,62 @@
     if (w) w.opener = null; else location.href = url;
   }
 
+  /* ---------- הזמנה מהירה ----------
+     טופס קצר שפותח הודעת וואטסאפ מוכנה. שום דבר לא נשמר באתר או בשרת.
+     o.id = מוצר מהקטלוג (בלי מוצר: הלקוח כותב מה הוא מחפש), o.opts = מה שנבחר בדף המוצר, o.qty, o.price */
+  var QFILTERS = ['בלי סינון', 'כושר פליי בסיסי (חינם בקניית מכשיר)', 'בפיקוח המכשיר', 'הדרן', 'אפוד', 'רוצים ייעוץ'];
+  var quick = null, quickSent = 0;
+  function quickBox() {
+    var el = document.getElementById('quickBox'); if (el) return el;
+    el = document.createElement('div');
+    el.id = 'quickBox'; el.className = 'added cart-box'; el.setAttribute('aria-hidden', 'true');
+    el.innerHTML = '<div class="shade" data-close-quick></div><div class="box" role="dialog" aria-modal="true" aria-labelledby="quickH"><button class="cart-x" type="button" aria-label="סגירה" data-close-quick>✕</button>' +
+      '<h2 id="quickH">הזמנה מהירה בוואטסאפ</h2><form class="cart-form" id="quickForm" novalidate></form></div>';
+    document.body.appendChild(el);
+    el.addEventListener('click', function (e) { if (e.target.closest('[data-close-quick]')) closeDlg(el); });
+    el.addEventListener('submit', function (e) { e.preventDefault(); sendQuick(); });
+    el.addEventListener('input', function (e) { var m = document.getElementById(e.target.id + 'Err'); if (m) { m.hidden = true; e.target.removeAttribute('aria-invalid'); } });
+    return el;
+  }
+  function openQuick(o) {
+    var el = quickBox(), x = o.id ? byId(o.id) : null, opts = o.opts || [];
+    quick = { x: x, opts: opts, qty: o.qty || 1, price: o.price || 0, needFilter: !!x && (x.c === 'phones' || x.c === 'iphone') && !opts.some(function (t) { return /^סינון:/.test(t); }) };
+    function field(id, label, extra, err) { return '<label for="' + id + '">' + label + '</label><input id="' + id + '" type="text" ' + extra + (err ? ' aria-describedby="' + id + 'Err"><small class="cart-err" id="' + id + 'Err" role="alert" hidden>' + err + '</small>' : '>'); }
+    document.getElementById('quickForm').innerHTML =
+      (x ? '<p class="qp"><b>' + esc(x.n) + (quick.qty > 1 ? ' × ' + quick.qty : '') + '</b>' + (opts.length ? '<small>' + esc(opts.join(' · ')) + '</small>' : '') + (quick.price ? nis(quick.price, true) : '') + '</p>' : field('qProd', 'מה אתם מחפשים?', 'maxlength="100"', 'כתבו שם של מוצר או מה אתם צריכים.')) +
+      field('qName', 'שם', 'maxlength="60" autocomplete="name"', 'כתבו שם, כדי שנדע למי לחזור.') +
+      field('qTel', 'טלפון <small>רק אם שונה מהוואטסאפ</small>', 'maxlength="20" inputmode="tel" autocomplete="tel"', 'מספר הטלפון לא נראה תקין.') +
+      (quick.needFilter ? '<label for="qFilt">סינון למכשיר</label><select id="qFilt" class="model-sel">' + QFILTERS.map(function (f) { return '<option>' + f + '</option>'; }).join('') + '</select>' : '') +
+      '<label for="qMore">הערות <small>' + (x && !o.page ? 'דגם, צבע, גרסה או כמות' : 'לא חובה') + '</small></label><textarea id="qMore" rows="2" maxlength="300"></textarea>' +
+      '<button class="btn wa" type="submit">פתיחת ההודעה בוואטסאפ</button><p class="cart-note">ההודעה מוכנה, ונשאר רק ללחוץ על שליחה בוואטסאפ. זו בקשה בלי חיוב, והיא לא נשמרת באתר.</p>';
+    openDlg(el, el.querySelector(x ? '#qName' : '#qProd'));
+  }
+  function sendQuick() {
+    function v(id) { var i = document.getElementById(id); return i ? i.value.trim().replace(/\s+/g, ' ') : ''; }
+    var bad = [];
+    function need(id, ok) { if (ok) return; var i = document.getElementById(id); i.setAttribute('aria-invalid', 'true'); document.getElementById(id + 'Err').hidden = false; bad.push(i); }
+    if (!quick.x) need('qProd', v('qProd'));
+    need('qName', v('qName'));
+    need('qTel', !v('qTel') || /^\+?[\d\s-]{9,}$/.test(v('qTel')));
+    if (bad.length) { bad[0].focus(); return; }
+    if (Date.now() - quickSent < 3000) return;   /* לחיצה כפולה שולחת פעם אחת */
+    quickSent = Date.now();
+    var x = quick.x, lines = [x ? 'שלום, אשמח להזמין מהאתר:' : 'שלום, אני מחפש/ת מוצר:', 'מוצר: ' + (x ? x.n + (quick.qty > 1 ? ' × ' + quick.qty : '') : v('qProd'))];
+    if (quick.opts.length) lines.push('בחירה: ' + quick.opts.join(', '));
+    if (quick.price) lines.push('מחיר לפי האתר: ₪' + quick.price.toLocaleString('en-US'));
+    if (quick.needFilter) lines.push('סינון: ' + v('qFilt'));
+    lines.push('שם: ' + v('qName'));
+    if (v('qTel')) lines.push('טלפון: ' + v('qTel'));
+    if (v('qMore')) lines.push('הערות: ' + v('qMore'));
+    if (x) lines.push('https://hamachshir.net/product.html?id=' + x.id);
+    wa(lines.join('\n'));
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-quick]'); if (!b) return;
+    var x = byId(b.dataset.quick), fixed = x && x.priced && !x.from && !(x.vers && x.vers.length);
+    openQuick(x ? { id: x.id, price: fixed ? x.p : 0 } : {});
+  });
+
   /* ---------- חלון הסל ---------- */
   function saveItems(items) {
     items = items.map(function (x) { return { id: x.id, n: x.n, p: x.p, base: x.base, qty: x.qty || 1, opts: x.opts || [], t: x.t, col: x.col }; });
@@ -898,7 +955,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery.length && !isIllus(mainPic(x.d.gallery))))); }
-  W.HM = { isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====
