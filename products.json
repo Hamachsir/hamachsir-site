@@ -3804,7 +3804,7 @@
       "sub": "טעינה",
       "brand": "FiT",
       "type": "acc",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         "img/imports/x089.webp"
@@ -3873,7 +3873,7 @@
       "sub": "טעינה",
       "brand": "FiT",
       "type": "acc",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [],
       "desc": "ראש מטען של FiT עם יציאת USB רגילה, 12W. מתאים לכל כבל USB.",
@@ -4013,7 +4013,7 @@
       "sub": "לרכב",
       "brand": "SmarTech",
       "type": "acc",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -4037,7 +4037,7 @@
       "sub": "לרכב",
       "brand": "SmarTech",
       "type": "acc",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         "img/imports/x094.webp"
@@ -4059,7 +4059,7 @@
       "sub": "לרכב",
       "brand": "SmarTech",
       "type": "acc",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -4362,7 +4362,7 @@
       "sub": "מעמדים וצילום",
       "brand": "",
       "type": "acc",
-      "price": null,
+      "price": 130,
       "old_price": null,
       "images": [
         {
@@ -4906,7 +4906,7 @@
       "sub": "מעמדים וצילום",
       "brand": "Yesido",
       "type": "acc",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         "img/imports/x101.webp"
@@ -5045,7 +5045,7 @@
       "sub": "לרכב",
       "brand": "SmarTech",
       "type": "car",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -5068,7 +5068,7 @@
       "sub": "לרכב",
       "brand": "",
       "type": "car",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -5188,7 +5188,7 @@
       "sub": "לרכב",
       "brand": "SmarTech",
       "type": "car",
-      "price": null,
+      "price": 20,
       "old_price": null,
       "images": [
         "img/imports/x103.webp"
@@ -5393,7 +5393,7 @@
       "sub": "לרכב",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -5745,7 +5745,7 @@
       "sub": "רמקולים",
       "brand": "Miccell",
       "type": "speaker",
-      "price": null,
+      "price": 450,
       "old_price": null,
       "images": [
         "img/imports/x108.webp"
@@ -5768,7 +5768,7 @@
       "sub": "רמקולים",
       "brand": "",
       "type": "speaker",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -5837,7 +5837,7 @@
       "sub": "רמקולים",
       "brand": "",
       "type": "speaker",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -5861,7 +5861,7 @@
       "sub": "רמקולים",
       "brand": "",
       "type": "speaker",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -6036,7 +6036,7 @@
       "sub": "רמקולים",
       "brand": "HP",
       "type": "speaker",
-      "price": null,
+      "price": 160,
       "old_price": null,
       "images": [
         "img/imports/x115.webp"
@@ -6199,7 +6199,7 @@
       "sub": "רמקולים",
       "brand": "",
       "type": "speaker",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -7005,7 +7005,7 @@
       "sub": "הגנה",
       "brand": "FiT",
       "type": "case",
-      "price": null,
+      "price": 50,
       "old_price": null,
       "images": [
         {
@@ -7135,7 +7135,7 @@
       "sub": "הגנה",
       "brand": "SmarTech",
       "type": "case",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -7234,7 +7234,7 @@
       "sub": "הגנה",
       "brand": "SmarTech",
       "type": "case",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -7265,7 +7265,7 @@
       "sub": "הגנה",
       "brand": "SmarTech",
       "type": "case",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -7296,7 +7296,7 @@
       "sub": "הגנה",
       "brand": "SmarTech",
       "type": "case",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -7326,7 +7326,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "case",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -7354,7 +7354,7 @@
       "sub": "הגנה",
       "brand": "SmarTech",
       "type": "case",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -7382,7 +7382,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "case",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -7421,7 +7421,7 @@
       "sub": "הגנה",
       "brand": "SmarTech",
       "type": "case",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -7452,7 +7452,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "case",
-      "price": null,
+      "price": 140,
       "old_price": null,
       "images": [
         {
@@ -7489,7 +7489,7 @@
       "sub": "הגנה",
       "brand": "Hanman",
       "type": "case",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -7518,7 +7518,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "case",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -7541,7 +7541,7 @@
       "sub": "הגנה",
       "brand": "Yesido",
       "type": "case",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -7568,7 +7568,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "glass",
-      "price": null,
+      "price": 50,
       "old_price": null,
       "images": [
         {
@@ -7618,7 +7618,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "glass",
-      "price": null,
+      "price": 50,
       "old_price": null,
       "images": [],
       "desc": "מגן מסך מזכוכית מחוסמת, ששומר על המסך משריטות ומכות.",
@@ -7675,7 +7675,7 @@
       "sub": "הגנה",
       "brand": "FiT",
       "type": "glass",
-      "price": null,
+      "price": 50,
       "old_price": null,
       "images": [
         {
@@ -7775,7 +7775,7 @@
       "sub": "הגנה",
       "brand": "OTAO",
       "type": "glass",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -7803,7 +7803,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "glass",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -7837,7 +7837,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "glass",
-      "price": null,
+      "price": 50,
       "old_price": null,
       "images": [
         {
@@ -7868,7 +7868,7 @@
       "sub": "רמקולים",
       "brand": "JBL",
       "type": "speaker",
-      "price": null,
+      "price": 650,
       "old_price": null,
       "images": [
         {
@@ -7897,7 +7897,7 @@
       "sub": "רמקולים",
       "brand": "JBL",
       "type": "speaker",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -7925,7 +7925,7 @@
       "sub": "רמקולים",
       "brand": "JBL",
       "type": "speaker",
-      "price": null,
+      "price": 300,
       "old_price": null,
       "images": [
         {
@@ -7954,7 +7954,7 @@
       "sub": "רמקולים",
       "brand": "Edifier",
       "type": "speaker",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -7978,7 +7978,7 @@
       "sub": "רמקולים",
       "brand": "Miracase",
       "type": "speaker",
-      "price": null,
+      "price": 100,
       "old_price": null,
       "images": [
         {
@@ -8003,7 +8003,7 @@
       "sub": "רמקולים",
       "brand": "Onikuma",
       "type": "speaker",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -8030,7 +8030,7 @@
       "sub": "רמקולים",
       "brand": "Kisonli",
       "type": "speaker",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -8058,7 +8058,7 @@
       "sub": "רמקולים",
       "brand": "NDR",
       "type": "speaker",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -8083,7 +8083,7 @@
       "sub": "רמקולים",
       "brand": "NDR",
       "type": "speaker",
-      "price": null,
+      "price": 650,
       "old_price": null,
       "images": [
         {
@@ -8112,7 +8112,7 @@
       "sub": "רמקולים",
       "brand": "HOT",
       "type": "speaker",
-      "price": null,
+      "price": 800,
       "old_price": null,
       "images": [
         {
@@ -8393,7 +8393,7 @@
       "sub": "טעינה",
       "brand": "SmarTech",
       "type": "charger",
-      "price": null,
+      "price": 160,
       "old_price": null,
       "images": [
         {
@@ -8417,7 +8417,7 @@
       "sub": "טעינה",
       "brand": "SmarTech",
       "type": "charger",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -8441,7 +8441,7 @@
       "sub": "טעינה",
       "brand": "FiT",
       "type": "charger",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -8465,7 +8465,7 @@
       "sub": "טעינה",
       "brand": "FiT",
       "type": "charger",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -8489,7 +8489,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "charger",
-      "price": null,
+      "price": 160,
       "old_price": null,
       "images": [
         {
@@ -8516,7 +8516,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "charger",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -8558,7 +8558,7 @@
       "sub": "טעינה",
       "brand": "SpeedCharge",
       "type": "charger",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [],
       "desc": "ראש מטען מהיר לקיר. הכבל נמכר בנפרד.",
@@ -8577,7 +8577,7 @@
       "sub": "טעינה",
       "brand": "SpeedCharge",
       "type": "charger",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [],
       "desc": "מטען קיר מהיר עם כבל לאייפון עם שקע לייטנינג.",
@@ -8596,7 +8596,7 @@
       "sub": "טעינה",
       "brand": "SpeedCharge",
       "type": "charger",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [],
       "desc": "מטען קיר מהיר עם כבל, לטלפונים עם שקע USB-C.",
@@ -8615,7 +8615,7 @@
       "sub": "טעינה",
       "brand": "כללי",
       "type": "acc",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -8639,7 +8639,7 @@
       "sub": "טעינה",
       "brand": "Miracase",
       "type": "power",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -8663,7 +8663,7 @@
       "sub": "טעינה",
       "brand": "Miracase",
       "type": "power",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -8687,7 +8687,7 @@
       "sub": "לרכב",
       "brand": "Samsung",
       "type": "acc",
-      "price": null,
+      "price": 160,
       "old_price": null,
       "images": [
         {
@@ -8711,7 +8711,7 @@
       "sub": "לרכב",
       "brand": "SmarTech",
       "type": "acc",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [],
       "desc": "מטען רכב פשוט לשני מכשירים.",
@@ -8730,7 +8730,7 @@
       "sub": "לרכב",
       "brand": "Yesido",
       "type": "car",
-      "price": null,
+      "price": 180,
       "old_price": null,
       "images": [
         {
@@ -8816,7 +8816,7 @@
       "sub": "לרכב",
       "brand": "כללי",
       "type": "car",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -8839,7 +8839,7 @@
       "sub": "לרכב",
       "brand": "כללי",
       "type": "car",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -8900,7 +8900,7 @@
       "sub": "לרכב",
       "brand": "כללי",
       "type": "car",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -8926,7 +8926,7 @@
       "sub": "לרכב",
       "brand": "Onten",
       "type": "acc",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -8950,7 +8950,7 @@
       "sub": "לרכב",
       "brand": "Eco",
       "type": "power",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -8968,7 +8968,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -8977,7 +8977,7 @@
       "sub": "לרכב",
       "brand": "Eco",
       "type": "power",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -8996,7 +8996,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10063,7 +10063,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "case",
-      "price": null,
+      "price": 180,
       "old_price": null,
       "images": [
         {
@@ -10090,7 +10090,7 @@
       "sub": "הגנה",
       "brand": "SmarTech",
       "type": "case",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -10117,7 +10117,7 @@
       "sub": "הגנה",
       "brand": "כללי",
       "type": "sim",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [],
       "desc": "מתאמים שמאפשרים להכניס סים קטן למכשיר עם חריץ גדול.",
@@ -10135,7 +10135,7 @@
       "sub": "רמקולים",
       "brand": "Edifier",
       "type": "speaker",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -10159,7 +10159,7 @@
       "sub": "רמקולים",
       "brand": "כללי",
       "type": "speaker",
-      "price": null,
+      "price": 800,
       "old_price": null,
       "images": [],
       "desc": "רמקול למסיבות ולאירועים. לפרטים נוספים שאלו אותנו.",
