@@ -87,3 +87,6 @@ nav a,.link{color:var(--blue);background:none;border:0;padding:10px 0;text-decor
 .v-acts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
 .v-acts button{border:1px solid var(--ink);background:#fff;border-radius:8px;min-height:50px}
 .v-help,.v-novoice{color:var(--muted);font-size:15px}
+.savebar #saveMsg{text-align:right;white-space:normal;line-height:1.25}
+.acts .rm{color:var(--err);margin-inline-start:auto}
+.acts .danger{background:var(--err);color:#fff;border-radius:8px;padding-inline:14px;min-height:44px}

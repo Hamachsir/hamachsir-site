@@ -12,7 +12,7 @@
   var items = [];        // כל המוצרים שהאתר מכיר, גם המוסתרים
   var byKey = {};
   var cats = [];
-  var changes = read(K_DRAFT) || {};   // { key: { price, old_price, out_of_stock, hidden } }
+  var changes = read(K_DRAFT) || {};   // { key: { price, old_price, out_of_stock, hidden, removed } }
   var bad = {};          // שדות עם ערך לא תקין
   var view = { tab: 'shown', cat: '', q: '', noPrice: false, changed: false };
   var saving = false;
@@ -121,9 +121,14 @@
   function setBase(data) {
     var raw = {};
     eachItem(data, function (k, it) { raw[k] = it; });
+    /* מוצר שהוסר מהקובץ יורד גם מהמסך */
+    items = items.filter(function (x) { return raw[x.key]; });
+    cats.forEach(function (c) { c.items = c.items.filter(function (x) { return raw[x.key]; }); });
+    byKey = {};
     items.forEach(function (x) {
-      var it = raw[x.key] || {};
-      x.base = { price: num(it.price), old_price: num(it.old_price), out_of_stock: !!it.out_of_stock, hidden: !!it.hidden };
+      byKey[x.key] = x;
+      var it = raw[x.key];
+      x.base = { price: num(it.price), old_price: num(it.old_price), out_of_stock: !!it.out_of_stock, hidden: !!it.hidden, removed: false };
     });
     /* טיוטה: משאירים רק שינויים אמיתיים של מוצרים שעדיין קיימים */
     Object.keys(changes).forEach(function (k) {
@@ -167,12 +172,13 @@
   function commitChange(key, f, v) { set(key, f, v); write(K_DRAFT, Object.keys(changes).length ? changes : null); }
 
   /* ---------- תצוגה ---------- */
-  function inTab(x) { if (view.changed) return !!changes[x.key]; return val(x, 'hidden') === (view.tab === 'hidden'); }
+  function inTab(x) { if (view.changed) return !!changes[x.key]; return !val(x, 'removed') && val(x, 'hidden') === (view.tab === 'hidden'); }
   function counts() {
-    var on = items.filter(function (x) { return !val(x, 'hidden'); });
+    var here = items.filter(function (x) { return !val(x, 'removed'); });
+    var on = here.filter(function (x) { return !val(x, 'hidden'); });
     $('nShown').textContent = on.length;
-    $('nHidden').textContent = items.length - on.length;
-    $('nNoPrice').textContent = items.filter(function (x) { return inTab(x) && !val(x, 'price'); }).length;
+    $('nHidden').textContent = here.length - on.length;
+    $('nNoPrice').textContent = items.filter(function (x) { return inTab(x) && !val(x, 'removed') && !val(x, 'price'); }).length;
     var n = Object.keys(changes).length, b = Object.keys(bad).length;
     $('savebar').hidden = (!n && !b) || $('app').hidden;
     $('saveMsg').textContent = b ? 'יש מחיר לא תקין' : n === 1 ? 'מוצר אחד השתנה' : n + ' מוצרים השתנו';
@@ -191,6 +197,8 @@
     return '<label>' + label + '<span class="money' + (k in bad ? ' bad' : '') + '">₪<input type="text" inputmode="numeric" autocomplete="off" data-f="' + f + '" value="' + (v == null ? '' : esc(v)) + '" placeholder="' + ph + '" aria-label="' + esc(label + ', ' + x.name) + '"></span></label>';
   }
   function row(x) {
+    if (val(x, 'removed') || x.asking) return '<div class="row changed" data-key="' + esc(x.key) + '"><div class="pic">' + x.img + '</div><div class="name">' + esc(x.name) + '<span class="meta">' + (x.asking ? 'להסיר לגמרי, מהאתר ומהרשימה?' : 'יוסר לגמרי אחרי השמירה') + '</span></div><div class="acts">' +
+      (x.asking ? '<button type="button" class="danger" data-act="remove">כן, להסיר</button><button type="button" data-act="keep">לא, להשאיר</button>' : '<button type="button" data-act="restore">ביטול ההסרה</button>') + '</div></div>';
     var hid = val(x, 'hidden'), out = val(x, 'out_of_stock'), sale = x.sale || val(x, 'old_price') || (x.key + '#old_price') in bad;
     var name = hid || x.base.hidden ? esc(x.name) : '<a href="/product.html?id=' + x.id + '" target="_blank" rel="noopener">' + esc(x.name) + '</a>';
     return '<div class="row' + (changes[x.key] ? ' changed' : '') + '" data-key="' + esc(x.key) + '"><div class="pic">' + x.img + '</div>' +
@@ -198,6 +206,7 @@
       '<div class="prices">' + (sale ? money(x, 'old_price', 'לפני מבצע', '') : '') + money(x, 'price', 'מחיר', 'לבירור') + '</div>' +
       '<div class="acts">' + (hid ? '<button type="button" data-act="unhide">החזרה לאתר</button>' :
         '<button type="button" data-act="hide">הסתרה</button><button type="button" data-act="out" aria-pressed="' + out + '">אזל מהמלאי</button>' + (sale ? '' : '<button type="button" data-act="sale">מבצע</button>')) +
+      '<button type="button" class="rm" data-act="ask">הסרה לגמרי</button>' +
       '<span class="n">' + note(x) + '</span></div></div>';
   }
   function render() {
@@ -255,6 +264,20 @@
       toast(act === 'hide' ? 'המוצר יוסתר אחרי השמירה' : 'המוצר יחזור לאתר אחרי השמירה', function () { commitChange(x.key, 'hidden', act !== 'hide'); render(); });
       return;
     }
+    if (act === 'remove' || act === 'restore') {
+      x.asking = false;
+      delete bad[x.key + '#price']; delete bad[x.key + '#old_price'];
+      commitChange(x.key, 'removed', act === 'remove');
+      render();
+      if (act === 'remove') toast('המוצר יוסר אחרי השמירה', function () { if (byKey[x.key]) { commitChange(x.key, 'removed', false); render(); } });
+      return;
+    }
+    if (act === 'ask' || act === 'keep') {
+      x.asking = act === 'ask';
+      r.outerHTML = row(x);
+      document.querySelector('.row[data-key="' + CSS.escape(x.key) + '"] [data-act="' + (x.asking ? 'keep' : 'ask') + '"]').focus();
+      return;
+    }
     if (act === 'out') commitChange(x.key, 'out_of_stock', !val(x, 'out_of_stock'));
     if (act === 'sale') x.sale = true;
     r.outerHTML = row(x);
@@ -280,7 +303,7 @@
   /* זוכרים אילו מוצרים כבר נשאלו, כדי שאפשר יהיה לעצור ולהמשיך אחר כך */
   function voiceLists() {
     var all = [];
-    cats.forEach(function (c) { all = all.concat(c.items.filter(function (x) { return !val(x, 'hidden'); })); });
+    cats.forEach(function (c) { all = all.concat(c.items.filter(function (x) { return !val(x, 'hidden') && !val(x, 'removed'); })); });
     var done = (read(K_VOICE) || {}).done || [];
     return { all: all, noPrice: all.filter(function (x) { return !val(x, 'price'); }), done: done };
   }
@@ -311,21 +334,27 @@
   }
   $('voiceOpen').onclick = openVoice;
   $('voiceClose').onclick = function () { show('app'); render(); };
+  $('saveMsg').onclick = function () { if (Object.keys(changes).length) { view.changed = true; view.cat = ''; view.q = $('q').value = ''; view.noPrice = $('noPrice').checked = false; render(); window.scrollTo(0, 0); } };
   $('reviewOff').onclick = function () { view.changed = false; render(); };
 
   /* ---------- שמירה ---------- */
   function applyTo(data) {
-    var left = Object.assign({}, changes), touched = {};
+    var left = Object.assign({}, changes), touched = {}, gone = [];
     ['prices.json', 'products.json'].forEach(function (f) {
       var one = { 'prices.json': {}, 'products.json': { products: [] } };
       one[f] = data[f];
       eachItem(one, function (k, it) {
         if (!left[k]) return;
-        Object.keys(left[k]).forEach(function (p) { it[p] = left[k][p]; });
+        if (left[k].removed) gone.push(it);
+        else Object.keys(left[k]).forEach(function (p) { it[p] = left[k][p]; });
         delete left[k]; touched[f] = true;
       });
     });
-    return { files: Object.keys(touched), missing: Object.keys(left) };
+    /* הסרה: מוחקים את הרשומה עצמה. הרשימה נשארת גם כשהיא ריקה, כי כך site.js יודע לא להציג מוצר שמופיע רק בקוד */
+    [data['prices.json'], data['products.json']].forEach(function (d) {
+      Object.keys(d).forEach(function (c) { if (Array.isArray(d[c])) d[c] = d[c].filter(function (it) { return gone.indexOf(it) < 0; }); });
+    });
+    return { files: Object.keys(touched), missing: Object.keys(left).filter(function (k) { return !left[k].removed; }) };
   }
   async function save() {
     if (saving) return;

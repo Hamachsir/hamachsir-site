@@ -8,7 +8,7 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap">
-<link rel="stylesheet" href="/admin/prices/prices.css?v=2">
+<link rel="stylesheet" href="/admin/prices/prices.css?v=3">
 </head>
 <body>
 <!-- מסך מחירים פשוט: מציג בדיוק את המוצרים שהלקוחות רואים, ושומר ישירות ל-prices.json ול-products.json.
@@ -58,13 +58,13 @@
 
 <div class="savebar" id="savebar" hidden>
   <div class="wrap">
-    <span id="saveMsg" role="status"></span>
+    <button type="button" id="saveMsg" class="link" aria-live="polite" title="לראות מה השתנה"></button>
     <button type="button" id="discard" class="link">ביטול השינויים</button>
     <button type="button" id="save" class="primary">שמירה לאתר</button>
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script src="/admin/prices/voice.js?v=2"></script>
-<script src="/admin/prices/prices.js?v=2"></script>
+<script src="/admin/prices/prices.js?v=3"></script>
 </body>
 </html>
