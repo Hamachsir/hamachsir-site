@@ -8,7 +8,7 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap">
-<link rel="stylesheet" href="/admin/prices/prices.css?v=3">
+<link rel="stylesheet" href="/admin/prices/prices.css?v=4">
 </head>
 <body>
 <!-- מסך מחירים פשוט: מציג בדיוק את המוצרים שהלקוחות רואים, ושומר ישירות ל-prices.json ול-products.json.
@@ -37,6 +37,8 @@
     </div>
     <input type="search" id="q" placeholder="חיפוש מוצר" aria-label="חיפוש מוצר" autocomplete="off">
     <label class="only"><input type="checkbox" id="noPrice"><span>רק בלי מחיר (<span id="nNoPrice"></span>)</span></label>
+    <label class="only" id="noCostBox" hidden><input type="checkbox" id="noCost"><span>רק בלי עלות (<span id="nNoCost"></span>)</span></label>
+    <label class="only" id="costToggle" hidden><input type="checkbox" id="showCosts"><span>להציג עלויות ורווח</span></label>
     <button type="button" id="voiceOpen" class="voice-btn">לקבוע מחירים בקול</button>
   </div>
   <p class="review" id="review" hidden>אלה המוצרים שהשתנו. אחרי שבדקת, לוחצים "שמירה לאתר". <button type="button" id="reviewOff" class="link">להציג את כולם</button></p>
@@ -65,6 +67,6 @@
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script src="/admin/prices/voice.js?v=2"></script>
-<script src="/admin/prices/prices.js?v=3"></script>
+<script src="/admin/prices/prices.js?v=4"></script>
 </body>
 </html>

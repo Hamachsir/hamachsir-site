@@ -4,6 +4,7 @@
 |---|---|---|
 | `chat/` (code in `/chat/chat-worker.js`) | hamachshir-chat | Retired: tells old open pages to refresh. The chat answers in the browser (site.js) |
 | `cms-auth/` | hamachshir-cms-auth | GitHub sign-in for the price admin page `/admin` |
+| `admin/` | hamachshir-admin | Opens `/admin` only for the owner (GitHub sign-in) and serves the shop's private costs from a D1 database. Costs never go in this repository |
 | `gate/` | hamachshir-gate | The "site under construction" code gate |
 
 The code here was copied from what runs in Cloudflare on 2026-12-12. Secrets stay in Cloudflare only.

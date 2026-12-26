@@ -1,0 +1,12 @@
+# Lock for hamachshir.net/admin and the private costs database. Deployed from the Cloudflare dashboard.
+# No secrets: the owner is recognised by GitHub, and sessions are kept in the database.
+name = "hamachshir-admin"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+routes = [{ pattern = "*hamachshir.net/admin*", zone_name = "hamachshir.net" }]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hamachshir-admin"
+database_id = "4d16c76f-6549-4077-afdf-e9db9c7d873e"

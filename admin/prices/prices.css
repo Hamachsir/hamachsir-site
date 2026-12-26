@@ -90,3 +90,7 @@ nav a,.link{color:var(--blue);background:none;border:0;padding:10px 0;text-decor
 .savebar #saveMsg{text-align:right;white-space:normal;line-height:1.25}
 .acts .rm{color:var(--err);margin-inline-start:auto}
 .acts .danger{background:var(--err);color:#fff;border-radius:8px;padding-inline:14px;min-height:44px}
+.profit{grid-column:2/4;font-size:15px}
+.profit:empty{display:none}
+.profit .loss{color:var(--err)}
+@media (max-width:560px){.pic{grid-row:1/5}.prices{gap:8px}.prices label{flex:1 1 0;min-width:0}.money{width:100%;max-width:130px}}
