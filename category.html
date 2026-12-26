@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226e">
+<link rel="stylesheet" href="style.css?v=20261226h">
 </head>
 <body>
 <div id="site-header"></div>
@@ -77,7 +77,7 @@
 
         <details class="fgroup" open><summary>אפשרויות</summary>
           <div class="opts">
-            <label class="check"><input type="checkbox" id="fStock">רק מוצרים במלאי</label>
+            <label class="check"><input type="checkbox" id="fStock">בלי מוצרים שאזלו</label>
             <label class="check"><input type="checkbox" id="fSale">רק מוצרים במבצע</label>
             <label class="check" id="fKosherWrap"><input type="checkbox" id="fKosher">כשר / תומך כשר / מסונן</label>
           </div>
@@ -122,7 +122,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226e"></script>
+<script src="site.js?v=20261226h"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -238,7 +238,7 @@
     Object.keys(S.brands).forEach(function (b) { a.push(['brand', b, b]); });
     if (S.min || S.max) a.push(['price', '', (S.min ? '₪' + S.min : '') + '–' + (S.max ? '₪' + S.max : '')]);
     Object.keys(S.st).forEach(function (s) { a.push(['st', s, s]); });
-    if (S.stock) a.push(['stock', '', 'במלאי']);
+    if (S.stock) a.push(['stock', '', 'בלי מוצרים שאזלו']);
     if (S.sale) a.push(['sale', '', 'במבצע']);
     if (S.kosher) a.push(['kosher', '', 'כשר / תומך כשר']);
     return a;

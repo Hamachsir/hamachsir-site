@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226e">
+<link rel="stylesheet" href="style.css?v=20261226h">
 </head>
 <body>
 <div id="site-header"></div>
@@ -37,6 +37,7 @@
       <div class="gallery">
         <div class="g-main" id="gMain"></div>
         <div class="g-thumbs" id="gThumbs" role="group" aria-label="תמונות המוצר"></div>
+        <p class="pic-note">התמונה להמחשה בלבד ואינה מחייבת. המוצר עצמו עשוי להיראות אחרת, למשל בגוון, באריזה או בגרסה. הדגם והמפרט שבדף הם הקובעים.</p>
       </div>
 
       <!-- פרטים וקנייה -->
@@ -130,7 +131,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226e"></script>
+<script src="site.js?v=20261226h"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -229,14 +230,14 @@
   if (p.o) tags += '<span class="badge sale">מבצע!</span>';
   if (p.tag) tags += '<span class="badge ' + p.tag[0] + '">' + p.tag[1] + '</span>';
   document.getElementById('pTags').innerHTML = tags;
-  var pitch = d.pitch || (p.stLabel ? [p.stLabel + ': ' + p.st.map(function (s, i) { return s + ' ב־₪' + (p.p + stDelta(i)); }).join(' או '), 'טעינה מהירה ויציבה', 'מתאים לרוב המטענים'] : p.st.length ? ['נפח זיכרון לבחירה: ' + p.st.join(' / '), 'אחריות מלאה', 'אפשר להוסיף סינון כבר בהזמנה'] : ['מוצר מקורי', 'אחריות מלאה', 'איסוף מהחנות כבר היום']);
+  var pitch = d.pitch || (p.stLabel ? [p.stLabel + ': ' + p.st.map(function (s, i) { return s + ' ב־₪' + (p.p + stDelta(i)); }).join(' או '), 'טעינה מהירה ויציבה', 'מתאים לרוב המטענים'] : p.st.length ? ['נפח זיכרון לבחירה: ' + p.st.join(' / '), 'אחריות לפי המוצר', 'אפשר להוסיף סינון כבר בהזמנה'] : ['ייעוץ אישי מהחנות', 'אחריות לפי המוצר', 'איסוף עצמי מהחנות']);
   document.getElementById('pPitch').innerHTML = pitch.map(function (t) { return '<li>' + H.esc(t) + '</li>'; }).join('');
 
   var warranty = d.warranty || (p.c === 'refurbished' ? 'אחריות החנות למכשיר מחודש' : 'אחריות לפי המוצר, נפרט לפני התשלום');
   document.getElementById('warrantyTxt').textContent = d.warranty || (p.c === 'refurbished' ? 'אחריות החנות' : 'לפי המוצר');
   if (d.gift) { var gEl = document.getElementById('pGift'); gEl.hidden = false; gEl.innerHTML = '🎁 <b>מתנה עם המכשיר:</b> ' + H.esc(d.gift); }
   document.getElementById('warrantyLong').textContent = warranty + '. בכל תקלה אפשר לפנות לחנות, ואנחנו נדאג לטפל או להעביר למעבדה המתאימה.';
-  document.getElementById('pDesc').innerHTML = '<p>' + H.esc(d.desc || ('מוצר איכותי מבית ' + p.b + ', זמין בחנות המכשיר באשקלון. נשמח לייעץ ולעזור בבחירה.')) + '</p>';
+  document.getElementById('pDesc').innerHTML = '<p>' + H.esc(d.desc || ('מוצר איכותי מבית ' + p.b + '. נשמח לייעץ ולעזור בבחירה.')) + '</p>';
   if (isKosher) document.getElementById('kosherBox').hidden = false;
 
   /* מפרט */
@@ -340,7 +341,7 @@
   if (p.out) {
     stockEl.classList.add('out'); document.getElementById('pStockTxt').textContent = 'המלאי אזל כרגע. אפשר לשאול אותנו מתי יגיע.';
     ['addBtn', 'sAdd'].forEach(function (id) { var b = document.getElementById(id); b.disabled = true; b.textContent = 'אזל מהמלאי'; });
-  } else document.getElementById('pStockTxt').textContent = MODELS ? 'הזמינות משתנה לפי הדגם. נאשר לכם לפני התשלום.' : 'במלאי · אפשר לאסוף מהחנות כבר היום';
+  } else document.getElementById('pStockTxt').textContent = MODELS ? 'הזמינות משתנה לפי הדגם. נאשר לכם לפני התשלום.' : 'אפשר להזמין. את הזמינות במלאי נאשר לכם לפני התשלום.';
 
   /* ---------- עדכון מחיר ---------- */
   function update() {
@@ -399,7 +400,7 @@
       ms.scrollIntoView({ block: 'center' }); ms.focus({ preventScroll: true }); H.toast('בחרו קודם לאיזה דגם');
       return;
     }
-    var item = { id: p.id, n: p.n, p: unitPrice(), qty: S.qty, opts: optsText(), t: p.t, col: col() };
+    var item = { id: p.id, n: p.n, p: unitPrice(), base: p.p, qty: S.qty, opts: optsText(), t: p.t, col: col() };
     H.addToCart(item);
     /* תמונה אמיתית של המוצר בצבע שנבחר, אם יש */
     var mi = document.querySelector('#gMain img.real, .g-main img.real');

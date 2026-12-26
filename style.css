@@ -1404,3 +1404,7 @@ html[data-v="2"] .store-strip.noimg{display:block}
 @media (max-width:700px){.store-gal{grid-template-columns:1fr}}
 .sec-head h1{margin:0;font-size:clamp(26px,3.4vw,38px);line-height:1.1;font-weight:400}
 .sec-head h1 .dot{color:var(--brand)}
+
+/* הערה מתחת לתמונות בדף המוצר */
+.pic-note{font-size:12.5px;line-height:1.5;color:var(--muted);margin:10px 2px 0}
+.cart-total small{font-size:13px;color:var(--muted)}
