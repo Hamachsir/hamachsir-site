@@ -7,7 +7,7 @@
 
   /* ---------- קטגוריות ---------- */
   var CATS = {
-    iphone:      { name: 'אייפון', icon: 'i-phone', img: 'img/cat-iphone.webp', desc: 'כל דגמי האייפון החדשים, עם אפשרות להוסיף סינון כבר בהזמנה.', subs: ['אייפון 17', 'אייפון 16', 'אייפון 15 ומטה'] },
+    iphone:      { name: 'אייפון', icon: 'i-phone', img: 'img/cat-iphone18.webp', desc: 'iPhone 18 Pro ו־18 Pro Max, בבחירת נפח וצבע, עם אפשרות להוסיף סינון כבר בהזמנה.', subs: ['אייפון 18', 'אייפון 17', 'אייפון 16', 'אייפון 15 ומטה'] },
     samsung:     { name: 'סמסונג', icon: 'i-phone', desc: 'סמארטפונים של סמסונג לכל תקציב: סדרת S, סדרת A והמתקפלים.', subs: ['Galaxy S', 'Galaxy A', 'Galaxy Z מתקפלים'] },
     kosher:      { name: 'מכשירים כשרים', icon: 'i-kosher', img: 'img/cat-kosher.webp', desc: 'מכשירים כשרים של ועדת הרבנים, דור 4: QLYX, Escolls, ZTE, First Phone, Cyclone, TerraX ו-Hemilton. אחריות 12 חודש.', subs: ['QLYX', 'Escolls', 'ZTE', 'First Phone', 'Cyclone', 'TerraX', 'Hemilton'] },
     supported:   { name: 'מכשירים תומכי כשר', short: 'תומכי כשר', icon: 'i-shield', img: 'img/cat-supported.webp', desc: 'מכשירים שעובדים עם סים כשר וגם עם סים רגיל: נוקיה, שיאומי קין וקובוט.', subs: ['נוקיה', 'שיאומי', 'קובוט'] },
@@ -245,9 +245,34 @@
       var pr = v.price === '' || v.price == null ? null : Number(v.price);
       return { n: String(v.name).trim(), d: String(v.desc || '').trim(), p: isNaN(pr) ? null : pr };
     });
+    /* נפחים וצבעים לבחירה (נערכים בדף הניהול). לכל נפח ולכל צבע יכולה להיות תוספת מחיר, ולכל צבע תמונות משלו */
+    var extraPrice = function (v) { return Math.max(0, Number(v.price) || 0); };
+    var named = function (v) { return v && String(v.name || '').trim(); };
+    var sizes = (Array.isArray(it.storage) ? it.storage : []).filter(named);
+    if (sizes.length) {
+      x.st = sizes.map(function (v) { return String(v.name).trim(); });
+      x.stD = sizes.map(extraPrice);
+    }
+    var cols = (Array.isArray(it.colors) ? it.colors : []).filter(named);
+    if (cols.length) {
+      x.d = x.d || {};
+      x.d.colors = cols.map(function (v) { return [String(v.name).trim(), /^#[0-9a-f]{3,8}$/i.test(v.hex || '') ? v.hex : '#c7cdd6']; });
+      x.colD = cols.map(extraPrice);
+      var byColor = {};
+      cols.forEach(function (v) {
+        var list = (Array.isArray(v.images) ? v.images : []).map(function (s) { return typeof s === 'string' ? s : s && s.image; }).filter(Boolean);
+        if (list.length) byColor[String(v.name).trim()] = list;
+      });
+      x.d.photos = Object.keys(byColor).length ? byColor : null;
+    }
+    if (x.priced && (x.stD || []).concat(x.colD || []).some(function (n) { return n > 0; })) x.from = true;
     /* כשיש גרסאות עם תוספת מחיר: המחיר המלא של כל גרסה, לצ'אט ולדפים הקריאים */
     x.verPrices = x.priced && x.vers.some(function (v) { return v.p > 0; })
       ? x.vers.map(function (v) { return v.n + (v.p == null ? ' לבירור מחיר' : ' ₪' + (x.p + v.p).toLocaleString('en-US')); }).join(', ') : '';
+    if (sizes.length && x.priced) {
+      x.verPrices = x.st.map(function (s, i) { return s + ' ₪' + (x.p + x.stD[i]).toLocaleString('en-US'); }).join(', ') +
+        (x.colD || []).map(function (n, i) { return n ? ', צבע ' + x.d.colors[i][0] + ' בתוספת ₪' + n : ''; }).join('');
+    }
     /* דגמים מתאימים לכיסוי / מגן (נערכים בדף הניהול): הלקוח בוחר דגם בדף המוצר */
     x.models = (Array.isArray(it.models) ? it.models : []).map(function (v) { return String(typeof v === 'string' ? v : v && v.model || '').trim(); }).filter(Boolean);
   }
@@ -295,7 +320,9 @@
     PRODUCTS = PRODUCTS.filter(function (x) { return !x.hide; });
     /* קטגוריה שכל המוצרים שלה הוסתרו יורדת מהתפריטים (חוזרת לבד כשמחזירים מוצר) */
     var has = {};
-    PRODUCTS.forEach(function (x) { has[x.c] = 1; });
+    PRODUCTS.forEach(function (x) { has[x.c] = 1; has[x.c + '/' + x.s] = 1; });
+    /* גם תת־קטגוריה ריקה יורדת מהרשימה */
+    Object.keys(CATS).forEach(function (c) { if (has[c]) CATS[c].subs = CATS[c].subs.filter(function (s) { return has[c + '/' + s]; }); });
     for (var ci = CAT_ORDER.length - 1; ci >= 0; ci--) if (!has[CAT_ORDER[ci]]) CAT_ORDER.splice(ci, 1);
   })();
 
@@ -804,7 +831,7 @@
       (x ? '<p class="qp"><b>' + esc(x.n) + (quick.qty > 1 ? ' × ' + quick.qty : '') + '</b>' + (opts.length ? '<small>' + esc(opts.join(' · ')) + '</small>' : '') + (quick.price ? nis(quick.price, true) : '') + '</p>' : field('qProd', 'מה אתם מחפשים?', 'maxlength="100"', 'כתבו שם של מוצר או מה אתם צריכים.')) +
       field('qName', 'שם', 'maxlength="60" autocomplete="name"', 'כתבו שם, כדי שנדע למי לחזור.') +
       field('qTel', 'טלפון <small>רק אם שונה מהוואטסאפ</small>', 'maxlength="20" inputmode="tel" autocomplete="tel"', 'מספר הטלפון לא נראה תקין.') +
-      (quick.needFilter ? '<label for="qFilt">סינון למכשיר</label><select id="qFilt" class="model-sel">' + QFILTERS.map(function (f) { return '<option>' + f + '</option>'; }).join('') + '</select>' : '') +
+      (quick.needFilter ? '<label for="qFilt">סינון למכשיר</label><select id="qFilt" class="model-sel">' + QFILTERS.filter(function (f) { return x.c !== 'iphone' || !/כושר פליי|הדרן|אפוד/.test(f); }).map(function (f) { return '<option>' + f + '</option>'; }).join('') + '</select>' : '') +
       '<label for="qMore">הערות <small>' + (x && !o.page ? 'דגם, צבע, גרסה או כמות' : 'לא חובה') + '</small></label><textarea id="qMore" rows="2" maxlength="300"></textarea>' +
       '<button class="btn wa" type="submit">פתיחת ההודעה בוואטסאפ</button><p class="cart-note">ההודעה מוכנה, ונשאר רק ללחוץ על שליחה בוואטסאפ. זו בקשה בלי חיוב, והיא לא נשמרת באתר.</p>';
     openDlg(el, el.querySelector(x ? '#qName' : '#qProd'));
