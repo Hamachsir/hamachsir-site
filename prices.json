@@ -877,7 +877,7 @@
       "price": 30,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C לאייפון (לייטנינג)",
@@ -891,7 +891,7 @@
       "price": 30,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false,
+      "hidden": true,
       "images": [
         "img/imports/x019.webp"
       ]
@@ -1014,7 +1014,7 @@
       "price": null,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען לרכב כפול",
@@ -1044,7 +1044,7 @@
       "price": 30,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB רגיל לאייפון (לייטנינג)",
@@ -1058,7 +1058,7 @@
       "price": 30,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB רגיל למיקרו USB",
@@ -1072,7 +1072,7 @@
       "price": 30,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל 3 ב-1 (USB-C, לייטנינג ומיקרו)",
