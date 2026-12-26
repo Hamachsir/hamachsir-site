@@ -40,6 +40,7 @@ jobs:
             if git diff --cached --quiet; then echo "Already up to date"; exit 0; fi
             git commit -qm "Update the readable pages from the current prices and products"
             if git push -q origin HEAD:main; then
+              git diff --name-only HEAD~1 -- '*.html' | sed 's#^#https://hamachshir.net/#' > "$RUNNER_TEMP/urls"
               # a push made by a workflow does not start a GitHub Pages build by itself
               gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
               exit 0
@@ -49,3 +50,17 @@ jobs:
             sleep 5
           done
           exit 1
+      # Bing and other engines take changed addresses through indexnow.org, no account needed.
+      # A manual run sends every address in the sitemap. The key file in the site root proves ownership.
+      - name: Tell Bing which pages changed
+        continue-on-error: true
+        env:
+          KEY: 8019ac7e7ca60d648ca0795748479d23
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' > "$RUNNER_TEMP/urls"
+          fi
+          [ -s "$RUNNER_TEMP/urls" ] || { echo "Nothing to send"; exit 0; }
+          [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || sleep 90   # let GitHub Pages publish first
+          jq -Rn --arg k "$KEY" '{host:"hamachshir.net", key:$k, keyLocation:("https://hamachshir.net/"+$k+".txt"), urlList:[inputs|select(length>0)]}' "$RUNNER_TEMP/urls" > "$RUNNER_TEMP/body.json"
+          curl -sS -w '\nIndexNow answered %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @"$RUNNER_TEMP/body.json" https://api.indexnow.org/indexnow
