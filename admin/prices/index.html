@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>המחירים שלי · המכשיר</title>
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap">
+<link rel="stylesheet" href="/admin/prices/prices.css?v=1">
+</head>
+<body>
+<!-- מסך מחירים פשוט: מציג בדיוק את המוצרים שהלקוחות רואים, ושומר ישירות ל-prices.json ול-products.json.
+     הניהול המלא (תמונות, תיאורים, מוצר חדש) נשאר ב-/admin/ -->
+<header>
+  <div class="wrap top">
+    <h1>המחירים שלי</h1>
+    <nav><a href="/" target="_blank" rel="noopener">לאתר</a><a href="/admin/" target="_blank" rel="noopener">ניהול מלא</a><button type="button" id="logout" class="link" hidden>יציאה</button></nav>
+  </div>
+</header>
+
+<main class="wrap" id="login" hidden>
+  <div class="login">
+    <h2>כניסה לניהול המחירים</h2>
+    <p>נכנסים עם אותו חשבון GitHub של דף הניהול.</p>
+    <button type="button" id="signin" class="primary">כניסה עם GitHub</button>
+    <p id="loginMsg" class="err" role="alert"></p>
+  </div>
+</main>
+
+<main class="wrap" id="app" hidden>
+  <div class="tools">
+    <div class="tabs" role="group" aria-label="איזה מוצרים להציג">
+      <button type="button" data-tab="shown" aria-pressed="true">מוצגים באתר <b id="nShown"></b></button>
+      <button type="button" data-tab="hidden" aria-pressed="false">מוסתרים <b id="nHidden"></b></button>
+    </div>
+    <input type="search" id="q" placeholder="חיפוש מוצר" aria-label="חיפוש מוצר" autocomplete="off">
+    <label class="only"><input type="checkbox" id="noPrice"><span>רק בלי מחיר (<span id="nNoPrice"></span>)</span></label>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="קטגוריה"></div>
+  <div id="list"></div>
+</main>
+
+<main class="wrap" id="status" role="status">טוען את המוצרים...</main>
+
+<div class="savebar" id="savebar" hidden>
+  <div class="wrap">
+    <span id="saveMsg" role="status"></span>
+    <button type="button" id="discard" class="link">ביטול השינויים</button>
+    <button type="button" id="save" class="primary">שמירה לאתר</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/admin/prices/prices.js?v=1"></script>
+</body>
+</html>
