@@ -9586,7 +9586,7 @@
       "sub": "מחשב ורשת",
       "brand": "OLAX",
       "type": "router",
-      "price": null,
+      "price": 300,
       "old_price": null,
       "images": [
         {
@@ -9629,7 +9629,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -9638,7 +9638,7 @@
       "sub": "מחשב ורשת",
       "brand": "כללי",
       "type": "phone",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -9681,7 +9681,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10181,7 +10181,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10190,7 +10190,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Sigma",
       "type": "remote",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -10230,7 +10230,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10254,7 +10254,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10276,7 +10276,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10298,7 +10298,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10307,7 +10307,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Toshiba",
       "type": "battery",
-      "price": null,
+      "price": 12,
       "old_price": null,
       "images": [],
       "desc": "רביעיית סוללות לשלטים, לצעצועים ולרדיו.",
@@ -10326,7 +10326,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Toshiba",
       "type": "battery",
-      "price": null,
+      "price": 12,
       "old_price": null,
       "images": [
         {
@@ -10364,7 +10364,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10384,7 +10384,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10407,7 +10407,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10416,7 +10416,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "כללי",
       "type": "ball",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -10454,7 +10454,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10480,7 +10480,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10498,7 +10498,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10507,7 +10507,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "כללי",
       "type": "power",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -10543,7 +10543,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     }
   ]
