@@ -9116,7 +9116,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": true,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל רשת CAT6 – 3 מטר",
@@ -9170,7 +9170,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -9192,7 +9192,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -9214,7 +9214,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
