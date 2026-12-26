@@ -8,3 +8,9 @@ keep_vars = true
 
 [ai]
 binding = "AI"
+
+# At most 8 messages a minute from one address.
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "3601"
+simple = { limit = 8, period = 60 }

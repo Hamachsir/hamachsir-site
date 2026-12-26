@@ -1,0 +1,7 @@
+{
+  "name": "hamachshir-tests",
+  "private": true,
+  "description": "Browser and Worker tests of the site. Nothing is sent to the shop or to outside services.",
+  "scripts": { "test": "node --test" },
+  "dependencies": { "playwright-core": "1.57.0" }
+}

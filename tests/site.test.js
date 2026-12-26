@@ -1,0 +1,171 @@
+/* Customer flows in a real browser (phone size). Run: cd tests && npm ci && npm test
+   CHROME = path of a Chrome or Chromium program. Requests to other sites are blocked, and WhatsApp is never opened. */
+'use strict';
+const { test, before, after } = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('fs'), path = require('path');
+const { chromium } = require('playwright-core');
+const serve = require('./server');
+
+let srv, browser;
+before(async () => { srv = await serve(); browser = await chromium.launch({ executablePath: process.env.CHROME || undefined, channel: process.env.CHROME ? undefined : 'chrome', args: ['--no-sandbox'] }); });
+after(async () => { await browser.close(); srv.close(); });
+
+async function open(url, cart, width, motion) {
+  const ctx = await browser.newContext({ viewport: { width: width || 390, height: 844 }, reducedMotion: motion ? 'no-preference' : 'reduce' });
+  await ctx.route(u => !u.href.startsWith(srv.url), r => r.abort());
+  await ctx.addInitScript(c => {
+    localStorage.setItem('hm-intro', String(Date.now()));
+    if (c != null && !sessionStorage.seeded) { sessionStorage.seeded = 1; localStorage.setItem('hm-cart-items', c); }
+    window.sent = []; window.open = u => { window.sent.push(decodeURIComponent(u)); return {}; };
+  }, cart == null ? null : typeof cart === 'string' ? cart : JSON.stringify(cart));
+  const page = await ctx.newPage(); page.errors = [];
+  page.on('pageerror', e => page.errors.push(e.message));
+  await page.goto(srv.url + url);
+  return page;
+}
+const cartOf = p => p.evaluate(() => HM.cartItems());
+const openCart = async p => { await p.click('[data-cart]'); await p.waitForSelector('#cartBox.open'); };
+/* a priced product that can be added straight from its card */
+const simple = p => p.evaluate(() => HM.PRODUCTS.filter(x => x.priced && x.p > 0 && !x.out && !x.from && !(x.models && x.models.length) && !(x.vers && x.vers.length) && !(x.d && x.d.colors && x.d.colors.length > 1)).map(x => ({ id: x.id, n: x.n, p: x.p })).slice(0, 2));
+
+test('every page opens without script errors and has one h1', async () => {
+  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'hadran.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', '404.html'];
+  for (const f of files) {
+    const p = await open(f);
+    assert.deepEqual(p.errors, [], f);
+    assert.equal(await p.locator('h1').count(), 1, f);
+    assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), f + ' is wider than the phone');
+    await p.context().close();
+  }
+});
+
+test('internal links lead to files that exist', () => {
+  const root = path.join(__dirname, '..');
+  for (const f of fs.readdirSync(root).filter(x => x.endsWith('.html')))
+    for (const m of fs.readFileSync(path.join(root, f), 'utf8').matchAll(/href="([\w-]+\.html)/g)) assert.ok(fs.existsSync(path.join(root, m[1])), f + ' -> ' + m[1]);
+});
+
+test('menu opens, keeps the keyboard inside and gives the focus back', async () => {
+  for (const f of ['index.html', 'filter.html']) {
+    const p = await open(f);
+    await p.focus('[data-open-menu]'); await p.keyboard.press('Enter');
+    for (let i = 0; i < 25; i++) { await p.keyboard.press('Tab'); assert.ok(await p.evaluate(() => !!document.activeElement.closest('#drawer')), f); }
+    await p.keyboard.press('Escape');
+    assert.ok(await p.evaluate(() => document.activeElement.hasAttribute('data-open-menu')), f);
+    await p.context().close();
+  }
+});
+
+test('search finds products, words from descriptions, and services', async () => {
+  const p = await open('index.html');
+  await p.fill('#q', 'נוקיה'); assert.ok(await p.locator('#suggest a[href*="product.html"]').count() > 0);
+  await p.fill('#q', 'תיקון מסך'); assert.equal(await p.locator('#suggest a[href="index.html#repair"]').count(), 1);
+  await p.fill('#q', 'סינון'); assert.equal(await p.locator('#suggest a[href="filter.html"]').count(), 1);
+  assert.ok(await p.evaluate(() => HM.search('מטען מהיר').length > 0));
+  await p.fill('#q', 'זזזזז'); await p.click('#suggest a'); assert.equal((await p.evaluate(() => window.sent)).length, 1);
+  await p.fill('#q', 'סינון'); await p.press('#q', 'Enter'); await p.waitForURL(/category\.html\?q=/);
+  assert.ok(await p.locator('.svc-hits a').count() > 0);
+  await p.goto(srv.url + 'category.html?q=' + encodeURIComponent('<img src=x onerror=alert(1)>'));
+  assert.equal(await p.locator('main img[src="x"]').count(), 0);
+  await p.context().close();
+});
+
+test('category: sort by price, and an unknown one says so', async () => {
+  let p = await open('category.html?c=accessories');
+  await p.selectOption('#mSort', 'low');
+  const prices = await p.evaluate(() => [...document.querySelectorAll('#grid .card:not(.is-out)')].map(c => HM.byId(new URL(c.querySelector('a').href).searchParams.get('id')).p));
+  assert.deepEqual(prices, [...prices].sort((a, b) => a - b));
+  await p.context().close();
+  p = await open('category.html?c=nothing-here');
+  assert.match(await p.textContent('#catTitle'), /לא באתר/); assert.ok(await p.locator('#grid .card').count() > 0);
+  await p.context().close();
+});
+
+test('a product that was removed is not replaced by another one', async () => {
+  for (const q of ['?id=999999', '?id=abc', '']) {
+    const p = await open('product.html' + q);
+    assert.match(await p.textContent('h1'), /כבר לא באתר/); assert.deepEqual(p.errors, []);
+    await p.context().close();
+  }
+});
+
+test('cart: one line per product, quantity, removal, stays between pages', async () => {
+  const p = await open('category.html?c=accessories'); const [a] = await simple(p);
+  await p.goto(srv.url + 'product.html?id=' + a.id);
+  await p.dblclick('#addBtn', { force: true }).catch(() => {});
+  assert.deepEqual((await cartOf(p)).map(x => x.qty), [1], 'a double click adds once');
+  await p.waitForTimeout(700); await p.evaluate(id => HM.addToCart({ id, n: 'x', p: HM.byId(id).p, base: HM.byId(id).p, qty: 1, opts: HM.cartItems()[0].opts }), a.id);
+  assert.deepEqual((await cartOf(p)).map(x => x.qty), [2], 'the same product joins its line');
+  await p.goto(srv.url + 'index.html'); assert.equal(await p.textContent('#cartCount'), '2');
+  await openCart(p);
+  await p.click('[data-step="1"]'); assert.equal((await cartOf(p))[0].qty, 3);
+  assert.match(await p.textContent('#cartTotal'), new RegExp((a.p * 3).toLocaleString('en-US')));
+  await p.click('[data-rm]'); assert.equal((await cartOf(p)).length, 0);
+  assert.equal(await p.textContent('#cartCount'), '0');
+  await p.context().close();
+});
+
+test('cart: damaged or changed saved data', async () => {
+  for (const bad of ['{"a":1}', 'null', 'oops', '[null,5,{"id":1}]']) {
+    const p = await open('index.html', bad); await openCart(p);
+    assert.deepEqual(p.errors, [], bad); await p.context().close();
+  }
+  let p = await open('index.html'); const [a] = await simple(p); await p.context().close();
+  p = await open('index.html', [{ id: a.id, n: 'שם אחר', p: 1, base: a.p, qty: -4, opts: [] }, { id: 999999, n: 'מוצר שהוסר', p: 10, base: 10, qty: 1, opts: [] }]);
+  await openCart(p);
+  const c = await cartOf(p);
+  assert.equal(c[0].p, a.p, 'the price comes from the catalogue'); assert.equal(c[0].n, a.n); assert.equal(c[0].qty, 1);
+  assert.match(await p.textContent('.cart-gone'), /לא זמין/);
+  await p.click('[data-send-order]');
+  const text = (await p.evaluate(() => window.sent))[0];
+  assert.doesNotMatch(text, /מוצר שהוסר/); assert.match(text, new RegExp('סה״כ לפי האתר: ₪' + a.p));
+  await p.context().close();
+});
+
+test('order: address needed for delivery, exact message, sent once', async () => {
+  let p = await open('index.html'); const [a, b] = await simple(p); await p.context().close();
+  p = await open('index.html', [{ id: a.id, n: a.n, p: a.p, base: a.p, qty: 2, opts: [] }, { id: b.id, n: b.n, p: b.p, base: b.p, qty: 1, opts: [] }]);
+  await openCart(p);
+  await p.fill('#cartName', 'בדיקה'); await p.check('input[data-ship]'); await p.click('[data-send-order]');
+  assert.equal((await p.evaluate(() => window.sent)).length, 0); assert.ok(await p.isVisible('#cartAddrErr'));
+  await p.fill('#cartAddr', 'רחוב הבדיקה 1, אשקלון');
+  await p.click('[data-step="1"][data-i="1"]');
+  assert.equal(await p.inputValue('#cartAddr'), 'רחוב הבדיקה 1, אשקלון', 'what was typed stays after a quantity change');
+  await p.dblclick('[data-send-order]');
+  const sent = await p.evaluate(() => window.sent);
+  assert.equal(sent.length, 1); assert.match(sent[0], /^https:\/\/wa\.me\/972507779355\?text=/);
+  for (const s of [`${a.n} × 2 – ₪${a.p * 2}`, `${b.n} × 2 – ₪${b.p * 2}`, 'כתובת: רחוב הבדיקה 1, אשקלון', 'שם: בדיקה', `₪${a.p * 2 + b.p * 2 + 50} (כולל משלוח)`]) assert.ok(sent[0].includes(s), s);
+  assert.ok(p.url().startsWith(srv.url), 'the shop page stays open');
+  await p.context().close();
+});
+
+test('cart keeps the keyboard inside and gives the focus back', async () => {
+  let p = await open('index.html'); const [a] = await simple(p); await p.context().close();
+  p = await open('index.html', [{ id: a.id, n: a.n, p: a.p, base: a.p, qty: 2, opts: [] }]);
+  await p.focus('[data-cart]'); await p.keyboard.press('Enter'); await p.waitForSelector('#cartBox.open');
+  for (const key of ['Tab', 'Shift+Tab']) for (let i = 0; i < 14; i++) { await p.keyboard.press(key); assert.ok(await p.evaluate(() => !!document.activeElement.closest('#cartBox'))); }
+  await p.keyboard.press('Escape');
+  assert.ok(await p.evaluate(() => document.activeElement.hasAttribute('data-cart')));
+  assert.equal(await p.locator('#cartBox.open').count(), 0);
+  await p.context().close();
+});
+
+test('the page keeps room for its header while loading', async () => {
+  for (const width of [390, 1280]) for (const f of ['filter.html', 'index.html']) {
+    const p = await open(f, null, width, true);
+    const [live, kept] = await p.evaluate(home => {
+      const min = e => parseFloat(getComputedStyle(e).minHeight);
+      if (home) { const r = document.getElementById('roundCats'); return [r.getBoundingClientRect().height, min(r)]; }
+      const empty = document.createElement('div'); empty.id = 'site-header'; document.body.append(empty);
+      return [document.querySelector('main').getBoundingClientRect().top + scrollY, min(empty)];
+    }, f === 'index.html');
+    assert.ok(Math.abs(live - kept) <= 3, `${f} at ${width}: the header takes ${live}, the page keeps ${kept}`);
+    await p.context().close();
+  }
+});
+
+test('admin page loads only a fixed, signed version of its software', () => {
+  const html = fs.readFileSync(path.join(__dirname, '../admin/index.html'), 'utf8');
+  for (const [tag] of html.matchAll(/<script[^>]+src="https?:[^>]+>/g)) { assert.match(tag, /@\d+\.\d+\.\d+\//); assert.match(tag, /integrity="sha384-/); assert.match(tag, /crossorigin="anonymous"/); }
+});

@@ -31,7 +31,7 @@
 if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){document.documentElement.classList.add('intro');localStorage.setItem(k,now);}}catch(e){}})();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hamachshir.net/#website", "url": "https://hamachshir.net/", "name": "המכשיר", "alternateName": ["המכשיר אשקלון", "hamachshir.net"], "inLanguage": "he", "publisher": {"@id": "https://hamachshir.net/#store"}}, {"@type": "MobilePhoneStore", "@id": "https://hamachshir.net/#store", "name": "המכשיר", "description": "חנות סלולר באשקלון: מכשירים כשרים באישור ועדת הרבנים, מכשירים תומכי כשר, סמארטפונים, אביזרים, התקנת סינון תוכן ומעבדת תיקונים.", "areaServed": "אשקלון והסביבה", "sameAs": ["https://www.google.com/maps?cid=16647357877763134422", "https://www.facebook.com/p/Hamachsir-61587962652071/", "https://www.instagram.com/hamachshir_ashkelon/"], "alternateName": ["המכשיר אשקלון", "המכשיר – הבית לסלולר ומחשבים"], "url": "https://hamachshir.net/", "logo": "https://hamachshir.net/img/icons/icon-512.png", "image": "https://hamachshir.net/img/og-image.jpg", "telephone": "+972-50-777-9355", "address": {"@type": "PostalAddress", "streetAddress": "הרצל 36", "addressLocality": "אשקלון", "addressCountry": "IL", "postalCode": "7860135"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Wednesday", "Thursday"], "opens": "10:30", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "10:30", "closes": "15:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "10:30", "closes": "12:30"}], "priceRange": "₪₪", "currenciesAccepted": "ILS", "paymentAccepted": "מזומן, אשראי, ביט, פייבוקס", "hasMap": "https://www.google.com/maps?cid=16647357877763134422"}]}</script>
-<link rel="stylesheet" href="style.css?v=20261226l">
+<link rel="stylesheet" href="style.css?v=20261227a">
 </head>
 <body>
 <div class="intro-splash" id="introSplash" aria-hidden="true">
@@ -425,7 +425,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 </button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="site.js?v=20261226l"></script>
+<script src="site.js?v=20261227a"></script>
 <script>
 (function(){
   document.documentElement.setAttribute('data-v', '2');
@@ -527,7 +527,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 
   /* ---------- סל, וואטסאפ ---------- */
   /* הסל נשמר בדפדפן (site.js), וההזמנה נשלחת לחנות בוואטסאפ */
-  try { document.getElementById('cartCount').textContent = parseInt(localStorage.getItem('hm-cart') || '0', 10) || 0; } catch (e) {}
+  if (window.HM) document.getElementById('cartCount').textContent = HM.cartCount();
   document.addEventListener('click', function(e){
     var a = e.target.closest('[data-add]');
     if(a){ var pr = window.HM && HM.byId(a.dataset.add); if (pr) HM.addToCart({ id: pr.id, n: pr.n, p: pr.p, base: pr.p, qty: 1, opts: [] }); toast('✓ ' + (pr ? pr.n : 'המוצר') + ' נוסף לסל'); return; }
@@ -538,25 +538,12 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
     if(l){ e.preventDefault(); }
   });
 
-  /* ---------- חיפוש עם הצעות ---------- */
-  var q = document.getElementById('q'), sg = document.getElementById('suggest');
-  q.addEventListener('keydown', function(e){ if (e.key === 'Enter' && q.value.trim()) location.href = 'category.html?q=' + encodeURIComponent(q.value.trim()); });
-  q.addEventListener('input', function(){
-    var v = q.value.trim().toLowerCase();
-    if(!v){ sg.classList.remove('open'); q.setAttribute('aria-expanded','false'); return; }
-    var src = window.HM ? HM.PRODUCTS.map(function(x){ return { n:x.n, t:x.t, id:x.id, k:(x.n+' '+x.b+' '+HM.CATS[x.c].name+' '+x.s).toLowerCase(), pr:(x.from&&x.priced?'החל מ־':'')+HM.nis(x.p, x.priced) }; }) : [];
-    var res = (window.HM ? src.filter(function(x){ return HM.match(HM.byId(x.id), v); }) : src.filter(function(x){ return x.n.toLowerCase().indexOf(v) > -1; })).slice(0,6);
-    sg.innerHTML = res.length ? res.map(function(x){ return '<a href="'+(x.id ? 'product.html?id='+x.id : '#')+'" role="option"><span class="th">'+(window.HM ? HM.pic1(HM.byId(x.id)) : ph(x.t,x.n))+'</span><span><span class="nm">'+x.n+'</span><br><span class="pr">'+x.pr+'</span></span></a>'; }).join('')
-      : '<a href="#" role="option"><span>לא נמצאו מוצרים. אפשר לשאול אותנו בוואטסאפ</span></a>';
-    sg.classList.add('open'); q.setAttribute('aria-expanded','true');
-  });
-  document.addEventListener('click', function(e){ if(!e.target.closest('.search')){ sg.classList.remove('open'); q.setAttribute('aria-expanded','false'); } });
+  if (window.HM) HM.initSearch();
 
   /* ---------- תפריט נייד ---------- */
   var dr = document.getElementById('drawer');
-  document.querySelector('[data-open-menu]').addEventListener('click', function(){ dr.classList.add('open'); dr.setAttribute('aria-hidden','false'); dr.querySelector('.close').focus(); });
-  dr.querySelectorAll('[data-close-menu]').forEach(function(b){ b.addEventListener('click', function(){ dr.classList.remove('open'); dr.setAttribute('aria-hidden','true'); }); });
-  document.addEventListener('keydown', function(e){ if(e.key==='Escape') dr.classList.remove('open'); });
+  document.querySelector('[data-open-menu]').addEventListener('click', function(){ HM.openDlg(dr, dr.querySelector('.close')); });
+  dr.querySelectorAll('[data-close-menu]').forEach(function(b){ b.addEventListener('click', function(){ HM.closeDlg(dr); }); });
 
   /* ---------- באנר מתחלף ---------- */
   var slides = document.getElementById('slides'), n = slides.children.length, i = 0, timer;

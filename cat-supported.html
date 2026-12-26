@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226l">
+<link rel="stylesheet" href="style.css?v=20261227a">
 <link rel="canonical" href="https://hamachshir.net/cat-supported.html">
 <meta property="og:url" content="https://hamachshir.net/cat-supported.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"מכשירים תומכי כשר – המכשיר","url":"https://hamachshir.net/cat-supported.html","description":"מכשירים שעובדים עם סים כשר וגם עם סים רגיל: נוקיה, שיאומי קין וקובוט.","about":{"@id":"https://hamachshir.net/#store"},"mainEntity":{"@type":"ItemList","numberOfItems":13,"itemListElement":[{"@type":"ListItem","position":1,"name":"Xiaomi Qin F22 Pro","url":"https://hamachshir.net/phone-xiaomi-qin-f22-pro.html"},{"@type":"ListItem","position":2,"name":"Xiaomi Qin F25 Pro","url":"https://hamachshir.net/phone-xiaomi-qin-f25-pro.html"},{"@type":"ListItem","position":3,"name":"Nokia 235 4G 2nd Edition (2026)","url":"https://hamachshir.net/phone-nokia-235-4g-2nd-edition-2026.html"},{"@type":"ListItem","position":4,"name":"Xiaomi Qin F21 Pro","url":"https://hamachshir.net/phone-xiaomi-qin-f21-pro.html"},{"@type":"ListItem","position":5,"name":"Nokia 3210 4G (2024)","url":"https://hamachshir.net/phone-nokia-3210-4g-2024.html"},{"@type":"ListItem","position":6,"name":"Xiaomi Qin 3 Ultra","url":"https://hamachshir.net/phone-xiaomi-qin-3-ultra.html"},{"@type":"ListItem","position":7,"name":"Xiaomi Qin J36","url":"https://hamachshir.net/phone-xiaomi-qin-j36.html"},{"@type":"ListItem","position":8,"name":"Nokia 215 4G 2nd Edition (2026)","url":"https://hamachshir.net/phone-nokia-215-4g-2nd-edition-2026.html"},{"@type":"ListItem","position":9,"name":"Xiaomi Qin K25","url":"https://hamachshir.net/phone-xiaomi-qin-k25.html"},{"@type":"ListItem","position":10,"name":"Nokia 235 4G (2024)","url":"https://hamachshir.net/phone-nokia-235-4g-2024.html"},{"@type":"ListItem","position":11,"name":"Nokia 215 4G (2024)","url":"https://hamachshir.net/phone-nokia-215-4g-2024.html"},{"@type":"ListItem","position":12,"name":"Nokia 102 4G","url":"https://hamachshir.net/phone-nokia-102-4g.html"},{"@type":"ListItem","position":13,"name":"Cubot KingKong Mini 4","url":"https://hamachshir.net/phone-cubot-kingkong-mini-4.html"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"דף הבית","item":"https://hamachshir.net/"},{"@type":"ListItem","position":2,"name":"מכשירים תומכי כשר","item":"https://hamachshir.net/cat-supported.html"}]}]}</script>
@@ -127,14 +127,14 @@
 <div id="site-footer"><div class="wrap"><p><b>המכשיר</b>, הרצל 36, אשקלון (ליד בניין גור) · טלפון ו־WhatsApp: <a class="ltr" href="tel:0507779355">050-777-9355</a> · א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00), ו׳ 10:30–12:30, שבת סגור</p><ul><li><a href="cat-kosher.html">מכשירים כשרים</a></li><li><a href="cat-supported.html">מכשירים תומכי כשר</a></li><li><a href="cat-headphones.html">אוזניות</a></li><li><a href="cat-watches.html">שעונים חכמים</a></li><li><a href="cat-phones.html">סמארטפונים ומכשירים</a></li><li><a href="cat-accessories.html">אביזרים</a></li><li><a href="cat-storage.html">אחסון נתונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div></div>
 
 <script>window.HM_PAGE = {"c":"supported"};</script>
-<script src="site.js?v=20261226l"></script>
+<script src="site.js?v=20261227a"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
   var PG = window.HM_PAGE;   /* בדפים הקבועים (cat-*.html) המחלקה ידועה מראש */
-  var c = PG ? PG.c : H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim();
-  /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן) – מעבירים למכשירים כשרים */
-  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) c = 'kosher';
+  var c = PG ? PG.c : H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim(), missing = false;
+  /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן): אומרים את זה ומציגים את כל המוצרים */
+  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) { missing = !!c; c = 'all'; }
   H.mount({ active: c });
 
   function isKosherTag(x) { return x.tag && (x.tag[0] === 'kosher' || x.tag[0] === 'filtered' || x.tag[0] === 'supported'); }
@@ -142,12 +142,15 @@
   /* ---------- בסיס המוצרים לעמוד ---------- */
   var base, title, desc, icon, subs = [];
   if (q) {
-    var ql = q.toLowerCase();
-    base = H.PRODUCTS.filter(function (x) { return H.match(x, ql); });
+    base = H.search(q);
     title = 'תוצאות חיפוש: ' + q; desc = 'כל המוצרים שמתאימים לחיפוש שלכם.'; icon = 'i-search';
   } else if (brandQ) {
     base = H.PRODUCTS.filter(function (x) { return x.b.toLowerCase() === brandQ.toLowerCase(); });
     title = brandQ; desc = 'כל המוצרים של ' + brandQ + ' בחנות.'; icon = 'i-bolt';
+  } else if (c === 'all') {
+    base = H.PRODUCTS;
+    title = missing ? 'המחלקה הזאת לא באתר כרגע' : 'כל המוצרים'; desc = missing ? 'בינתיים, אלה כל המוצרים שבאתר.' : 'כל המוצרים שבאתר במקום אחד.'; icon = 'i-phone';
+    if (missing) document.head.insertAdjacentHTML('beforeend', '<meta name="robots" content="noindex">');
   } else if (c === 'deals') {
     base = H.PRODUCTS.filter(function (x) { return x.o > 0; });
     title = CATS.deals.name; desc = CATS.deals.desc; icon = CATS.deals.icon;
@@ -156,7 +159,7 @@
     title = CATS[c].name; desc = CATS[c].desc; icon = CATS[c].icon; subs = CATS[c].subs;
   }
   if (!PG) document.title = title + ' – המכשיר';
-  if (!q && !brandQ && c !== 'deals') H.canonical(H.catPage(c));
+  if (!q && !brandQ && c !== 'deals' && c !== 'all') H.canonical(H.catPage(c));
   document.getElementById('catTitle').textContent = title;
   document.getElementById('crumbName').textContent = title;
   document.getElementById('catDesc').textContent = desc;
@@ -173,6 +176,9 @@
     fan.innerHTML = out.map(function (x) { return '<span><img src="' + H.thumb(src(x)) + '" alt="" decoding="async"></span>'; }).join('');
     var ic = document.querySelector('.cat-hero .big'); ic.parentNode.replaceChild(fan, ic);
   })();
+
+  /* חיפוש של שירות (תיקון, סינון): קישור לדף השירות מעל התוצאות */
+  if (q && H.services(q).length) document.getElementById('subchips').insertAdjacentHTML('beforebegin', '<div class="svc-hits" role="group" aria-label="שירותים של החנות">' + H.services(q).map(function (s) { return '<a class="btn ghost" href="' + s.u + '"><svg class="i" aria-hidden="true"><use href="#' + s.ic + '"/></svg>' + s.n + '</a>'; }).join('') + '</div>');
 
   /* ---------- מצב הסינון ---------- */
   var S = { sub: H.qs('sub'), brands: {}, min: '', max: '', st: {}, stock: false, sale: false, kosher: false, sort: 'rec', shown: 12 };
@@ -271,7 +277,7 @@
     var fN = act.filter(function (a) { return a[0] !== 'sub'; }).length, b = document.getElementById('mFilterN');
     b.textContent = fN; b.hidden = !fN;
 
-    var url = location.pathname + '?' + (q ? 'q=' + encodeURIComponent(q) : brandQ ? 'brand=' + encodeURIComponent(brandQ) : 'c=' + c) + (S.sub ? '&sub=' + encodeURIComponent(S.sub) : '');
+    var url = location.pathname + '?' + (q ? 'q=' + encodeURIComponent(q) : brandQ ? 'brand=' + encodeURIComponent(brandQ) : c === 'all' ? '' : 'c=' + c) + (S.sub ? '&sub=' + encodeURIComponent(S.sub) : '');
     if (PG) url = location.pathname + (S.sub ? '?sub=' + encodeURIComponent(S.sub) : '');
     try { history.replaceState(null, '', url); } catch (e) {}
   }
@@ -322,10 +328,12 @@
 
   /* מחלקות נוספות + טקסט על הקטגוריה */
   document.getElementById('moreCats').innerHTML = H.CAT_ORDER.filter(function (k) { return k !== c; }).map(function (k) { return '<li><a class="chip" href="' + H.catUrl(k) + '"><svg class="i" style="width:18px;height:18px;color:var(--brand)"><use href="#' + CATS[k].icon + '"/></svg>' + (CATS[k].short || CATS[k].name) + '</a></li>'; }).join('');
+  if (c === 'all' || q || brandQ) document.querySelector('.cat-about').hidden = true;
   document.getElementById('aboutTitle').textContent = 'על ' + title + ' בהמכשיר';
   document.getElementById('aboutText').textContent = 'בחנות המכשיר בהרצל 36 באשקלון תמצאו ' + title + ' במבחר דגמים, עם ייעוץ אישי בחנות. אפשר להזמין באתר ולאסוף מהחנות בחינם, או לקבל משלוח עד הבית באשקלון והסביבה. על מכשירים אפשר לשלם בתשלומים, ולכל סמארטפון אפשר להוסיף סינון כבר בזמן ההזמנה.';
 
   render();
+  document.getElementById('main').classList.remove('js-fill');
 })();
 </script>
 </body>

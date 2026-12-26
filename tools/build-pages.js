@@ -76,7 +76,7 @@ const FOOT = '<div class="wrap"><p>' + STORE_LINE + '</p><ul>' +
   cats.map(c => '<li><a href="' + HM.catPage(c) + '">' + HM.CATS[c].name + '</a></li>').join('') +
   '<li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>';
 const withFoot = html => put(html, '<div id="site-footer"></div>', '<div id="site-footer">' + FOOT + '</div>');
-const pageVar = (html, o) => putRe(html, /(?=<script src="site\.js)/, '<script>window.HM_PAGE = ' + JSON.stringify(o).replace(/</g, '\\u003c') + ';</script>\n');
+const pageVar = (html, o) => putRe(html.replace('<main id="main" class="js-fill">', '<main id="main">'), /(?=<script src="site\.js)/, '<script>window.HM_PAGE = ' + JSON.stringify(o).replace(/</g, '\\u003c') + ';</script>\n');
 
 const out = {};
 
@@ -195,5 +195,16 @@ const gen = Object.keys(out).filter(f => f.endsWith('.html'));
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   fixed.map(f => [f, old[f] || today]).concat(gen.map(f => [f, lastmod[f]])).map(u => '  <url><loc>' + SITE + u[0] + '</loc><lastmod>' + u[1] + '</lastmod></url>').join('\n') + '\n</urlset>\n';
 if (xml !== read('sitemap.xml')) { fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml); changed++; }
+
+/* ---------- the product list the chat worker reads ---------- */
+const chatList = JSON.stringify(all.map(x => ({
+  id: x.id, name: x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : ''), brand: x.b,
+  group: HM.CATS[x.c].name + (x.s ? ' > ' + x.s : ''), acc: x.c === 'accessories' || undefined,
+  price: x.p === 0 ? 'חינם' : x.verPrices ? x.verPrices : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : undefined,
+  models: x.models && x.models.length ? x.models : undefined, out: x.out ? true : undefined,
+  page: HM.isDevice(x) ? HM.phonePage(x) : undefined
+})), null, 0).replace(/\},\{/g, '},\n{') + '\n';
+const chatFile = path.join(ROOT, 'chat/catalog.json');
+if (!fs.existsSync(chatFile) || fs.readFileSync(chatFile, 'utf8') !== chatList) { fs.writeFileSync(chatFile, chatList); changed++; }
 console.log(devices.length + ' devices, ' + cats.length + ' departments, ' + guideList.length + ' guides; ' + changed + ' files changed');
 process.exit(0); /* the page's own timers would keep Node running */

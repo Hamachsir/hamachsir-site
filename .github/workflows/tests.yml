@@ -1,0 +1,22 @@
+# Runs the site's tests on every change. It only reports: it doesn't publish or block anything.
+name: Tests
+on:
+  push:
+    paths-ignore: ['img/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund
+        working-directory: tests
+      - run: npm test
+        working-directory: tests

@@ -1,29 +1,63 @@
 // Cloudflare Worker: "המוח" של הצ'אט באתר hamachshir.net
 // כתובת: https://hamachshir-chat.hamachshir-api.workers.dev  ·  צריך חיבור (Binding) של Workers AI בשם AI.
 // הידע נקרא מהקובץ chat/knowledge.md שבמאגר האתר (אפשר לערוך אותו בלי לגעת בקוד הזה).
-const KNOWLEDGE_URLS = ["main", "ai-chat"].map(b => `https://raw.githubusercontent.com/Hamachsir/hamachsir-site/${b}/chat/knowledge.md`);
+// המוצרים והמחירים נקראים מ-chat/catalog.json, שנבנה מנתוני האתר (tools/build-pages.js). לא מקבלים אותם מהדפדפן.
+const FILES = "https://raw.githubusercontent.com/Hamachsir/hamachsir-site/main/chat/";
 const MODELS = ["@cf/openai/gpt-oss-20b", "@cf/google/gemma-4-26b-a4b-it"]; // הראשון, ואם נכשל – השני
 const ORIGINS = ["https://hamachshir.net", "https://www.hamachshir.net", "https://hamachsir.github.io"];
-const MAX_TURNS = 12, MAX_MSG = 800, MAX_CATALOG = 14000, PER_IP_PER_HOUR = 40;
+const MAX_TURNS = 12, MAX_MSG = 800, MAX_CATALOG = 14000, PER_IP_PER_HOUR = 40, PER_SERVER_PER_HOUR = 600, MAX_BODY = 60000;
 
-const hits = new Map(); // הגבלה פשוטה לכל כתובת IP (בזיכרון של השרת)
-function limited(ip) {
-  const now = Date.now(), h = (hits.get(ip) || []).filter(t => now - t < 3600e3);
-  h.push(now); hits.set(ip, h);
-  if (hits.size > 5000) hits.clear();
-  return h.length > PER_IP_PER_HOUR;
+// מגבלת שימוש. env.LIMITER (Rate Limiting של Cloudflare, מוגדר ב-workers/chat/wrangler.toml) נבדק ראשון.
+// הספירה בזיכרון היא שכבה נוספת, והיא מתאפסת כשהשרת מתחלף.
+const hits = new Map();
+let total = [];
+function limited(ip, now = Date.now()) {
+  const fresh = t => now - t < 3600e3;
+  total = total.filter(fresh);
+  const h = (hits.get(ip) || []).filter(fresh);
+  if (h.length >= PER_IP_PER_HOUR || total.length >= PER_SERVER_PER_HOUR) return true;
+  h.push(now); total.push(now); hits.delete(ip); hits.set(ip, h);
+  if (hits.size > 5000) hits.delete(hits.keys().next().value); // מוחקים רק את הכתובת הישנה ביותר
+  return false;
 }
 
-let kCache = { text: "", at: 0 };
-async function knowledge() {
-  if (kCache.text && Date.now() - kCache.at < 300e3) return kCache.text;
-  for (const url of KNOWLEDGE_URLS) {
-    try {
-      const r = await fetch(url, { cf: { cacheTtl: 300, cacheEverything: true } });
-      if (r.ok) { kCache = { text: (await r.text()).replace(/<!--[\s\S]*?-->/g, ""), at: Date.now() }; break; }
-    } catch (e) {}
+const cache = {};
+async function siteFile(name, parse) {
+  const c = cache[name];
+  if (c && Date.now() - c.at < 300e3) return c.data;
+  try {
+    const r = await fetch(FILES + name, { cf: { cacheTtl: 300, cacheEverything: true } });
+    if (r.ok) { const data = parse(await r.text()); cache[name] = { data, at: Date.now() }; return data; }
+  } catch (e) { console.log(name + ": " + e); }
+  return c ? c.data : null; // אם הטעינה נכשלה ממשיכים עם העותק האחרון
+}
+const knowledge = () => siteFile("knowledge.md", t => t.replace(/<!--[\s\S]*?-->/g, ""));
+const products = () => siteFile("catalog.json", JSON.parse);
+
+// רשימה קצרה לפי השאלה: קודם המוצרים שמתאימים למילים של הלקוח, אחר כך כל השאר לפי מחלקה
+function catalogText(list, question) {
+  if (!Array.isArray(list)) return "";
+  const words = question.toLowerCase().split(/[^0-9a-z\u05d0-\u05ea]+/).filter(w => w.length > 2);
+  const line = (x, full) => [full || !x.acc ? x.id : "", x.name + (full && x.models ? ` (דגמים: ${x.models.join(", ")})` : ""),
+    x.price || (full ? "לבירור מחיר" : ""), x.out ? "אזל" : ""].filter(Boolean).join(" | ");
+  const scored = list.map(x => { const t = [x.name, x.brand, x.group, ...(x.models || [])].join(" ").toLowerCase(); return { x, hits: words.filter(w => t.includes(w)).length }; });
+  const top = scored.filter(r => r.hits).sort((a, b) => b.hits - a.hits).slice(0, 25), groups = new Map();
+  for (const r of [...scored].sort((a, b) => !!a.x.acc - !!b.x.acc)) {
+    if (top.includes(r)) continue;
+    if (!groups.has(r.x.group)) groups.set(r.x.group, []);
+    groups.get(r.x.group).push(line(r.x));
   }
-  return kCache.text;
+  return ((top.length ? "מתאימים לשאלה:\n" + top.map(r => line(r.x, true) + " | " + r.x.group).join("\n") + "\n" : "") +
+    "שאר המוצרים (בלי מחיר = לבירור מחיר. את הזמינות במלאי מאשרת החנות):\n" +
+    [...groups].map(([g, l]) => `[${g}]\n${l.join("\n")}`).join("\n")).slice(0, MAX_CATALOG);
+}
+
+// הדף שבו נמצא הלקוח: מקבלים רק כתובת של דף באתר, ואת שם המוצר לוקחים מהקטלוג
+function pageText(raw, list) {
+  const m = String(raw || "").match(/\/([a-z0-9-]*(?:\.html)?)(?:\?(?:id|c)=([a-z0-9]{1,12}))?(?:[?&#]\S*)?$/i);
+  if (!m) return "";
+  const x = Array.isArray(list) && list.find(p => (m[1] === "product.html" && String(p.id) === m[2]) || (p.page && p.page === m[1]));
+  return x ? "דף המוצר " + x.name : (m[1] || "דף הבית") + (m[2] ? " (" + m[2] + ")" : "");
 }
 
 function system(kb, catalog, page) {
@@ -83,36 +117,37 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { headers: {
       "Access-Control-Allow-Origin": allow, "Access-Control-Allow-Methods": "POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "86400" } });
     if (request.method !== "POST") return json({ ok: true, hint: "POST only" }, 200, allow);
-    if (origin && !ORIGINS.includes(origin)) return json({ error: "origin" }, 403, allow);
+    if (!ORIGINS.includes(origin)) return json({ error: "origin" }, 403, allow);
     if (!env.AI) return json({ error: "AI binding missing" }, 500, allow);
 
     const ip = request.headers.get("CF-Connecting-IP") || "x";
-    if (limited(ip)) return json({ reply: "קיבלנו הרבה הודעות ממך בזמן קצר 🙂 אפשר להמשיך בוואטסאפ: 050-777-9355" }, 200, allow);
+    if ((env.LIMITER && !(await env.LIMITER.limit({ key: ip })).success) || limited(ip)) return json({ reply: "קיבלנו הרבה הודעות ממך בזמן קצר 🙂 אפשר להמשיך בוואטסאפ: 050-777-9355" }, 200, allow);
 
     let body;
-    try { body = await request.json(); } catch (e) { return json({ error: "bad json" }, 400, allow); }
+    try {
+      const text = await request.text();
+      if (text.length > MAX_BODY) return json({ error: "too long" }, 413, allow);
+      body = JSON.parse(text) || {};
+    } catch (e) { return json({ error: "bad json" }, 400, allow); }
     const msgs = (Array.isArray(body.messages) ? body.messages : [])
       .filter(m => m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string" && m.content.trim())
       .slice(-MAX_TURNS)
       .map(m => ({ role: m.role, content: m.content.slice(0, MAX_MSG) }));
     if (!msgs.length || msgs[msgs.length - 1].role !== "user") return json({ error: "no message" }, 400, allow);
-    const catalog = String(body.catalog || "").slice(0, MAX_CATALOG);
-    const page = String(body.page || "").slice(0, 200);
+    const [kb, list] = await Promise.all([knowledge(), products()]);
+    const question = msgs.filter(m => m.role === "user").slice(-2).map(m => m.content).join(" ");
 
-    const messages = [{ role: "system", content: system(await knowledge(), catalog, page) }, ...msgs];
+    const messages = [{ role: "system", content: system(kb, catalogText(list, question), pageText(body.page, list)) }, ...msgs];
     const errs = [];
-    const TEST = ["@cf/zai-org/glm-4.7-flash", "@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/openai/gpt-oss-20b", "@cf/openai/gpt-oss-120b", ...MODELS];
-    const list = body.debug && TEST.includes(body.model) ? [body.model] : MODELS;
-    for (const model of list) {
+    for (const model of MODELS) {
       try {
         const out = await env.AI.run(model, { messages, max_tokens: 1200, temperature: 0.3 });
         const reply = scrub(textOf(out).replace(/<think>[\s\S]*?<\/think>/g, "").trim());
-        if (reply) return json(body.debug ? { reply, model } : { reply }, 200, allow);
+        if (reply) return json({ reply }, 200, allow);
         errs.push(model + ": empty " + JSON.stringify(out).slice(0, 300));
       } catch (e) { errs.push(model + ": " + String(e)); }
     }
     console.log(errs.join(" | "));
-    if (body.debug) return json({ errs }, 200, allow);
     return json({ reply: "סליחה, יש תקלה רגעית בצ'אט. אפשר לכתוב לנו בוואטסאפ 050-777-9355 ונחזור מהר 🙏" }, 200, allow);
   },
 };

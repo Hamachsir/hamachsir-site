@@ -23,12 +23,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226l">
+<link rel="stylesheet" href="style.css?v=20261227a">
 </head>
 <body>
 <div id="site-header"></div>
 
-<main id="main">
+<main id="main" class="js-fill">
   <div class="wrap">
     <nav class="crumbs" aria-label="מיקום באתר"><ol><li><a href="index.html">דף הבית</a></li><li aria-current="page" id="crumbName"></li></ol></nav>
 
@@ -122,14 +122,14 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226l"></script>
+<script src="site.js?v=20261227a"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
   var PG = window.HM_PAGE;   /* בדפים הקבועים (cat-*.html) המחלקה ידועה מראש */
-  var c = PG ? PG.c : H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim();
-  /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן) – מעבירים למכשירים כשרים */
-  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) c = 'kosher';
+  var c = PG ? PG.c : H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim(), missing = false;
+  /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן): אומרים את זה ומציגים את כל המוצרים */
+  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) { missing = !!c; c = 'all'; }
   H.mount({ active: c });
 
   function isKosherTag(x) { return x.tag && (x.tag[0] === 'kosher' || x.tag[0] === 'filtered' || x.tag[0] === 'supported'); }
@@ -137,12 +137,15 @@
   /* ---------- בסיס המוצרים לעמוד ---------- */
   var base, title, desc, icon, subs = [];
   if (q) {
-    var ql = q.toLowerCase();
-    base = H.PRODUCTS.filter(function (x) { return H.match(x, ql); });
+    base = H.search(q);
     title = 'תוצאות חיפוש: ' + q; desc = 'כל המוצרים שמתאימים לחיפוש שלכם.'; icon = 'i-search';
   } else if (brandQ) {
     base = H.PRODUCTS.filter(function (x) { return x.b.toLowerCase() === brandQ.toLowerCase(); });
     title = brandQ; desc = 'כל המוצרים של ' + brandQ + ' בחנות.'; icon = 'i-bolt';
+  } else if (c === 'all') {
+    base = H.PRODUCTS;
+    title = missing ? 'המחלקה הזאת לא באתר כרגע' : 'כל המוצרים'; desc = missing ? 'בינתיים, אלה כל המוצרים שבאתר.' : 'כל המוצרים שבאתר במקום אחד.'; icon = 'i-phone';
+    if (missing) document.head.insertAdjacentHTML('beforeend', '<meta name="robots" content="noindex">');
   } else if (c === 'deals') {
     base = H.PRODUCTS.filter(function (x) { return x.o > 0; });
     title = CATS.deals.name; desc = CATS.deals.desc; icon = CATS.deals.icon;
@@ -151,7 +154,7 @@
     title = CATS[c].name; desc = CATS[c].desc; icon = CATS[c].icon; subs = CATS[c].subs;
   }
   if (!PG) document.title = title + ' – המכשיר';
-  if (!q && !brandQ && c !== 'deals') H.canonical(H.catPage(c));
+  if (!q && !brandQ && c !== 'deals' && c !== 'all') H.canonical(H.catPage(c));
   document.getElementById('catTitle').textContent = title;
   document.getElementById('crumbName').textContent = title;
   document.getElementById('catDesc').textContent = desc;
@@ -168,6 +171,9 @@
     fan.innerHTML = out.map(function (x) { return '<span><img src="' + H.thumb(src(x)) + '" alt="" decoding="async"></span>'; }).join('');
     var ic = document.querySelector('.cat-hero .big'); ic.parentNode.replaceChild(fan, ic);
   })();
+
+  /* חיפוש של שירות (תיקון, סינון): קישור לדף השירות מעל התוצאות */
+  if (q && H.services(q).length) document.getElementById('subchips').insertAdjacentHTML('beforebegin', '<div class="svc-hits" role="group" aria-label="שירותים של החנות">' + H.services(q).map(function (s) { return '<a class="btn ghost" href="' + s.u + '"><svg class="i" aria-hidden="true"><use href="#' + s.ic + '"/></svg>' + s.n + '</a>'; }).join('') + '</div>');
 
   /* ---------- מצב הסינון ---------- */
   var S = { sub: H.qs('sub'), brands: {}, min: '', max: '', st: {}, stock: false, sale: false, kosher: false, sort: 'rec', shown: 12 };
@@ -266,7 +272,7 @@
     var fN = act.filter(function (a) { return a[0] !== 'sub'; }).length, b = document.getElementById('mFilterN');
     b.textContent = fN; b.hidden = !fN;
 
-    var url = location.pathname + '?' + (q ? 'q=' + encodeURIComponent(q) : brandQ ? 'brand=' + encodeURIComponent(brandQ) : 'c=' + c) + (S.sub ? '&sub=' + encodeURIComponent(S.sub) : '');
+    var url = location.pathname + '?' + (q ? 'q=' + encodeURIComponent(q) : brandQ ? 'brand=' + encodeURIComponent(brandQ) : c === 'all' ? '' : 'c=' + c) + (S.sub ? '&sub=' + encodeURIComponent(S.sub) : '');
     if (PG) url = location.pathname + (S.sub ? '?sub=' + encodeURIComponent(S.sub) : '');
     try { history.replaceState(null, '', url); } catch (e) {}
   }
@@ -317,10 +323,12 @@
 
   /* מחלקות נוספות + טקסט על הקטגוריה */
   document.getElementById('moreCats').innerHTML = H.CAT_ORDER.filter(function (k) { return k !== c; }).map(function (k) { return '<li><a class="chip" href="' + H.catUrl(k) + '"><svg class="i" style="width:18px;height:18px;color:var(--brand)"><use href="#' + CATS[k].icon + '"/></svg>' + (CATS[k].short || CATS[k].name) + '</a></li>'; }).join('');
+  if (c === 'all' || q || brandQ) document.querySelector('.cat-about').hidden = true;
   document.getElementById('aboutTitle').textContent = 'על ' + title + ' בהמכשיר';
   document.getElementById('aboutText').textContent = 'בחנות המכשיר בהרצל 36 באשקלון תמצאו ' + title + ' במבחר דגמים, עם ייעוץ אישי בחנות. אפשר להזמין באתר ולאסוף מהחנות בחינם, או לקבל משלוח עד הבית באשקלון והסביבה. על מכשירים אפשר לשלם בתשלומים, ולכל סמארטפון אפשר להוסיף סינון כבר בזמן ההזמנה.';
 
   render();
+  document.getElementById('main').classList.remove('js-fill');
 })();
 </script>
 </body>
