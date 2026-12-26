@@ -210,7 +210,7 @@ html[data-v="1"] .tile .big{filter:drop-shadow(0 0 14px rgba(31,139,255,.6))}
 
 /* ===== סינון ===== */
 .filter-sec{background:var(--bg-alt);border-block:1px solid var(--line-soft)}
-.filter-grid{display:grid;grid-template-columns:repeat(3,1fr) 1.25fr;gap:14px}
+.filter-grid{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:14px}
 .fcard{background:var(--surface);box-shadow:var(--card-shadow);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:10px}
 .fcard .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(31,139,255,.12);color:var(--brand)}
 .fcard h3{margin:0;font-size:20px;font-weight:900}
@@ -280,7 +280,7 @@ footer .bottom{border-top:1px solid rgba(255,255,255,.08);padding:16px;font-size
   .hot-grid{grid-template-columns:repeat(3,1fr)}
   .grid{grid-template-columns:repeat(3,1fr)}
   .brands ul{grid-template-columns:repeat(4,1fr)}
-  .filter-grid{grid-template-columns:repeat(3,1fr)}
+  .filter-grid{grid-template-columns:1fr 1fr}
   .fcard.soon{grid-column:1/-1}
   .trust ul{grid-template-columns:repeat(2,1fr)}
   .why{grid-template-columns:repeat(2,1fr)}

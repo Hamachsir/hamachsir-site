@@ -163,7 +163,7 @@ test('filter form: device is needed, exact message, sent once', async () => {
   const sent = await p.evaluate(() => window.sent);
   assert.equal(sent.length, 1);
   assert.equal(sent[0].split('?text=')[1], 'שלום, אשמח להתקין את הסינון "בפיקוח המכשיר":\nמכשיר: אייפון – 13\nלמי המכשיר: לילד או לילדה');
-  assert.deepEqual(p.errors, []); assert.doesNotMatch(await p.textContent('main'), /vpn|נטספארק/i);
+  assert.deepEqual(p.errors, []); assert.doesNotMatch(await p.textContent('main'), /vpn/i);
   await p.context().close();
 });
 
@@ -243,4 +243,11 @@ test('the page keeps room for its header while loading', async () => {
 test('admin page loads only a fixed, signed version of its software', () => {
   const html = fs.readFileSync(path.join(__dirname, '../admin/index.html'), 'utf8');
   for (const [tag] of html.matchAll(/<script[^>]+src="https?:[^>]+>/g)) { assert.match(tag, /@\d+\.\d+\.\d+\//); assert.match(tag, /integrity="sha384-/); assert.match(tag, /crossorigin="anonymous"/); }
+});
+
+test('a filter name the shop removed does not come back in any page or file', () => {
+  const fs = require('node:fs'), path = require('node:path'), root = path.join(__dirname, '..');
+  const name = new RegExp('נט[ -]?' + 'ספא?רק|net' + ' ?spark', 'i');
+  const bad = fs.readdirSync(root).filter((f) => /\.(html|js|json|txt|xml|css|md)$/.test(f) && name.test(fs.readFileSync(path.join(root, f), 'utf8')));
+  assert.deepEqual(bad, []);
 });

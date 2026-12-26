@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227i">
+<link rel="stylesheet" href="style.css?v=20261227j">
 </head>
 <body>
 <div id="site-header"></div>
@@ -126,7 +126,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227i"></script>
+<script src="site.js?v=20261227j"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -202,8 +202,7 @@
       ['none', 'בלי סינון', '', 0, ''],
       ['kp', 'כושר פליי בסיסי', 'חינם בקניית המכשיר, התקנה בחנות', 0, 'free'],
       ['own', 'בפיקוח המכשיר', 'הסינון שלנו, גם לאייפון. התקנה 80 ₪', -1, '35 ₪ לחודש'],
-      ['hadran', 'הדרן', 'אנחנו משווק מורשה של הדרן. צריבה 200 ₪', -1, 'מ־15.90 ₪ לחודש'],
-      ['netspark', 'נטספארק', 'תשלום חודשי בהוראת קבע', -1, '']] : null;
+      ['hadran', 'הדרן', 'אנחנו משווק מורשה של הדרן. צריבה 200 ₪', -1, 'מ־15.90 ₪ לחודש']] : null;
   /* באייפון: רק סינון שקיים לאייפון */
   if (FILTERS && p.c === 'iphone') FILTERS = FILTERS.filter(function (f) { return f[0] !== 'kp' && f[0] !== 'hadran'; });
   if (p.c === 'supported' || p.c === 'hadran') FILTERS = null;   /* מכשיר שכבר מגיע מסונן */
@@ -365,7 +364,7 @@
     if (p.o && !H.PRICE_TBD) { var oldTot = (p.o + (unitPrice() - p.p)) * S.qty; old.hidden = save.hidden = false; old.innerHTML = H.nis(oldTot); save.innerHTML = 'חוסכים ' + H.nis(oldTot - tot); }
     var notes = [];
     if (S.qty > 1) notes.push(S.qty + ' יחידות × ' + H.nis(u));
-    if (FILTERS && ['own', 'hadran', 'netspark'].indexOf(S.filter) > -1) notes.push('הסינון בתשלום נפרד: חודשי והתקנה');
+    if (FILTERS && ['own', 'hadran'].indexOf(S.filter) > -1) notes.push('הסינון בתשלום נפרד: חודשי והתקנה');
     if (H.PRICE_TBD) notes.push('את המחיר הסופי נאשר איתכם לפני התשלום');
     else notes.push('אפשר לשלם בתשלומים');
     document.getElementById('pNote').innerHTML = notes.join(' · ');
