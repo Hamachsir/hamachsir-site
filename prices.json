@@ -34,7 +34,7 @@
       "price": 350,
       "old_price": 400,
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     }
   ],
   "supported": [
@@ -297,7 +297,7 @@
       "price": 550,
       "old_price": 650,
       "out_of_stock": false,
-      "hidden": true,
+      "hidden": false,
       "versions": [
         {
           "name": "נגן, מצלמה וסייר קבצים",
