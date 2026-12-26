@@ -2309,7 +2309,7 @@
       "sub": "כבלים",
       "brand": "ONTEN",
       "type": "cable",
-      "price": 90,
+      "price": 120,
       "old_price": null,
       "images": [
         "img/imports/x070.webp"
@@ -3559,7 +3559,7 @@
       "sub": "טעינה",
       "brand": "FiT",
       "type": "acc",
-      "price": 40,
+      "price": 60,
       "old_price": null,
       "images": [],
       "desc": "מטען קיר של FiT עם שתי יציאות USB וכבל מיקרו USB כלול.",
@@ -3664,7 +3664,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "acc",
-      "price": 160,
+      "price": 180,
       "old_price": null,
       "images": [
         "img/imports/x088.webp",
@@ -6199,7 +6199,7 @@
       "sub": "רמקולים",
       "brand": "",
       "type": "speaker",
-      "price": 80,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -6271,7 +6271,7 @@
       "sub": "ZTE",
       "brand": "ZTE",
       "type": "kosher",
-      "price": 180,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -6300,7 +6300,7 @@
       "sub": "First Phone",
       "brand": "First Phone",
       "type": "kosher",
-      "price": 400,
+      "price": 360,
       "old_price": null,
       "images": [
         {
@@ -6361,7 +6361,7 @@
       "sub": "Cyclone",
       "brand": "Cyclone",
       "type": "kosher",
-      "price": 350,
+      "price": 290,
       "old_price": null,
       "images": [
         {
@@ -6393,7 +6393,7 @@
       "sub": "Cyclone",
       "brand": "Cyclone",
       "type": "kosher",
-      "price": 230,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -6455,7 +6455,7 @@
       "sub": "קובוט",
       "brand": "Cubot",
       "type": "phone",
-      "price": 850,
+      "price": 730,
       "old_price": null,
       "images": [
         {
@@ -6499,7 +6499,7 @@
       "sub": "סמארטפונים",
       "brand": "Samsung",
       "type": "phone",
-      "price": 2250,
+      "price": 2090,
       "old_price": null,
       "images": [
         {
@@ -6567,7 +6567,7 @@
       "sub": "סמארטפונים",
       "brand": "Samsung",
       "type": "phone",
-      "price": 850,
+      "price": 780,
       "old_price": null,
       "images": [
         {
@@ -6601,7 +6601,7 @@
       "sub": "סמארטפונים",
       "brand": "Samsung",
       "type": "phone",
-      "price": 600,
+      "price": 500,
       "old_price": null,
       "images": [
         {
@@ -6635,7 +6635,7 @@
       "sub": "אלחוטיות",
       "brand": "Samsung",
       "type": "buds",
-      "price": 250,
+      "price": 210,
       "old_price": null,
       "images": [
         {
@@ -6844,7 +6844,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "IWIN",
       "type": "acc",
-      "price": 300,
+      "price": 390,
       "old_price": null,
       "images": [
         {
@@ -6922,7 +6922,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "",
       "type": "camera",
-      "price": 150,
+      "price": 390,
       "old_price": null,
       "images": [],
       "desc": "מצלמה דיגיטלית לצילום תמונות. לפרטים מלאים על הדגם אפשר לשאול אותנו בוואטסאפ או בחנות.",
@@ -7925,7 +7925,7 @@
       "sub": "רמקולים",
       "brand": "JBL",
       "type": "speaker",
-      "price": 300,
+      "price": 240,
       "old_price": null,
       "images": [
         {
@@ -7978,7 +7978,7 @@
       "sub": "רמקולים",
       "brand": "Miracase",
       "type": "speaker",
-      "price": 100,
+      "price": 140,
       "old_price": null,
       "images": [
         {
@@ -8194,7 +8194,7 @@
       "sub": "אוזניות קשת",
       "brand": "JBL",
       "type": "head",
-      "price": 300,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -8219,7 +8219,7 @@
       "sub": "אוזניות קשת",
       "brand": "JBL",
       "type": "head",
-      "price": 350,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -8489,7 +8489,7 @@
       "sub": "טעינה",
       "brand": "Samsung",
       "type": "charger",
-      "price": 160,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -8906,7 +8906,7 @@
       "sub": "לרכב",
       "brand": "Onten",
       "type": "acc",
-      "price": 80,
+      "price": 100,
       "old_price": null,
       "images": [
         {
@@ -9587,7 +9587,7 @@
       "sub": "מחשב ורשת",
       "brand": "ASUS",
       "type": "keyboard",
-      "price": 180,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -10024,7 +10024,7 @@
       "sub": "מעמדים וצילום",
       "brand": "כללי",
       "type": "tripod",
-      "price": 80,
+      "price": 100,
       "old_price": null,
       "images": [],
       "desc": "חצובה גבוהה לטלפון, לצילום עצמי ולקבוצות.",
@@ -10208,7 +10208,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "Xiaomi",
       "type": "camera",
-      "price": 250,
+      "price": 190,
       "old_price": null,
       "images": [
         {
