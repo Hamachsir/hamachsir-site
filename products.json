@@ -339,7 +339,7 @@
       "sub": "אלחוטיות",
       "brand": "",
       "type": "buds",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -465,7 +465,7 @@
       "sub": "אלחוטיות",
       "brand": "",
       "type": "buds",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -815,7 +815,7 @@
       "sub": "אלחוטיות",
       "brand": "",
       "type": "buds",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -934,7 +934,7 @@
       "sub": "חוטיות",
       "brand": "SmarTech",
       "type": "buds",
-      "price": null,
+      "price": 50,
       "old_price": null,
       "images": [
         {
@@ -1247,7 +1247,7 @@
       "sub": "חוטיות",
       "brand": "",
       "type": "buds",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -1386,7 +1386,7 @@
       "sub": "חוטיות",
       "brand": "",
       "type": "buds",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -1430,7 +1430,7 @@
       "sub": "כבלים",
       "brand": "Samsung",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [],
       "desc": "כבל מקורי של סמסונג מחיבור USB רגיל ל-USB-C. מתאים למטענים ולמחשבים עם יציאת USB רגילה, לטעינה ולהעברת קבצים בכל מכשיר עם USB-C.",
@@ -1451,7 +1451,7 @@
       "sub": "כבלים",
       "brand": "Samsung",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         "img/imports/x062.webp"
@@ -1522,7 +1522,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -1547,7 +1547,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -1987,7 +1987,7 @@
       "sub": "כבלים",
       "brand": "Yesido",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2035,7 +2035,7 @@
       "sub": "כבלים",
       "brand": "Samsung",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2060,7 +2060,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2084,7 +2084,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2257,7 +2257,7 @@
       "sub": "כבלים",
       "brand": "ONTEN",
       "type": "cable",
-      "price": null,
+      "price": 90,
       "old_price": null,
       "images": [
         "img/imports/x070.webp"
@@ -2449,7 +2449,7 @@
       "sub": "כבלים",
       "brand": "WEKOME",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         "img/imports/x072.webp"
@@ -2517,7 +2517,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2723,7 +2723,7 @@
       "sub": "כבלים",
       "brand": "Samsung",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2747,7 +2747,7 @@
       "sub": "כבלים",
       "brand": "FiT",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -2771,7 +2771,7 @@
       "sub": "כבלים",
       "brand": "FiT",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2882,7 +2882,7 @@
       "sub": "כבלים",
       "brand": "",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -2905,7 +2905,7 @@
       "sub": "כבלים",
       "brand": "",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -6147,7 +6147,7 @@
       "sub": "ZTE",
       "brand": "ZTE",
       "type": "kosher",
-      "price": null,
+      "price": 180,
       "old_price": null,
       "images": [
         {
@@ -6176,7 +6176,7 @@
       "sub": "First Phone",
       "brand": "First Phone",
       "type": "kosher",
-      "price": null,
+      "price": 400,
       "old_price": null,
       "images": [
         {
@@ -6208,7 +6208,7 @@
       "sub": "TerraX",
       "brand": "TerraX",
       "type": "kosher",
-      "price": null,
+      "price": 500,
       "old_price": null,
       "images": [
         {
@@ -6237,7 +6237,7 @@
       "sub": "Cyclone",
       "brand": "Cyclone",
       "type": "kosher",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -6269,7 +6269,7 @@
       "sub": "Cyclone",
       "brand": "Cyclone",
       "type": "kosher",
-      "price": null,
+      "price": 230,
       "old_price": null,
       "images": [
         {
@@ -6301,7 +6301,7 @@
       "sub": "נוקיה",
       "brand": "Nokia",
       "type": "kosher",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -6331,7 +6331,7 @@
       "sub": "קובוט",
       "brand": "Cubot",
       "type": "phone",
-      "price": null,
+      "price": 850,
       "old_price": null,
       "images": [
         {
@@ -6375,7 +6375,7 @@
       "sub": "סמארטפונים",
       "brand": "Samsung",
       "type": "phone",
-      "price": null,
+      "price": 2250,
       "old_price": null,
       "images": [
         {
@@ -6434,7 +6434,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -6443,7 +6443,7 @@
       "sub": "סמארטפונים",
       "brand": "Samsung",
       "type": "phone",
-      "price": null,
+      "price": 850,
       "old_price": null,
       "images": [
         {
@@ -6477,7 +6477,7 @@
       "sub": "סמארטפונים",
       "brand": "Samsung",
       "type": "phone",
-      "price": null,
+      "price": 600,
       "old_price": null,
       "images": [
         {
@@ -6511,7 +6511,7 @@
       "sub": "אלחוטיות",
       "brand": "Samsung",
       "type": "buds",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -6542,7 +6542,7 @@
       "sub": "אלחוטיות",
       "brand": "Samsung",
       "type": "buds",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -6570,7 +6570,7 @@
       "sub": "אלחוטיות",
       "brand": "Samsung",
       "type": "buds",
-      "price": null,
+      "price": 550,
       "old_price": null,
       "images": [
         {
@@ -6602,7 +6602,7 @@
       "sub": "אלחוטיות",
       "brand": "Samsung",
       "type": "buds",
-      "price": null,
+      "price": 650,
       "old_price": null,
       "images": [
         {
@@ -6834,7 +6834,7 @@
       "sub": "אלחוטיות",
       "brand": "",
       "type": "clip",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [],
       "desc": "אוזניית בלוטות׳ עם חוט קפיצי, לשיחות ביומיום. לפרטים מלאים על הדגם אפשר לשאול אותנו בוואטסאפ או בחנות.",
@@ -6853,7 +6853,7 @@
       "sub": "Hemilton",
       "brand": "Hemilton",
       "type": "kosher",
-      "price": null,
+      "price": 650,
       "old_price": null,
       "images": [
         {
@@ -7959,7 +7959,7 @@
       "sub": "חוטיות",
       "brand": "JBL",
       "type": "buds",
-      "price": null,
+      "price": 140,
       "old_price": null,
       "images": [
         {
@@ -7987,7 +7987,7 @@
       "sub": "אוזניות קשת",
       "brand": "JBL",
       "type": "head",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -8015,7 +8015,7 @@
       "sub": "אוזניות קשת",
       "brand": "JBL",
       "type": "head",
-      "price": null,
+      "price": 300,
       "old_price": null,
       "images": [
         {
@@ -8040,7 +8040,7 @@
       "sub": "אוזניות קשת",
       "brand": "JBL",
       "type": "head",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -8069,7 +8069,7 @@
       "sub": "אוזניות קשת",
       "brand": "GJBY",
       "type": "head",
-      "price": null,
+      "price": 100,
       "old_price": null,
       "images": [
         {
@@ -8093,7 +8093,7 @@
       "sub": "אלחוטיות",
       "brand": "כללי",
       "type": "buds",
-      "price": null,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -8120,7 +8120,7 @@
       "sub": "אוזניות קשת",
       "brand": "Onikuma",
       "type": "head",
-      "price": null,
+      "price": 180,
       "old_price": null,
       "images": [
         {
@@ -8146,7 +8146,7 @@
       "sub": "אלחוטיות",
       "brand": "NOA",
       "type": "clip",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -8170,7 +8170,7 @@
       "sub": "אלחוטיות",
       "brand": "כללי",
       "type": "buds",
-      "price": null,
+      "price": 180,
       "old_price": null,
       "images": [],
       "desc": "אוזניות בלוטוס קטנות לשימוש יומיומי, עם קייס שמטעין אותן.",
@@ -8189,7 +8189,7 @@
       "sub": "אלחוטיות",
       "brand": "SmarTech",
       "type": "clip",
-      "price": null,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -8811,7 +8811,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [],
       "desc": "כבל טעינה וסנכרון לטלפונים עם שקע USB-C.",
@@ -8830,7 +8830,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [],
       "desc": "כבל טעינה וסנכרון לאייפון עם שקע לייטנינג.",
@@ -8849,7 +8849,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [],
       "desc": "כבל טעינה למכשירים עם שקע מיקרו USB.",
@@ -8868,7 +8868,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [],
       "desc": "כבל טעינה למכשירים עם שקע מיקרו USB.",
@@ -8887,7 +8887,7 @@
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [],
       "desc": "כבל ארוך לטעינה מהירה בין שני שקעי USB-C.",
@@ -9927,7 +9927,7 @@
       "sub": "שעונים חכמים",
       "brand": "כללי",
       "type": "watch",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
