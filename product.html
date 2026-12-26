@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226k">
+<link rel="stylesheet" href="style.css?v=20261226l">
 </head>
 <body>
 <div id="site-header"></div>
@@ -125,7 +125,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226k"></script>
+<script src="site.js?v=20261226l"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -302,7 +302,7 @@
     var isColor = VERS_COLOR;
     var isLen = VERS.every(function (v) { return /מטר|ס״מ|ס"מ/.test(v.n); });
     if (!isDev) {
-      var h2 = document.querySelector('#optVersion h2'), lbl = isColor ? 'צבע' : isLen ? 'אורך' : 'אפשרות';
+      var h2 = document.querySelector('#optVersion h2'), isVol = VERS.every(function (v) { return /^\d+\s?[GT]B$/.test(v.n); }), lbl = isColor ? 'צבע' : isLen ? 'אורך' : isVol ? 'נפח' : 'אפשרות';
       h2.textContent = 'בחירת ' + lbl; document.getElementById('versions').setAttribute('aria-label', 'בחירת ' + lbl);
       vn.hidden = true;
     } else {

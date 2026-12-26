@@ -245,6 +245,9 @@
       var pr = v.price === '' || v.price == null ? null : Number(v.price);
       return { n: String(v.name).trim(), d: String(v.desc || '').trim(), p: isNaN(pr) ? null : pr };
     });
+    /* כשיש גרסאות עם תוספת מחיר: המחיר המלא של כל גרסה, לצ'אט ולדפים הקריאים */
+    x.verPrices = x.priced && x.vers.some(function (v) { return v.p > 0; })
+      ? x.vers.map(function (v) { return v.n + (v.p == null ? ' לבירור מחיר' : ' ₪' + (x.p + v.p).toLocaleString('en-US')); }).join(', ') : '';
     /* דגמים מתאימים לכיסוי / מגן (נערכים בדף הניהול): הלקוח בוחר דגם בדף המוצר */
     x.models = (Array.isArray(it.models) ? it.models : []).map(function (v) { return String(typeof v === 'string' ? v : v && v.model || '').trim(); }).filter(Boolean);
   }
@@ -395,7 +398,7 @@
     if (/2 סימים|שני סימים/.test(f)) out.push(['i-sim2', '2 סימים']);
     if (scr) out.push(['i-scr', 'מסך ' + scr[1] + '″']);
     if (/חצי טאץ/.test(f)) out.push(['i-touch', 'חצי טאץ׳']);
-    else if (/4G(?!Hz)|דור 4/.test(f + ' ' + x.n) && out.length < 3) out.push(['i-4g', '4G']);
+    else if (/(^|[^\d.])4G(?![A-Za-z])|דור 4/.test(f + ' ' + x.n) && out.length < 3) out.push(['i-4g', '4G']);
     return out.length ? '<ul class="kspecs">' + out.slice(0, 4).map(function (s) { return /[֐-׿]/.test(s[1]) ? '<li>' + esc(s[1]) + '</li>' : '<li><span class="ltr">' + esc(s[1]) + '</span></li>'; }).join('') + '</ul>' : '';
   }
 
@@ -423,12 +426,13 @@
     if (x.o) badges += '<span class="badge sale">מבצע!</span>';
     if (x.out) badges += '<span class="badge out">המלאי אזל</span>';
     if (x.tag) badges += '<span class="badge ' + x.tag[0] + '">' + x.tag[1] + '</span>';
-    var price = x.from && (x.priced || !PRICE_TBD) ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
+    var from = x.from || x.verPrices;
+    var price = from && (x.priced || !PRICE_TBD) ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
     if (x.o && (x.priced || !PRICE_TBD)) price += '<del>' + nis(x.o, x.priced) + '</del><span class="save">חוסכים ' + nis(x.o - x.p, x.priced) + '</span>';
     var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
       : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת גרסה</a>'
       : x.models && x.models.length ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת דגם</a>'
-      : x.vers && x.vers.length ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת גרסה</a>'
+      : x.vers && x.vers.length ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + (x.vers.every(function (v) { return /^\d+\s?[GT]B$/.test(v.n); }) ? 'לבחירת נפח' : 'לבחירת גרסה') + '</a>'
       : x.d && x.d.colors && x.d.colors.length > 1 ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת צבע</a>'
       : x.p === 0 ? '<button class="btn wa" type="button" data-wa="sim">לתיאום בוואטסאפ</button>'
       : '<button class="btn" type="button" data-add="' + x.id + '">הוספה לסל</button>';
@@ -892,7 +896,7 @@
     var HM = window.HM; if (!HM || !HM.PRODUCTS) return '';
     words = (words || '').toLowerCase().split(/[^0-9a-z\u05d0-\u05ea]+/).filter(function (w) { return w.length > 2; });
     function line(x, full) {
-      var price = x.p === 0 ? 'חינם' : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : full ? 'לבירור מחיר' : '';
+      var price = x.p === 0 ? 'חינם' : x.verPrices ? x.verPrices : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : full ? 'לבירור מחיר' : '';
       return [full || x.c !== 'accessories' ? x.id : '',
         x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : '') + (full && x.models && x.models.length ? ' (דגמים: ' + x.models.join(', ') + ')' : ''),
         price, x.out ? 'אזל' : ''].filter(Boolean).join(' | ');

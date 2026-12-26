@@ -10801,6 +10801,82 @@
       "warranty": "",
       "out_of_stock": true,
       "hidden": false
+    },
+    {
+      "name": "כרטיס זיכרון microSD",
+      "category": "storage",
+      "sub": "כרטיסי זיכרון",
+      "brand": "כללי",
+      "type": "card",
+      "price": 60,
+      "old_price": null,
+      "images": [
+        "img/illus/memory-card.webp"
+      ],
+      "desc": "כרטיס זיכרון microSD לשירים, לתמונות ולסרטונים, לבחירה בשלושה נפחים. לפני הקנייה כדאי לבדוק מה הנפח המקסימלי שהמכשיר שלכם תומך בו (מכשירי מקשים רבים תומכים עד 32GB).",
+      "features": [
+        "microSD",
+        "נפח לבחירה: 32GB, 64GB או 128GB"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "versions": [
+        {
+          "name": "32GB",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "64GB",
+          "desc": "",
+          "price": 40
+        },
+        {
+          "name": "128GB",
+          "desc": "",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "name": "דיסק און קי USB",
+      "category": "storage",
+      "sub": "דיסק און קי",
+      "brand": "כללי",
+      "type": "usb",
+      "price": 60,
+      "old_price": null,
+      "images": [
+        "img/illus/usb-drive.webp"
+      ],
+      "desc": "דיסק און קי לשמירה ולהעברה של מסמכים, תמונות ושירים, לבחירה בשלושה נפחים.",
+      "features": [
+        "חיבור USB",
+        "נפח לבחירה: 32GB, 64GB או 128GB"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "versions": [
+        {
+          "name": "32GB",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "64GB",
+          "desc": "",
+          "price": 40
+        },
+        {
+          "name": "128GB",
+          "desc": "",
+          "price": 90
+        }
+      ]
     }
   ]
 }

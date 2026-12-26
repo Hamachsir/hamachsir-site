@@ -33,7 +33,7 @@ const all = HM.PRODUCTS;
 const devices = all.filter(HM.isDevice);
 
 /* ---------- small helpers ---------- */
-const price = x => x.priced ? (x.from ? 'החל מ־' : '') + '₪' + x.p.toLocaleString('en-US') : 'לבירור מחיר';
+const price = x => x.verPrices ? x.verPrices : x.priced ? (x.from ? 'החל מ־' : '') + '₪' + x.p.toLocaleString('en-US') : 'לבירור מחיר';
 const first = v => Array.isArray(v) ? v[0] : v;
 function image(x) {
   const d = x.d || {};
