@@ -1511,3 +1511,4 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .rp-review blockquote{margin:0 0 8px}
 .rp-review figcaption{font-size:14px;color:var(--muted)}
 .rp-review figcaption span{color:#a86a00;letter-spacing:2px}
+.kosher-box p a{color:inherit;text-decoration:underline;text-underline-offset:3px}
