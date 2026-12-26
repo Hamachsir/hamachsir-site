@@ -156,6 +156,17 @@ test('repair form: device and fault are needed, exact message, sent once', async
   p = await open('repair-battery.html'); assert.ok(await p.isChecked('input[value="סוללה נגמרת מהר"]')); await p.context().close();
 });
 
+test('filter form: device is needed, exact message, sent once', async () => {
+  const p = await open('filter.html');
+  await p.click('#filterForm [type=submit]'); assert.ok(await p.isVisible('#fOsErr')); assert.equal((await p.evaluate(() => window.sent)).length, 0);
+  await p.check('input[value="אייפון"]'); await p.check('input[value="לילד או לילדה"]'); await p.fill('#fModel', '13'); await p.dblclick('#filterForm [type=submit]');
+  const sent = await p.evaluate(() => window.sent);
+  assert.equal(sent.length, 1);
+  assert.equal(sent[0].split('?text=')[1], 'שלום, אשמח להתקין את הסינון "בפיקוח המכשיר":\nמכשיר: אייפון – 13\nלמי המכשיר: לילד או לילדה');
+  assert.deepEqual(p.errors, []); assert.doesNotMatch(await p.textContent('main'), /vpn|נטספארק/i);
+  await p.context().close();
+});
+
 test('repair pages show no prices', () => {
   const root = path.join(__dirname, '..');
   for (const f of fs.readdirSync(root).filter(x => /^repair.*\.html$/.test(x))) assert.doesNotMatch(fs.readFileSync(path.join(root, f), 'utf8').match(/<main[\s\S]*<\/main>/)[0], /₪|ש"ח/, f);
