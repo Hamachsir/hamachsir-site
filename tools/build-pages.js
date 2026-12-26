@@ -178,12 +178,14 @@ const repairForm = r => '<form class="rp-form" id="repairForm" novalidate aria-l
   '<div class="rp-row"><p><label for="rModel">דגם <small>אם ידוע</small></label><input id="rModel" type="text" maxlength="60" autocomplete="off"></p><p><label for="rName">שם <small>לא חובה</small></label><input id="rName" type="text" maxlength="60" autocomplete="name"></p></div>\n' +
   '<p><label for="rMore">עוד פרטים <small>לא חובה</small></label><textarea id="rMore" rows="3" maxlength="400"></textarea></p>\n' +
   '<button class="btn wa" type="submit">שליחת הפנייה בוואטסאפ</button>\n<p class="note">הפנייה נפתחת אצלכם בוואטסאפ, ושם אפשר לצרף תמונה ולשלוח. היא לא נשמרת באתר. אל תכתבו סיסמאות או קוד נעילה.</p>\n</form>';
+/* ביקורת אמיתית מגוגל על תיקון, מילה במילה מתוך דף הבית */
+const REVIEW = '\n<figure class="rp-review"><blockquote>' + fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/<blockquote>([^<]*החלפת מסך[^<]*)<\/blockquote>/)[1] + '</blockquote><figcaption><span aria-label="5 כוכבים">★★★★★</span> הלל, ביקורת בגוגל</figcaption></figure>';
 for (const r of repairs) {
   const strip = s => s.replace(/<[^>]+>/g, ''), hub = r.file === 'repair.html';
   const links = '<nav class="rp-links" aria-label="סוגי תיקונים">' + repairs.filter(o => o !== r).map(o => '<a class="chip" href="' + o.file + '">' + o.short + '</a>').join('') + '</nav>';
   const body = '<h1>' + r.h1 + '</h1>\n<p class="lead">' + r.lead + '</p>\n' + (hub ? links + '\n' : '') + repairForm(r) + '\n' + r.body + '\n<h2>שאלות נפוצות</h2>\n' +
     r.faq.map(q => '<h3>' + q[0] + '</h3>\n<p>' + q[1] + '</p>').join('\n') + '\n<h2>איפה אנחנו</h2>\n<div class="box">' + STORE_LINE + '<br><a href="index.html#visit">ניווט לחנות</a></div>' + (hub ? '' : '\n<h2>עוד תיקונים</h2>\n' + links);
-  const page = guidePage(r.file, r.title, r.desc, body, { '@context': 'https://schema.org', '@graph': [
+  const page = guidePage(r.file, r.title, r.desc, body.replace('\n<h2>שאלות נפוצות</h2>', REVIEW + '\n<h2>שאלות נפוצות</h2>'), { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Service', name: r.h1, serviceType: r.short, description: r.desc, url: SITE + r.file, areaServed: 'אשקלון', provider: { '@id': SITE + '#store' } },
     { '@type': 'FAQPage', url: SITE + r.file, mainEntity: r.faq.map(q => ({ '@type': 'Question', name: strip(q[0]), acceptedAnswer: { '@type': 'Answer', text: strip(q[1]) } })) },
     crumbsLd([['דף הבית', ''], ['מעבדת תיקונים', 'repair.html']].concat(hub ? [] : [[r.short, r.file]]))] },
