@@ -1480,3 +1480,7 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .os-line b,.os-line span{padding:6px 14px;border-radius:8px;font-size:17px;font-weight:800;border:2px solid currentColor}
 .os-line b{background:#fff;color:#16181d;border-color:#fff}
 @media (max-width:760px){.os-line{justify-content:center}}
+
+/* "משווק מורשה" בדף הדרן */
+.svc-hero .auth{display:inline-flex;align-items:center;gap:8px;margin:12px 0 4px;padding:9px 16px;border-radius:8px;background:var(--ink,#16181d);color:#fff;font-size:17px;max-width:none}
+.svc-hero .auth .i{flex:none;color:var(--accent,#ffd43b)}
