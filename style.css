@@ -1448,5 +1448,5 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .js-fill{visibility:hidden;animation:js-fill 0s 3s forwards}
 @keyframes js-fill{to{visibility:visible}}
 
-.suggest .th>svg.i{width:24px;height:24px;margin:auto;color:var(--brand)}
+.search .suggest .th>svg.i{position:static;transform:none;width:24px;height:24px;color:var(--brand)}
 .suggest .th:has(>svg.i){display:grid;place-items:center}
