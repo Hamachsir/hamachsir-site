@@ -288,7 +288,25 @@
       applyAdmin(x, it);
     });
     PRODUCTS = PRODUCTS.filter(function (x) { return !x.hide; });
+    /* קטגוריה שכל המוצרים שלה הוסתרו יורדת מהתפריטים (חוזרת לבד כשמחזירים מוצר) */
+    var has = {};
+    PRODUCTS.forEach(function (x) { has[x.c] = 1; });
+    for (var ci = CAT_ORDER.length - 1; ci >= 0; ci--) if (!has[CAT_ORDER[ci]]) CAT_ORDER.splice(ci, 1);
   })();
+
+  /* קישורים קבועים בדפים לקטגוריה או למותג שאין בהם מוצרים מוסתרים */
+  document.addEventListener('DOMContentLoaded', function () {
+    var brands = {};
+    PRODUCTS.forEach(function (x) { brands[String(x.b).toLowerCase()] = 1; });
+    [].forEach.call(document.querySelectorAll('a[href*="category.html?"]'), function (a) {
+      var h = a.getAttribute('href'), c = /[?&]c=([^&#]*)/.exec(h), b = /[?&]brand=([^&#]*)/.exec(h);
+      var empty = (c && c[1] !== 'deals' && CAT_ORDER.indexOf(c[1]) < 0) || (b && !brands[decodeURIComponent(b[1]).toLowerCase()]);
+      if (!empty) return;
+      var box = a.closest('li, .tile, .slide') || a;
+      if (box.classList.contains('slide')) { a.style.display = 'none'; return; }
+      box.style.display = 'none';
+    });
+  });
 
   /* ---------- עזרים ---------- */
   /* מוצר בלי מחיר אמיתי מציג "לבירור מחיר" (לא מספר, כדי שלא ייחשב מחיר מחייב) */

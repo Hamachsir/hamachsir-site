@@ -27,7 +27,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "Xiaomi Redmi A7 Pro 4GB/64GB",
@@ -55,7 +55,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "Xiaomi Redmi 17 4GB/128GB",
@@ -84,7 +84,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מכשיר למבוגרים Phoneline F33 עם לחצן SOS ועמדת טעינה",
@@ -108,7 +108,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מכשיר למבוגרים Phoneline F34 עם לחצן SOS",
@@ -131,7 +131,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מכשיר למבוגרים Eco Senior דו-סים 4G",
@@ -155,7 +155,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת אלחוטיות מתקפלות Wesdar עם תאורת RGB",
@@ -179,7 +179,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניית בלוטוס עם חוט נשלף Wesdar וצג סוללה",
@@ -201,7 +201,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות Nokia Comfort Earbuds Plus",
@@ -228,7 +228,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות Xiaomi Redmi Buds 6 Play",
@@ -254,7 +254,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת בלוטוס Yesido EP10",
@@ -279,7 +279,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג אלחוטיות Onikuma TX616",
@@ -304,7 +304,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "Apple AirPods 5",
@@ -331,7 +331,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניית בלוטוס עם חוט נשלף K68 וכניסת כרטיס זיכרון",
@@ -379,7 +379,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות TESNA GT-EA16 פתוחות (Open-Ear)",
@@ -404,7 +404,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות TESNA Ultra עם ביטול רעשים",
@@ -429,7 +429,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת JBL Tune 720BT",
@@ -457,7 +457,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות אלחוטיות TWS Pro",
@@ -507,7 +507,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת JBL Tune 730BT",
@@ -534,7 +534,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניית בלוטוס עם חוט נשלף K16 קרבון",
@@ -559,7 +559,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניית בלוטוס עם חוט נשלף K15 וצג סוללה",
@@ -584,7 +584,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות בלוטוס JBL Tune 235BT",
@@ -609,7 +609,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות Lenovo Thinkplus XT83II עם קליפס לאוזן",
@@ -635,7 +635,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג אלחוטיות Onikuma T27",
@@ -660,7 +660,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת VJE35 עם ביטול רעשים",
@@ -681,7 +681,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת PX6 עם ביטול רעשים",
@@ -702,7 +702,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת Anker Soundcore Space Q45",
@@ -729,7 +729,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות Monster Clarity 101 Airlinks",
@@ -754,7 +754,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת JBL Tune 680NC",
@@ -779,7 +779,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת JBL Tune 780NC",
@@ -807,7 +807,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות UltraPods Pro",
@@ -854,7 +854,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma K8",
@@ -879,7 +879,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X92 עם תאורת RGB",
@@ -904,7 +904,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Scorpius GHB089V",
@@ -926,7 +926,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות חוטיות SmarTech A-20",
@@ -974,7 +974,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X31",
@@ -999,7 +999,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X88 עם תאורת RGB",
@@ -1024,7 +1024,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X33",
@@ -1048,7 +1048,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X89 עם תאורת RGB",
@@ -1073,7 +1073,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת חוטיות דגם 450",
@@ -1097,7 +1097,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X29",
@@ -1121,7 +1121,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות קשת Infinity",
@@ -1144,7 +1144,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות AKG מקוריות USB-C לבן",
@@ -1167,7 +1167,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X25",
@@ -1191,7 +1191,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X13",
@@ -1215,7 +1215,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X80",
@@ -1239,7 +1239,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות USB-C דגם JH-4A",
@@ -1287,7 +1287,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות גיימינג Onikuma X15 Pro ורוד",
@@ -1310,7 +1310,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות למחשב עם מיקרופון Gold Touch HYG-600",
@@ -1330,7 +1330,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות USB-C בסגנון AKG",
@@ -1354,7 +1354,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות חוטיות לבנות עם מיקרופון",
@@ -1378,7 +1378,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "אוזניות לאייפון (לייטנינג) דגם JH-6A",
@@ -1422,7 +1422,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי USB ל-USB-C לבן",
@@ -1490,7 +1490,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C של FiT דגם FT100 – 2 מטר",
@@ -1514,7 +1514,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C לאייפון SmarTech ST501 – 1 מטר",
@@ -1586,7 +1586,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C ל-USB-C עם מעמד מתקפל Yesido CA207",
@@ -1608,7 +1608,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל מסולסל USB-C לאייפון Yesido CA205P",
@@ -1632,7 +1632,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C לאייפון עם תאורת לד Yesido CA199",
@@ -1652,7 +1652,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל שזור USB-C ל-USB-C 60W עם תאורת לד Yesido CA198",
@@ -1673,7 +1673,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל שזור USB-C לאייפון 3 מטר Yesido CA193",
@@ -1697,7 +1697,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C לאייפון עם צג דיגיטלי Yesido CA180",
@@ -1719,7 +1719,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל מחזיק מפתחות USB-C לאייפון Yesido CA178",
@@ -1743,7 +1743,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל מחזיק מפתחות USB-C ל-USB-C 60W Yesido CA177",
@@ -1765,7 +1765,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם OTG מאייפון ל-USB-C Yesido GS22",
@@ -1788,7 +1788,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם USB-C עם 2 יציאות USB וכניסת טעינה Yesido GS17",
@@ -1810,7 +1810,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם USB-C עם קורא SD ו-microSD Yesido GS16",
@@ -1834,7 +1834,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם OTG משולב USB-C, לייטנינג ומיקרו Yesido GS15",
@@ -1858,7 +1858,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם USB-C לאוזניות 3.5 מ\"מ Yesido YAU38",
@@ -1881,7 +1881,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם Apple מקורי USB-C לאוזניות 3.5 מ\"מ",
@@ -1905,7 +1905,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי USB ל-USB-C 1.5 מטר שחור",
@@ -1930,7 +1930,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי USB ל-USB-C 1.5 מטר לבן",
@@ -1955,7 +1955,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל טעינה 3 ב-1 FiT F500",
@@ -1979,7 +1979,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל קצר 30 ס\"מ USB-C ל-USB-C Yesido CA188",
@@ -2148,7 +2148,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C ל-USB-C FiT FT200 – 1 מטר",
@@ -2172,7 +2172,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי 45W שחור",
@@ -2197,7 +2197,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי 45W 1.8 מטר שחור",
@@ -2223,7 +2223,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי 45W 1.8 מטר לבן",
@@ -2249,7 +2249,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל HDMI לטלפון 3 ב-1 (USB-C, אייפון ומיקרו) ONTEN",
@@ -2271,7 +2271,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם USB-C ל-HDMI, USB-C ו-USB 3.0",
@@ -2345,7 +2345,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי USB-C ל-USB-C 1.8 מטר שחור",
@@ -2370,7 +2370,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל מגנטי שלא מסתבך USB-C לאייפון WEKOME",
@@ -2392,7 +2392,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל טעינה 6 ב-1 עם צג דיגיטלי Usams SJ736",
@@ -2417,7 +2417,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל טעינה 2 ב-1 100W Usams SJ655",
@@ -2441,7 +2441,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל מגנטי שלא מסתבך USB-C ל-USB-C WEKOME",
@@ -2463,7 +2463,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C לאייפון עם תאורת לד Hoco U112",
@@ -2485,7 +2485,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם Apple מקורי USB-C ל-VGA",
@@ -2509,7 +2509,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB לאייפון SmarTech V151 – 2 מטר",
@@ -2555,7 +2555,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם אייפון לאוזניות 3.5 מ\"מ Yesido YAU37",
@@ -2578,7 +2578,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מתאם אייפון לאוזניות AUX",
@@ -2601,7 +2601,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל AUX לאייפון Hoco UPA19",
@@ -2624,7 +2624,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל אייפון ל-AUX",
@@ -2643,7 +2643,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB לאייפון FiT FT110 – 1 מטר",
@@ -2667,7 +2667,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB לאייפון FiT FT110 – 2 מטר",
@@ -2691,7 +2691,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רצועת נשיאה עם כבל USB-C לאייפון",
@@ -2715,7 +2715,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל סמסונג מקורי מיקרו USB",
@@ -2811,7 +2811,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען מגנטי לשעוני סמסונג Yesido CA161",
@@ -2832,7 +2832,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מפצל USB ל-4 יציאות USB 3.0",
@@ -2874,7 +2874,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל מיני USB (V3) – 1 מטר",
@@ -2943,7 +2943,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מאריך USB זכר-נקבה 1.5 מטר",
@@ -2966,7 +2966,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען אלחוטי לשעוני אפל עם USB",
@@ -2989,7 +2989,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען קיר 20W GaN SmarTech STTC20W",
@@ -3113,7 +3113,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען קיר 12W עם כבל לאייפון SmarTech",
@@ -3136,7 +3136,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען קיר 12W עם כבל USB-C SmarTech",
@@ -3159,7 +3159,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ראש מטען 12W SmarTech",
@@ -3182,7 +3182,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ראש מטען כפול 12W FiT",
@@ -3229,7 +3229,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען כפול 25W GaN עם כבל USB-C SmarTech",
@@ -3254,7 +3254,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען כפול 25W GaN עם כבל לאייפון SmarTech",
@@ -3275,7 +3275,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ראש מטען כפול 40W GaN SmarTech",
@@ -3299,7 +3299,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען כפול 40W GaN עם כבל USB-C SmarTech",
@@ -3324,7 +3324,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען כפול 40W GaN עם כבל לאייפון SmarTech",
@@ -3347,7 +3347,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען 3 יציאות 65W GaN לטלפון ולמחשב נייד SmarTech",
@@ -3370,7 +3370,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען 3 יציאות 65W GaN עם כבל USB-C SmarTech",
@@ -3393,7 +3393,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען 3 יציאות 65W GaN עם כבל לאייפון SmarTech",
@@ -3416,7 +3416,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען 4 יציאות 100W GaN לטלפון ולמחשב נייד SmarTech",
@@ -3441,7 +3441,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען קיר כפול 12W עם כבל מיקרו USB FiT",
@@ -3481,7 +3481,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען 20W עם כבל USB-C ל-USB-C FiT",
@@ -3500,7 +3500,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "עמדת טעינה שולחנית 6 יציאות 100W Eco",
@@ -3522,7 +3522,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען Apple מקורי 40W (עד 60W)",
@@ -3546,7 +3546,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען סמסונג מקורי 45W עם כבל לבן",
@@ -3620,7 +3620,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען סמסונג מקורי 45W עם כבל 1.8 מטר שחור",
@@ -3646,7 +3646,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ראש מטען סמסונג מקורי 25W שחור",
@@ -3717,7 +3717,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ראש מטען סמסונג מקורי 60W שחור",
@@ -3741,7 +3741,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ראש מטען 12W FiT",
@@ -3812,7 +3812,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד לרכב עם טעינה אלחוטית 25W לפתח המזגן SmarTech MC200",
@@ -3834,7 +3834,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד לרכב עם טעינה אלחוטית 25W לשמשה ולדשבורד SmarTech MC210",
@@ -3857,7 +3857,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען לרכב כפול עד 100W Yesido Y65",
@@ -3881,7 +3881,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען לרכב 30W SmarTech STCC30W",
@@ -3975,7 +3975,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען לרכב 12W SmarTech",
@@ -3995,7 +3995,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען לרכב 12W עם כבל USB-C SmarTech",
@@ -4015,7 +4015,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען לרכב 12W FiT",
@@ -4039,7 +4039,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען לרכב סמסונג מקורי 40W כפול",
@@ -4064,7 +4064,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סוללה ניידת 20,000mAh עם צג SmarTech A336",
@@ -4088,7 +4088,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סוללה ניידת 10,000mAh FiT A330",
@@ -4107,7 +4107,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סוללה ניידת 5,000mAh Miracase שחור",
@@ -4131,7 +4131,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סוללה ניידת מגנטית 10,000mAh Eco PB-120",
@@ -4155,7 +4155,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סוללה ניידת 10,000mAh Xiaomi 22.5W",
@@ -4180,7 +4180,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סוללה ניידת 20,000mAh 100W עם כבלים מובנים Discovery",
@@ -4205,7 +4205,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סוללה ניידת 30,000mAh Miracase שחור",
@@ -4230,7 +4230,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מקל סלפי עם חצובה K07",
@@ -4278,7 +4278,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מקל סלפי חכם Q51 עם מעקב פנים",
@@ -4302,7 +4302,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "חצובת תמנון גמישה Z-01 עם מחזיק לטלפון",
@@ -4326,7 +4326,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מייצב חכם Q625 עם חצובה 1.8 מטר",
@@ -4350,7 +4350,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "תאורת לד לצילום בטלפון K-35",
@@ -4372,7 +4372,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "תאורת לד צבעונית MJ-35",
@@ -4394,7 +4394,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "חצובה מקצועית 3520",
@@ -4418,7 +4418,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "חצובה מקצועית DK-3888",
@@ -4442,7 +4442,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "חצובה 100 ס\"מ לטלפון ולמצלמה 3120",
@@ -4466,7 +4466,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "תאורת לד לסלפי עם תפס לטלפון",
@@ -4490,7 +4490,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "טבעת תאורה (רינג לייט) 26 ס\"מ",
@@ -4514,7 +4514,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "שלט בלוטוס קטן לצילום",
@@ -4538,7 +4538,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "טבעת תאורה צבעונית 33 ס\"מ MJ33",
@@ -4562,7 +4562,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ידית צילום לטלפון Ulanzi CapGrip II",
@@ -4586,7 +4586,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ידית צילום לטלפון Ulanzi CapGrip",
@@ -4609,7 +4609,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד מגנטי לדשבורד SmarTech C700",
@@ -4633,7 +4633,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד מגנטי לפתח המזגן SmarTech C710",
@@ -4657,7 +4657,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד מגנטי עם וואקום לשמשה ולדשבורד SmarTech C740",
@@ -4681,7 +4681,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד MagSafe לדשבורד SmarTech M100",
@@ -4705,7 +4705,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד MagSafe לפתח המזגן SmarTech M110",
@@ -4729,7 +4729,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד מגנטי לפתח המזגן SmarTech C720",
@@ -4753,7 +4753,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד מגנטי עם זרוע לשמשה ולדשבורד SmarTech C730",
@@ -4774,7 +4774,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד שולחני מתכוונן לטלפון Yesido C141",
@@ -4841,7 +4841,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד טעינה מגנטי לרכב עם מאוורר Yesido C315",
@@ -4865,7 +4865,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד טעינה מגנטי 15W לפתח המזגן Yesido C308",
@@ -4889,7 +4889,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד מגנטי 3 ב-1: חצובה, מקל סלפי ותופסן Yesido C233",
@@ -4913,7 +4913,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מגנט חזק למעמד SmarTech C1",
@@ -4984,7 +4984,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד MagSafe לטלפון ולטאבלט לרכב גדול A2C M43-S50",
@@ -5008,7 +5008,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד ONE-LOCK לאופניים A2C Q1M-MB09",
@@ -5032,7 +5032,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד ONE-LOCK לאופניים A2C Q1M-MB07",
@@ -5056,7 +5056,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "סט לוחיות מתכת למעמדים מגנטיים SmarTech C5",
@@ -5101,7 +5101,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד שולחני לטלפון בצורת כיסא – כתר",
@@ -5124,7 +5124,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד מגנטי מתקפל לרכב G158",
@@ -5148,7 +5148,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד לדשבורד Hoco H55",
@@ -5169,7 +5169,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד אלומיניום למראת אופנוע Motowolf",
@@ -5193,7 +5193,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד טלפון למראת הרכב",
@@ -5216,7 +5216,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד טלפון למראת אופנוע 3312",
@@ -5239,7 +5239,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מדחס אוויר נייד עם צג Yesido VC17",
@@ -5261,7 +5261,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל AUX של SmarTech A-1 – 1 מטר",
@@ -5307,7 +5307,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מצלמת דרך לרכב Discovery DS 940",
@@ -5331,7 +5331,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "דיבורית בלוטוס לקסדה K21S",
@@ -5351,7 +5351,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מחזיר אור חכם לאופניים עם מקום ל-AirTag",
@@ -5375,7 +5375,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מפיץ ריח חשמלי MoodoGo לרכב ולבית",
@@ -5398,7 +5398,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען אלחוטי מגנטי 3 ב-1 Wesdar WX688",
@@ -5422,7 +5422,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען אלחוטי מגנטי Qi2.2 25W Yesido DS41",
@@ -5447,7 +5447,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "עמדת טעינה אלחוטית עם שעון מעורר Yesido DS37",
@@ -5471,7 +5471,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען אלחוטי מתקפל 3 ב-1 Yesido DS27",
@@ -5492,7 +5492,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען אלחוטי מגנטי 15W Yesido DS21",
@@ -5516,7 +5516,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען אלחוטי מגנטי 3 ב-1 Eco WCH-490",
@@ -5540,7 +5540,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען אלחוטי 5 ב-1 עם רמקול ותאורת לילה Eco WCH-520",
@@ -5565,7 +5565,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס עם תאורת לד",
@@ -5589,7 +5589,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס FLIP נייד",
@@ -5613,7 +5613,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס 70W Miccell VQ-SP45",
@@ -5660,7 +5660,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מיקרופון קריוקי אלחוטי עם רמקול C200",
@@ -5684,7 +5684,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקולים למחשב HP DHE-6004C",
@@ -5705,7 +5705,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס CHARGE",
@@ -5729,7 +5729,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס BOOMBOX עם תאורת לד",
@@ -5754,7 +5754,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס NewRixing NR-197 עמיד במים",
@@ -5774,7 +5774,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס NewRixing NR-195 עמיד במים",
@@ -5794,7 +5794,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס NewRixing NR-8838 עמיד במים",
@@ -5818,7 +5818,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס ומעמד MagSafe NewRixing NR-157",
@@ -5840,7 +5840,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס קובייה NewRixing HYS-204D",
@@ -5864,7 +5864,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקולים למחשב HP DHS-2111",
@@ -5885,7 +5885,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקולים למחשב HP DHE-6000 עם תאורת RGB",
@@ -5904,7 +5904,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקולים וסאבוופר למחשב HP DHS-2111S",
@@ -5948,7 +5948,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול JBL Wind 3 לאופניים ולאופנוע",
@@ -5973,7 +5973,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מיקרופון קריוקי אלחוטי עם רמקול C500",
@@ -5997,7 +5997,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקולי גיימינג Onikuma L6",
@@ -6020,7 +6020,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס שולחני 6 ב-1 עם מנורה, טעינה אלחוטית ושעון",
@@ -6046,7 +6046,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מקרן קול למחשב HP WS10",
@@ -6067,7 +6067,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטוס Pulse עם אורות",
@@ -6115,7 +6115,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "דיסק און קי SanDisk 16GB",
@@ -6139,7 +6139,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     }
   ]
 }
