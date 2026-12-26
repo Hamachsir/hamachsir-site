@@ -8,7 +8,7 @@
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap">
-<link rel="stylesheet" href="/admin/prices/prices.css?v=1">
+<link rel="stylesheet" href="/admin/prices/prices.css?v=2">
 </head>
 <body>
 <!-- מסך מחירים פשוט: מציג בדיוק את המוצרים שהלקוחות רואים, ושומר ישירות ל-prices.json ול-products.json.
@@ -37,9 +37,21 @@
     </div>
     <input type="search" id="q" placeholder="חיפוש מוצר" aria-label="חיפוש מוצר" autocomplete="off">
     <label class="only"><input type="checkbox" id="noPrice"><span>רק בלי מחיר (<span id="nNoPrice"></span>)</span></label>
+    <button type="button" id="voiceOpen" class="voice-btn">לקבוע מחירים בקול</button>
   </div>
+  <p class="review" id="review" hidden>אלה המוצרים שהשתנו. אחרי שבדקת, לוחצים "שמירה לאתר". <button type="button" id="reviewOff" class="link">להציג את כולם</button></p>
   <div class="chips" id="chips" role="group" aria-label="קטגוריה"></div>
   <div id="list"></div>
+</main>
+
+<main class="wrap" id="voice" hidden>
+  <div id="voiceStart" class="login">
+    <h2>מחירים בקול</h2>
+    <p>אני מקריא מוצר, ואתה אומר את המחיר. שום דבר לא עולה לאתר לפני שבדקת ולחצת שמירה.</p>
+    <div id="voiceOpts"></div>
+    <button type="button" id="voiceClose" class="link">חזרה לרשימה</button>
+  </div>
+  <div id="voiceBox" class="vbox" hidden></div>
 </main>
 
 <main class="wrap" id="status" role="status">טוען את המוצרים...</main>
@@ -52,6 +64,7 @@
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
-<script src="/admin/prices/prices.js?v=1"></script>
+<script src="/admin/prices/voice.js?v=2"></script>
+<script src="/admin/prices/prices.js?v=2"></script>
 </body>
 </html>

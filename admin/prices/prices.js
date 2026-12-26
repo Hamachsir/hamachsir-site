@@ -6,7 +6,7 @@
   var REPO = 'https://api.github.com/repos/Hamachsir/hamachsir-site';
   var AUTH = 'https://hamachshir-cms-auth.hamachshir-api.workers.dev';
   var FILES = ['prices.json', 'products.json'];
-  var K_AUTH = 'hm-prices-auth', K_DRAFT = 'hm-prices-draft';
+  var K_AUTH = 'hm-prices-auth', K_DRAFT = 'hm-prices-draft', K_VOICE = 'hm-prices-voice';
   var MARK = '@@key:';
 
   var items = [];        // כל המוצרים שהאתר מכיר, גם המוסתרים
@@ -14,14 +14,14 @@
   var cats = [];
   var changes = read(K_DRAFT) || {};   // { key: { price, old_price, out_of_stock, hidden } }
   var bad = {};          // שדות עם ערך לא תקין
-  var view = { tab: 'shown', cat: '', q: '', noPrice: false };
+  var view = { tab: 'shown', cat: '', q: '', noPrice: false, changed: false };
   var saving = false;
 
   function $(id) { return document.getElementById(id); }
   function read(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function write(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* בלי זיכרון מקומי */ } }
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
-  function show(id) { ['login', 'app', 'status'].forEach(function (x) { $(x).hidden = x !== id; }); $('logout').hidden = !read(K_AUTH); }
+  function show(id) { ['login', 'app', 'voice', 'status'].forEach(function (x) { $(x).hidden = x !== id; }); $('logout').hidden = !read(K_AUTH); }
 
   /* ---------- כניסה ---------- */
   function LoginError() { this.login = true; }
@@ -167,14 +167,14 @@
   function commitChange(key, f, v) { set(key, f, v); write(K_DRAFT, Object.keys(changes).length ? changes : null); }
 
   /* ---------- תצוגה ---------- */
-  function inTab(x) { return val(x, 'hidden') === (view.tab === 'hidden'); }
+  function inTab(x) { if (view.changed) return !!changes[x.key]; return val(x, 'hidden') === (view.tab === 'hidden'); }
   function counts() {
     var on = items.filter(function (x) { return !val(x, 'hidden'); });
     $('nShown').textContent = on.length;
     $('nHidden').textContent = items.length - on.length;
     $('nNoPrice').textContent = items.filter(function (x) { return inTab(x) && !val(x, 'price'); }).length;
     var n = Object.keys(changes).length, b = Object.keys(bad).length;
-    $('savebar').hidden = !n && !b;
+    $('savebar').hidden = (!n && !b) || $('app').hidden;
     $('saveMsg').textContent = b ? 'יש מחיר לא תקין' : n === 1 ? 'מוצר אחד השתנה' : n + ' מוצרים השתנו';
     $('save').disabled = !!b || !n || saving;
   }
@@ -201,6 +201,8 @@
       '<span class="n">' + note(x) + '</span></div></div>';
   }
   function render() {
+    if (!Object.keys(changes).length) view.changed = false;
+    $('review').hidden = !view.changed;
     counts();
     var words = view.q.toLowerCase().split(/\s+/).filter(Boolean), html = '', chips = [];
     cats.forEach(function (c) {
@@ -216,7 +218,7 @@
     });
     $('list').innerHTML = html || '<p class="empty">' + (view.tab === 'hidden' ? 'אין כאן מוצרים מוסתרים.' : view.noPrice ? 'לכל המוצרים כאן יש מחיר.' : 'לא נמצאו מוצרים.') + '</p>';
     $('chips').innerHTML = '<button type="button" data-cat="" aria-pressed="' + !view.cat + '">הכול</button>' + chips.map(function (c) { return '<button type="button" data-cat="' + c.id + '" aria-pressed="' + (view.cat === c.id) + '">' + esc(c.name) + '</button>'; }).join('');
-    document.querySelectorAll('[data-tab]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.tab === view.tab)); });
+    document.querySelectorAll('[data-tab]').forEach(function (b) { b.setAttribute('aria-pressed', String(!view.changed && b.dataset.tab === view.tab)); });
   }
   var toastT;
   function toast(text, undo) {
@@ -263,7 +265,7 @@
   /* תמונה מוקטנת שלא קיימת: עוברים לתמונה המקורית */
   $('list').addEventListener('error', function (e) { var i = e.target; if (i.dataset && i.dataset.full) { var s = i.dataset.full; delete i.dataset.full; i.src = s; } }, true);
   $('chips').addEventListener('click', function (e) { var b = e.target.closest('[data-cat]'); if (b) { view.cat = b.dataset.cat; render(); } });
-  document.querySelectorAll('[data-tab]').forEach(function (b) { b.onclick = function () { view.tab = b.dataset.tab; view.cat = ''; render(); }; });
+  document.querySelectorAll('[data-tab]').forEach(function (b) { b.onclick = function () { view.tab = b.dataset.tab; view.cat = ''; view.changed = false; render(); }; });
   $('q').addEventListener('input', function () { view.q = this.value; render(); });
   $('noPrice').addEventListener('change', function () { view.noPrice = this.checked; render(); });
   $('signin').onclick = signIn;
@@ -273,6 +275,43 @@
     changes = {}; bad = {}; write(K_DRAFT, null); render();
     toast('השינויים בוטלו', function () { changes = was; bad = wasBad; write(K_DRAFT, changes); render(); });
   };
+
+  /* ---------- מחירים בקול ---------- */
+  /* זוכרים אילו מוצרים כבר נשאלו, כדי שאפשר יהיה לעצור ולהמשיך אחר כך */
+  function voiceLists() {
+    var all = [];
+    cats.forEach(function (c) { all = all.concat(c.items.filter(function (x) { return !val(x, 'hidden'); })); });
+    var done = (read(K_VOICE) || {}).done || [];
+    return { all: all, noPrice: all.filter(function (x) { return !val(x, 'price'); }), done: done };
+  }
+  function openVoice() {
+    show('voice'); $('savebar').hidden = true;
+    $('voiceStart').hidden = false; $('voiceBox').hidden = true;
+    if (!HMVoice.supported) { $('voiceOpts').innerHTML = '<p class="err">הדפדפן הזה לא יודע לזהות דיבור. במחשב כדאי לפתוח את הדף ב-Edge, ובאייפון ב-Safari.</p>'; return; }
+    var L = voiceLists(), last = read(K_VOICE), left = last ? L[last.mode].filter(function (x) { return L.done.indexOf(x.key) < 0; }) : [];
+    var opts = [];
+    if (last && L.done.length && left.length) opts.push(['להמשיך מאיפה שעצרת (עוד ' + left.length + ')', last.mode, left, true]);
+    if (L.noPrice.length) opts.push(['רק מוצרים בלי מחיר (' + L.noPrice.length + ')', 'noPrice', L.noPrice]);
+    opts.push(['כל המוצרים באתר (' + L.all.length + ')', 'all', L.all]);
+    $('voiceOpts').innerHTML = opts.map(function (o, i) { return '<button type="button" class="' + (i ? 'second' : 'primary') + '" data-i="' + i + '">' + o[0] + '</button>'; }).join('');
+    $('voiceOpts').onclick = function (e) {
+      var b = e.target.closest('[data-i]'); if (!b) return;
+      var o = opts[b.dataset.i], done = o[3] ? L.done.slice() : [];
+      write(K_VOICE, { mode: o[1], done: done });
+      $('voiceStart').hidden = true; $('voiceBox').hidden = false;
+      HMVoice.start({
+        box: $('voiceBox'), items: o[2],
+        get: function (x) { return val(x, 'price'); }, old: function (x) { return val(x, 'old_price'); },
+        setPrice: function (x, v) { delete bad[x.key + '#price']; commitChange(x.key, 'price', v); },
+        setHidden: function (x, v) { commitChange(x.key, 'hidden', v); },
+        done: function (k) { if (done.indexOf(k) < 0) done.push(k); write(K_VOICE, { mode: o[1], done: done }); },
+        finish: function () { view.cat = ''; view.q = $('q').value = ''; view.noPrice = $('noPrice').checked = false; view.changed = true; show('app'); render(); window.scrollTo(0, 0); }
+      });
+    };
+  }
+  $('voiceOpen').onclick = openVoice;
+  $('voiceClose').onclick = function () { show('app'); render(); };
+  $('reviewOff').onclick = function () { view.changed = false; render(); };
 
   /* ---------- שמירה ---------- */
   function applyTo(data) {
