@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226h">
+<link rel="stylesheet" href="style.css?v=20261226i">
 </head>
 <body>
 <div id="site-header"></div>
@@ -122,13 +122,13 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226h"></script>
+<script src="site.js?v=20261226i"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
   var c = H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim();
   /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן) – מעבירים למכשירים כשרים */
-  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && c !== 'deals')) && !brandQ && !q) c = 'kosher';
+  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) c = 'kosher';
   H.mount({ active: c });
 
   function isKosherTag(x) { return x.tag && (x.tag[0] === 'kosher' || x.tag[0] === 'filtered' || x.tag[0] === 'supported'); }

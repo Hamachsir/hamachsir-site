@@ -296,13 +296,16 @@
     for (var ci = CAT_ORDER.length - 1; ci >= 0; ci--) if (!has[CAT_ORDER[ci]]) CAT_ORDER.splice(ci, 1);
   })();
 
+  /* "מבצעים" מופיע בתפריטים רק כשיש מוצר עם מחיר לפני מבצע */
+  function hasDeals() { return PRODUCTS.some(function (x) { return x.o; }); }
+
   /* קישורים קבועים בדפים לקטגוריה או למותג שאין בהם מוצרים מוסתרים */
   document.addEventListener('DOMContentLoaded', function () {
     var brands = {};
     PRODUCTS.forEach(function (x) { brands[String(x.b).toLowerCase()] = 1; });
     [].forEach.call(document.querySelectorAll('a[href*="category.html?"]'), function (a) {
       var h = a.getAttribute('href'), c = /[?&]c=([^&#]*)/.exec(h), b = /[?&]brand=([^&#]*)/.exec(h);
-      var empty = (c && c[1] !== 'deals' && CAT_ORDER.indexOf(c[1]) < 0) || (b && !brands[decodeURIComponent(b[1]).toLowerCase()]);
+      var empty = (c && (c[1] === 'deals' ? !hasDeals() : CAT_ORDER.indexOf(c[1]) < 0)) || (b && !brands[decodeURIComponent(b[1]).toLowerCase()]);
       if (!empty) return;
       var box = a.closest('li, .tile, .slide') || a;
       if (box.classList.contains('slide')) { a.style.display = 'none'; return; }
@@ -454,7 +457,7 @@
 
   function header(active) {
     /* שורת העיגולים של הקטגוריות – במקום תפריט טקסט */
-    var round = navItems().concat([['deals', 'מבצעים', 'i-bolt', 'img/cat-deals.webp']]).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
+    var round = navItems().concat(hasDeals() ? [['deals', 'מבצעים', 'i-bolt', 'img/cat-deals.webp']] : []).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
     return SPRITE +
       '<a class="skip" href="#main">דלג לתוכן הראשי</a>' +
       '<header class="site"><div class="wrap head-row">' +
@@ -467,7 +470,7 @@
       '<nav class="cats-round" aria-label="קטגוריות"><div class="wrap"><ul>' + round + '</ul></div></nav>' +
       '<div class="drawer" id="drawer" aria-hidden="true"><div class="shade" data-close-menu></div><div class="panel" role="dialog" aria-label="תפריט"><button class="close" type="button" aria-label="סגירת תפריט" data-close-menu>✕</button><div style="clear:both;height:8px"></div>' +
       navItems().map(function (n) { return '<a href="' + catUrl(n[0]) + '"><svg class="i" style="color:var(--brand)"><use href="#' + n[2] + '"/></svg>' + n[1] + '</a>'; }).join('') +
-      '<a href="' + catUrl('deals') + '"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a><a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a></div></div>';
+      (hasDeals() ? '<a href="' + catUrl('deals') + '"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a>' : '') + '<a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a></div></div>';
   }
 
   function footer() {
@@ -778,7 +781,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery[0]))); }
-  W.HM = { hasPhoto: hasPhoto, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

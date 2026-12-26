@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226h">
+<link rel="stylesheet" href="style.css?v=20261226i">
 </head>
 <body>
 <div id="site-header"></div>
@@ -52,12 +52,6 @@
           <del id="pOld" hidden></del>
           <span class="save" id="pSave" hidden></span>
           <span class="note" id="pNote"></span>
-        </div>
-        <div class="inst-calc" id="instCalc" hidden>
-          <label for="instN">מחשבון תשלומים</label>
-          <select id="instN"><option value="1">תשלום אחד</option><option value="2">2 תשלומים</option><option value="3">3 תשלומים</option><option value="4">4 תשלומים</option><option value="5">5 תשלומים</option><option value="6">6 תשלומים</option><option value="7">7 תשלומים</option><option value="8">8 תשלומים</option><option value="9">9 תשלומים</option><option value="10">10 תשלומים</option><option value="11">11 תשלומים</option><option value="12" selected>12 תשלומים</option></select>
-          <output id="instOut" for="instN" aria-live="polite"></output>
-          <small>בתשלומים מתווספת ריבית של 1% לכל תשלום (למשל 12 תשלומים = 12%).</small>
         </div>
         <div class="stock" id="pStock"><span class="dot"></span><span id="pStockTxt"></span></div>
         <p class="proof"><a href="index.html#reviews"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 בגוגל · לקוחות ממליצים</a><span>🏪 איסוף עצמי חינם</span></p>
@@ -96,7 +90,7 @@
       <details open><summary>תיאור המוצר</summary><div class="in" id="pDesc"></div></details>
       <details open><summary>מפרט טכני</summary><div class="in"><table class="spec" id="specTable"></table><p class="src" id="specSrc"></p></div></details>
       <details><summary>משלוח ואיסוף</summary><div class="in"><p>איסוף עצמי מהחנות בהרצל 36, אשקלון – חינם.</p><p>משלוח עד הבית באשקלון והסביבה – 50 ₪. המשלוח מגיע תוך עד 3 ימי עסקים.</p></div></details>
-      <details><summary>תשלום</summary><div class="in"><p>אפשר לשלם במזומן או באשראי בחנות, בביט, בפייבוקס, או באשראי בטלפון.</p><p>אפשר לשלם בתשלומים על כל סכום, עד 12 תשלומים, בתוספת ריבית של 1% לכל תשלום (למשל 12 תשלומים = 12%). נשמח לפרט בחנות או בוואטסאפ.</p></div></details>
+      <details><summary>תשלום</summary><div class="in"><p>אפשר לשלם במזומן או באשראי בחנות, בביט, בפייבוקס, או באשראי בטלפון.</p><p>אפשר לשלם בתשלומים. את מספר התשלומים ואת התנאים מסכמים מול החנות לפני התשלום.</p></div></details>
       <details><summary>אחריות והחזרות</summary><div class="in"><p id="warrantyLong"></p><p>ביטול עסקה והחזרות לפי חוק הגנת הצרכן. הפרטים המלאים בדף "ביטול עסקה והחזרות".</p></div></details>
     </div>
 
@@ -131,7 +125,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226h"></script>
+<script src="site.js?v=20261226i"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -356,24 +350,11 @@
     else notes.push('אפשר לשלם בתשלומים');
     document.getElementById('pNote').innerHTML = notes.join(' · ');
     document.getElementById('pNote').hidden = !notes.length;
-    instCalc(tot);
     document.getElementById('sPrice').innerHTML = H.nis(tot) + '<small>' + H.esc(optsText().slice(0, 2).join(' · ') || p.n) + '</small>';
     document.getElementById('colorName').textContent = colors ? colors[S.color][0] : '';
     document.getElementById('qVal').textContent = S.qty;
     drawGallery();
   }
-
-  /* מחשבון תשלומים: 1% ריבית לכל תשלום (12 תשלומים = 12%) */
-  var lastTot = 0;
-  function instCalc(tot) {
-    lastTot = tot; var box = document.getElementById('instCalc');
-    if (H.PRICE_TBD || !(tot > 0)) { box.hidden = true; return; }
-    box.hidden = false;
-    var n = +document.getElementById('instN').value, all = n > 1 ? tot * (1 + n / 100) : tot, per = all / n;
-    var f = function (x) { return '₪' + (Math.round(x * 100) / 100).toLocaleString('en-US', { maximumFractionDigits: 2 }); };
-    document.getElementById('instOut').innerHTML = n > 1 ? '<b>' + n + ' × ' + f(per) + '</b> · סה״כ ' + f(all) + ' (כולל ריבית ' + n + '%)' : '<b>' + f(all) + '</b> בתשלום אחד, בלי ריבית';
-  }
-  document.getElementById('instN').addEventListener('change', function () { instCalc(lastTot); });
 
   /* ---------- אירועים ---------- */
   document.getElementById('swatches').addEventListener('click', function (e) { var b = e.target.closest('[data-color]'); if (!b) return; S.color = +b.dataset.color; S.img = 0; [].forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', x === b); }); update(); });
