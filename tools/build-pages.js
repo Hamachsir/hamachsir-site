@@ -144,7 +144,7 @@ const plans = file => [...new JSDOM(read(file)).window.document.querySelectorAll
   price: a.querySelector('.price-main') ? a.querySelector('.price-main').textContent.replace(/\s+/g, ' ').trim() : '',
   note: a.querySelector('.price-sub li') ? a.querySelector('.price-sub li').textContent.trim() : ''
 })).filter(p => /\d/.test(p.price));
-const guideList = guides({ HM, all, price, esc, STORE_LINE, link: x => '<a href="' + HM.phonePage(x) + '">' + esc(x.n) + '</a>', hadran: plans('hadran.html'), own: plans('filter.html') });
+const guideList = guides({ photo: x => { const p = image(x); return p && !HM.isIllus(p) ? HM.thumb(p) : ''; }, HM, all, price, esc, STORE_LINE, link: x => '<a href="' + HM.phonePage(x) + '">' + esc(x.n) + '</a>', hadran: plans('hadran.html'), own: plans('filter.html') });
 const guideShell = read('store.html');
 function guidePage(file, title, desc, body, ld, crumb) {
   let h = head(guideShell, { file, title, desc, ld });
@@ -164,8 +164,9 @@ for (const g of guideList) {
     crumbsLd([['דף הבית', ''], ['מדריכי קנייה', 'guides.html'], [g.h1, g.file]])] },
     '<li><a href="guides.html">מדריכי קנייה</a></li><li aria-current="page">' + g.h1 + '</li>');
 }
+const GUIDE_PIC = { 'guide-kosher-ashkelon.html': 'hero2/t-kosher.webp', 'guide-kosher-or-supported.html': 'hero2/kosher.webp', 'guide-qin.html': 'hero2/t-supported.webp', 'guide-nokia.html': 'cat-supported.webp', 'guide-filter.html': 'filter-seal-s.webp', 'guide-screen-repair.html': 'hero2/repair.webp' };
 out['guides.html'] = guidePage('guides.html', 'מדריכי קנייה: מכשירים כשרים, סינון ותיקונים | המכשיר אשקלון', 'תשובות של חנות המכשיר באשקלון לשאלות של לקוחות: איזה מכשיר כשר לקנות, השוואת דגמי Qin ונוקיה, איך בוחרים סינון ותיקון מסך.',
-  '<h1>מדריכי קנייה</h1>\n<p class="lead">תשובות קצרות לשאלות ששואלים אותנו בחנות, עם הדגמים והמחירים שלנו.</p>\n<ul class="guide-list">' + guideList.map(g => '<li><a href="' + g.file + '"><b>' + g.h1 + '</b></a><br>' + g.desc + '</li>').join('') + '</ul>',
+  '<h1>מדריכי קנייה</h1>\n<p class="lead">תשובות קצרות לשאלות ששואלים אותנו בחנות, עם הדגמים והמחירים שלנו.</p>\n<ul class="guide-list">' + guideList.map(g => '<li><img src="img/' + GUIDE_PIC[g.file] + '" alt="" width="110" height="80" loading="lazy" decoding="async"><div><a href="' + g.file + '"><b>' + g.h1 + '</b></a><br>' + g.desc + '</div></li>').join('') + '</ul>',
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'מדריכי קנייה – המכשיר', url: SITE + 'guides.html', about: { '@id': SITE + '#store' } }, '<li aria-current="page">מדריכי קנייה</li>');
 
 /* ---------- repair pages, with a form that opens a WhatsApp message (repair.js) ---------- */
@@ -180,10 +181,11 @@ const repairForm = r => '<form class="rp-form" id="repairForm" novalidate aria-l
   '<button class="btn wa" type="submit">שליחת הפנייה בוואטסאפ</button>\n<p class="note">הפנייה נפתחת אצלכם בוואטסאפ, ושם אפשר לצרף תמונה ולשלוח. היא לא נשמרת באתר. אל תכתבו סיסמאות או קוד נעילה.</p>\n</form>';
 /* ביקורת אמיתית מגוגל על תיקון, מילה במילה מתוך דף הבית */
 const REVIEW = '\n<figure class="rp-review"><blockquote>' + fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/<blockquote>([^<]*החלפת מסך[^<]*)<\/blockquote>/)[1] + '</blockquote><figcaption><span aria-label="5 כוכבים">★★★★★</span> הלל, ביקורת בגוגל</figcaption></figure>';
+const REPAIR_PIC = { 'repair.html': 'repair.webp', 'repair-screen.html': 'repair.webp', 'repair-iphone.html': 't-iphone.webp', 'repair-samsung.html': 't-samsung.webp' };
 for (const r of repairs) {
   const strip = s => s.replace(/<[^>]+>/g, ''), hub = r.file === 'repair.html';
   const links = '<nav class="rp-links" aria-label="סוגי תיקונים">' + repairs.filter(o => o !== r).map(o => '<a class="chip" href="' + o.file + '">' + o.short + '</a>').join('') + '</nav>';
-  const body = '<h1>' + r.h1 + '</h1>\n<p class="lead">' + r.lead + '</p>\n' + (hub ? links + '\n' : '') + repairForm(r) + '\n' + r.body + '\n<h2>שאלות נפוצות</h2>\n' +
+  const body = '<div class="rp-top"><div><h1>' + r.h1 + '</h1>\n<p class="lead">' + r.lead + '</p></div>' + (REPAIR_PIC[r.file] ? '<img src="img/hero2/' + REPAIR_PIC[r.file] + '" alt="" width="220" height="160" decoding="async">' : '') + '</div>\n' + (hub ? links + '\n' : '') + repairForm(r) + '\n' + r.body + '\n<h2>שאלות נפוצות</h2>\n' +
     r.faq.map(q => '<h3>' + q[0] + '</h3>\n<p>' + q[1] + '</p>').join('\n') + '\n<h2>איפה אנחנו</h2>\n<div class="box">' + STORE_LINE + '<br><a href="index.html#visit">ניווט לחנות</a></div>' + (hub ? '' : '\n<h2>עוד תיקונים</h2>\n' + links);
   const page = guidePage(r.file, r.title, r.desc, body.replace('\n<h2>שאלות נפוצות</h2>', REVIEW + '\n<h2>שאלות נפוצות</h2>'), { '@context': 'https://schema.org', '@graph': [
     { '@type': 'Service', name: r.h1, serviceType: r.short, description: r.desc, url: SITE + r.file, areaServed: 'אשקלון', provider: { '@id': SITE + '#store' } },

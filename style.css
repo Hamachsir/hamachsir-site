@@ -1515,3 +1515,17 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .fcard.soon{position:relative}
 .fcard.soon .pp{display:block;margin-top:10px}
 .fcard .pp-sub{display:block;font-size:14px;color:#b9c6de}
+/* סמלים ותמונות שעוזרים לזהות */
+.f-logo{width:56px;height:56px;border-radius:10px;object-fit:contain;flex:none;display:block}
+.f-logos{display:flex;gap:8px}
+.f-logos .f-logo+.f-logo{border:1px solid var(--line)}
+.choice .f-logo{width:44px;height:44px;border-radius:8px}
+.cat-hero .f-logo{margin-bottom:10px}
+.g-dev{display:flex;align-items:center;gap:10px}
+.g-pic{width:56px;height:56px;object-fit:contain;border-radius:8px;flex:none;background:#fff}
+.guide-list{list-style:none;padding:0}
+.guide-list li{display:flex;align-items:center;gap:16px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.guide-list img{width:110px;height:80px;object-fit:contain;flex:none}
+.rp-top{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.rp-top img{width:220px;height:160px;object-fit:contain;flex:none}
+@media (max-width:640px){.guide-list img{width:76px;height:64px}.rp-top img{width:104px;height:120px}.rp-top{gap:12px}}

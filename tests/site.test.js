@@ -206,7 +206,7 @@ test('chat answers in the browser and sends nothing out', async () => {
   const [a] = await simple(p);
   const ask = async q => { const n = await p.locator('.chat-msg.bot').count(); await p.fill('#hmChat textarea', q); await p.press('#hmChat textarea', 'Enter');
     await p.waitForFunction(k => document.querySelectorAll('.chat-msg.bot:not(.typing)').length > k, n); return p.locator('.chat-msg.bot').last(); };
-  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /לכל הארץ/], ['יש סים?', /ניוד/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כושר פליי?', /150 ₪.*חינם/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
+  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /לכל הארץ/], ['יש סים?', /ניוד/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כשר פליי?', /150 ₪.*חינם/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
     assert.match(await (await ask(q)).textContent(), has, q);
   assert.ok((await (await ask('כמה עולה ' + a.n)).textContent()).includes('₪' + a.p.toLocaleString('en-US')));
   assert.equal(await (await ask('המסך נשבר')).locator('a[href$="repair.html"]').count(), 1);

@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227k">
+<link rel="stylesheet" href="style.css?v=20261227l">
 <link rel="canonical" href="https://hamachshir.net/phone-samsung-galaxy-a57.html">
 <meta property="og:url" content="https://hamachshir.net/phone-samsung-galaxy-a57.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Samsung Galaxy A57","brand":{"@type":"Brand","name":"Samsung"},"category":"סמארטפונים ומכשירים","url":"https://hamachshir.net/phone-samsung-galaxy-a57.html","description":"גלקסי A57 עם מסך 6.7 אינץ׳ חלק, סוללה גדולה ועמידות במים. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.","image":"https://hamachshir.net/img/imports/sg-a57-navy-1.webp","offers":{"@type":"AggregateOffer","lowPrice":1950,"highPrice":2200,"offerCount":8,"priceCurrency":"ILS","url":"https://hamachshir.net/phone-samsung-galaxy-a57.html","seller":{"@id":"https://hamachshir.net/#store"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"דף הבית","item":"https://hamachshir.net/"},{"@type":"ListItem","position":2,"name":"סמארטפונים ומכשירים","item":"https://hamachshir.net/cat-phones.html"},{"@type":"ListItem","position":3,"name":"Samsung Galaxy A57","item":"https://hamachshir.net/phone-samsung-galaxy-a57.html"}]}]}</script>
@@ -129,7 +129,7 @@
 <div id="site-footer"><div class="wrap"><p><b>המכשיר</b>, הרצל 36, אשקלון (ליד בניין גור) · טלפון ו־WhatsApp: <a class="ltr" href="tel:0507779355">050-777-9355</a> · א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00), ו׳ 10:30–12:30, שבת סגור</p><ul><li><a href="cat-kosher.html">מכשירים כשרים</a></li><li><a href="cat-supported.html">מכשירים תומכי כשר</a></li><li><a href="cat-hadran.html">מכשירי הדרן</a></li><li><a href="cat-headphones.html">אוזניות</a></li><li><a href="cat-watches.html">שעונים חכמים</a></li><li><a href="cat-iphone.html">אייפון</a></li><li><a href="cat-phones.html">סמארטפונים ומכשירים</a></li><li><a href="cat-accessories.html">אביזרים</a></li><li><a href="cat-storage.html">אחסון נתונים</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div></div>
 
 <script>window.HM_PAGE = {"name":"Samsung Galaxy A57","c":"phones"};</script>
-<script src="site.js?v=20261227k"></script>
+<script src="site.js?v=20261227l"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -203,7 +203,7 @@
     : [];
   var FILTERS = isPhone && p.c !== 'refurbished' || p.c === 'refurbished' ? [
       ['none', 'בלי סינון', '', 0, ''],
-      ['kp', 'כושר פליי בסיסי', 'חינם בקניית המכשיר, התקנה בחנות', 0, 'free'],
+      ['kp', 'כשר פליי בסיסי', 'חינם בקניית המכשיר, התקנה בחנות', 0, 'free'],
       ['own', 'בפיקוח המכשיר', 'הסינון שלנו, גם לאייפון. התקנה 80 ₪', -1, '35 ₪ לחודש'],
       ['hadran', 'הדרן', 'אנחנו משווק מורשה של הדרן. צריבה 200 ₪', -1, 'מ־15.90 ₪ לחודש']] : null;
   /* באייפון: רק סינון שקיים לאייפון */
@@ -333,9 +333,10 @@
   /* סינון */
   if (FILTERS) {
     document.getElementById('optFilter').hidden = false;
+    var LOGO = { kp: 'logo-kosherplay.svg', own: 'filter-seal-s.webp', hadran: 'logo-hadran-s.webp' };
     document.getElementById('filters').innerHTML = FILTERS.map(function (f, i) {
       var price = f[3] === -1 ? '<span class="p">' + (f[4] || 'לבירור מחיר') + '</span>' : f[4] === 'free' ? '<span class="p free">חינם</span>' : '<span class="p"></span>';
-      return '<label><input type="radio" name="filter" value="' + f[0] + '"' + (f[0] === S.filter ? ' checked' : '') + '><span class="t"><b>' + f[1] + '</b>' + (f[2] ? '<small>' + f[2] + '</small>' : '') + '</span>' + price + '</label>';
+      return '<label><input type="radio" name="filter" value="' + f[0] + '"' + (f[0] === S.filter ? ' checked' : '') + '>' + (LOGO[f[0]] ? '<img class="f-logo" src="img/' + LOGO[f[0]] + '" alt="" width="44" height="44">' : '') + '<span class="t"><b>' + f[1] + '</b>' + (f[2] ? '<small>' + f[2] + '</small>' : '') + '</span>' + price + '</label>';
     }).join('');
   }
   /* תוספות */
