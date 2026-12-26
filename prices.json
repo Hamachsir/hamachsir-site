@@ -994,9 +994,9 @@
         "סוללה נטענת",
         "נייד וקל"
       ],
-      "price": null,
+      "price": 350,
       "old_price": null,
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false,
       "images": [
         "img/imports/x026.webp"
@@ -1219,7 +1219,7 @@
         "לכרטיסי SD ו-microSD",
         "לטלפון, לטאבלט ולמחשב"
       ],
-      "price": null,
+      "price": 80,
       "old_price": null,
       "out_of_stock": false,
       "hidden": false
@@ -1233,7 +1233,7 @@
         "יציאת USB-A",
         "חיבור USB-C"
       ],
-      "price": null,
+      "price": 120,
       "old_price": null,
       "out_of_stock": false,
       "hidden": false

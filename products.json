@@ -2063,7 +2063,7 @@
       "sub": "קוראי כרטיסים ומתאמים",
       "brand": "",
       "type": "usb",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -2160,7 +2160,7 @@
       "sub": "קוראי כרטיסים ומתאמים",
       "brand": "",
       "type": "usb",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -2331,7 +2331,7 @@
       "sub": "קוראי כרטיסים ומתאמים",
       "brand": "",
       "type": "usb",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -2907,7 +2907,7 @@
       "sub": "קוראי כרטיסים ומתאמים",
       "brand": "",
       "type": "usb",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [],
       "desc": "מפצל שהופך יציאת USB אחת לארבע יציאות USB 3.0, לחיבור עכבר, מקלדת, דיסק און קי ועוד בבת אחת.",
@@ -5256,7 +5256,7 @@
       "sub": "לרכב",
       "brand": "",
       "type": "car",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -5271,7 +5271,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -6533,7 +6533,7 @@
       "sub": "סמארטפונים",
       "brand": "Samsung",
       "type": "phone",
-      "price": null,
+      "price": 1650,
       "old_price": null,
       "images": [
         {
@@ -6759,7 +6759,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "IWIN",
       "type": "acc",
-      "price": null,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -6787,7 +6787,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "Penson",
       "type": "acc",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -6818,7 +6818,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "IWIN",
       "type": "buds",
-      "price": null,
+      "price": 400,
       "old_price": null,
       "images": [
         {
@@ -6844,7 +6844,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "IWIN",
       "type": "acc",
-      "price": null,
+      "price": 300,
       "old_price": null,
       "images": [
         {
@@ -6874,7 +6874,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "IWIN",
       "type": "acc",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -6898,7 +6898,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "IWIN",
       "type": "acc",
-      "price": null,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -8753,26 +8753,6 @@
       "hidden": false
     },
     {
-      "name": "מעמד טלפון מגנטי מתקפל G62",
-      "category": "accessories",
-      "sub": "לרכב",
-      "brand": "כללי",
-      "type": "car",
-      "price": null,
-      "old_price": null,
-      "images": [],
-      "desc": "מעמד מגנטי שמתכוונן לכל זווית ומתקפל כשלא צריך אותו.",
-      "features": [
-        "אחיזה מגנטית",
-        "סיבוב 360°",
-        "מנגנון קיפול"
-      ],
-      "gift": "",
-      "warranty": "",
-      "out_of_stock": false,
-      "hidden": false
-    },
-    {
       "name": "מעמד מגנטי לפתח המזגן SmarTech C640",
       "category": "accessories",
       "sub": "לרכב",
@@ -9486,7 +9466,7 @@
       "sub": "מחשב ורשת",
       "brand": "ComQuest",
       "type": "mouse",
-      "price": null,
+      "price": 50,
       "old_price": null,
       "images": [
         {
@@ -9510,7 +9490,7 @@
       "sub": "מחשב ורשת",
       "brand": "HP",
       "type": "mouse",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -9532,7 +9512,7 @@
       "sub": "מחשב ורשת",
       "brand": "ComQuest",
       "type": "mouse",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -9556,7 +9536,7 @@
       "sub": "מחשב ורשת",
       "brand": "Gold Touch",
       "type": "mouse",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -9580,7 +9560,7 @@
       "sub": "מחשב ורשת",
       "brand": "HP",
       "type": "keyboard",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -9607,7 +9587,7 @@
       "sub": "מחשב ורשת",
       "brand": "ASUS",
       "type": "keyboard",
-      "price": null,
+      "price": 180,
       "old_price": null,
       "images": [
         {
@@ -9634,7 +9614,7 @@
       "sub": "מחשב ורשת",
       "brand": "Onikuma",
       "type": "keyboard",
-      "price": null,
+      "price": 300,
       "old_price": null,
       "images": [],
       "desc": "כל מה שצריך לעמדת משחק בקופסה אחת.",
@@ -9656,7 +9636,7 @@
       "sub": "מחשב ורשת",
       "brand": "כללי",
       "type": "keyboard",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -9670,7 +9650,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -9679,7 +9659,7 @@
       "sub": "מחשב ורשת",
       "brand": "Gold Touch",
       "type": "case",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -9702,7 +9682,7 @@
       "sub": "מחשב ורשת",
       "brand": "EZCOOL",
       "type": "charger",
-      "price": null,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -9717,7 +9697,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -9726,7 +9706,7 @@
       "sub": "מחשב ורשת",
       "brand": "Gold Touch",
       "type": "usb",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -9752,7 +9732,7 @@
       "sub": "מחשב ורשת",
       "brand": "TP-Link",
       "type": "usb",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -9789,7 +9769,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -9798,7 +9778,7 @@
       "sub": "מחשב ורשת",
       "brand": "כללי",
       "type": "camera",
-      "price": null,
+      "price": 180,
       "old_price": null,
       "images": [],
       "desc": "מצלמה למחשב לשיחות וידאו וללמידה מרחוק.",
@@ -9817,7 +9797,7 @@
       "sub": "מחשב ורשת",
       "brand": "LB-LINK",
       "type": "router",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [],
       "desc": "ראוטר שעובד עם כרטיס סים, לבית או למשרד בלי קו אינטרנט.",
@@ -9861,7 +9841,7 @@
       "sub": "מחשב ורשת",
       "brand": "OLAX",
       "type": "usb",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -9916,7 +9896,7 @@
       "sub": "מחשב ורשת",
       "brand": "כללי",
       "type": "power",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -10205,7 +10185,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "SJCAM",
       "type": "kidcam",
-      "price": null,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -10228,7 +10208,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "Xiaomi",
       "type": "camera",
-      "price": null,
+      "price": 250,
       "old_price": null,
       "images": [
         {
@@ -10253,7 +10233,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "כללי",
       "type": "camera",
-      "price": null,
+      "price": 450,
       "old_price": null,
       "images": [
         {
@@ -10269,7 +10249,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10278,7 +10258,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "Samvix",
       "type": "player",
-      "price": null,
+      "price": 200,
       "old_price": null,
       "images": [
         {
@@ -10298,7 +10278,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -10307,7 +10287,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "Samvix",
       "type": "player",
-      "price": null,
+      "price": 350,
       "old_price": null,
       "images": [
         {
@@ -10355,7 +10335,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "Samvix",
       "type": "player",
-      "price": null,
+      "price": 150,
       "old_price": null,
       "images": [
         {
@@ -10377,7 +10357,7 @@
       "sub": "נגנים, מצלמות ומשחקים",
       "brand": "BAIJIALI",
       "type": "radio",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -10420,7 +10400,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "MiLi",
       "type": "tag",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [],
       "desc": "כרטיס דק לארנק שעוזר למצוא אותו מהטלפון. לא מתאים לאייפון.",
@@ -10463,7 +10443,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Semicom",
       "type": "charger",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -10489,7 +10469,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Luggar",
       "type": "charger",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -10513,7 +10493,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Luggar",
       "type": "cable",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [
         {
@@ -10535,7 +10515,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "כללי",
       "type": "charger",
-      "price": null,
+      "price": 10,
       "old_price": null,
       "images": [
         {
@@ -10599,7 +10579,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Sigma",
       "type": "battery",
-      "price": null,
+      "price": 35,
       "old_price": null,
       "images": [
         {
@@ -10623,7 +10603,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Sigma",
       "type": "battery",
-      "price": null,
+      "price": 35,
       "old_price": null,
       "images": [],
       "desc": "סוללות שטוחות לשלטים של רכב, למשקלים ולמכשירים קטנים.",
@@ -10643,7 +10623,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 60,
       "old_price": null,
       "images": [
         {
@@ -10689,7 +10669,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "Hyundai",
       "type": "power",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -10713,7 +10693,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "כללי",
       "type": "power",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -10739,7 +10719,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "כללי",
       "type": "ball",
-      "price": null,
+      "price": 30,
       "old_price": null,
       "images": [],
       "desc": "כדור מסתובב לחיזוק כף היד והזרוע.",
@@ -10779,7 +10759,7 @@
       "sub": "בית, חשמל ופנאי",
       "brand": "כללי",
       "type": "power",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
