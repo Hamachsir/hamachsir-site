@@ -8907,7 +8907,7 @@
       "sub": "כבלים",
       "brand": "Apple",
       "type": "cable",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -8931,7 +8931,7 @@
       "sub": "כבלים",
       "brand": "Samsung",
       "type": "cable",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [],
       "desc": "כבל טעינה וסנכרון של סמסונג.",
@@ -8949,7 +8949,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -8973,7 +8973,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -8995,7 +8995,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [],
       "desc": "כבל HDMI שטוח שקל להעביר מאחורי רהיטים.",
@@ -9014,7 +9014,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [],
       "desc": "כבל HDMI שטוח שקל להעביר מאחורי רהיטים.",
@@ -9033,7 +9033,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 120,
       "old_price": null,
       "images": [
         {
@@ -9057,7 +9057,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 80,
       "old_price": null,
       "images": [
         {
@@ -9079,7 +9079,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -9115,7 +9115,7 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
+      "out_of_stock": true,
       "hidden": false
     },
     {
@@ -9124,7 +9124,7 @@
       "sub": "כבלים",
       "brand": "כללי",
       "type": "cable",
-      "price": null,
+      "price": 40,
       "old_price": null,
       "images": [
         {
@@ -9161,8 +9161,8 @@
       ],
       "gift": "",
       "warranty": "",
-      "out_of_stock": false,
-      "hidden": false
+      "out_of_stock": true,
+      "hidden": true
     },
     {
       "name": "כבל חשמל שמינייה",
