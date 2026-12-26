@@ -1425,7 +1425,7 @@
       "hidden": true
     },
     {
-      "name": "כבל סמסונג מקורי USB ל-USB-C לבן",
+      "name": "כבל סמסונג מקורי USB ל-USB-C",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "Samsung",
@@ -1433,20 +1433,31 @@
       "price": 60,
       "old_price": null,
       "images": [],
-      "desc": "כבל מקורי של סמסונג מחיבור USB רגיל ל-USB-C. מתאים למטענים ולמחשבים עם יציאת USB רגילה, לטעינה ולהעברת קבצים בכל מכשיר עם USB-C.",
+      "desc": "כבל מקורי של סמסונג מחיבור USB רגיל ל-USB-C. מתאים למטענים ולמחשבים עם יציאת USB רגילה, לטעינה ולהעברת קבצים בכל מכשיר עם USB-C. זמין בלבן ובשחור.",
       "features": [
         "מוצר מקורי של סמסונג",
         "USB-A ל-USB-C",
-        "טעינה והעברת נתונים",
-        "צבע לבן"
+        "טעינה והעברת נתונים"
       ],
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "לבן",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "שחור",
+          "desc": "",
+          "price": 0
+        }
+      ]
     },
     {
-      "name": "כבל סמסונג מקורי USB-C ל-USB-C לבן",
+      "name": "כבל סמסונג מקורי USB-C ל-USB-C",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "Samsung",
@@ -1454,19 +1465,33 @@
       "price": 60,
       "old_price": null,
       "images": [
-        "img/imports/x062.webp"
+        "img/imports/x062.webp",
+        {
+          "image": "img/imports/p085.webp"
+        }
       ],
-      "desc": "כבל מקורי של סמסונג USB-C בשני הצדדים, לטעינה מהירה מסוג Super Fast Charging (עד 25W) עם מטען סמסונג מתאים.",
+      "desc": "כבל מקורי של סמסונג USB-C בשני הצדדים, לטעינה מהירה מסוג Super Fast Charging (עד 25W) עם מטען סמסונג מתאים. זמין בלבן ובשחור.",
       "features": [
         "מוצר מקורי של סמסונג",
         "USB-C ל-USB-C",
-        "תומך בטעינה מהירה של סמסונג עד 25W",
-        "צבע לבן"
+        "תומך בטעינה מהירה של סמסונג עד 25W"
       ],
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "לבן",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "שחור",
+          "desc": "",
+          "price": 0
+        }
+      ]
     },
     {
       "name": "כבל USB-C של FiT דגם FT100 – 1 מטר",
@@ -1517,7 +1542,7 @@
       "hidden": true
     },
     {
-      "name": "כבל USB-C לאייפון SmarTech ST501 – 1 מטר",
+      "name": "כבל USB-C לאייפון SmarTech ST501",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "SmarTech",
@@ -1527,9 +1552,12 @@
       "images": [
         {
           "image": "img/imports/p063.webp"
+        },
+        {
+          "image": "img/imports/p086.webp"
         }
       ],
-      "desc": "כבל של SmarTech מ-USB-C ללייטנינג, לטעינה מהירה של אייפון עם מטען USB-C. אורך מטר.",
+      "desc": "כבל של SmarTech מ-USB-C ללייטנינג, לטעינה מהירה של אייפון עם מטען USB-C. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "USB-C ללייטנינג (אייפון)",
         "אורך 1 מטר",
@@ -1539,10 +1567,22 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "2 מטר",
+          "desc": "",
+          "price": 30
+        }
+      ]
     },
     {
-      "name": "כבל USB-C ל-USB-C SmarTech ST500 – 1 מטר",
+      "name": "כבל USB-C ל-USB-C SmarTech ST500",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "SmarTech",
@@ -1554,7 +1594,7 @@
           "image": "img/imports/p064.webp"
         }
       ],
-      "desc": "כבל של SmarTech עם USB-C בשני הצדדים, לטעינה מהירה של טלפונים, טאבלטים ואייפון 15 ומעלה. אורך מטר.",
+      "desc": "כבל של SmarTech עם USB-C בשני הצדדים, לטעינה מהירה של טלפונים, טאבלטים ואייפון 15 ומעלה. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "USB-C ל-USB-C",
         "אורך 1 מטר",
@@ -1564,7 +1604,19 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "2 מטר",
+          "desc": "",
+          "price": 30
+        }
+      ]
     },
     {
       "name": "כבל USB-C לאייפון עם מעמד מתקפל Yesido CA208",
@@ -2052,7 +2104,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C לאייפון SmarTech ST501 – 2 מטר",
@@ -2076,7 +2128,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C של SmarTech דגם V152 – 2 מטר",
@@ -2100,7 +2152,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מפצל USB-C ל-4 יציאות USB 3.0",
@@ -2533,7 +2585,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל קצר 30 ס\"מ USB-C לאייפון Yesido CA187",
@@ -2742,7 +2794,7 @@
       "hidden": false
     },
     {
-      "name": "כבל מיקרו USB של FiT דגם FT120 – 1 מטר",
+      "name": "כבל מיקרו USB של FiT דגם FT120",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "FiT",
@@ -2752,9 +2804,12 @@
       "images": [
         {
           "image": "img/imports/p115.webp"
+        },
+        {
+          "image": "img/imports/p116.webp"
         }
       ],
-      "desc": "כבל של FiT בחיבור מיקרו USB, למכשירים, לרמקולים ולאביזרים שנטענים בחיבור הזה. אורך מטר.",
+      "desc": "כבל של FiT בחיבור מיקרו USB, למכשירים, לרמקולים ולאביזרים שנטענים בחיבור הזה. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "USB-A למיקרו USB",
         "אורך 1 מטר",
@@ -2763,7 +2818,19 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "2 מטר",
+          "desc": "",
+          "price": 30
+        }
+      ]
     },
     {
       "name": "כבל מיקרו USB של FiT דגם FT120 – 2 מטר",
@@ -2787,7 +2854,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מפצל USB 3.0 ל-4 יציאות UGREEN 20290",
@@ -2877,7 +2944,7 @@
       "hidden": true
     },
     {
-      "name": "כבל מיני USB (V3) – 1 מטר",
+      "name": "כבל מיני USB (V3)",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "",
@@ -2887,9 +2954,12 @@
       "images": [
         {
           "image": "img/imports/p121.webp"
+        },
+        {
+          "image": "img/imports/p122.webp"
         }
       ],
-      "desc": "כבל בחיבור מיני USB (V3), למכשירי ניווט, מצלמות, נגנים ואביזרים ישנים. אורך מטר.",
+      "desc": "כבל בחיבור מיני USB (V3), למכשירי ניווט, מצלמות, נגנים ואביזרים ישנים. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "USB-A למיני USB",
         "אורך 1 מטר"
@@ -2897,7 +2967,19 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "2 מטר",
+          "desc": "",
+          "price": 30
+        }
+      ]
     },
     {
       "name": "כבל מיני USB (V3) – 2 מטר",
@@ -2920,7 +3002,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל טעינה לנוקיה עם פין דק",
@@ -3016,7 +3098,7 @@
       "hidden": false
     },
     {
-      "name": "מטען סמסונג מקורי 25W עם כבל USB-C לבן",
+      "name": "מטען סמסונג מקורי 25W עם כבל USB-C",
       "category": "accessories",
       "sub": "טעינה",
       "brand": "Samsung",
@@ -3026,20 +3108,34 @@
       "images": [
         {
           "image": "img/imports/p127.webp"
+        },
+        {
+          "image": "img/imports/p159.webp"
         }
       ],
-      "desc": "ערכת טעינה מקורית של סמסונג: ראש מטען 25W וכבל USB-C, לטעינה מהירה מסוג Super Fast Charging בטלפוני גלקסי.",
+      "desc": "ערכת טעינה מקורית של סמסונג: ראש מטען 25W וכבל USB-C, לטעינה מהירה מסוג Super Fast Charging בטלפוני גלקסי. זמין בלבן ובשחור.",
       "features": [
         "מוצר מקורי של סמסונג",
         "ראש מטען 25W עם כבל USB-C ל-USB-C",
         "Super Fast Charging לגלקסי",
-        "מתאים גם לאייפון 15 ומעלה",
-        "צבע לבן"
+        "מתאים גם לאייפון 15 ומעלה"
       ],
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "לבן",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "שחור",
+          "desc": "",
+          "price": 0
+        }
+      ]
     },
     {
       "name": "מטען Apple מקורי 20W",
@@ -3067,7 +3163,7 @@
       "hidden": false
     },
     {
-      "name": "ראש מטען סמסונג מקורי 25W לבן",
+      "name": "ראש מטען סמסונג מקורי 25W",
       "category": "accessories",
       "sub": "טעינה",
       "brand": "Samsung",
@@ -3077,20 +3173,34 @@
       "images": [
         {
           "image": "img/imports/p129.webp"
+        },
+        {
+          "image": "img/imports/p154.webp"
         }
       ],
-      "desc": "ראש מטען מקורי של סמסונג, 25W בחיבור USB-C, לטעינה מהירה מסוג Super Fast Charging. הכבל לא כלול.",
+      "desc": "ראש מטען מקורי של סמסונג, 25W בחיבור USB-C, לטעינה מהירה מסוג Super Fast Charging. הכבל לא כלול. זמין בלבן ובשחור.",
       "features": [
         "מוצר מקורי של סמסונג",
         "הספק 25W, יציאת USB-C",
         "Super Fast Charging לגלקסי",
-        "כבל נמכר בנפרד",
-        "צבע לבן"
+        "כבל נמכר בנפרד"
       ],
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "לבן",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "שחור",
+          "desc": "",
+          "price": 0
+        }
+      ]
     },
     {
       "name": "מטען קיר 12W עם כבל מיקרו USB SmarTech",
@@ -3549,7 +3659,7 @@
       "hidden": true
     },
     {
-      "name": "מטען סמסונג מקורי 45W עם כבל לבן",
+      "name": "מטען סמסונג מקורי 45W עם כבל",
       "category": "accessories",
       "sub": "טעינה",
       "brand": "Samsung",
@@ -3557,19 +3667,33 @@
       "price": 160,
       "old_price": null,
       "images": [
-        "img/imports/x088.webp"
+        "img/imports/x088.webp",
+        {
+          "image": "img/imports/p151.webp"
+        }
       ],
-      "desc": "ערכת טעינה מקורית של סמסונג: ראש מטען 45W עם כבל USB-C של 5A, לטעינה המהירה ביותר (Super Fast Charging 2.0) בגלקסי שתומכים בה.",
+      "desc": "ערכת טעינה מקורית של סמסונג: ראש מטען 45W עם כבל USB-C של 5A, לטעינה המהירה ביותר (Super Fast Charging 2.0) בגלקסי שתומכים בה. זמין בלבן ובשחור.",
       "features": [
         "מוצר מקורי של סמסונג",
         "ראש מטען 45W עם כבל USB-C 5A",
-        "Super Fast Charging 2.0",
-        "צבע לבן"
+        "Super Fast Charging 2.0"
       ],
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "לבן",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "שחור",
+          "desc": "",
+          "price": 0
+        }
+      ]
     },
     {
       "name": "מטען סמסונג מקורי 45W עם כבל שחור",
@@ -3594,7 +3718,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען סמסונג מקורי 45W עם כבל 1.8 מטר לבן",
@@ -3672,7 +3796,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "ראש מטען 20W FiT",
@@ -3786,7 +3910,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מטען סמסונג מקורי 25W עם כבל 1.8 מטר שחור",
@@ -3812,7 +3936,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד לרכב עם טעינה אלחוטית 25W לפתח המזגן SmarTech MC200",
@@ -4817,7 +4941,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מעמד טלפון לכידון עם כיסוי עמיד במים Yesido C333",
@@ -6845,7 +6969,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "Hemilton Atlas T9 כשר",
@@ -6876,7 +7000,7 @@
       "hidden": false
     },
     {
-      "name": "כיסוי שקוף מחוזק FiT לאייפון",
+      "name": "כיסוי שקוף מחוזק FiT לאייפון ולסמסונג גלקסי",
       "category": "accessories",
       "sub": "הגנה",
       "brand": "FiT",
@@ -6888,7 +7012,7 @@
           "image": "img/imports/n-fit-impact-1.webp"
         }
       ],
-      "desc": "כיסוי שקוף שמראה את הצבע המקורי של האייפון ומוסיף לו הגנה.",
+      "desc": "כיסוי שקוף שמראה את הצבע המקורי של הטלפון ומוסיף לו הגנה.",
       "features": [
         "כיסוי שקוף",
         "פינות מחוזקות",
@@ -6918,7 +7042,36 @@
         "iPhone 16 Pro",
         "iPhone 16 Pro Max",
         "iPhone 17 Pro",
-        "iPhone 17 Pro Max"
+        "iPhone 17 Pro Max",
+        "Galaxy A05",
+        "Galaxy A06",
+        "Galaxy A07",
+        "Galaxy A14",
+        "Galaxy A15",
+        "Galaxy A16",
+        "Galaxy A17",
+        "Galaxy A24",
+        "Galaxy A25",
+        "Galaxy A26",
+        "Galaxy A34",
+        "Galaxy A35",
+        "Galaxy A36",
+        "Galaxy A37",
+        "Galaxy A53",
+        "Galaxy A55",
+        "Galaxy A57",
+        "Galaxy A73",
+        "Galaxy S21 FE",
+        "Galaxy S23 FE",
+        "Galaxy S24",
+        "Galaxy S24 Ultra",
+        "Galaxy S24+",
+        "Galaxy S25",
+        "Galaxy S25 FE",
+        "Galaxy S25 Ultra",
+        "Galaxy S25+",
+        "Galaxy Z Flip7",
+        "Galaxy Z Fold7"
       ]
     },
     {
@@ -6943,7 +7096,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false,
+      "hidden": true,
       "models": [
         "Galaxy A05",
         "Galaxy A06",
@@ -6977,7 +7130,7 @@
       ]
     },
     {
-      "name": "כיסוי מט מגנטי SmarTech Matte Pro לאייפון",
+      "name": "כיסוי מט מגנטי SmarTech Matte Pro לאייפון ולסמסונג גלקסי",
       "category": "accessories",
       "sub": "הגנה",
       "brand": "SmarTech",
@@ -7023,7 +7176,17 @@
         "iPhone 16 Pro Max",
         "iPhone 16e",
         "iPhone 17",
-        "iPhone 17 Air"
+        "iPhone 17 Air",
+        "Galaxy A36",
+        "Galaxy A56",
+        "Galaxy S23 Ultra",
+        "Galaxy S24",
+        "Galaxy S24+",
+        "Galaxy S24 FE",
+        "Galaxy S25",
+        "Galaxy S25+",
+        "Galaxy S25 Ultra",
+        "Galaxy S26"
       ]
     },
     {
@@ -7051,7 +7214,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false,
+      "hidden": true,
       "models": [
         "Galaxy A36",
         "Galaxy A56",
@@ -7507,7 +7670,7 @@
       ]
     },
     {
-      "name": "מגן זכוכית מקומרת FiT פרימיום לאייפון",
+      "name": "מגן זכוכית מקומרת FiT פרימיום לאייפון ולסמסונג גלקסי",
       "category": "accessories",
       "sub": "הגנה",
       "brand": "FiT",
@@ -7546,7 +7709,23 @@
         "iPhone 17",
         "iPhone 17 Pro",
         "iPhone 17 Pro Max",
-        "iPhone XR"
+        "iPhone XR",
+        "Galaxy A05",
+        "Galaxy A15",
+        "Galaxy A24",
+        "Galaxy A25",
+        "Galaxy A35",
+        "Galaxy A36",
+        "Galaxy A55",
+        "Galaxy A56",
+        "Galaxy A70",
+        "Galaxy S24",
+        "Galaxy S24 FE",
+        "Galaxy S24+",
+        "Galaxy S25",
+        "Galaxy S25 Edge",
+        "Galaxy S25 Ultra",
+        "Galaxy S25+"
       ]
     },
     {
@@ -7570,7 +7749,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false,
+      "hidden": true,
       "models": [
         "Galaxy A05",
         "Galaxy A15",
@@ -8332,7 +8511,7 @@
       "hidden": false
     },
     {
-      "name": "מטען סמסונג מקורי 25W עם כבל 1.8 מטר לבן",
+      "name": "מטען סמסונג מקורי 25W עם כבל 1.8 מטר",
       "category": "accessories",
       "sub": "טעינה",
       "brand": "Samsung",
@@ -8345,9 +8524,12 @@
         },
         {
           "image": "img/imports/n-samsung25-180-white-2.webp"
+        },
+        {
+          "image": "img/imports/p160.webp"
         }
       ],
-      "desc": "מטען מהיר של סמסונג עם כבל ארוך.",
+      "desc": "מטען מהיר של סמסונג עם כבל ארוך. זמין בלבן ובשחור.",
       "features": [
         "הספק עד 25W",
         "מגיע עם כבל USB-C ל-USB-C",
@@ -8356,7 +8538,19 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "לבן",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "שחור",
+          "desc": "",
+          "price": 0
+        }
+      ]
     },
     {
       "name": "ראש מטען 20W SpeedCharge P828 לבן",
@@ -8698,7 +8892,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "תושבת טלפון לאופניים ולקטנוע",
@@ -8806,15 +9000,19 @@
       "hidden": false
     },
     {
-      "name": "כבל USB-C של SmarTech דגם V152 – 1 מטר",
+      "name": "כבל USB-C של SmarTech דגם V152",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
       "price": 30,
       "old_price": null,
-      "images": [],
-      "desc": "כבל טעינה וסנכרון לטלפונים עם שקע USB-C.",
+      "images": [
+        {
+          "image": "img/imports/p087.webp"
+        }
+      ],
+      "desc": "כבל טעינה וסנכרון לטלפונים עם שקע USB-C. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "חיבור USB ל-USB-C",
         "אורך 1 מטר"
@@ -8822,18 +9020,34 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "2 מטר",
+          "desc": "",
+          "price": 30
+        }
+      ]
     },
     {
-      "name": "כבל USB לאייפון SmarTech V151 – 1 מטר",
+      "name": "כבל USB לאייפון SmarTech V151",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "SmarTech",
       "type": "cable",
       "price": 30,
       "old_price": null,
-      "images": [],
-      "desc": "כבל טעינה וסנכרון לאייפון עם שקע לייטנינג.",
+      "images": [
+        {
+          "image": "img/imports/p105.webp"
+        }
+      ],
+      "desc": "כבל טעינה וסנכרון לאייפון עם שקע לייטנינג. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "חיבור USB ללייטנינג",
         "אורך 1 מטר"
@@ -8841,10 +9055,22 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "2 מטר",
+          "desc": "",
+          "price": 30
+        }
+      ]
     },
     {
-      "name": "כבל מיקרו USB של SmarTech דגם V150 – 1 מטר",
+      "name": "כבל מיקרו USB של SmarTech דגם V150",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "SmarTech",
@@ -8852,7 +9078,7 @@
       "price": 30,
       "old_price": null,
       "images": [],
-      "desc": "כבל טעינה למכשירים עם שקע מיקרו USB.",
+      "desc": "כבל טעינה למכשירים עם שקע מיקרו USB. זמין באורך 1 מטר או 2 מטר.",
       "features": [
         "חיבור USB למיקרו USB",
         "אורך 1 מטר"
@@ -8860,7 +9086,19 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "2 מטר",
+          "desc": "",
+          "price": 30
+        }
+      ]
     },
     {
       "name": "כבל מיקרו USB של SmarTech דגם V150 – 2 מטר",
@@ -8879,7 +9117,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C ל-USB-C SmarTech ST500 – 2 מטר",
@@ -8899,7 +9137,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל Apple מקורי USB-C ל-USB-C 60W – 1 מטר",
@@ -8941,7 +9179,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל USB-C ל-USB-C 65W עם תאורת לד שחור",
@@ -8990,7 +9228,7 @@
       "hidden": false
     },
     {
-      "name": "כבל HDMI שטוח – 1.5 מטר",
+      "name": "כבל HDMI שטוח",
       "category": "accessories",
       "sub": "כבלים",
       "brand": "כללי",
@@ -8998,7 +9236,7 @@
       "price": 40,
       "old_price": null,
       "images": [],
-      "desc": "כבל HDMI שטוח שקל להעביר מאחורי רהיטים.",
+      "desc": "כבל HDMI שטוח שקל להעביר מאחורי רהיטים. זמין באורך 1.5 מטר או 5 מטר.",
       "features": [
         "כבל שטוח",
         "אורך 1.5 מטר"
@@ -9006,7 +9244,19 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": false,
+      "versions": [
+        {
+          "name": "1.5 מטר",
+          "desc": "",
+          "price": 0
+        },
+        {
+          "name": "5 מטר",
+          "desc": "",
+          "price": 40
+        }
+      ]
     },
     {
       "name": "כבל HDMI שטוח – 5 מטר",
@@ -9025,7 +9275,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כבל HDMI 2.1 תומך 8K – 5 מטר",
@@ -10097,7 +10347,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "קונסולת 99 משחקים Samvix Mega Brick",

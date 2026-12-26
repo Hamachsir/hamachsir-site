@@ -298,8 +298,17 @@
       return '<label><input type="radio" name="ver" value="' + i + '"' + (i === 0 ? ' checked' : '') + '><span class="t"><b>' + H.esc(v.n) + '</b>' + (v.d ? '<small>' + H.esc(v.d) + '</small>' : '') + '</span><span class="p' + (v.p === 0 ? ' free' : v.p == null ? ' tbd' : '') + '">' + verPrice(v) + '</span></label>';
     }).join('');
     var vn = document.getElementById('verNote');
+    var isDev = /^(kosher|supported|hadran|phones|iphone|samsung|refurbished)$/.test(p.c);
+    var isColor = VERS.every(function (v) { return /^(לבן|שחור|כחול|אדום|ורוד|ירוק|סגול|אפור|זהב|כסוף)$/.test(v.n); });
+    var isLen = VERS.every(function (v) { return /מטר|ס״מ|ס"מ/.test(v.n); });
+    if (!isDev) {
+      var h2 = document.querySelector('#optVersion h2'), lbl = isColor ? 'צבע' : isLen ? 'אורך' : 'אפשרות';
+      h2.textContent = 'בחירת ' + lbl; document.getElementById('versions').setAttribute('aria-label', 'בחירת ' + lbl);
+      vn.hidden = true;
+    } else {
     vn.hidden = false;
     vn.textContent = (p.c === 'supported' ? 'כל הגרסאות עובדות עם סים כשר וגם עם סים רגיל. ' : '') + 'לא בטוחים איזו גרסה מתאימה לכם? נשמח לייעץ בוואטסאפ או בחנות.';
+    }
   }
   /* סינון */
   if (FILTERS) {
