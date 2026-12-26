@@ -321,6 +321,18 @@
   function qs(name) { var m = new RegExp('[?&]' + name + '=([^&#]*)').exec(location.search); return m ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : ''; }
   function catUrl(c, sub) { return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
 
+  /* ---------- דפים קבועים לגוגל ולמנועי AI ----------
+     tools/build-pages.js בונה דף לכל מכשיר (phone-*.html) ולכל מחלקה (cat-*.html). כאן נקבעים השמות שלהם. */
+  var DEVICE_CATS = { kosher: 1, supported: 1, hadran: 1, iphone: 1, phones: 1 };
+  function isDevice(x) { return !!DEVICE_CATS[x.c]; }
+  function catPage(c) { return 'cat-' + c + '.html'; }
+  function phonePage(x) { return 'phone-' + x.n.replace(/הדרן/g, ' hadran ').replace(/\+/g, ' plus ').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') + '.html'; }
+  /* הכתובת הראשית של הדף, כדי שמנועי חיפוש לא יראו אותו פעמיים */
+  function canonical(file) {
+    if (document.querySelector('link[rel="canonical"]')) return;
+    var l = document.createElement('link'); l.rel = 'canonical'; l.href = 'https://hamachshir.net/' + file; document.head.appendChild(l);
+  }
+
   /* ---------- איור למוצר שעוד אין לו תמונה ---------- */
   var uid = 0;
   function ph(type, label, col) {
@@ -477,7 +489,7 @@
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא מטפלים בהזמנות.</p><p style="font-size:13px;margin:10px 0 0">התמונות באתר להמחשה בלבד ואינן מחייבות. הדגם והמפרט שבדף המוצר הם הקובעים. הופעת מוצר באתר אינה התחייבות שהוא במלאי, וההזמנה סופית רק אחרי שנאשר אותה. <a class="ul" href="terms.html#order">פרטים בתקנון</a></p></div>' +
       '<div><h2 class="fh">מחלקות</h2><ul>' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
+      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
       '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
@@ -781,7 +793,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery[0]))); }
-  W.HM = { hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartItems: cartItems, match: match, wa: wa, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

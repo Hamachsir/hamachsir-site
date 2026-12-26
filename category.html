@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226i">
+<link rel="stylesheet" href="style.css?v=20261226j">
 </head>
 <body>
 <div id="site-header"></div>
@@ -122,11 +122,12 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226i"></script>
+<script src="site.js?v=20261226j"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
-  var c = H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim();
+  var PG = window.HM_PAGE;   /* בדפים הקבועים (cat-*.html) המחלקה ידועה מראש */
+  var c = PG ? PG.c : H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim();
   /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן) – מעבירים למכשירים כשרים */
   if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) c = 'kosher';
   H.mount({ active: c });
@@ -149,7 +150,8 @@
     base = H.PRODUCTS.filter(function (x) { return x.c === c; });
     title = CATS[c].name; desc = CATS[c].desc; icon = CATS[c].icon; subs = CATS[c].subs;
   }
-  document.title = title + ' – המכשיר';
+  if (!PG) document.title = title + ' – המכשיר';
+  if (!q && !brandQ && c !== 'deals') H.canonical(H.catPage(c));
   document.getElementById('catTitle').textContent = title;
   document.getElementById('crumbName').textContent = title;
   document.getElementById('catDesc').textContent = desc;
@@ -265,6 +267,7 @@
     b.textContent = fN; b.hidden = !fN;
 
     var url = location.pathname + '?' + (q ? 'q=' + encodeURIComponent(q) : brandQ ? 'brand=' + encodeURIComponent(brandQ) : 'c=' + c) + (S.sub ? '&sub=' + encodeURIComponent(S.sub) : '');
+    if (PG) url = location.pathname + (S.sub ? '?sub=' + encodeURIComponent(S.sub) : '');
     try { history.replaceState(null, '', url); } catch (e) {}
   }
 

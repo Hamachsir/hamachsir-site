@@ -1408,3 +1408,18 @@ html[data-v="2"] .store-strip.noimg{display:block}
 /* הערה מתחת לתמונות בדף המוצר */
 .pic-note{font-size:12.5px;line-height:1.5;color:var(--muted);margin:10px 2px 0}
 .cart-total small{font-size:13px;color:var(--muted)}
+
+/* מדריכי קנייה ורשימת המחירים בדפי המחלקות */
+.guide .lead{font-size:18px;line-height:1.7;border-inline-start:4px solid var(--brand);padding-inline-start:14px;margin:12px 0 20px}
+.guide .t-wrap{overflow-x:auto;margin:12px 0}
+.guide table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5;background:var(--surface)}
+.guide th,.guide td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.guide thead th{font-weight:800;white-space:nowrap}
+.guide tbody th{font-weight:700;min-width:120px}
+.guide-list li{margin:0 0 14px}
+.price-list{margin-top:14px}
+.price-list summary{cursor:pointer;font-weight:700}
+.price-list ul{columns:2;column-gap:32px;padding-inline-start:20px;font-size:15px;line-height:1.8}
+@media(max-width:700px){.price-list ul{columns:1}}
+.faq-more{margin:14px 0 0}
+.faq-more a{color:var(--brand);text-decoration:underline}

@@ -1,0 +1,7 @@
+{
+  "name": "hamachshir-pages",
+  "private": true,
+  "description": "Builds the static pages that search engines and AI assistants can read",
+  "scripts": { "build": "node build-pages.js" },
+  "dependencies": { "jsdom": "26.1.0" }
+}

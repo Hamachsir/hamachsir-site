@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226i">
+<link rel="stylesheet" href="style.css?v=20261226j">
 </head>
 <body>
 <div id="site-header"></div>
@@ -125,16 +125,20 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226i"></script>
+<script src="site.js?v=20261226j"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
-  var p = H.byId(H.qs('id')) || H.PRODUCTS.filter(function (x) { return x.c === 'kosher'; })[0];
+  /* בדפים הקבועים (phone-*.html) המוצר נקבע לפי השם. אם הוא הוסתר בינתיים, עוברים למחלקה שלו */
+  var PG = window.HM_PAGE, named = PG && H.PRODUCTS.filter(function (x) { return x.n === PG.name; })[0];
+  if (PG && !named) { location.replace(H.catUrl(PG.c)); return; }
+  var p = named || H.byId(H.qs('id')) || H.PRODUCTS.filter(function (x) { return x.c === 'kosher'; })[0];
   H.mount({ active: p.c });
   /* מוצר עם מחיר אמיתי (למשל כבלים): מציגים את המחיר גם כשבשאר האתר המחירים עוד לא עודכנו */
   if (p.priced) { var realNis = H.nis; H = Object.assign({}, H, { PRICE_TBD: false, nis: function (n) { return realNis(n, true); } }); }
   if (p.stLabel) { var stH = document.querySelector('#optStorage h2'); if (stH) stH.textContent = p.stLabel; document.getElementById('sizes').setAttribute('aria-label', 'בחירת ' + p.stLabel); }
-  document.title = p.n + ' – המכשיר';
+  if (!PG) document.title = p.n + ' – המכשיר';
+  H.canonical(H.isDevice(p) ? H.phonePage(p) : 'product.html?id=' + p.id);
 
   /* ---------- פרטי מוצר (מפרטים מאתר היצרן HMD) ---------- */
   var HMD = 'המפרט לפי אתר היצרן HMD. ייתכנו הבדלים קטנים בין גרסאות. מומלץ לוודא מול החנות.';
