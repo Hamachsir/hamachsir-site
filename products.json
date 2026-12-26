@@ -2271,7 +2271,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "מתאם USB-C ל-HDMI, USB-C ו-USB 3.0",
@@ -2463,7 +2463,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "כבל USB-C לאייפון עם תאורת לד Hoco U112",
@@ -2989,7 +2989,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "מטען קיר 20W GaN SmarTech STTC20W",
@@ -3812,7 +3812,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "מעמד לרכב עם טעינה אלחוטית 25W לפתח המזגן SmarTech MC200",
@@ -5148,7 +5148,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "מעמד לדשבורד Hoco H55",
@@ -5660,7 +5660,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "מיקרופון קריוקי אלחוטי עם רמקול C200",
@@ -5729,7 +5729,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "רמקול בלוטוס BOOMBOX עם תאורת לד",
@@ -5754,7 +5754,7 @@
       "gift": "",
       "warranty": "",
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "רמקול בלוטוס NewRixing NR-197 עמיד במים",
@@ -6958,20 +6958,22 @@
         "Galaxy A34",
         "Galaxy A35",
         "Galaxy A36",
+        "Galaxy A37",
         "Galaxy A53",
         "Galaxy A55",
+        "Galaxy A57",
         "Galaxy A73",
         "Galaxy S21 FE",
         "Galaxy S23 FE",
         "Galaxy S24",
-        "Galaxy S24+",
         "Galaxy S24 Ultra",
+        "Galaxy S24+",
         "Galaxy S25",
-        "Galaxy S25+",
-        "Galaxy S25 Ultra",
         "Galaxy S25 FE",
-        "Galaxy Z Fold7",
-        "Galaxy Z Flip7"
+        "Galaxy S25 Ultra",
+        "Galaxy S25+",
+        "Galaxy Z Flip7",
+        "Galaxy Z Fold7"
       ]
     },
     {
@@ -7206,10 +7208,8 @@
       "hidden": false,
       "models": [
         "iPhone 12 mini",
-        "iPhone 13",
         "iPhone 13 mini",
         "iPhone 13 Pro Max",
-        "iPhone 14",
         "Galaxy A16"
       ]
     },
@@ -7275,8 +7275,12 @@
       "out_of_stock": false,
       "hidden": false,
       "models": [
+        "Galaxy A16",
         "Galaxy A36",
-        "Galaxy A56"
+        "Galaxy A56",
+        "Galaxy S26",
+        "Galaxy S26 Ultra",
+        "Galaxy S26+"
       ]
     },
     {
@@ -7306,6 +7310,7 @@
         "Galaxy Tab S8 Ultra",
         "Galaxy Tab S9 Ultra",
         "Galaxy Tab S9+",
+        "Galaxy Tab S9 FE+",
         "Galaxy Tab S10 Ultra",
         "Galaxy Tab S10+",
         "iPad 10.9 אינץ׳",
@@ -7419,7 +7424,7 @@
         "iPhone 6",
         "iPhone 7",
         "iPhone 8",
-        "iPhone SE",
+        "iPhone SE 2020",
         "iPhone X",
         "iPhone XS",
         "iPhone XS Max",
@@ -7463,7 +7468,10 @@
       "hidden": false,
       "models": [
         "Galaxy A05",
+        "Galaxy A05s",
         "Galaxy A06",
+        "Galaxy A06s",
+        "Galaxy A07",
         "Galaxy A15",
         "Galaxy A16",
         "Galaxy A17",
@@ -7476,11 +7484,13 @@
         "Galaxy A36",
         "Galaxy A51",
         "Galaxy A52",
+        "Galaxy A52s",
         "Galaxy A53",
         "Galaxy A54",
         "Galaxy A55",
         "Galaxy A56",
         "Galaxy A70",
+        "Galaxy A70s",
         "Galaxy S20 FE",
         "Galaxy S21",
         "Galaxy S21 FE",
@@ -7490,10 +7500,10 @@
         "Galaxy S26",
         "Galaxy Z Flip7",
         "Galaxy Z Fold7",
+        "Poco C75",
         "Redmi 13C",
         "Redmi 14C",
-        "Redmi A4",
-        "Poco C75"
+        "Redmi A4"
       ]
     },
     {
@@ -7519,12 +7529,13 @@
       "out_of_stock": false,
       "hidden": false,
       "models": [
-        "iPhone XR",
         "iPhone 11",
         "iPhone 13",
+        "iPhone 13 Pro",
         "iPhone 14",
         "iPhone 14 Pro Max",
         "iPhone 15",
+        "iPhone 15 Plus",
         "iPhone 15 Pro",
         "iPhone 15 Pro Max",
         "iPhone 16",
@@ -7534,7 +7545,8 @@
         "iPhone 16e",
         "iPhone 17",
         "iPhone 17 Pro",
-        "iPhone 17 Pro Max"
+        "iPhone 17 Pro Max",
+        "iPhone XR"
       ]
     },
     {
@@ -7571,9 +7583,11 @@
         "Galaxy A70",
         "Galaxy S24",
         "Galaxy S24 FE",
+        "Galaxy S24+",
         "Galaxy S25",
-        "Galaxy S25+",
-        "Galaxy S25 Ultra"
+        "Galaxy S25 Edge",
+        "Galaxy S25 Ultra",
+        "Galaxy S25+"
       ]
     },
     {
@@ -7634,7 +7648,8 @@
         "Galaxy Tab A9",
         "Galaxy Tab S9 Ultra",
         "Galaxy Tab S10 Ultra",
-        "Lenovo Tab P6 Lite"
+        "Galaxy Tab S6 Lite",
+        "Galaxy Tab S10+"
       ]
     },
     {
