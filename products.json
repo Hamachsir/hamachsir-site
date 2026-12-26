@@ -6140,6 +6140,648 @@
       "warranty": "",
       "out_of_stock": false,
       "hidden": true
+    },
+    {
+      "name": "ZTE F100 כשר",
+      "category": "kosher",
+      "sub": "ZTE",
+      "brand": "ZTE",
+      "type": "kosher",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-zte-f100-1.webp"
+        }
+      ],
+      "desc": "מכשיר כשר פשוט ונוח בדור 4, באישור ועדת הרבנים. מקשים גדולים, רמקול חזק, פנס ולוח שנה עברי עם זמני היום. מתאים למי שמחפש מכשיר קל לתפעול בלי תוספות מיותרות.",
+      "features": [
+        "דור 4, באישור ועדת הרבנים",
+        "מסך 1.8 אינץ׳ ומקשים גדולים",
+        "מקום לשני כרטיסי סים",
+        "עד 2,000 אנשי קשר, עם גיבוי",
+        "רשימה שחורה ורשימה לבנה לשיחות נכנסות",
+        "לוח שנה עברי עם זמני היום",
+        "פנס ורמקול חזק",
+        "חריץ לכרטיס זיכרון microSD"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "First Phone PRO-30 כשר",
+      "category": "kosher",
+      "sub": "First Phone",
+      "brand": "First Phone",
+      "type": "kosher",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-first-phone-pro30-1.webp"
+        },
+        {
+          "image": "img/imports/n-first-phone-pro30-2.webp"
+        }
+      ],
+      "desc": "מכשיר כשר של פירסט פון בדור 4, באישור ועדת הרבנים. שיחות באיכות HD, נגן מוזיקה עם חיפוש קבצים, מזכירה אלקטרונית וטעינה ב-Type-C. קיים בשחור ובוורוד.",
+      "features": [
+        "דור 4 עם שיחות VoLTE, באישור ועדת הרבנים",
+        "צבעים: שחור או ורוד",
+        "נגן מוזיקה עם חיפוש קבצים",
+        "טעינה בחיבור Type-C",
+        "לוח שנה עברי ולועזי עם זמני היום",
+        "גיבוי אנשי קשר לכרטיס זיכרון",
+        "מזכירה אלקטרונית ומענה אוטומטי",
+        "רשימה שחורה ורשימה לבנה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "TerraX F35 כשר",
+      "category": "kosher",
+      "sub": "TerraX",
+      "brand": "TerraX",
+      "type": "kosher",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-terrax-f35-1.webp"
+        }
+      ],
+      "desc": "מכשיר כשר קשוח בדור 4, באישור ועדת הרבנים. גוף מחוזק בתקן IP68, מסך 2.4 אינץ׳ וטעינה ב-USB-C. מתאים לעבודה בשטח ולמי שצריך טלפון כשר שמחזיק.",
+      "features": [
+        "דור 4 עם VoLTE, באישור ועדת הרבנים",
+        "עמידות למים ולאבק בתקן IP68",
+        "מסך 2.4 אינץ׳",
+        "מקום לשני כרטיסי סים",
+        "טעינה בחיבור USB-C",
+        "עד 3,000 אנשי קשר",
+        "בלוטות׳ ופנס",
+        "בלי מצלמה, בלי הודעות ובלי אינטרנט"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Cyclone X40 כשר",
+      "category": "kosher",
+      "sub": "Cyclone",
+      "brand": "Cyclone",
+      "type": "kosher",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-cyclone-x40-1.webp"
+        },
+        {
+          "image": "img/imports/n-cyclone-x40-2.webp"
+        }
+      ],
+      "desc": "מכשיר כשר של ציקלון בדור 4, באישור ועדת הרבנים, עם מסך 2.4 אינץ׳ וסוללה של 2,000mAh. רמקול חזק, משיבון קולי ולוח שנה עברי. עובד עם סים כשר בלבד.",
+      "features": [
+        "דור 4, באישור ועדת הרבנים",
+        "מסך 2.4 אינץ׳",
+        "סוללה 2,000mAh",
+        "מקום לשני כרטיסי סים (כשרים בלבד)",
+        "עד 2,000 אנשי קשר, עם גיבוי אוטומטי",
+        "משיבון קולי",
+        "רשימה שחורה ורשימה לבנה",
+        "לוח שנה עברי"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Cyclone X30 כשר",
+      "category": "kosher",
+      "sub": "Cyclone",
+      "brand": "Cyclone",
+      "type": "kosher",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-cyclone-x30-1.webp"
+        },
+        {
+          "image": "img/imports/n-cyclone-x30-2.webp"
+        }
+      ],
+      "desc": "מכשיר כשר קטן ופשוט של ציקלון בדור 4, באישור ועדת הרבנים. מקשים נוחים, פנס, לוח שנה עברי וחיפוש חכם באנשי הקשר. עובד עם סים כשר בלבד.",
+      "features": [
+        "דור 4, באישור ועדת הרבנים",
+        "מסך 1.77 אינץ׳",
+        "מקום לשני כרטיסי סים (כשרים בלבד)",
+        "עד 2,000 אנשי קשר, עם גיבוי",
+        "רשימה שחורה ורשימה לבנה לשיחות נכנסות",
+        "לוח שנה עברי עם זמני היום",
+        "פנס",
+        "חריץ לכרטיס זיכרון microSD"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Nokia 102 4G",
+      "category": "supported",
+      "sub": "נוקיה",
+      "brand": "Nokia",
+      "type": "kosher",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מכשיר מקשים קטן ופשוט של נוקיה בדור 4, עם סוללה נשלפת ושקע אוזניות רגיל. בחירה טובה למי שרוצה טלפון קל לשיחות ביומיום.",
+      "features": [
+        "דור 4",
+        "סוללה נשלפת",
+        "בלוטות׳",
+        "שקע אוזניות 3.5 מ״מ"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Cubot KingKong Mini 4",
+      "category": "supported",
+      "sub": "קובוט",
+      "brand": "Cubot",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-kingkong-mini4-1.webp"
+        },
+        {
+          "image": "img/imports/n-kingkong-mini4-2.webp"
+        }
+      ],
+      "desc": "סמארטפון קטן וקשוח של קובוט עם מסך 4.7 אינץ׳, אנדרואיד 15, 128GB אחסון ו-6GB RAM. גוף מחוזק נגד נפילות, מים ואבק, ומקום לסים כשר ולסים רגיל יחד. המכשיר מגיע בגרסה שבוחרים בהזמנה, ואנחנו מתקינים ומגדירים אותו בחנות.",
+      "features": [
+        "מסך מגע 4.7 אינץ׳",
+        "128GB אחסון ו-6GB RAM, חריץ לכרטיס זיכרון",
+        "אנדרואיד 15",
+        "מצלמה אחורית 48MP וקדמית 16MP",
+        "סוללה 4,700mAh",
+        "גוף מחוזק בתקן IP68 ו-MIL-STD-810H",
+        "שני סימים, דור 4 עם VoLTE",
+        "NFC, טביעת אצבע וזיהוי פנים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "versions": [
+        {
+          "name": "כשר פליי – חנות כשרה בסיסית",
+          "desc": "חנות אפליקציות כשרה ומסוננת: וייז, מייל, וואטסאפ, אפליקציות בנקים ותחבורה ועוד. בלי דפדפן ובלי יוטיוב.",
+          "price": 0
+        },
+        {
+          "name": "גרסה רגילה (פתוחה)",
+          "desc": "המכשיר כמו שהוא מהיבואן, עם חנות האפליקציות הרגילה ובלי הגבלות.",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy S25 FE 256GB",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-galaxy-s25-fe-1.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-s25-fe-2.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-s25-fe-3.webp"
+        }
+      ],
+      "desc": "סמארטפון מסדרת S של סמסונג עם מסך AMOLED חלק, שלוש מצלמות עם זום אופטי ו-256GB אחסון. מתאים למי שרוצה מכשיר חזק לשנים קדימה.",
+      "features": [
+        "מסך 6.7 אינץ׳ Dynamic AMOLED 2X, רענון עד 120Hz",
+        "מעבד Exynos 2400, 8GB RAM ו-256GB אחסון",
+        "מצלמה 50MP עם מייצב + רחבה 12MP + זום אופטי ×3 (8MP), סלפי 12MP",
+        "סוללה 4,900mAh, טעינה מהירה וטעינה אלחוטית",
+        "עמידות למים ולאבק IP68",
+        "עדכוני מערכת ואבטחה לשבע שנים",
+        "אפשר להתקין סינון הדרן או את הסינון של החנות, בתשלום נפרד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Samsung Galaxy A56 256GB",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-galaxy-a56-1.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-a56-2.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-a56-3.webp"
+        }
+      ],
+      "desc": "הדגם הבכיר בסדרת A של סמסונג: מסך גדול וחלק, מצלמה עם מייצב, טעינה מהירה ו-256GB אחסון.",
+      "features": [
+        "מסך 6.7 אינץ׳ Super AMOLED, רענון עד 120Hz",
+        "מעבד Exynos 1580 ו-256GB אחסון",
+        "מצלמה 50MP עם מייצב + רחבה 12MP + מאקרו 5MP, סלפי 12MP",
+        "סוללה 5,000mAh, טעינה מהירה 45W",
+        "עמידות למים ולאבק IP67",
+        "עדכוני מערכת ואבטחה לשש שנים",
+        "אפשר להתקין סינון הדרן או את הסינון של החנות, בתשלום נפרד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Samsung Galaxy A17 128GB",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-galaxy-a17-1.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-a17-2.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-a17-3.webp"
+        }
+      ],
+      "desc": "סמארטפון של סמסונג עם מסך AMOLED גדול, מצלמה ראשית עם מייצב וסוללה ליום שלם. מתאים לשימוש יומיומי.",
+      "features": [
+        "מסך 6.7 אינץ׳ Super AMOLED, רענון 90Hz",
+        "128GB אחסון",
+        "מצלמה 50MP עם מייצב + רחבה 5MP + מאקרו 2MP, סלפי 13MP",
+        "סוללה 5,000mAh, טעינה מהירה 25W",
+        "עמידות להתזות ולאבק IP54",
+        "עדכוני מערכת ואבטחה לשש שנים",
+        "אפשר להתקין סינון הדרן או את הסינון של החנות, בתשלום נפרד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Samsung Galaxy A07 64GB",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-galaxy-a07-1.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-a07-2.webp"
+        },
+        {
+          "image": "img/imports/n-galaxy-a07-3.webp"
+        }
+      ],
+      "desc": "סמארטפון פשוט ונוח של סמסונג עם מסך גדול וסוללה חזקה. מתאים כמכשיר ראשון או למי שצריך את הבסיס.",
+      "features": [
+        "מסך 6.7 אינץ׳, רענון 90Hz",
+        "64GB אחסון ו-4GB RAM",
+        "מצלמה ראשית 50MP, סלפי 8MP",
+        "סוללה 5,000mAh, טעינה מהירה 25W",
+        "עמידות להתזות ולאבק IP54",
+        "עדכוני מערכת ואבטחה לשש שנים",
+        "אפשר להתקין סינון הדרן או את הסינון של החנות, בתשלום נפרד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Samsung Galaxy Buds Core",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Samsung",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-buds-core-1.webp"
+        },
+        {
+          "image": "img/imports/n-buds-core-2.webp"
+        },
+        {
+          "image": "img/imports/n-buds-core-3.webp"
+        }
+      ],
+      "desc": "אוזניות אלחוטיות של סמסונג עם סינון רעשים אקטיבי וסוללה ארוכה. קלות, נוחות ומתחברות בקלות לכל טלפון.",
+      "features": [
+        "סינון רעשים אקטיבי (ANC)",
+        "עד 35 שעות האזנה עם הקופסה בלי ANC, עד 20 עם ANC",
+        "בלוטות׳ 5.4",
+        "עמידות להתזות ולאבק IP54"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Samsung Galaxy Buds FE",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Samsung",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-buds-fe-1.webp"
+        },
+        {
+          "image": "img/imports/n-buds-fe-2.webp"
+        }
+      ],
+      "desc": "אוזניות אלחוטיות של סמסונג עם סינון רעשים אקטיבי ואחיזה טובה באוזן. מתאימות למוזיקה, לשיחות ולנסיעות.",
+      "features": [
+        "סינון רעשים אקטיבי (ANC)",
+        "עד 30 שעות האזנה עם הקופסה בלי ANC, עד 21 עם ANC",
+        "בלוטות׳ 5.2",
+        "מעבר אוטומטי בין מכשירי סמסונג"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Samsung Galaxy Buds4",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Samsung",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-buds4-1.webp"
+        },
+        {
+          "image": "img/imports/n-buds4-2.webp"
+        },
+        {
+          "image": "img/imports/n-buds4-3.webp"
+        }
+      ],
+      "desc": "הדור החדש של אוזניות סמסונג: סינון רעשים אקטיבי, בלוטות׳ 6.1 וקופסה שנטענת גם אלחוטית.",
+      "features": [
+        "סינון רעשים אקטיבי ומצב שמיעת הסביבה",
+        "עד 30 שעות האזנה עם הקופסה בלי ANC, עד 24 עם ANC",
+        "בלוטות׳ 6.1",
+        "טעינה בכבל או אלחוטית",
+        "עמידות להתזות ולאבק IP54"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "Samsung Galaxy Buds4 Pro",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "Samsung",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-buds4-pro-1.webp"
+        },
+        {
+          "image": "img/imports/n-buds4-pro-2.webp"
+        },
+        {
+          "image": "img/imports/n-buds4-pro-3.webp"
+        }
+      ],
+      "desc": "אוזניות הדגל של סמסונג, עם שני רמקולים בכל אוזנייה, סינון רעשים אקטיבי ועמידות גבוהה למים ולאבק.",
+      "features": [
+        "שני רמקולים בכל אוזנייה",
+        "סינון רעשים אקטיבי ומצב שמיעת הסביבה",
+        "עד 30 שעות האזנה עם הקופסה בלי ANC, עד 26 עם ANC",
+        "בלוטות׳ 6.1",
+        "טעינה בכבל או אלחוטית",
+        "עמידות למים ולאבק IP57"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נגן מוזיקה כשר IWIN Tango 8GB",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "IWIN",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-iwin-tango-1.webp"
+        },
+        {
+          "image": "img/imports/n-iwin-tango-2.webp"
+        }
+      ],
+      "desc": "נגן מוזיקה קטן וכשר עם בלוטות׳ ו-8GB זיכרון. אפשר להעתיק אליו קבצים ולהרחיב את הזיכרון בכרטיס.",
+      "features": [
+        "8GB זיכרון פנימי",
+        "תומך בכרטיס זיכרון עד 128GB",
+        "חיבור בלוטות׳ לאוזניות ולרמקול",
+        "העתקת קבצים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נגן מוזיקה כשר Penson Master 16GB",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "Penson",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-penson-master-1.webp"
+        },
+        {
+          "image": "img/imports/n-penson-master-2.webp"
+        }
+      ],
+      "desc": "נגן מוזיקה כשר של פנסון בגוף מתכת, עם מסך מגע צבעוני, בלוטות׳ ורמקול מובנה. בלי רדיו.",
+      "features": [
+        "16GB זיכרון פנימי וחריץ לכרטיס זיכרון",
+        "מסך מגע צבעוני וגוף מתכת",
+        "בלוטות׳ 5.0",
+        "רמקול מובנה והקלטת קול",
+        "חיפוש קבצים לפי שם",
+        "שעון מעורר, לוח שנה ומחשבון",
+        "חיבור Type-C"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות עם נגן מובנה IWIN BeatBox 32GB",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "IWIN",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-beatbox-1.webp"
+        }
+      ],
+      "desc": "אוזניות אלחוטיות עם נגן מוזיקה ומסך מגע בתוך הקופסה, כך שאפשר לשמוע מוזיקה גם בלי טלפון. מגיעות עם כרטיס זיכרון 32GB.",
+      "features": [
+        "נגן מוזיקה ומסך מגע 1.47 אינץ׳ בקופסת האוזניות",
+        "כרטיס זיכרון 32GB, אפשר להחליף עד 128GB",
+        "בלוטות׳ 5.4",
+        "כ-5 שעות האזנה",
+        "הקלטת קול"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מצלמה דיגיטלית IWIN Jenny-cam",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "IWIN",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jenny-cam-1.webp"
+        },
+        {
+          "image": "img/imports/n-jenny-cam-2.webp"
+        }
+      ],
+      "desc": "מצלמה דיגיטלית קטנה וקלה לתפעול, עם צילום תמונות ב-48 מגה פיקסל ווידאו 4K. מתאימה לטיולים, לאירועים ולבני נוער.",
+      "features": [
+        "48 מגה פיקסל",
+        "וידאו 4K",
+        "זום דיגיטלי ×16",
+        "מצלמת סלפי, מצב מאקרו ופלאש",
+        "חיבור USB-C",
+        "חור הברגה לחצובה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "משחק כיס גיימבוי IWIN G500",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "IWIN",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-g500-1.webp"
+        }
+      ],
+      "desc": "קונסולת משחקים קטנה בסגנון הגיימבוי הקלאסי, עם מסך צבעוני ומשחקים מובנים. לילדים ולמי שמתגעגע למשחקים של פעם.",
+      "features": [
+        "מסך צבעוני",
+        "משחקים מובנים",
+        "גודל כיס, נוח לדרך"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "משחק כיס גיימבוי IWIN G500 Plus",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "IWIN",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-g500-plus-1.webp"
+        }
+      ],
+      "desc": "הגרסה הרחבה של ה-G500, עם שלט נוסף בחוט כדי לשחק בשניים.",
+      "features": [
+        "מבנה רחב עם מסך צבעוני",
+        "משחקים מובנים",
+        "שלט חוטי נוסף לשחקן שני"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
     }
   ]
 }

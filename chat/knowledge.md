@@ -13,6 +13,7 @@
 - מזמינים באתר: בוחרים מוצרים לסל, ממלאים שם וטלפון, וההזמנה נשלחת בוואטסאפ. החנות חוזרת לאישור מלאי ותיאום תשלום. ההזמנה היא בקשה, העסקה נסגרת אחרי אישור.
 - איסוף עצמי מהחנות חינם. משלוח באשקלון והסביבה 50 ₪, תוך עד 3 ימי עסקים. אין משלוח חינם.
 - תשלום: מזומן או אשראי בחנות, ביט, פייבוקס, אשראי בטלפון. אפשר בתשלומים על כל סכום, ריבית 1% לכל תשלום (12 תשלומים = 12%). בכל דף מוצר יש מחשבון תשלומים.
+- התמונות באתר להמחשה בלבד, וייתכנו הבדלים בין התמונה למוצר. הדגם והמפרט שבדף המוצר הם הקובעים.
 - מחירים כוללים מע"מ. כשמוצר מסומן "לבירור מחיר" צריך לשאול בוואטסאפ.
 - ביטול עסקה מרחוק: תוך 14 יום. דמי ביטול 5% או 100 ₪ (הנמוך), חוץ ממקרה של פגם. בני 65+, אנשים עם מוגבלות ועולים חדשים: עד 4 חודשים. טופס ביטול: https://hamachshir.net/cancel.html. תקנון: https://hamachshir.net/terms.html
 
@@ -23,13 +24,14 @@
 - אחריות על תיקון: לפי סוג התיקון, ניתנת בכתב.
 
 ## קטגוריות באתר
-- מכשירים כשרים (ועדת הרבנים, דור 4: QLYX ו-Escolls, אחריות 12 חודש, בלי מתנות): https://hamachshir.net/category.html?c=kosher
-- מכשירים תומכי כשר (נוקיה, שיאומי קין, עובדים עם סים כשר וגם רגיל): https://hamachshir.net/category.html?c=supported
+- מכשירים כשרים (ועדת הרבנים, דור 4: QLYX, Escolls, ZTE, First Phone, Cyclone ו-TerraX, אחריות 12 חודש, בלי מתנות): https://hamachshir.net/category.html?c=kosher
+- מכשירים תומכי כשר (נוקיה, שיאומי קין וקובוט, עובדים עם סים כשר וגם רגיל): https://hamachshir.net/category.html?c=supported
 - מכשירי הדרן (סמארטפונים עם הדרן מותקן): https://hamachshir.net/category.html?c=hadran
+- סמארטפונים של סמסונג: https://hamachshir.net/category.html?c=phones
 - אייפון: https://hamachshir.net/category.html?c=iphone
 - שעונים חכמים: https://hamachshir.net/category.html?c=watches
 - אוזניות: https://hamachshir.net/category.html?c=headphones
-- אביזרים (כבלים, טעינה, הגנה, רמקולים, לרכב): https://hamachshir.net/category.html?c=accessories
+- אביזרים (כבלים, טעינה, הגנה, רמקולים, לרכב, נגנים, מצלמות ומשחקי כיס): https://hamachshir.net/category.html?c=accessories
 - אחסון (כרטיסי זיכרון, דיסק און קי, מתאמים): https://hamachshir.net/category.html?c=storage
 - דף מוצר: https://hamachshir.net/product.html?id=<מספר המוצר מהקטלוג>
 
