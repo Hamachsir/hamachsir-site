@@ -309,6 +309,14 @@ collections:
               - { name: warranty, label: "אחריות", widget: string, required: false, hint: "למשל: אחריות 12 חודש" }
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
               - { name: hidden, label: "הסתר מהאתר", widget: boolean, default: false, required: false }
+              - name: models
+                label: "דגמים מתאימים (לכיסויים ולמגנים)"
+                label_singular: "דגם"
+                widget: list
+                required: false
+                collapsed: true
+                hint: "שורה לכל דגם, למשל: iPhone 15 Pro. הלקוח בוחר דגם בדף המוצר. נגמר דגם? מוחקים את השורה שלו"
+                field: { name: model, label: "דגם", widget: string }
               - name: versions
                 label: "גרסאות לבחירה"
                 label_singular: "גרסה"

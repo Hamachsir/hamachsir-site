@@ -597,6 +597,8 @@ html[data-v="2"] .cat-hero .big{color:#fff;filter:drop-shadow(0 0 14px rgba(255,
 .sizes button{min-width:92px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--text);font-weight:800;direction:ltr;text-align:center}
 .sizes button small{display:block;font-weight:600;color:var(--muted);font-size:12px;direction:rtl}
 .sizes button[aria-pressed="true"]{border-color:var(--brand);background:rgba(31,139,255,.08)}
+.model-sel{width:100%;min-height:50px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-weight:700}
+.model-sel.need{border-color:#c62828}
 .choice{display:grid;gap:8px}
 .choice label{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;transition:.15s}
 .choice label:hover{border-color:#a9c7ef}

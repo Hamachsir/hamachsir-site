@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261226c">
+<link rel="stylesheet" href="style.css?v=20261226d">
 </head>
 <body>
 <div id="site-header"></div>
@@ -64,6 +64,7 @@
 
         <div class="opt" id="optColor" hidden><h2>צבע: <span id="colorName"></span></h2><div class="swatches" id="swatches" role="group" aria-label="בחירת צבע"></div></div>
         <div class="opt" id="optStorage" hidden><h2>נפח זיכרון</h2><div class="sizes" id="sizes" role="group" aria-label="בחירת נפח זיכרון"></div></div>
+        <div class="opt" id="optModel" hidden><h2><label for="model">לאיזה מכשיר?</label></h2><select class="model-sel" id="model" aria-describedby="modelNote"></select><p class="ver-note" id="modelNote">לא מוצאים את הדגם שלכם? שלחו לנו וואטסאפ ונבדוק.</p></div>
         <div class="opt" id="optVersion" hidden><h2>בחירת גרסה <span>מה יהיה פתוח במכשיר</span></h2><div class="choice" id="versions" role="radiogroup" aria-label="בחירת גרסה"></div><p class="ver-note" id="verNote" hidden></p></div>
         <div class="opt" id="optFilter" hidden><h2>סינון למכשיר <span>אפשר להתקין כבר בהזמנה</span></h2><div class="choice" id="filters" role="radiogroup" aria-label="בחירת סינון"></div></div>
         <div class="opt" id="optAddons" hidden><h2 id="addonsTitle">תוספות למכשיר</h2><div class="choice" id="addons"></div></div>
@@ -129,7 +130,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261226c"></script>
+<script src="site.js?v=20261226d"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -197,8 +198,10 @@
   /* ---------- מצב ---------- */
   /* גרסאות / תצורות של המכשיר (מגיעות מדף הניהול) */
   var VERS = p.vers && p.vers.length ? p.vers : null;
+  /* דגמים מתאימים (כיסויים, מגנים): חייבים לבחור לפני הוספה לסל */
+  var MODELS = p.models && p.models.length ? p.models : null;
   function verPrice(v) { return v.p == null ? 'לבירור מחיר' : v.p === 0 ? 'ללא תוספת' : '+₪' + v.p.toLocaleString('en-US'); }
-  var S = { ver: 0, color: 0, st: 0, filter: 'none', addons: {}, qty: 1, img: 0 };
+  var S = { ver: 0, model: MODELS && MODELS.length === 1 ? 0 : -1, color: 0, st: 0, filter: 'none', addons: {}, qty: 1, img: 0 };
   function stDelta(i) { return p.stD ? (p.stD[i] || 0) : [0, 400, 900, 1600][i] || 0; }
   function unitPrice() {
     var u = p.p + (p.st.length > 1 ? stDelta(S.st) : 0);
@@ -208,6 +211,7 @@
   }
   function optsText() {
     var o = [];
+    if (MODELS && S.model > -1) o.push('דגם: ' + MODELS[S.model]);
     if (VERS) o.push('גרסה: ' + VERS[S.ver].n);
     if (colors) o.push('צבע: ' + colors[S.color][0]);
     if (p.st.length) o.push('זיכרון: ' + p.st[S.st]);
@@ -282,6 +286,11 @@
     document.getElementById('optStorage').hidden = false;
     document.getElementById('sizes').innerHTML = p.st.map(function (s, i) { return '<button type="button" aria-pressed="' + (i === 0) + '" data-st="' + i + '">' + s + '<small>' + (H.PRICE_TBD ? 'לבירור מחיר' : i ? '+' + H.nis(stDelta(i)) : 'המחיר הבסיסי') + '</small></button>'; }).join('');
   }
+  /* דגמים */
+  if (MODELS) {
+    document.getElementById('optModel').hidden = false;
+    document.getElementById('model').innerHTML = (MODELS.length > 1 ? '<option value="-1">בחרו דגם</option>' : '') + MODELS.map(function (m, i) { return '<option value="' + i + '">' + H.esc(m) + '</option>'; }).join('');
+  }
   /* גרסאות */
   if (VERS) {
     document.getElementById('optVersion').hidden = false;
@@ -322,7 +331,7 @@
   if (p.out) {
     stockEl.classList.add('out'); document.getElementById('pStockTxt').textContent = 'המלאי אזל כרגע. אפשר לשאול אותנו מתי יגיע.';
     ['addBtn', 'sAdd'].forEach(function (id) { var b = document.getElementById(id); b.disabled = true; b.textContent = 'אזל מהמלאי'; });
-  } else document.getElementById('pStockTxt').textContent = 'במלאי · אפשר לאסוף מהחנות כבר היום';
+  } else document.getElementById('pStockTxt').textContent = MODELS ? 'הזמינות משתנה לפי הדגם. נאשר לכם לפני התשלום.' : 'במלאי · אפשר לאסוף מהחנות כבר היום';
 
   /* ---------- עדכון מחיר ---------- */
   function update() {
@@ -359,6 +368,7 @@
   /* ---------- אירועים ---------- */
   document.getElementById('swatches').addEventListener('click', function (e) { var b = e.target.closest('[data-color]'); if (!b) return; S.color = +b.dataset.color; S.img = 0; [].forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', x === b); }); update(); });
   document.getElementById('sizes').addEventListener('click', function (e) { var b = e.target.closest('[data-st]'); if (!b) return; S.st = +b.dataset.st; [].forEach.call(this.children, function (x) { x.setAttribute('aria-pressed', x === b); }); update(); });
+  document.getElementById('model').addEventListener('change', function () { S.model = +this.value; this.classList.remove('need'); this.removeAttribute('aria-invalid'); update(); });
   document.getElementById('versions').addEventListener('change', function (e) { S.ver = +e.target.value; update(); });
   document.getElementById('filters').addEventListener('change', function (e) { S.filter = e.target.value; update(); });
   document.getElementById('addons').addEventListener('change', function (e) { if (e.target.checked) S.addons[e.target.value] = 1; else delete S.addons[e.target.value]; update(); });
@@ -374,6 +384,12 @@
   function closeAdded() { added.classList.remove('open'); added.setAttribute('aria-hidden', 'true'); }
   function add() {
     if (p.out) return;
+    if (MODELS && S.model < 0) {
+      var ms = document.getElementById('model');
+      ms.classList.add('need'); ms.setAttribute('aria-invalid', 'true');
+      ms.scrollIntoView({ block: 'center' }); ms.focus({ preventScroll: true }); H.toast('בחרו קודם לאיזה דגם');
+      return;
+    }
     var item = { id: p.id, n: p.n, p: unitPrice(), qty: S.qty, opts: optsText(), t: p.t, col: col() };
     H.addToCart(item);
     /* תמונה אמיתית של המוצר בצבע שנבחר, אם יש */

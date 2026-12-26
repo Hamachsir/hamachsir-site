@@ -941,7 +941,7 @@
       "price": null,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "מגן זכוכית לסמסונג",
@@ -955,7 +955,7 @@
       "price": null,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "כיסוי סיליקון לאייפון",
@@ -983,7 +983,7 @@
       "price": null,
       "old_price": null,
       "out_of_stock": false,
-      "hidden": false
+      "hidden": true
     },
     {
       "name": "רמקול בלוטות׳ נייד",

@@ -6874,6 +6874,1179 @@
       "warranty": "",
       "out_of_stock": false,
       "hidden": false
+    },
+    {
+      "name": "כיסוי שקוף מחוזק FiT לאייפון",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "FiT",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-fit-impact-1.webp"
+        }
+      ],
+      "desc": "כיסוי שקוף שמראה את הצבע המקורי של האייפון ומוסיף לו הגנה.",
+      "features": [
+        "כיסוי שקוף",
+        "פינות מחוזקות",
+        "גישה נוחה לכפתורים ולשקע הטעינה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 11",
+        "iPhone 11 Pro",
+        "iPhone 11 Pro Max",
+        "iPhone 12",
+        "iPhone 12 Pro",
+        "iPhone 12 Pro Max",
+        "iPhone 13",
+        "iPhone 13 Pro",
+        "iPhone 14",
+        "iPhone 14 Plus",
+        "iPhone 14 Pro",
+        "iPhone 14 Pro Max",
+        "iPhone 15",
+        "iPhone 15 Plus",
+        "iPhone 15 Pro Max",
+        "iPhone 16 Plus",
+        "iPhone 16 Pro",
+        "iPhone 16 Pro Max",
+        "iPhone 17 Pro",
+        "iPhone 17 Pro Max"
+      ]
+    },
+    {
+      "name": "כיסוי שקוף מחוזק FiT לסמסונג גלקסי",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "FiT",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-fit-impact-1.webp"
+        }
+      ],
+      "desc": "כיסוי שקוף שמראה את הצבע המקורי של הגלקסי ומוסיף לו הגנה.",
+      "features": [
+        "כיסוי שקוף",
+        "פינות מחוזקות",
+        "גישה נוחה לכפתורים ולשקע הטעינה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "Galaxy A05",
+        "Galaxy A06",
+        "Galaxy A07",
+        "Galaxy A14",
+        "Galaxy A15",
+        "Galaxy A16",
+        "Galaxy A17",
+        "Galaxy A24",
+        "Galaxy A25",
+        "Galaxy A26",
+        "Galaxy A34",
+        "Galaxy A35",
+        "Galaxy A36",
+        "Galaxy A53",
+        "Galaxy A55",
+        "Galaxy A73",
+        "Galaxy S21 FE",
+        "Galaxy S23 FE",
+        "Galaxy S24",
+        "Galaxy S24+",
+        "Galaxy S24 Ultra",
+        "Galaxy S25",
+        "Galaxy S25+",
+        "Galaxy S25 Ultra",
+        "Galaxy S25 FE",
+        "Galaxy Z Fold7",
+        "Galaxy Z Flip7"
+      ]
+    },
+    {
+      "name": "כיסוי מט מגנטי SmarTech Matte Pro לאייפון",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-smartech-matte-1.webp"
+        },
+        {
+          "image": "img/imports/n-smartech-matte-2.webp"
+        }
+      ],
+      "desc": "כיסוי בגימור מט עם מגנט מובנה, לשימוש עם אביזרים מגנטיים.",
+      "features": [
+        "גימור מט",
+        "מגנט מובנה בגב",
+        "מעמד מתקפל מובנה סביב המצלמה",
+        "תומך בטעינה אלחוטית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 12",
+        "iPhone 12 Pro",
+        "iPhone 12 Pro Max",
+        "iPhone 13",
+        "iPhone 13 Pro Max",
+        "iPhone 14",
+        "iPhone 14 Plus",
+        "iPhone 14 Pro",
+        "iPhone 14 Pro Max",
+        "iPhone 15",
+        "iPhone 15 Plus",
+        "iPhone 15 Pro",
+        "iPhone 15 Pro Max",
+        "iPhone 16",
+        "iPhone 16 Plus",
+        "iPhone 16 Pro",
+        "iPhone 16 Pro Max",
+        "iPhone 16e",
+        "iPhone 17",
+        "iPhone 17 Air"
+      ]
+    },
+    {
+      "name": "כיסוי מט מגנטי SmarTech Matte Pro לסמסונג גלקסי",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-smartech-matte-1.webp"
+        },
+        {
+          "image": "img/imports/n-smartech-matte-2.webp"
+        }
+      ],
+      "desc": "כיסוי בגימור מט עם מגנט מובנה, לשימוש עם אביזרים מגנטיים.",
+      "features": [
+        "גימור מט",
+        "מגנט מובנה בגב",
+        "תומך בטעינה אלחוטית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "Galaxy A36",
+        "Galaxy A56",
+        "Galaxy S23 Ultra",
+        "Galaxy S24",
+        "Galaxy S24+",
+        "Galaxy S24 FE",
+        "Galaxy S25",
+        "Galaxy S25+",
+        "Galaxy S25 Ultra",
+        "Galaxy S26"
+      ]
+    },
+    {
+      "name": "כיסוי מגנטי SmarTech Carbon",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-smartech-carbon-1.webp"
+        },
+        {
+          "image": "img/imports/n-smartech-carbon-2.webp"
+        }
+      ],
+      "desc": "כיסוי מגנטי במראה קרבון, עם טבעת שמשמשת גם כמעמד.",
+      "features": [
+        "מראה קרבון",
+        "תואם MagSafe",
+        "טבעת מעמד מסתובבת 360°"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 17 Pro Max",
+        "Galaxy S25 Ultra"
+      ]
+    },
+    {
+      "name": "כיסוי מגנטי SmarTech Graphite",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-smartech-graphite-1.webp"
+        },
+        {
+          "image": "img/imports/n-smartech-graphite-2.webp"
+        }
+      ],
+      "desc": "כיסוי מגנטי שקוף למחצה, עם טבעת שמשמשת גם כמעמד.",
+      "features": [
+        "תואם MagSafe",
+        "טבעת מעמד מסתובבת 360°"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 17 Pro Max",
+        "Galaxy S24 Ultra",
+        "Galaxy S26 Ultra"
+      ]
+    },
+    {
+      "name": "כיסוי מגנטי SmarTech Twist Pro לאייפון",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-smartech-twist-1.webp"
+        }
+      ],
+      "desc": "כיסוי מגנטי בגוון מתכתי משתנה, עם מנגנון מסתובב לצפייה נוחה.",
+      "features": [
+        "מגנט מובנה בגב",
+        "מנגנון מסתובב לזווית צפייה",
+        "תומך בטעינה אלחוטית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 13 Pro",
+        "iPhone 13 Pro Max",
+        "iPhone 17",
+        "iPhone 17 Pro"
+      ]
+    },
+    {
+      "name": "כיסוי שקוף מגנטי לאייפון (MagSafe)",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-clear-magsafe-1.webp"
+        }
+      ],
+      "desc": "כיסוי שקוף עם טבעת מגנטית, לשימוש עם אביזרי MagSafe.",
+      "features": [
+        "כיסוי שקוף",
+        "טבעת מגנטית בגב",
+        "מתאים לאביזרי MagSafe"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 15 Pro",
+        "iPhone 16"
+      ]
+    },
+    {
+      "name": "כיסוי שקוף SmarTech Pure",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-pure-clear-1.webp"
+        }
+      ],
+      "desc": "כיסוי שקוף ופשוט, שלא מסתיר את המכשיר.",
+      "features": [
+        "כיסוי שקוף"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 12 mini",
+        "iPhone 13",
+        "iPhone 13 mini",
+        "iPhone 13 Pro Max",
+        "iPhone 14",
+        "Galaxy A16"
+      ]
+    },
+    {
+      "name": "כיסוי סיליקון קטיפה צבעוני לסמסונג גלקסי",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-velvet-silicone-1.webp"
+        },
+        {
+          "image": "img/imports/n-velvet-silicone-2.webp"
+        }
+      ],
+      "desc": "כיסוי סיליקון צבעוני במגע קטיפה. את הצבעים שיש במלאי נשלח לכם בוואטסאפ.",
+      "features": [
+        "סיליקון במגע קטיפה",
+        "מגיע בכמה צבעים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "Galaxy A06",
+        "Galaxy A07",
+        "Galaxy A16",
+        "Galaxy A17",
+        "Galaxy A26",
+        "Galaxy A36",
+        "Galaxy A56",
+        "Galaxy S22+",
+        "Galaxy S22 Ultra",
+        "Galaxy S26",
+        "Galaxy S26+"
+      ]
+    },
+    {
+      "name": "כיסוי SmarTech Shield לסמסונג גלקסי",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-shield-case-1.webp"
+        }
+      ],
+      "desc": "כיסוי הגנה מסדרת Shield לסמסונג גלקסי.",
+      "features": [
+        "שכבת סיליקון ושכבת פלסטיק קשיח",
+        "שוליים מוגבהים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "Galaxy A36",
+        "Galaxy A56"
+      ]
+    },
+    {
+      "name": "כיסוי ספר חכם לטאבלט",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-tablet-folio-1.webp"
+        }
+      ],
+      "desc": "כיסוי ספר שסוגר ומגן גם על המסך וגם על הגב.",
+      "features": [
+        "כיסוי מתקפל למסך ולגב"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "Galaxy Tab A9",
+        "Galaxy Tab A9+",
+        "Galaxy Tab S8 Ultra",
+        "Galaxy Tab S9 Ultra",
+        "Galaxy Tab S9+",
+        "Galaxy Tab S10 Ultra",
+        "Galaxy Tab S10+",
+        "iPad 10.9 אינץ׳",
+        "iPad 11 אינץ׳",
+        "iPad Air 10.9 אינץ׳",
+        "iPad Air 11 אינץ׳",
+        "iPad Pro 11 אינץ׳"
+      ]
+    },
+    {
+      "name": "כיסוי עור אוניברסלי Hanman לטלפון ולטאבלט",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "Hanman",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hanman-universal-1.webp"
+        }
+      ],
+      "desc": "כיסוי נפתח שמתאים לפי גודל המסך ולא לפי דגם.",
+      "features": [
+        "התאמה לפי גודל המסך",
+        "סגירה בסגנון ספר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "טלפון 6 עד 6.5 אינץ׳",
+        "טאבלט 8 אינץ׳",
+        "טאבלט 10 אינץ׳",
+        "טאבלט 11 אינץ׳"
+      ]
+    },
+    {
+      "name": "נרתיק חגורה לטלפון – מידה XL",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-belt-pouch-1.webp"
+        }
+      ],
+      "desc": "נרתיק שמתחבר לחגורה, לטלפונים גדולים.",
+      "features": [
+        "מתחבר לחגורה",
+        "מידה XL"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נרתיק אטום למים לטלפון Yesido WB10",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "Yesido",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-yesido-wb10-1.webp"
+        },
+        {
+          "image": "img/imports/n-yesido-wb10-2.webp"
+        }
+      ],
+      "desc": "נרתיק אטום לטלפון, לים ולבריכה.",
+      "features": [
+        "דירוג עמידות במים IPX8",
+        "צף על המים",
+        "לטלפונים עד 6.7 אינץ׳"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מגן זכוכית לאייפון",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "glass",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-glass-iphone-1.webp"
+        }
+      ],
+      "desc": "מגן מסך מזכוכית מחוסמת, ששומר על המסך משריטות ומכות.",
+      "features": [
+        "זכוכית מחוסמת"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 6",
+        "iPhone 7",
+        "iPhone 8",
+        "iPhone SE",
+        "iPhone X",
+        "iPhone XS",
+        "iPhone XS Max",
+        "iPhone 11 Pro",
+        "iPhone 11 Pro Max",
+        "iPhone 12",
+        "iPhone 12 Pro",
+        "iPhone 12 Pro Max",
+        "iPhone 13",
+        "iPhone 13 mini",
+        "iPhone 13 Pro",
+        "iPhone 13 Pro Max",
+        "iPhone 14",
+        "iPhone 14 Plus",
+        "iPhone 14 Pro Max",
+        "iPhone 15 Plus",
+        "iPhone 15 Pro Max",
+        "iPhone 16 Plus",
+        "iPhone 16 Pro Max",
+        "iPhone 16e",
+        "iPhone 17 Air",
+        "iPhone 17 Pro Max"
+      ]
+    },
+    {
+      "name": "מגן זכוכית לסמסונג גלקסי ולשיאומי",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "glass",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מגן מסך מזכוכית מחוסמת, ששומר על המסך משריטות ומכות.",
+      "features": [
+        "זכוכית מחוסמת"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "Galaxy A05",
+        "Galaxy A06",
+        "Galaxy A15",
+        "Galaxy A16",
+        "Galaxy A17",
+        "Galaxy A24",
+        "Galaxy A25",
+        "Galaxy A26",
+        "Galaxy A33",
+        "Galaxy A34",
+        "Galaxy A35",
+        "Galaxy A36",
+        "Galaxy A51",
+        "Galaxy A52",
+        "Galaxy A53",
+        "Galaxy A54",
+        "Galaxy A55",
+        "Galaxy A56",
+        "Galaxy A70",
+        "Galaxy S20 FE",
+        "Galaxy S21",
+        "Galaxy S21 FE",
+        "Galaxy S24 FE",
+        "Galaxy S24 Ultra",
+        "Galaxy S25 FE",
+        "Galaxy S26",
+        "Galaxy Z Flip7",
+        "Galaxy Z Fold7",
+        "Redmi 13C",
+        "Redmi 14C",
+        "Redmi A4",
+        "Poco C75"
+      ]
+    },
+    {
+      "name": "מגן זכוכית מקומרת FiT פרימיום לאייפון",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "FiT",
+      "type": "glass",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-fit-curved-1.webp"
+        }
+      ],
+      "desc": "מגן מסך מזכוכית עם קצוות מעוגלים, מסדרת הפרימיום של FiT.",
+      "features": [
+        "זכוכית מחוסמת",
+        "קצוות מעוגלים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone XR",
+        "iPhone 11",
+        "iPhone 13",
+        "iPhone 14",
+        "iPhone 14 Pro Max",
+        "iPhone 15",
+        "iPhone 15 Pro",
+        "iPhone 15 Pro Max",
+        "iPhone 16",
+        "iPhone 16 Plus",
+        "iPhone 16 Pro",
+        "iPhone 16 Pro Max",
+        "iPhone 16e",
+        "iPhone 17",
+        "iPhone 17 Pro",
+        "iPhone 17 Pro Max"
+      ]
+    },
+    {
+      "name": "מגן זכוכית מקומרת FiT פרימיום לסמסונג גלקסי",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "FiT",
+      "type": "glass",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-fit-curved-1.webp"
+        }
+      ],
+      "desc": "מגן מסך מזכוכית עם קצוות מעוגלים, מסדרת הפרימיום של FiT.",
+      "features": [
+        "זכוכית מחוסמת",
+        "קצוות מעוגלים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "Galaxy A05",
+        "Galaxy A15",
+        "Galaxy A24",
+        "Galaxy A25",
+        "Galaxy A35",
+        "Galaxy A36",
+        "Galaxy A55",
+        "Galaxy A56",
+        "Galaxy A70",
+        "Galaxy S24",
+        "Galaxy S24 FE",
+        "Galaxy S25",
+        "Galaxy S25+",
+        "Galaxy S25 Ultra"
+      ]
+    },
+    {
+      "name": "מגן זכוכית לפרטיות OTAO Privacy לאייפון",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "OTAO",
+      "type": "glass",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-glass-privacy-1.webp"
+        }
+      ],
+      "desc": "מגן מסך שמחשיך את התצוגה למי שמציץ מהצד.",
+      "features": [
+        "זכוכית מחוסמת",
+        "מצמצם את זווית הצפייה מהצד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 17 Air",
+        "iPhone 17 Pro",
+        "iPhone 17 Pro Max"
+      ]
+    },
+    {
+      "name": "מגן זכוכית לטאבלט",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "glass",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-glass-tablet-1.webp"
+        }
+      ],
+      "desc": "מגן מסך מזכוכית מחוסמת לאייפד ולטאבלטים.",
+      "features": [
+        "זכוכית מחוסמת"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPad 10.2 אינץ׳",
+        "iPad Air 10.9 אינץ׳",
+        "iPad Air 11 אינץ׳ (2024)",
+        "iPad Pro 11 אינץ׳",
+        "iPad Pro 12.9 אינץ׳",
+        "Galaxy Tab A9",
+        "Galaxy Tab S9 Ultra",
+        "Galaxy Tab S10 Ultra",
+        "Lenovo Tab P6 Lite"
+      ]
+    },
+    {
+      "name": "מגן זכוכית לעדשות המצלמה",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "glass",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-lens-iphone-1.webp"
+        }
+      ],
+      "desc": "מגן לעדשות המצלמה האחורית, נגד שריטות.",
+      "features": [
+        "מגן על העדשות האחוריות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 12 Pro",
+        "iPhone 15",
+        "iPhone 15 Plus",
+        "iPhone 15 Pro",
+        "iPhone 15 Pro Max",
+        "Galaxy S25",
+        "Galaxy S25 Ultra"
+      ]
+    },
+    {
+      "name": "רמקול בלוטוס JBL Charge 6",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "JBL",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jbl-charge6-1.webp"
+        },
+        {
+          "image": "img/imports/n-jbl-charge6-2.webp"
+        }
+      ],
+      "desc": "רמקול נייד חזק לבית ולחוץ, שיכול גם להטעין את הטלפון. הצבע בתמונה להמחשה, והצבע שבמלאי נאמר לכם לפני התשלום.",
+      "features": [
+        "עד 28 שעות האזנה (כולל Playtime Boost)",
+        "עמיד במים ובאבק IP68",
+        "Bluetooth 5.4",
+        "טוען מכשירים אחרים",
+        "משקל 0.99 ק״ג"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס JBL Grip",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "JBL",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jbl-grip-1.webp"
+        },
+        {
+          "image": "img/imports/n-jbl-grip-2.webp"
+        }
+      ],
+      "desc": "רמקול קומפקטי שנוח להחזיק ביד ולקחת לכל מקום. הצבע בתמונה להמחשה, והצבע שבמלאי נאמר לכם לפני התשלום.",
+      "features": [
+        "עד 14 שעות האזנה (כולל Playtime Boost)",
+        "עמיד במים ובאבק IP68",
+        "Bluetooth 5.4",
+        "משקל 385 גרם"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס JBL Clip 5",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "JBL",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jbl-clip5-1.webp"
+        },
+        {
+          "image": "img/imports/n-jbl-clip5-2.webp"
+        }
+      ],
+      "desc": "רמקול קטן עם קליפס מובנה, שנתלה על תיק או על חגורה. הצבע בתמונה להמחשה, והצבע שבמלאי נאמר לכם לפני התשלום.",
+      "features": [
+        "עד 15 שעות האזנה (כולל Playtime Boost)",
+        "עמיד במים ובאבק IP67",
+        "Bluetooth 5.3",
+        "קליפס מובנה",
+        "משקל 285 גרם"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס קטן Edifier G100",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "Edifier",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-edifier-g100-1.webp"
+        }
+      ],
+      "desc": "רמקול בלוטוס קטן עם תאורה צבעונית ומגנט מובנה.",
+      "features": [
+        "Bluetooth 5.3",
+        "תאורת RGB",
+        "מגנט מובנה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס Miracase MBTS601",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "Miracase",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-miracase-mbts601-1.webp"
+        }
+      ],
+      "desc": "רמקול בלוטוס נייד עם רצועת נשיאה.",
+      "features": [
+        "סוללה 1,200mAh",
+        "רדיו FM",
+        "חיבור AUX, USB וכרטיס זיכרון",
+        "מיקרופון לשיחות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סאונדבר למחשב Onikuma L16",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "Onikuma",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-onikuma-l16-1.webp"
+        },
+        {
+          "image": "img/imports/n-onikuma-l16-2.webp"
+        }
+      ],
+      "desc": "רמקול מאורך לשולחן המחשב, עם תאורה צבעונית.",
+      "features": [
+        "Bluetooth 5.3",
+        "תאורת RGB",
+        "אורך 38 ס״מ"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקולים וסאבוופר למחשב Kisonli U-2800BT",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "Kisonli",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-kisonli-u2800bt-1.webp"
+        },
+        {
+          "image": "img/imports/n-kisonli-u2800bt-2.webp"
+        }
+      ],
+      "desc": "מערכת 2.1 למחשב: שני רמקולים וסאבוופר, עם שלט.",
+      "features": [
+        "מערכת 2.1",
+        "הזנה מ־USB",
+        "Bluetooth, AUX, כרטיס זיכרון ורדיו FM",
+        "שלט רחוק"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "בידורית קריוקי NDR-P44",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "NDR",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-ndr-p44-1.webp"
+        }
+      ],
+      "desc": "בידורית קריוקי נטענת עם מיקרופון ותאורה.",
+      "features": [
+        "רמקול 8 אינץ׳",
+        "Bluetooth 5.0",
+        "מיקרופון חוטי ושלט",
+        "סוללה 1,800mAh"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "בידורית קריוקי NDR-102B עם סטנד מואר",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "NDR",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-ndr-102b-1.webp"
+        },
+        {
+          "image": "img/imports/n-ndr-102b-2.webp"
+        }
+      ],
+      "desc": "בידורית קריוקי גדולה עם מיקרופון אלחוטי וסטנד מואר.",
+      "features": [
+        "רמקול 12 אינץ׳",
+        "Bluetooth 5.0",
+        "מיקרופון אלחוטי ושלט",
+        "סוללה 3,600mAh",
+        "סטנד מואר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "בידורית קריוקי HOT-8003",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "HOT",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hot-8003-1.webp"
+        }
+      ],
+      "desc": "בידורית קריוקי גבוהה עם שני רמקולים, תאורה ומיקרופון אלחוטי.",
+      "features": [
+        "2 רמקולים 8 אינץ׳",
+        "Bluetooth 5.0",
+        "מיקרופון אלחוטי ושלט",
+        "סוללה 5,400mAh",
+        "גובה כ־63 ס״מ"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות JBL Tune 310C בחיבור USB-C",
+      "category": "headphones",
+      "sub": "חוטיות",
+      "brand": "JBL",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jbl-t310c-1.webp"
+        },
+        {
+          "image": "img/imports/n-jbl-t310c-2.webp"
+        }
+      ],
+      "desc": "אוזניות חוטיות שמתחברות ישר לשקע USB-C, עם מיקרופון ושלט על הכבל. הצבע בתמונה להמחשה, והצבע שבמלאי נאמר לכם לפני התשלום.",
+      "features": [
+        "חיבור USB-C",
+        "מיקרופון ושלט עם 3 כפתורים",
+        "דרייבר 9 מ״מ",
+        "תמיכה ב־Hi-Res"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת JBL Tune 510BT",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "JBL",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jbl-t510bt-1.webp"
+        },
+        {
+          "image": "img/imports/n-jbl-t510bt-2.webp"
+        }
+      ],
+      "desc": "אוזניות קשת אלחוטיות קלות לשימוש יומיומי. הצבע בתמונה להמחשה, והצבע שבמלאי נאמר לכם לפני התשלום.",
+      "features": [
+        "עד 40 שעות האזנה",
+        "Bluetooth 5.0",
+        "דרייבר 32 מ״מ",
+        "משקל 160 גרם"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת JBL Tune 520BT",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "JBL",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jbl-t520bt-1.webp"
+        }
+      ],
+      "desc": "אוזניות קשת אלחוטיות עם סוללה לימים ארוכים. הצבע בתמונה להמחשה, והצבע שבמלאי נאמר לכם לפני התשלום.",
+      "features": [
+        "עד 57 שעות האזנה",
+        "Bluetooth 5.3",
+        "דרייבר 33 מ״מ",
+        "משקל 157 גרם"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות קשת JBL Tune 530BT",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "JBL",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-jbl-t530bt-1.webp"
+        },
+        {
+          "image": "img/imports/n-jbl-t530bt-2.webp"
+        }
+      ],
+      "desc": "הדגם החדש בסדרה, עם סוללה ארוכה במיוחד. הצבע בתמונה להמחשה, והצבע שבמלאי נאמר לכם לפני התשלום.",
+      "features": [
+        "עד 76 שעות האזנה",
+        "Bluetooth 6.0",
+        "דרייבר 33 מ״מ",
+        "2 מיקרופונים",
+        "משקל 152 גרם"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
     }
   ]
 }

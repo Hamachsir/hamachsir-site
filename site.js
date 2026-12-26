@@ -245,6 +245,8 @@
       var pr = v.price === '' || v.price == null ? null : Number(v.price);
       return { n: String(v.name).trim(), d: String(v.desc || '').trim(), p: isNaN(pr) ? null : pr };
     });
+    /* דגמים מתאימים לכיסוי / מגן (נערכים בדף הניהול): הלקוח בוחר דגם בדף המוצר */
+    x.models = (Array.isArray(it.models) ? it.models : []).map(function (v) { return String(typeof v === 'string' ? v : v && v.model || '').trim(); }).filter(Boolean);
   }
   (function () {
     var data = loadJSON('prices.json');
@@ -388,6 +390,7 @@
     if (x.o && (x.priced || !PRICE_TBD)) price += '<del>' + nis(x.o, x.priced) + '</del><span class="save">חוסכים ' + nis(x.o - x.p, x.priced) + '</span>';
     var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
       : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת גרסה</a>'
+      : x.models && x.models.length ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת דגם</a>'
       : x.p === 0 ? '<button class="btn wa" type="button" data-wa="sim">לתיאום בוואטסאפ</button>'
       : '<button class="btn" type="button" data-add="' + x.id + '">הוספה לסל</button>';
     var st = x.st.length ? '<span class="st">' + x.st.join(' · ') + '</span>' : '';
@@ -396,7 +399,7 @@
     var pic = photos ? thumbImg(first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]])) + ' alt="' + esc(x.n) + '" loading="lazy" decoding="async">' : ph(x.t, x.n) + '<span class="illus">איור להמחשה</span>';
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
-      '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.d && x.d.features ? keySpecs(x) : st) + dots +
+      '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.models && x.models.length ? '<span class="st">' + (x.models.length > 1 ? x.models.length + ' דגמים לבחירה' : 'ל־' + esc(x.models[0])) + '</span>' : x.d && x.d.features ? keySpecs(x) : st) + dots +
       '<div class="price">' + price + '</div>' + (x.p > 0 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn + '</div></article>';
   }
 
@@ -618,7 +621,7 @@
   /* חיפוש: כל מילה בחיפוש צריכה להופיע איפשהו (שם, מותג בעברית או באנגלית, קטגוריה) */
   var HEB = { Nokia: 'נוקיה', Xiaomi: 'שיאומי שאומי קין', Apple: 'אפל אייפון', Samsung: 'סמסונג גלקסי', QLYX: 'קליקס', Escolls: 'אסקולס', SanDisk: 'סנדיסק', Anker: 'אנקר', JBL: 'גי בי אל' };
   function match(x, q) {
-    var hay = (x.n + ' ' + x.b + ' ' + (HEB[x.b] || '') + ' ' + CATS[x.c].name + ' ' + (x.s || '')).toLowerCase();
+    var hay = (x.n + ' ' + x.b + ' ' + (HEB[x.b] || '') + ' ' + CATS[x.c].name + ' ' + (x.s || '') + ' ' + (x.models || []).join(' ')).toLowerCase();
     return String(q).toLowerCase().split(/\s+/).filter(Boolean).every(function (w) { return hay.indexOf(w) > -1; });
   }
   function byId(id) { for (var i = 0; i < PRODUCTS.length; i++) if (PRODUCTS[i].id === +id) return PRODUCTS[i]; return null; }
@@ -833,7 +836,7 @@
     return HM.PRODUCTS.map(function (x) {
       var cat = HM.CATS[x.c] ? HM.CATS[x.c].name : x.c;
       var price = x.p === 0 ? 'חינם' : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : 'לבירור מחיר';
-      return x.id + ' | ' + x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : '') + ' | ' + cat + (x.s ? ' > ' + x.s : '') + ' | ' + price + ' | ' + (x.out ? 'אזל' : 'במלאי');
+      return x.id + ' | ' + x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : '') + (x.models && x.models.length ? ' (דגמים: ' + x.models.join(', ') + ')' : '') + ' | ' + cat + (x.s ? ' > ' + x.s : '') + ' | ' + price + ' | ' + (x.out ? 'אזל' : 'במלאי');
     }).join('\n');
   }
 
