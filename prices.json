@@ -16,7 +16,7 @@
       "price": 350,
       "old_price": 400,
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "Escolls 5X5",
@@ -81,7 +81,7 @@
       "price": 400,
       "old_price": 450,
       "out_of_stock": false,
-      "hidden": true
+      "hidden": false
     },
     {
       "name": "Nokia 225 4G (2024)",
