@@ -31,7 +31,7 @@
 - אייפון: https://hamachshir.net/category.html?c=iphone
 - שעונים חכמים: https://hamachshir.net/category.html?c=watches
 - אוזניות: https://hamachshir.net/category.html?c=headphones
-- אביזרים (כבלים, טעינה, הגנה, רמקולים, לרכב, נגנים, מצלמות ומשחקי כיס): https://hamachshir.net/category.html?c=accessories
+- אביזרים (כבלים, טעינה, הגנה, רמקולים, לרכב, מחשב ורשת, נגנים, מצלמות, משחקי כיס, מוצרי בית וחשמל): https://hamachshir.net/category.html?c=accessories
 - אחסון (כרטיסי זיכרון, דיסק און קי, מתאמים): https://hamachshir.net/category.html?c=storage
 - דף מוצר: https://hamachshir.net/product.html?id=<מספר המוצר מהקטלוג>
 

@@ -8062,6 +8062,2489 @@
       "warranty": "",
       "out_of_stock": false,
       "hidden": false
+    },
+    {
+      "name": "אוזניות קשת מתקפלות GJBY GJ-33",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "GJBY",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-gj33-1.webp"
+        }
+      ],
+      "desc": "אוזניות קשת חוטיות שמתקפלות לתיק, עם מיקרופון לשיחות.",
+      "features": [
+        "חיבור 3.5 מ״מ",
+        "מיקרופון מובנה",
+        "עיצוב מתקפל"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות אלחוטיות YW08 עם מסך מגע על הקייס",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "כללי",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-yw08-1.webp"
+        },
+        {
+          "image": "img/imports/n-yw08-2.webp"
+        }
+      ],
+      "desc": "אוזניות בלוטוס עם מסך מגע קטן על קייס הטעינה, לשליטה בלי להוציא את הטלפון.",
+      "features": [
+        "מסך מגע על הקייס",
+        "סינון רעשים ANC",
+        "קייס טעינה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות גיימינג אלחוטיות Onikuma B3",
+      "category": "headphones",
+      "sub": "אוזניות קשת",
+      "brand": "Onikuma",
+      "type": "head",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-onikuma-b3-1.webp"
+        }
+      ],
+      "desc": "אוזניות קשת עם תאורה צבעונית, למשחקים ולמוזיקה, עם אפשרות לחיבור בכבל.",
+      "features": [
+        "Bluetooth 5.3",
+        "דרייבר 40 מ״מ",
+        "תאורת RGB",
+        "אפשר לחבר גם בכבל 3.5 מ״מ",
+        "סוללה 800mAh"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניית רולר NOA Classic Plus",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "NOA",
+      "type": "clip",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-noa-classic-plus-1.webp"
+        }
+      ],
+      "desc": "אוזניית בלוטוס עם קליפס לבגד וחוט שנשלף ונאסף לבד.",
+      "features": [
+        "חוט נשלף",
+        "קליפס לבגד",
+        "Bluetooth"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניות אלחוטיות פרו 5 עם קייס טעינה",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "כללי",
+      "type": "buds",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "אוזניות בלוטוס קטנות לשימוש יומיומי, עם קייס שמטעין אותן.",
+      "features": [
+        "קייס טעינה",
+        "Bluetooth"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אוזניית רולר SmarTech ST950 עם רטט",
+      "category": "headphones",
+      "sub": "אלחוטיות",
+      "brand": "SmarTech",
+      "type": "clip",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-st950-1.webp"
+        }
+      ],
+      "desc": "אוזניית בלוטוס עם חוט נשלף וקליפס, שגם רוטטת כשמצלצלים.",
+      "features": [
+        "רטט מובנה",
+        "חוט נשלף וקליפס",
+        "התחברות ליותר ממכשיר אחד",
+        "מיקרופון"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען כפול 65W GaN SmarTech STTC65W",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-sttc65w-1.webp"
+        }
+      ],
+      "desc": "מטען קיר חזק שמתאים לטלפון וגם למחשב נייד שנטען ב-USB-C.",
+      "features": [
+        "הספק עד 65W",
+        "יציאת USB-C ויציאת USB",
+        "טכנולוגיית GaN"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר 20W עם כבל USB-C ל-USB-C SmarTech",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SmarTech",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-sttc20w-cc-1.webp"
+        }
+      ],
+      "desc": "מטען קיר מהיר עם כבל, לטלפונים עם שקע USB-C.",
+      "features": [
+        "הספק עד 20W",
+        "יציאת USB-C ויציאת USB",
+        "מגיע עם כבל USB-C ל-USB-C"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר כפול 12W עם כבל USB-C של FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-fit-dual-c-1.webp"
+        }
+      ],
+      "desc": "מטען קיר עם שתי יציאות, כדי להטעין שני מכשירים יחד.",
+      "features": [
+        "הספק 12W",
+        "2 יציאות USB",
+        "מגיע עם כבל USB-C"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען קיר כפול 12W עם כבל לאייפון של FiT",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "FiT",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-fit-dual-l-1.webp"
+        }
+      ],
+      "desc": "מטען קיר עם שתי יציאות, כדי להטעין שני מכשירים יחד.",
+      "features": [
+        "הספק 12W",
+        "2 יציאות USB",
+        "מגיע עם כבל לייטנינג"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען סמסונג מקורי 45W שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-samsung45-black-1.webp"
+        },
+        {
+          "image": "img/imports/n-samsung45-black-2.webp"
+        }
+      ],
+      "desc": "ראש מטען מהיר של סמסונג. הכבל נמכר בנפרד.",
+      "features": [
+        "הספק עד 45W",
+        "יציאת USB-C",
+        "ראש בלבד, בלי כבל"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען סמסונג מקורי 25W עם כבל 1.8 מטר לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Samsung",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-samsung25-180-white-1.webp"
+        },
+        {
+          "image": "img/imports/n-samsung25-180-white-2.webp"
+        }
+      ],
+      "desc": "מטען מהיר של סמסונג עם כבל ארוך.",
+      "features": [
+        "הספק עד 25W",
+        "מגיע עם כבל USB-C ל-USB-C",
+        "אורך הכבל 1.8 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראש מטען 20W SpeedCharge P828 לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SpeedCharge",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "ראש מטען מהיר לקיר. הכבל נמכר בנפרד.",
+      "features": [
+        "הספק 20W",
+        "ראש בלבד, בלי כבל"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 20W עם כבל לאייפון SpeedCharge P828 לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SpeedCharge",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען קיר מהיר עם כבל לאייפון עם שקע לייטנינג.",
+      "features": [
+        "הספק 20W",
+        "מגיע עם כבל USB-C ללייטנינג"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען 25W עם כבל USB-C SpeedCharge P826 לבן",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "SpeedCharge",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען קיר מהיר עם כבל, לטלפונים עם שקע USB-C.",
+      "features": [
+        "הספק 25W",
+        "מגיע עם כבל USB-C"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אלחוטי שולחני 15W עם מעמד",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "כללי",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-wireless15-1.webp"
+        }
+      ],
+      "desc": "מניחים את הטלפון על המעמד והוא נטען, והמסך נשאר מול העיניים.",
+      "features": [
+        "הספק עד 15W",
+        "תקן Qi",
+        "משמש גם כמעמד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 10,000mAh Miracase שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Miracase",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-miracase-pb10-1.webp"
+        }
+      ],
+      "desc": "סוללה ניידת דקה לטעינת הטלפון בדרך.",
+      "features": [
+        "קיבולת 10,000mAh",
+        "יציאת USB-C",
+        "נורות שמראות כמה סוללה נשארה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללה ניידת 20,000mAh 22.5W Miracase שחור",
+      "category": "accessories",
+      "sub": "טעינה",
+      "brand": "Miracase",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-miracase-pb20-1.webp"
+        }
+      ],
+      "desc": "סוללה ניידת גדולה לכמה טעינות, עם צג שמראה כמה נשאר.",
+      "features": [
+        "קיבולת 20,000mAh",
+        "הספק עד 22.5W",
+        "צג דיגיטלי"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב סמסונג מקורי כפול 45W",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Samsung",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-samsung-car45-1.webp"
+        }
+      ],
+      "desc": "מטען רכב מהיר של סמסונג לשני מכשירים יחד.",
+      "features": [
+        "יציאת USB-C עד 45W",
+        "יציאת USB נוספת",
+        "ראש בלבד, בלי כבל"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען לרכב כפול 2A SmarTech",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מטען רכב פשוט לשני מכשירים.",
+      "features": [
+        "2 יציאות",
+        "זרם 2A"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד לרכב עם טעינה אלחוטית מגנטית Yesido C190",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Yesido",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-yesido-c190-1.webp"
+        },
+        {
+          "image": "img/imports/n-yesido-c190-2.webp"
+        }
+      ],
+      "desc": "מעמד לפתח המזגן שמחזיק את האייפון במגנט ומטעין אותו תוך כדי נסיעה.",
+      "features": [
+        "מתחבר לפתח המזגן",
+        "טעינה אלחוטית עד 15W",
+        "תואם MagSafe",
+        "סיבוב 360°"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד טלפון מגנטי מתקפל G62",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "כללי",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד מגנטי שמתכוונן לכל זווית ומתקפל כשלא צריך אותו.",
+      "features": [
+        "אחיזה מגנטית",
+        "סיבוב 360°",
+        "מנגנון קיפול"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי לפתח המזגן SmarTech C640",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד לרכב עם שישה מגנטים ואחיזה כפולה בפתח המזגן.",
+      "features": [
+        "6 מגנטים",
+        "אחיזה כפולה בפתח המזגן"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי לדשבורד 360 מעלות",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "כללי",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מעמד קטן שנדבק לדשבורד ומחזיק את הטלפון במגנט.",
+      "features": [
+        "מיועד לדשבורד",
+        "סיבוב 360°"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מחזיק טלפון מגנטי ממתכת לבית ולרכב",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "כללי",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-metal-magnet-1.webp"
+        }
+      ],
+      "desc": "מחזיק מתכת עם מגנט, שמתאים לרכב, לשולחן או לכל משטח חלק.",
+      "features": [
+        "גוף מתכת",
+        "אחיזה מגנטית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מעמד מגנטי עגול לטלפון",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "כללי",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-alluse-mount-1.webp"
+        }
+      ],
+      "desc": "מעמד מגנטי קטן ועגול שאפשר להדביק כמעט בכל מקום.",
+      "features": [
+        "אחיזה מגנטית",
+        "קטן ודק"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "זרוע מגנטית מתכווננת לטלפון SmarTech G1",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "SmarTech",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "זרוע ארוכה עם מגנט שמביאה את הטלפון בדיוק לגובה הנוח.",
+      "features": [
+        "זרוע ארוכה ומתכווננת",
+        "אחיזה מגנטית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "לוחית מתכת להצמדת הטלפון למעמד מגנטי",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "כללי",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "לוחית דקה שמדביקים על הטלפון או על הכיסוי, כדי שייצמד לכל מעמד מגנטי.",
+      "features": [
+        "נדבקת לטלפון או לכיסוי",
+        "מתאימה למעמדים מגנטיים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "תושבת טלפון לאופניים ולקטנוע",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "כללי",
+      "type": "car",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-bike-mount-1.webp"
+        },
+        {
+          "image": "img/imports/n-bike-mount-2.webp"
+        }
+      ],
+      "desc": "תושבת לכידון שסוגרת את הטלפון בברגים, כדי שלא ייפול בנסיעה.",
+      "features": [
+        "מתחברת לכידון",
+        "סגירה בברגים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם בלוטוס ל-AUX לרכב Onten BT106",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Onten",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-onten-bt106-1.webp"
+        }
+      ],
+      "desc": "הופך רדיו עם כניסת AUX לבלוטוס, למוזיקה ולשיחות.",
+      "features": [
+        "Bluetooth 5.4",
+        "חיבור AUX 3.5 מ״מ",
+        "מיקרופון לשיחות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "בוסטר התנעה לרכב Eco JS800",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Eco",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-eco-js800-1.webp"
+        },
+        {
+          "image": "img/imports/n-eco-js800-2.webp"
+        }
+      ],
+      "desc": "מתניע רכב או אופנוע כשהמצבר נגמר, ומשמש גם כסוללה לטלפון.",
+      "features": [
+        "סוללה 8,000mAh",
+        "לרכבי בנזין ודיזל ולאופנועים",
+        "יציאת USB לטעינת טלפון"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "משאבת אוויר ניידת Eco AP-450",
+      "category": "accessories",
+      "sub": "לרכב",
+      "brand": "Eco",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-eco-ap450-1.webp"
+        },
+        {
+          "image": "img/imports/n-eco-ap450-2.webp"
+        }
+      ],
+      "desc": "משאבה נטענת לגלגלי רכב, אופנוע ואופניים, לכדורים ולמתנפחים.",
+      "features": [
+        "צג דיגיטלי",
+        "עצירה אוטומטית בלחץ שנבחר",
+        "סוללה 4,500mAh",
+        "טעינה ב-USB-C"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C של SmarTech דגם V152 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל טעינה וסנכרון לטלפונים עם שקע USB-C.",
+      "features": [
+        "חיבור USB ל-USB-C",
+        "אורך 1 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB לאייפון SmarTech V151 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל טעינה וסנכרון לאייפון עם שקע לייטנינג.",
+      "features": [
+        "חיבור USB ללייטנינג",
+        "אורך 1 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מיקרו USB של SmarTech דגם V150 – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל טעינה למכשירים עם שקע מיקרו USB.",
+      "features": [
+        "חיבור USB למיקרו USB",
+        "אורך 1 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מיקרו USB של SmarTech דגם V150 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל טעינה למכשירים עם שקע מיקרו USB.",
+      "features": [
+        "חיבור USB למיקרו USB",
+        "אורך 2 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C ל-USB-C SmarTech ST500 – 2 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "SmarTech",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל ארוך לטעינה מהירה בין שני שקעי USB-C.",
+      "features": [
+        "חיבור USB-C ל-USB-C",
+        "תומך PD",
+        "אורך 2 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל Apple מקורי USB-C ל-USB-C 60W – 1 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Apple",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-apple-cc-1.webp"
+        }
+      ],
+      "desc": "כבל טעינה של אפל לאייפון ולאייפד עם שקע USB-C.",
+      "features": [
+        "חיבור USB-C ל-USB-C",
+        "הספק עד 60W",
+        "אורך 1 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל סמסונג מקורי USB ל-USB-C שחור",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "Samsung",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל טעינה וסנכרון של סמסונג.",
+      "features": [
+        "חיבור USB ל-USB-C"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל USB-C ל-USB-C 65W עם תאורת לד שחור",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-cc65-led-1.webp"
+        }
+      ],
+      "desc": "כבל לטעינה מהירה עם לד במחבר.",
+      "features": [
+        "חיבור USB-C ל-USB-C",
+        "הספק עד 65W",
+        "לד במחבר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם USB-C לכניסת AUX",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-usbc-aux-1.webp"
+        }
+      ],
+      "desc": "מחבר אוזניות או כבל AUX רגיל לטלפון עם שקע USB-C.",
+      "features": [
+        "חיבור USB-C לשקע 3.5 מ״מ"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל HDMI שטוח – 1.5 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל HDMI שטוח שקל להעביר מאחורי רהיטים.",
+      "features": [
+        "כבל שטוח",
+        "אורך 1.5 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל HDMI שטוח – 5 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כבל HDMI שטוח שקל להעביר מאחורי רהיטים.",
+      "features": [
+        "כבל שטוח",
+        "אורך 5 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל HDMI 2.1 תומך 8K – 5 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hdmi21-1.webp"
+        }
+      ],
+      "desc": "כבל HDMI ארוך למסכים ולטלוויזיות חדשות.",
+      "features": [
+        "תקן HDMI 2.1",
+        "תומך עד 8K",
+        "אורך 5 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל DisplayPort ל-HDMI",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-dp-hdmi-1.webp"
+        }
+      ],
+      "desc": "מחבר מחשב עם יציאת DisplayPort למסך HDMI.",
+      "features": [
+        "חיבור DisplayPort ל-HDMI"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל HDMI ל-DVI",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hdmi-dvi-1.webp"
+        }
+      ],
+      "desc": "מחבר בין מחשב למסך, כשצד אחד HDMI והשני DVI.",
+      "features": [
+        "חיבור HDMI ל-DVI"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מפצל HDMI ל-2",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hdmi-split-1.webp"
+        }
+      ],
+      "desc": "מפצל קצר לשני חיבורי HDMI.",
+      "features": [
+        "מפצל 1 ל-2",
+        "אורך 20 ס״מ"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל רשת CAT6 – 3 מטר",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-cat6-1.webp"
+        }
+      ],
+      "desc": "כבל רשת למחשב, לראוטר או לטלוויזיה.",
+      "features": [
+        "תקן CAT6",
+        "אורך 3 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפצל רשת RJ45 ל-2",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-rj45-split-1.webp"
+        }
+      ],
+      "desc": "מפצל חיבור רשת אחד לשניים.",
+      "features": [
+        "חיבורי RJ45",
+        "מפצל 1 ל-2"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל חשמל שמינייה",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-power-fig8-1.webp"
+        }
+      ],
+      "desc": "כבל חשמל למכשירים עם שקע בצורת 8.",
+      "features": [
+        "מחבר C7 (שמינייה)"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל חשמל למחשב ולמסך (קומקום)",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-power-kettle-1.webp"
+        }
+      ],
+      "desc": "כבל חשמל למחשב נייח, למסך ולמדפסת.",
+      "features": [
+        "מחבר C13 (קומקום)"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל חשמל 3 פינים (מיקי מאוס)",
+      "category": "accessories",
+      "sub": "כבלים",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-power-mickey-1.webp"
+        }
+      ],
+      "desc": "כבל חשמל למטענים של מחשבים ניידים.",
+      "features": [
+        "מחבר C5 (מיקי מאוס)"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "עכבר אלחוטי ComQuest 1701",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "ComQuest",
+      "type": "mouse",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-comquest-1701-1.webp"
+        }
+      ],
+      "desc": "עכבר אלחוטי נוח למחשב הביתי או הנייד.",
+      "features": [
+        "חיבור אלחוטי 2.4GHz",
+        "טווח עד 10 מטר",
+        "1200dpi"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "עכבר אלחוטי HP S1500",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "HP",
+      "type": "mouse",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hp-s1500-1.webp"
+        }
+      ],
+      "desc": "עכבר אלחוטי של HP לעבודה וללימודים.",
+      "features": [
+        "חיבור אלחוטי 2.4GHz"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "משטח עכבר ComQuest M-03",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "ComQuest",
+      "type": "mouse",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-comquest-m03-1.webp"
+        }
+      ],
+      "desc": "משטח קטן שנותן לעכבר תנועה חלקה.",
+      "features": [
+        "גודל 20×18 ס״מ",
+        "עובי 3 מ״מ",
+        "תחתית גומי"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "משטח שולחני גדול לעכבר ולמקלדת",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "Gold Touch",
+      "type": "mouse",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-gt-xl-pad-1.webp"
+        }
+      ],
+      "desc": "משטח שמכסה את אזור העבודה, גם למקלדת וגם לעכבר.",
+      "features": [
+        "גודל 90×43 ס״מ",
+        "דמוי עור",
+        "צבע שחור"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סט מקלדת ועכבר אלחוטיים HP CS500",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "HP",
+      "type": "keyboard",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hp-cs500-1.webp"
+        },
+        {
+          "image": "img/imports/n-hp-cs500-2.webp"
+        }
+      ],
+      "desc": "מקלדת בעברית ובאנגלית עם עכבר, בחיבור אלחוטי אחד.",
+      "features": [
+        "עברית ואנגלית",
+        "חיבור אלחוטי 2.4GHz",
+        "מקלדת ועכבר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סט מקלדת ועכבר אלחוטיים ASUS CW100",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "ASUS",
+      "type": "keyboard",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-asus-cw100-1.webp"
+        },
+        {
+          "image": "img/imports/n-asus-cw100-2.webp"
+        }
+      ],
+      "desc": "סט אלחוטי בגודל מלא של ASUS.",
+      "features": [
+        "עברית, אנגלית וערבית",
+        "חיבור אלחוטי 2.4GHz, עד 10 מטר",
+        "עכבר עד 1600dpi"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "חבילת גיימינג 5 ב-1 Onikuma TZ5008",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "Onikuma",
+      "type": "keyboard",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כל מה שצריך לעמדת משחק בקופסה אחת.",
+      "features": [
+        "מקלדת מוארת",
+        "עכבר",
+        "אוזניות",
+        "מעמד לאוזניות",
+        "משטח עכבר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מדבקות אותיות למקלדת עברית-אנגלית",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "כללי",
+      "type": "keyboard",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-kb-stickers-1.webp"
+        }
+      ],
+      "desc": "מדבקות שמחדשות מקלדת שנמחקה או מוסיפות עברית.",
+      "features": [
+        "עברית ואנגלית",
+        "מדבקות שקופות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "תיק למחשב נייד 14 אינץ׳ Gold Touch",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "Gold Touch",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-laptop-bag14-1.webp"
+        }
+      ],
+      "desc": "תיק צד למחשב נייד ולמטען.",
+      "features": [
+        "למחשבים עד 14 אינץ׳",
+        "ידית נשיאה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מטען אוניברסלי למחשב נייד 90W EZCOOL",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "EZCOOL",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-ezcool90-1.webp"
+        }
+      ],
+      "desc": "מטען חלופי עם כמה ראשים להחלפה. נבדוק לכם התאמה לדגם לפני הקנייה.",
+      "features": [
+        "הספק עד 90W",
+        "10 ראשים להחלפה",
+        "יציאת USB"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם בלוטוס USB למחשב",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "Gold Touch",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-usb-bt4-1.webp"
+        },
+        {
+          "image": "img/imports/n-usb-bt4-2.webp"
+        }
+      ],
+      "desc": "מוסיף בלוטוס למחשב שאין לו.",
+      "features": [
+        "Bluetooth 4.0",
+        "חיבור USB"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם Wi-Fi למחשב TP-Link TL-WN821N",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "TP-Link",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-tl-wn821n-1.webp"
+        },
+        {
+          "image": "img/imports/n-tl-wn821n-2.webp"
+        }
+      ],
+      "desc": "מוסיף אינטרנט אלחוטי למחשב דרך USB.",
+      "features": [
+        "מהירות עד 300Mbps",
+        "רשת 2.4GHz",
+        "חיבור USB"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם USB 3.0 לכבל רשת",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "כללי",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מוסיף שקע רשת למחשב נייד שאין לו.",
+      "features": [
+        "מהירות עד 1 ג׳יגה",
+        "חיבור USB 3.0"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מצלמת רשת 4K עם פוקוס אוטומטי B08",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "כללי",
+      "type": "camera",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מצלמה למחשב לשיחות וידאו וללמידה מרחוק.",
+      "features": [
+        "איכות 4K",
+        "פוקוס אוטומטי"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "ראוטר סלולרי LB-LINK AX300",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "LB-LINK",
+      "type": "router",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "ראוטר שעובד עם כרטיס סים, לבית או למשרד בלי קו אינטרנט.",
+      "features": [
+        "עובד עם כרטיס סים",
+        "Wi-Fi 6"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נתב נייד 4G עם סוללה OLAX MT30",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "OLAX",
+      "type": "router",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-olax-mt30-1.webp"
+        }
+      ],
+      "desc": "נתב קטן עם סים שנותן אינטרנט אלחוטי לכמה מכשירים בדרך.",
+      "features": [
+        "דור 4",
+        "סוללה 4,000mAh",
+        "יציאת רשת",
+        "טעינה ב-USB-C"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נתב נייד 4G בחיבור USB OLAX U80 Ultra",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "OLAX",
+      "type": "usb",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-olax-u80-1.webp"
+        },
+        {
+          "image": "img/imports/n-olax-u80-2.webp"
+        }
+      ],
+      "desc": "נטסטיק עם סים שמתחבר ל-USB ומשתף אינטרנט ב-Wi-Fi.",
+      "features": [
+        "דור 4",
+        "חיבור USB",
+        "משתף Wi-Fi לכמה מכשירים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתרגם שפות נייד T10",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "כללי",
+      "type": "phone",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-translator-t10-1.webp"
+        },
+        {
+          "image": "img/imports/n-translator-t10-2.webp"
+        }
+      ],
+      "desc": "מתרגם דיבור, טקסט ותמונה במכשיר אחד, לנסיעות ולעבודה.",
+      "features": [
+        "תרגום קולי",
+        "תרגום טקסט",
+        "תרגום בצילום",
+        "מסך מגע 2.4 אינץ׳"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מדפסת מדבקות קטנה בבלוטוס",
+      "category": "accessories",
+      "sub": "מחשב ורשת",
+      "brand": "כללי",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-label-printer-1.webp"
+        }
+      ],
+      "desc": "מדפיסה מדבקות מהטלפון, לסימון מוצרים, קופסאות ומחברות.",
+      "features": [
+        "חיבור בלוטוס",
+        "הדפסה בלי דיו",
+        "עובדת מאפליקציה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מארגן כבלים מגנטי Joyroom – 3 יחידות",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "Joyroom",
+      "type": "acc",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-joyroom-clips-1.webp"
+        }
+      ],
+      "desc": "תופסנים קטנים שמחזיקים את הכבלים במקום על השולחן.",
+      "features": [
+        "3 יחידות",
+        "סגירה מגנטית",
+        "הדבקה למשטח"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתקן טלפון עמיד במים לאמבטיה",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "כללי",
+      "type": "holder",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "קופסה לקיר שמגינה על הטלפון ממים ומאפשרת לראות את המסך.",
+      "features": [
+        "עמיד במים",
+        "פתיחה בלחיצה",
+        "סיבוב 360°"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מדבקת Sticky לאחיזת הטלפון",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "כללי",
+      "type": "holder",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כרית ואקום שנדבקת לטלפון ומצמידה אותו למשטחים חלקים.",
+      "features": [
+        "כריות ואקום",
+        "הדבקה חזקה לטלפון"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "טבעת אחיזה לטלפון",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "כללי",
+      "type": "holder",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-phone-ring-1.webp"
+        }
+      ],
+      "desc": "טבעת שנדבקת לגב הטלפון לאחיזה בטוחה, וגם מעמידה אותו.",
+      "features": [
+        "נדבקת לגב הטלפון",
+        "משמשת גם כמעמד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "שרוך צוואר לטלפון iWire של FiT",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "FiT",
+      "type": "strap",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "שרוך שמחזיק את הטלפון קרוב ומונע נפילות.",
+      "features": [
+        "שרוך לצוואר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "חצובת סלפי A14 עם שלט",
+      "category": "accessories",
+      "sub": "מעמדים וצילום",
+      "brand": "כללי",
+      "type": "tripod",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "חצובה גבוהה לטלפון, לצילום עצמי ולקבוצות.",
+      "features": [
+        "גובה עד 1.8 מטר",
+        "שלט בלוטוס"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כיסוי קשיח עם רצועה ל-Galaxy Tab S10+",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-tab-s10plus-case-1.webp"
+        },
+        {
+          "image": "img/imports/n-tab-s10plus-case-2.webp"
+        }
+      ],
+      "desc": "כיסוי חזק לטאבלט, עם רצועת יד ורצועת נשיאה.",
+      "features": [
+        "הגנה משולשת",
+        "רצועת נשיאה",
+        "לדגמי X820 ו-X826"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כיסוי שקוף מגנטי SmarTech Pure לאייפון",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "SmarTech",
+      "type": "case",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-pure-magnetic-1.webp"
+        }
+      ],
+      "desc": "כיסוי שקוף עם מגנט מובנה.",
+      "features": [
+        "כיסוי שקוף",
+        "מגנט מובנה בגב"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "models": [
+        "iPhone 13",
+        "iPhone 14"
+      ]
+    },
+    {
+      "name": "ערכת מתאמי סים לנאנו ולמיקרו",
+      "category": "accessories",
+      "sub": "הגנה",
+      "brand": "כללי",
+      "type": "sim",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "מתאמים שמאפשרים להכניס סים קטן למכשיר עם חריץ גדול.",
+      "features": [
+        "לנאנו סים ולמיקרו סים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול בלוטוס קטן Edifier M0",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "Edifier",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-edifier-m0-1.webp"
+        }
+      ],
+      "desc": "רמקול קטן בגודל כף יד לבית ולטיולים. הצבע בתמונה להמחשה.",
+      "features": [
+        "Bluetooth 5.3",
+        "טעינה ב-USB-C",
+        "משקל 70 גרם"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רמקול PARTY BASS שחור",
+      "category": "accessories",
+      "sub": "רמקולים",
+      "brand": "כללי",
+      "type": "speaker",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "רמקול למסיבות ולאירועים. לפרטים נוספים שאלו אותנו.",
+      "features": [
+        "צבע שחור"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "שעון חכם Ultra Y10 49mm",
+      "category": "watches",
+      "sub": "שעונים חכמים",
+      "brand": "כללי",
+      "type": "watch",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-ultra-y10-1.webp"
+        },
+        {
+          "image": "img/imports/n-ultra-y10-2.webp"
+        }
+      ],
+      "desc": "שעון חכם גדול עם תפריט בעברית ורצועות להחלפה.",
+      "features": [
+        "גודל 49 מ״מ",
+        "תפריט בעברית",
+        "4 רצועות",
+        "טעינה אלחוטית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מצלמת ילדים SJCAM FunCam",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "SJCAM",
+      "type": "kidcam",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-sjcam-funcam-1.webp"
+        }
+      ],
+      "desc": "מצלמה קטנה וצבעונית לילדים, עם תפריט בעברית.",
+      "features": [
+        "תפריט בעברית",
+        "מסך 2 אינץ׳"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מצלמת אבטחה Xiaomi C201",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "Xiaomi",
+      "type": "camera",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-xiaomi-c201-1.webp"
+        }
+      ],
+      "desc": "מצלמה ביתית שמסתובבת ורואים אותה מהטלפון.",
+      "features": [
+        "סיבוב 360°",
+        "ראיית לילה",
+        "תמיכה בכרטיס זיכרון",
+        "Wi-Fi 2.4GHz"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מצלמת אבטחה סולארית עם סים 4G",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "כללי",
+      "type": "camera",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-solar-4g-cam-1.webp"
+        }
+      ],
+      "desc": "מצלמה לחצר או לשטח, בלי חשמל ובלי אינטרנט קווי.",
+      "features": [
+        "לוח סולארי",
+        "חיבור 4G עם כרטיס סים",
+        "סיבוב 360°",
+        "3 עדשות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נגן MP3 כשר Samvix Dynamite 8GB",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "Samvix",
+      "type": "player",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-samvix-dynamite-1.webp"
+        },
+        {
+          "image": "img/imports/n-samvix-dynamite-2.webp"
+        }
+      ],
+      "desc": "נגן מוזיקה בגרסה כשרה, עם רמקול והקלטה.",
+      "features": [
+        "גרסה כשרה",
+        "נפח 8GB",
+        "Bluetooth",
+        "מסך צבעוני 1.8 אינץ׳",
+        "רשמקול"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נגן MP3 עם בלוטוס Samvix Glasba 8GB",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "Samvix",
+      "type": "player",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-samvix-glasba-1.webp"
+        },
+        {
+          "image": "img/imports/n-samvix-glasba-2.webp"
+        }
+      ],
+      "desc": "נגן מוזיקה קטן עם קליפס, לספורט ולנסיעות.",
+      "features": [
+        "נפח 8GB",
+        "Bluetooth",
+        "חריץ לכרטיס זיכרון",
+        "קליפס לבגד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "נגן MP3 בעברית 8GB עם רדיו",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "כללי",
+      "type": "player",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "נגן מוזיקה פשוט עם תפריט בעברית.",
+      "features": [
+        "תפריט בעברית",
+        "נפח 8GB",
+        "רדיו"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "קונסולת 99 משחקים Samvix Mega Brick",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "Samvix",
+      "type": "player",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-samvix-megabrick-1.webp"
+        }
+      ],
+      "desc": "משחק כיס קלאסי של לבנים, בלי אינטרנט ובלי מסך צבעוני.",
+      "features": [
+        "99 משחקים מובנים"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רדיו טרנזיסטור נייד BAIJIALI R21",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "BAIJIALI",
+      "type": "radio",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-baijiali-r21-1.webp"
+        }
+      ],
+      "desc": "רדיו קטן על סוללות, לבית ולשעת חירום.",
+      "features": [
+        "FM ו-AM",
+        "2 סוללות AA",
+        "שקע אוזניות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "רדיו טרנזיסטור נייד BAIJIALI KK27",
+      "category": "accessories",
+      "sub": "נגנים, מצלמות ומשחקים",
+      "brand": "BAIJIALI",
+      "type": "radio",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "רדיו נייד על סוללות.",
+      "features": [
+        "FM ו-AM",
+        "סוללות AA"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "תגית איתור בצורת כרטיס MiLi MiCard Pro לאנדרואיד",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "MiLi",
+      "type": "tag",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כרטיס דק לארנק שעוזר למצוא אותו מהטלפון. לא מתאים לאייפון.",
+      "features": [
+        "לאנדרואיד בלבד",
+        "בגודל כרטיס אשראי",
+        "טעינה אלחוטית"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "שלט לטלוויזיות סמסונג Sigma",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Sigma",
+      "type": "remote",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-sigma-samsung-remote-1.webp"
+        }
+      ],
+      "desc": "שלט חלופי לטלוויזיות סמסונג, גם עם נטפליקס.",
+      "features": [
+        "לטלוויזיות סמסונג",
+        "מתאים גם לנטפליקס"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפצל חשמל קובייה Semicom",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Semicom",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-semicom-cube-1.webp"
+        },
+        {
+          "image": "img/imports/n-semicom-cube-2.webp"
+        }
+      ],
+      "desc": "מפצל קטן שהופך שקע אחד לכמה.",
+      "features": [
+        "4 שקעים",
+        "2 יציאות USB"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפצל 6 שקעים עם מפסק Luggar – 1 מטר",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Luggar",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-luggar6-1.webp"
+        }
+      ],
+      "desc": "רב שקע לבית ולמשרד.",
+      "features": [
+        "6 שקעים",
+        "מפסק",
+        "כבל 1 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כבל מאריך חשמל Luggar – 1 מטר",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Luggar",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-luggar-ext-1.webp"
+        }
+      ],
+      "desc": "כבל מאריך עם שקע אחד.",
+      "features": [
+        "אורך 1 מטר"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מתאם מתקע אמריקאי לשקע ישראלי",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "כללי",
+      "type": "charger",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-us-adapter-1.webp"
+        }
+      ],
+      "desc": "מתאם למכשירים שנקנו בארצות הברית. מתאים את התקע בלבד, לא את המתח.",
+      "features": [
+        "תקע אמריקאי לשקע ישראלי"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללות Toshiba AA – מארז 4",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Toshiba",
+      "type": "battery",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "רביעיית סוללות לשלטים, לצעצועים ולרדיו.",
+      "features": [
+        "גודל AA",
+        "4 יחידות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללות Toshiba AAA – מארז 4",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Toshiba",
+      "type": "battery",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-toshiba-aaa-1.webp"
+        }
+      ],
+      "desc": "רביעיית סוללות דקות לשלטים ולעכברים.",
+      "features": [
+        "גודל AAA",
+        "4 יחידות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללות כפתור Sigma CR2025 – 5 יחידות",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Sigma",
+      "type": "battery",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-sigma-cr2025-1.webp"
+        }
+      ],
+      "desc": "סוללות שטוחות לשלטים ולמכשירים קטנים.",
+      "features": [
+        "סוג CR2025",
+        "מתח 3V",
+        "5 יחידות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "סוללות כפתור Sigma CR2032 – 5 יחידות",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Sigma",
+      "type": "battery",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "סוללות שטוחות לשלטים של רכב, למשקלים ולמכשירים קטנים.",
+      "features": [
+        "סוג CR2032",
+        "מתח 3V",
+        "5 יחידות"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "פס תאורת לד – 2 מטר",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "כללי",
+      "type": "cable",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-led-strip-1.webp"
+        }
+      ],
+      "desc": "פס אור צבעוני לחדר או מאחורי הטלוויזיה.",
+      "features": [
+        "אורך 2 מטר",
+        "שלט"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפיץ ריח עם אפקט להבה",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "כללי",
+      "type": "ball",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-aroma-flame-1.webp"
+        }
+      ],
+      "desc": "מפיץ ריח חשמלי עם אור שנראה כמו אש.",
+      "features": [
+        "3 ב-1",
+        "אפקט להבה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מכונת תספורת נטענת Hyundai HAHC-3082",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "Hyundai",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-hyundai-hahc3082-1.webp"
+        }
+      ],
+      "desc": "מכונת תספורת לבית, עם מסרקים לאורכים שונים.",
+      "features": [
+        "להבי קרמיקה",
+        "נטענת",
+        "מסרקים להחלפה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "אקדח עיסוי נטען עם 4 ראשים",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "כללי",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-massage-gun-1.webp"
+        },
+        {
+          "image": "img/imports/n-massage-gun-2.webp"
+        }
+      ],
+      "desc": "מכשיר עיסוי לשרירים אחרי אימון או יום עבודה.",
+      "features": [
+        "נטען",
+        "4 ראשים להחלפה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "כדור כוח לחיזוק היד Gyro Ball",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "כללי",
+      "type": "ball",
+      "price": null,
+      "old_price": null,
+      "images": [],
+      "desc": "כדור מסתובב לחיזוק כף היד והזרוע.",
+      "features": [
+        "תאורה אוטומטית בזמן סיבוב"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מסיר כדורי בד מבגדים",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "כללי",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-lint-remover-1.webp"
+        }
+      ],
+      "desc": "מחדש בגדים, ספות ושמיכות ומסיר כדורי צמר.",
+      "features": [
+        "פעולה שקטה"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
+    },
+    {
+      "name": "מפוח אוויר נטען X8",
+      "category": "accessories",
+      "sub": "בית, חשמל ופנאי",
+      "brand": "כללי",
+      "type": "power",
+      "price": null,
+      "old_price": null,
+      "images": [
+        {
+          "image": "img/imports/n-x8-fan-1.webp"
+        }
+      ],
+      "desc": "מפוח קטן וחזק לניקוי אבק מהמחשב, מהרכב ומהבית.",
+      "features": [
+        "נטען",
+        "קטן ונייד"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false
     }
   ]
 }

@@ -16,7 +16,7 @@
     computers:   { name: 'מחשבים וטאבלטים', icon: 'i-laptop', desc: 'לפטופים, טאבלטים וציוד היקפי לעבודה, ללימודים ולבית.', subs: ['לפטופים', 'טאבלטים', 'ציוד היקפי'] },
     phones:      { name: 'סמארטפונים ומכשירים', short: 'סמארטפונים', icon: 'i-phone', img: 'img/cat-phones.webp', desc: 'סמארטפונים של סמסונג, עם אפשרות להתקין סינון בחנות.', subs: ['סמארטפונים', 'מכשירים למבוגרים'] },
     watches:     { name: 'שעונים חכמים', icon: 'i-watch', img: 'img/cat-watches.webp', desc: 'שעונים חכמים וצמידי כושר שמתחברים לטלפון.', subs: ['שעונים חכמים', 'צמידי כושר'] },
-    accessories: { name: 'אביזרים', icon: 'i-plug', img: 'img/cat-accessories.webp', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב', 'מעמדים וצילום', 'נגנים, מצלמות ומשחקים'] },
+    accessories: { name: 'אביזרים', icon: 'i-plug', img: 'img/cat-accessories.webp', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב', 'מעמדים וצילום', 'נגנים, מצלמות ומשחקים', 'מחשב ורשת', 'בית, חשמל ופנאי'] },
     storage:     { name: 'אחסון נתונים', icon: 'i-usb', img: 'img/cat-storage.webp', desc: 'כרטיסי זיכרון, דיסק און קי, קוראי כרטיסים ומתאמים לכל מכשיר.', subs: ['כרטיסי זיכרון', 'דיסק און קי', 'קוראי כרטיסים ומתאמים'] },
     refurbished: { name: 'משומשים ומחודשים', icon: 'i-recycle', desc: 'מכשירים שנבדקו בחנות, עם אחריות. איכות במחיר נמוך יותר.', subs: ['אייפון מחודש', 'סמסונג מחודש'] },
     sim:         { name: 'סים וקווים', icon: 'i-sim', desc: 'כרטיסי סים לכל המכשירים, וניוד קווים בקלות ובלי כאב ראש.', subs: ['כרטיסי סים', 'ניוד קווים'] },
@@ -352,6 +352,16 @@
       case 'camera': s += '<rect x="118" y="82" width="58" height="26" rx="8" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="58" y="100" width="184" height="126" rx="20" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><path d="M60 136h180" stroke="' + L + '" stroke-width="2" opacity=".6"/><circle cx="150" cy="166" r="46" fill="#05070d" stroke="#9aa6bd" stroke-width="5"/><circle cx="150" cy="166" r="30" fill="' + g + '"/><circle cx="139" cy="155" r="7" fill="#fff" opacity=".6"/><rect x="204" y="112" width="24" height="14" rx="4" fill="#dfe8f7"/><circle cx="80" cy="118" r="6" fill="#1f8bff"/>'; break;
       case 'kidcam': s += '<path d="M92 104q-34 18-22 66M208 104q34 18 22 66" fill="none" stroke="#9aa6bd" stroke-width="6" stroke-linecap="round"/><rect x="78" y="92" width="144" height="130" rx="36" fill="#1f8bff" stroke="#0b2e6b" stroke-width="3"/><circle cx="150" cy="162" r="42" fill="#fff"/><circle cx="150" cy="162" r="31" fill="#05070d"/><circle cx="150" cy="162" r="20" fill="' + g + '"/><circle cx="142" cy="154" r="6" fill="#fff" opacity=".7"/><rect x="98" y="106" width="22" height="13" rx="6" fill="#fff"/><circle cx="198" cy="113" r="7" fill="#ffd23f"/><rect x="134" y="80" width="32" height="14" rx="6" fill="#ffd23f"/>'; break;
       case 'clip': s += '<path d="M150 128c0-26 30-16 30-34s-34-12-34-30 26-20 44-16" fill="none" stroke="#9aa6bd" stroke-width="5" stroke-linecap="round"/><path d="M190 36c16-6 32 6 30 22s-18 20-28 12l-10 12c-6 5-13-2-9-8l9-14c-3-10 0-20 8-24z" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="104" y="126" width="92" height="116" rx="24" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><circle cx="150" cy="174" r="24" fill="none" stroke="#1f8bff" stroke-width="4"/><path d="M143 164v20l16-10z" fill="#1f8bff"/><path d="M134 218h32" stroke="#9aa6bd" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="142" r="3.5" fill="#1f8bff"/>'; break;
+      case 'charger': s += '<path d="M132 92V58M168 92V58" stroke="#9aa6bd" stroke-width="8" stroke-linecap="round"/><rect x="98" y="90" width="104" height="116" rx="20" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><path d="M156 112l-18 26h14l-6 22 20-30h-14z" fill="#1f8bff"/><rect x="132" y="180" width="36" height="11" rx="5.5" fill="#05070d" stroke="#9aa6bd" stroke-width="2"/>'; break;
+      case 'router': s += '<path d="M92 164V72M208 164V72" stroke="' + L + '" stroke-width="9" stroke-linecap="round"/><rect x="66" y="162" width="168" height="54" rx="16" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><circle cx="92" cy="189" r="5" fill="#1f8bff"/><circle cx="112" cy="189" r="5" fill="#1f8bff" opacity=".6"/><path d="M122 122q28-26 56 0M134 138q16-14 32 0" fill="none" stroke="#1f8bff" stroke-width="6" stroke-linecap="round"/>'; break;
+      case 'player': s += '<rect x="98" y="48" width="104" height="204" rx="18" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="110" y="62" width="80" height="74" rx="8" fill="' + g + '"/><circle cx="150" cy="194" r="36" fill="none" stroke="' + L + '" stroke-width="4"/><path d="M143 180v28l22-14z" fill="#1f8bff"/>'; break;
+      case 'radio': s += '<path d="M196 104L236 48" stroke="#9aa6bd" stroke-width="5" stroke-linecap="round"/><rect x="58" y="102" width="184" height="118" rx="16" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><circle cx="108" cy="162" r="34" fill="none" stroke="#1f8bff" stroke-width="4"/><circle cx="108" cy="162" r="14" fill="#1f8bff" opacity=".6"/><rect x="156" y="122" width="70" height="26" rx="5" fill="' + g + '"/><circle cx="174" cy="184" r="13" fill="#253049"/><circle cx="210" cy="184" r="13" fill="#253049"/>'; break;
+      case 'battery': s += '<rect x="96" y="82" width="44" height="150" rx="8" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="108" y="70" width="20" height="14" rx="3" fill="#9aa6bd"/><rect x="160" y="82" width="44" height="150" rx="8" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="172" y="70" width="20" height="14" rx="3" fill="#9aa6bd"/><path d="M96 124h44M160 124h44" stroke="#1f8bff" stroke-width="7"/><path d="M118 146v20M108 156h20M182 146v20M172 156h20" stroke="#9aa6bd" stroke-width="5" stroke-linecap="round"/>'; break;
+      case 'tripod': s += '<rect x="124" y="42" width="52" height="86" rx="9" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="131" y="50" width="38" height="68" rx="4" fill="' + g + '"/><path d="M150 128v66M150 180l-46 66M150 180l46 66M150 184v62" stroke="' + L + '" stroke-width="7" stroke-linecap="round"/>'; break;
+      case 'holder': s += '<rect x="84" y="50" width="132" height="200" rx="28" fill="none" stroke="#1f8bff" stroke-width="5"/><rect x="104" y="70" width="92" height="160" rx="14" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="112" y="80" width="76" height="140" rx="7" fill="' + g + '"/>'; break;
+      case 'strap': s += '<path d="M126 134C70 40 230 40 174 134" fill="none" stroke="#1f8bff" stroke-width="7" stroke-linecap="round"/><rect x="112" y="128" width="76" height="126" rx="13" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="120" y="138" width="60" height="106" rx="6" fill="' + g + '"/>'; break;
+      case 'tag': s += '<rect x="60" y="98" width="180" height="112" rx="14" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><path d="M150 124a22 22 0 0 1 22 22c0 16-22 38-22 38s-22-22-22-38a22 22 0 0 1 22-22z" fill="#1f8bff"/><circle cx="150" cy="146" r="8" fill="#fff"/>'; break;
+      case 'ball': s += '<circle cx="150" cy="152" r="76" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><ellipse cx="150" cy="152" rx="76" ry="24" fill="none" stroke="#1f8bff" stroke-width="5"/><circle cx="150" cy="152" r="26" fill="' + g + '"/>'; break;
       case 'sim': s += '<path d="M104 60h70l24 24v150H104z" fill="' + B + '" stroke="' + L + '" stroke-width="3"/><rect x="122" y="140" width="56" height="64" rx="8" fill="' + g + '"/><path d="M150 140v64M122 172h56" stroke="#05070d" stroke-width="3"/><text x="150" y="116" text-anchor="middle" font-family="Heebo" font-weight="900" font-size="24" fill="#fff">SIM</text>'; break;
     }
     return s + '</svg>';
@@ -370,7 +380,7 @@
     if (/2 סימים|שני סימים/.test(f)) out.push(['i-sim2', '2 סימים']);
     if (scr) out.push(['i-scr', 'מסך ' + scr[1] + '″']);
     if (/חצי טאץ/.test(f)) out.push(['i-touch', 'חצי טאץ׳']);
-    else if (/4G|דור 4/.test(f + ' ' + x.n) && out.length < 3) out.push(['i-4g', '4G']);
+    else if (/4G(?!Hz)|דור 4/.test(f + ' ' + x.n) && out.length < 3) out.push(['i-4g', '4G']);
     return out.length ? '<ul class="kspecs">' + out.slice(0, 4).map(function (s) { return /[֐-׿]/.test(s[1]) ? '<li>' + esc(s[1]) + '</li>' : '<li><span class="ltr">' + esc(s[1]) + '</span></li>'; }).join('') + '</ul>' : '';
   }
 
@@ -831,13 +841,32 @@
   }
   function save() { try { sessionStorage.setItem(KEY, JSON.stringify(msgs.slice(-20))); } catch (e) {} }
 
-  function catalog() {
+  /* The chat worker keeps only the first 14,000 characters, so the list is compact:
+     products that match the customer's words first, then everything else grouped by category. */
+  function catalog(words) {
     var HM = window.HM; if (!HM || !HM.PRODUCTS) return '';
-    return HM.PRODUCTS.map(function (x) {
+    words = (words || '').toLowerCase().split(/[^0-9a-z\u05d0-\u05ea]+/).filter(function (w) { return w.length > 2; });
+    function line(x, full) {
+      var price = x.p === 0 ? 'חינם' : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : full ? 'לבירור מחיר' : '';
+      return [full || x.c !== 'accessories' ? x.id : '',
+        x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : '') + (full && x.models && x.models.length ? ' (דגמים: ' + x.models.join(', ') + ')' : ''),
+        price, x.out ? 'אזל' : full ? 'במלאי' : ''].filter(Boolean).join(' | ');
+    }
+    var scored = HM.PRODUCTS.map(function (x) {
       var cat = HM.CATS[x.c] ? HM.CATS[x.c].name : x.c;
-      var price = x.p === 0 ? 'חינם' : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : 'לבירור מחיר';
-      return x.id + ' | ' + x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : '') + (x.models && x.models.length ? ' (דגמים: ' + x.models.join(', ') + ')' : '') + ' | ' + cat + (x.s ? ' > ' + x.s : '') + ' | ' + price + ' | ' + (x.out ? 'אזל' : 'במלאי');
-    }).join('\n');
+      var text = (x.n + ' ' + x.b + ' ' + cat + ' ' + (x.s || '') + ' ' + (x.models || []).join(' ')).toLowerCase();
+      return { x: x, group: cat + (x.s ? ' > ' + x.s : ''), hits: words.filter(function (w) { return text.indexOf(w) > -1; }).length };
+    });
+    var top = scored.filter(function (r) { return r.hits; }).sort(function (a, b) { return b.hits - a.hits; }).slice(0, 25);
+    var groups = {}, order = [];
+    scored.sort(function (a, b) { return (a.x.c === 'accessories') - (b.x.c === 'accessories'); }).forEach(function (r) {
+      if (top.indexOf(r) > -1) return;
+      if (!groups[r.group]) { groups[r.group] = []; order.push(r.group); }
+      groups[r.group].push(line(r.x));
+    });
+    return (top.length ? 'מתאימים לשאלה:\n' + top.map(function (r) { return line(r.x, true) + ' | ' + r.group; }).join('\n') + '\n' : '') +
+      'שאר המוצרים (בלי מחיר = לבירור מחיר, במלאי אלא אם כתוב אזל):\n' +
+      order.map(function (g) { return '[' + g + ']\n' + groups[g].join('\n'); }).join('\n');
   }
 
   function build() {
@@ -887,7 +916,7 @@
         else { wait.remove(); busy = false; bubble('assistant', 'סליחה, הצ׳אט לא זמין כרגע. אפשר לכתוב לנו בוואטסאפ 050-777-9355 🙏', 'err'); }
       };
       xhr.onerror = xhr.ontimeout = function () { wait.remove(); busy = false; bubble('assistant', 'אין חיבור כרגע. אפשר לכתוב לנו בוואטסאפ 050-777-9355 🙏', 'err'); };
-      xhr.send(JSON.stringify({ messages: msgs.slice(-12), catalog: catalog(), page: document.title + ' · ' + location.pathname + location.search }));
+      xhr.send(JSON.stringify({ messages: msgs.slice(-12), catalog: catalog(msgs.filter(function (m) { return m.role === 'user'; }).slice(-2).map(function (m) { return m.content; }).join(' ')), page: document.title + ' · ' + location.pathname + location.search }));
     }
     form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
     input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input.value); } });
