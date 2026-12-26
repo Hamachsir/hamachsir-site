@@ -135,7 +135,7 @@ test('order: address needed for delivery, exact message, sent once', async () =>
   await p.dblclick('[data-send-order]');
   const sent = await p.evaluate(() => window.sent);
   assert.equal(sent.length, 1); assert.match(sent[0], /^https:\/\/wa\.me\/972507779355\?text=/);
-  for (const s of [`${a.n} × 2 – ₪${a.p * 2}`, `${b.n} × 2 – ₪${b.p * 2}`, 'כתובת: רחוב הבדיקה 1, אשקלון', 'שם: בדיקה', `₪${a.p * 2 + b.p * 2 + 50} (כולל משלוח)`]) assert.ok(sent[0].includes(s), s);
+  for (const s of [`${a.n} × 2 – ₪${a.p * 2}`, `${b.n} × 2 – ₪${b.p * 2}`, 'כתובת: רחוב הבדיקה 1, אשקלון', 'שם: בדיקה', `₪${a.p * 2 + b.p * 2} (לא כולל משלוח)`, 'מחיר המשלוח לפני']) assert.ok(sent[0].includes(s), s);
   assert.ok(p.url().startsWith(srv.url), 'the shop page stays open');
   await p.context().close();
 });
@@ -179,7 +179,7 @@ test('chat answers in the browser and sends nothing out', async () => {
   const [a] = await simple(p);
   const ask = async q => { const n = await p.locator('.chat-msg.bot').count(); await p.fill('#hmChat textarea', q); await p.press('#hmChat textarea', 'Enter');
     await p.waitForFunction(k => document.querySelectorAll('.chat-msg.bot:not(.typing)').length > k, n); return p.locator('.chat-msg.bot').last(); };
-  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /50 ₪/], ['יש סים?', /ניוד/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כושר פליי?', /150 ₪.*חינם/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
+  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /לכל הארץ/], ['יש סים?', /ניוד/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כושר פליי?', /150 ₪.*חינם/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
     assert.match(await (await ask(q)).textContent(), has, q);
   assert.ok((await (await ask('כמה עולה ' + a.n)).textContent()).includes('₪' + a.p.toLocaleString('en-US')));
   assert.equal(await (await ask('המסך נשבר')).locator('a[href$="repair.html"]').count(), 1);

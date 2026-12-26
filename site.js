@@ -502,7 +502,7 @@
       '<div><h2 class="fh">מחלקות</h2><ul>' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
       '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
-      '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
+      '<div class="pay"><span>מזומן</span><span>אשראי</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
       '<button class="wa-float" type="button" aria-label="שליחת הודעה בוואטסאפ" data-wa="general"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.3z"/></svg></button>' +
       '<div class="toast" id="toast" role="status" aria-live="polite"></div>';
@@ -784,11 +784,11 @@
     try { localStorage.setItem('hm-cart-items', JSON.stringify(items)); } catch (e) {}
     setCart(cartCount());
   }
-  var SHIP = 50; /* משלוח עד הבית באשקלון והסביבה, ב־₪ */
-  function shipCost() { var r = document.querySelector('input[name="cartShip"]:checked'); return r && r.hasAttribute('data-ship') ? SHIP : 0; }
+  /* מחיר המשלוח מתואם מול החנות, ולכן הוא לא נכנס לסכום */
+  function wantsShip() { var r = document.querySelector('input[name="cartShip"]:checked'); return !!r && r.hasAttribute('data-ship'); }
   function itemPriced(x) { var p = byId(x.id); return !!(p && p.priced && x.p > 0); }
   var form = { name: '', addr: '', ship: '' };   /* מה שהוקלד בסל, כדי שלא יימחק כשהסל מתעדכן. לא נשמר בדפדפן */
-  function showShip() { var w = document.getElementById('cartAddrWrap'); if (w) w.hidden = !shipCost(); }
+  function showShip() { var w = document.getElementById('cartAddrWrap'); if (w) w.hidden = !wantsShip(); }
   function addrError(on) { var a = document.getElementById('cartAddr'), m = document.getElementById('cartAddrErr'); if (!a) return; a.setAttribute('aria-invalid', String(on)); m.hidden = !on; }
   function cartBox() {
     var el = document.getElementById('cartBox');
@@ -820,10 +820,10 @@
     });
     return el;
   }
-  function cartTotal(items) { return items.every(itemPriced) ? items.reduce(function (s, x) { return s + x.p * (x.qty || 1); }, 0) + shipCost() : 0; }
+  function cartTotal(items) { return items.every(itemPriced) ? items.reduce(function (s, x) { return s + x.p * (x.qty || 1); }, 0) : 0; }
   function showTotal() {
     var t = document.getElementById('cartTotal'); if (!t) return;
-    t.innerHTML = 'סה״כ: <b>' + nis(cartTotal(cartItems().filter(function (x) { return !x.gone; })), true) + '</b>' + (shipCost() ? ' <small>כולל משלוח ' + nis(SHIP, true) + '</small>' : '');
+    t.innerHTML = 'סה״כ: <b>' + nis(cartTotal(cartItems().filter(function (x) { return !x.gone; })), true) + '</b>' + (wantsShip() ? ' <small>לא כולל משלוח. את המחיר שלו נמסור לכם לפני שתאשרו את ההזמנה.</small>' : '');
   }
   function renderCart() {
     var items = cartItems(), body = document.getElementById('cartBody'), send = items.filter(function (x) { return !x.gone; });
@@ -838,7 +838,7 @@
       (!send.length ? '' : allPriced ? '<p class="cart-total" id="cartTotal" aria-live="polite"></p>' : '<p class="cart-note">את המחיר הסופי נאשר איתכם בוואטסאפ לפני התשלום.</p>') +
       (!send.length ? '<div class="acts"><button class="btn ghost" type="button" data-clear-cart>ריקון הסל</button><button class="btn" type="button" data-close-cart>להמשך קנייה</button></div>' :
       '<div class="cart-form"><label for="cartName">שם</label><input id="cartName" type="text" autocomplete="name">' +
-      '<fieldset><legend>איך לקבל את ההזמנה?</legend><label><input type="radio" name="cartShip" value="איסוף עצמי מהחנות" checked> איסוף עצמי מהחנות (חינם)</label><label><input type="radio" name="cartShip" value="משלוח עד הבית (50 ₪)" data-ship> משלוח עד הבית באשקלון והסביבה (50 ₪)</label></fieldset>' +
+      '<fieldset><legend>איך לקבל את ההזמנה?</legend><label><input type="radio" name="cartShip" value="איסוף עצמי מהחנות" checked> איסוף עצמי מהחנות (חינם)</label><label><input type="radio" name="cartShip" value="משלוח (מחיר בתיאום)" data-ship> משלוח לכל הארץ (מחיר בתיאום עם החנות)</label></fieldset>' +
       '<div id="cartAddrWrap" hidden><label for="cartAddr">כתובת למשלוח</label><input id="cartAddr" type="text" autocomplete="street-address" placeholder="רחוב, מספר, דירה ועיר" aria-describedby="cartAddrErr"><small class="cart-err" id="cartAddrErr" role="alert" hidden>כתבו כתובת למשלוח, או בחרו איסוף עצמי.</small></div></div>' +
       '<div class="acts"><button class="btn ghost" type="button" data-clear-cart>ריקון הסל</button><button class="btn wa" type="button" data-send-order>שליחת ההזמנה בוואטסאפ</button></div>' +
       '<p class="cart-note">שליחת ההזמנה היא בקשה, בלי חיוב. העסקה נסגרת רק אחרי שנאשר שהמוצר במלאי ונתאם תשלום. התמונות להמחשה בלבד. ההזמנה לפי <a class="ul" href="terms.html">תקנון האתר</a>.</p>');
@@ -853,16 +853,16 @@
   function sendOrder() {
     var items = cartItems().filter(function (x) { return !x.gone; }); if (!items.length || Date.now() - sentAt < 3000) return;   /* לחיצה כפולה שולחת פעם אחת */
     var addr = form.addr.trim();
-    if (shipCost() && !addr) { addrError(true); document.getElementById('cartAddr').focus(); return; }
+    if (wantsShip() && !addr) { addrError(true); document.getElementById('cartAddr').focus(); return; }
     sentAt = Date.now();
     var name = (document.getElementById('cartName') || {}).value || '';
     var ship = (document.querySelector('input[name="cartShip"]:checked') || {}).value || '';
     var lines = ['שלום, אשמח להזמין מהאתר:'];
     items.forEach(function (x) { lines.push('• ' + x.n + (x.qty > 1 ? ' × ' + x.qty : '') + (x.opts && x.opts.length ? ' (' + x.opts.join(', ') + ')' : '') + (itemPriced(x) ? ' – ₪' + (x.p * (x.qty || 1)) : '')); });
     if (ship) lines.push('קבלה: ' + ship);
-    if (shipCost()) lines.push('כתובת: ' + addr);
+    if (wantsShip()) lines.push('כתובת: ' + addr, 'אשמח לקבל את מחיר המשלוח לפני שאני מאשר/ת את ההזמנה.');
     var tot = cartTotal(items);
-    if (tot) lines.push('סה״כ לפי האתר: ₪' + tot + (shipCost() ? ' (כולל משלוח)' : ''));
+    if (tot) lines.push('סה״כ לפי האתר: ₪' + tot + (wantsShip() ? ' (לא כולל משלוח)' : ''));
     if (name.trim()) lines.push('שם: ' + name.trim());
     wa(lines.join('\n'));
   }
@@ -990,8 +990,8 @@
     { r: /vpn|נטספארק|netspark|טכנולוג|איך זה (בנוי|עובד מבפנים)/i, a: 'את הפרטים הטכניים נשמח להסביר בחנות או בוואטסאפ.' },
     { r: /שעות|פתוח|סגור|מתי אתם|(ב|יום )(שישי|שבת)/, a: 'אנחנו פתוחים:\n- ראשון עד חמישי 10:30–18:00, ביום שלישי עד 15:00\n- שישי 10:30–12:30\n- שבת וחג סגור' },
     { r: /כתובת|איפה (אתם|החנות|נמצא)|להגיע|חניה|נגיש|רמפה/, a: 'החנות בהרצל 36, אשקלון, ליד בניין גור. אין מדרגה בכניסה, יש רמפה, ויש חניה בקרבת מקום.' },
-    { r: /משלוח|שליח|איסוף/, a: 'איסוף עצמי מהחנות חינם. משלוח באשקלון והסביבה עולה 50 ₪ ומגיע תוך עד 3 ימי עסקים.' },
-    { r: /תשלומים|לשלם|אשראי|(^|\s)ב?ביט(?!\S)|פייבוקס|מזומן/, a: 'אפשר לשלם במזומן, באשראי, בביט ובפייבוקס. אפשר גם בתשלומים, ואת התנאים מסכמים מול החנות.' },
+    { r: /משלוח|שליח|איסוף/, a: 'איסוף עצמי מהחנות חינם. יש משלוחים לכל הארץ, והמחיר בתיאום עם החנות לפני שמאשרים את ההזמנה. באשקלון והסביבה המשלוח מגיע תוך עד 3 ימי עסקים.' },
+    { r: /תשלומים|לשלם|אשראי|(^|\s)ב?ביט(?!\S)|פייבוקס|מזומן/, a: 'אפשר לשלם במזומן או באשראי. אפשר גם בתשלומים, ואת התנאים מסכמים מול החנות.' },
     { r: /ביטול|לבטל|מבטל|החזר|להחזיר|זיכוי/, a: 'את תנאי הביטול וההחזרה אפשר לקרוא כאן:\n' + SITE + 'terms.html\nטופס ביטול עסקה:\n' + SITE + 'cancel.html' },
     { r: /תיקו|לתקן|מתקנים|מעבדה|שבור|נשבר|נרטב|לא נדלק|לא נטען|סוללה (נגמר|מתרוקנ|נפוח)|החלפת? |להחליף (מסך|סוללה)/, a: 'יש לנו מעבדה בחנות לטלפונים, טאבלטים, מחשבים ולפטופים. המחיר לפי הדגם והתקלה, ונותנים אותו לפני שמתחילים. ממלאים כאן פנייה קצרה ונחזור אליכם:\n' + SITE + 'repair.html' },
     { r: /אחריות/, a: 'האחריות תלויה במוצר ומופיעה בדף שלו. באחריות על תיקון תלוי סוג התיקון, ומקבלים אותה בכתב.' },

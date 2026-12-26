@@ -24,7 +24,7 @@ module.exports = function (t) {
   });
   const cheap = kosher.find(x => x.priced), cheapS = supported.find(x => x.priced);
   const cheapest = [cheap && 'הזול ביותר כרגע הוא ' + link(cheap) + ' ב־' + price(cheap) + '.', cheapS && 'מבין המכשירים תומכי הכשר, הזול ביותר הוא ' + link(cheapS) + ' ב־' + price(cheapS) + '.'].filter(Boolean).join(' ');
-  const SHIP = 'איסוף עצמי מהחנות בהרצל 36 חינם. משלוח באשקלון והסביבה עולה 50 ₪ ומגיע תוך עד 3 ימי עסקים.';
+  const SHIP = 'איסוף עצמי מהחנות בהרצל 36 חינם. משלוחים לכל הארץ, במחיר בתיאום עם החנות. באשקלון והסביבה המשלוח מגיע תוך עד 3 ימי עסקים.';
 
   return [
     { file: 'guide-kosher-ashkelon.html', h1: 'איפה קונים מכשיר כשר באשקלון?',
