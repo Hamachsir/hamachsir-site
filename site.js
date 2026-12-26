@@ -11,7 +11,7 @@
     samsung:     { name: 'סמסונג', icon: 'i-phone', desc: 'סמארטפונים של סמסונג לכל תקציב: סדרת S, סדרת A והמתקפלים.', subs: ['Galaxy S', 'Galaxy A', 'Galaxy Z מתקפלים'] },
     kosher:      { name: 'מכשירים כשרים', icon: 'i-kosher', img: 'img/cat-kosher.webp', desc: 'מכשירים כשרים של ועדת הרבנים, דור 4: QLYX, Escolls, ZTE, First Phone, Cyclone, TerraX ו-Hemilton. אחריות 12 חודש.', subs: ['QLYX', 'Escolls', 'ZTE', 'First Phone', 'Cyclone', 'TerraX', 'Hemilton'] },
     supported:   { name: 'מכשירים תומכי כשר', short: 'תומכי כשר', icon: 'i-shield', img: 'img/cat-supported.webp', desc: 'מכשירים שעובדים עם סים כשר וגם עם סים רגיל: נוקיה, שיאומי קין וקובוט.', subs: ['נוקיה', 'שיאומי', 'קובוט'] },
-    hadran:      { name: 'מכשירי הדרן', icon: 'i-shield', img: 'img/cat-hadran.webp', desc: 'סמארטפונים עם סינון הדרן מותקן, מוכנים לשימוש. התקנה והגדרה בחנות.', subs: ['סמסונג', 'שיאומי', 'אייפון'] },
+    hadran:      { name: 'מכשירי הדרן', icon: 'i-shield', img: 'img/cat-hadran.webp', desc: 'סמסונג, אפשר עם סינון הדרן מותקן. המחיר הוא של המכשיר. הדרן בתוספת: מ־15.90 ₪ לחודש, וצריבה 200 ₪.', subs: [] },
     headphones:  { name: 'אוזניות', icon: 'i-head', img: 'img/cat-headphones.webp', desc: 'אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.', subs: ['אלחוטיות', 'חוטיות', 'אוזניות קשת'] },
     computers:   { name: 'מחשבים וטאבלטים', icon: 'i-laptop', desc: 'לפטופים, טאבלטים וציוד היקפי לעבודה, ללימודים ולבית.', subs: ['לפטופים', 'טאבלטים', 'ציוד היקפי'] },
     phones:      { name: 'סמארטפונים ומכשירים', short: 'סמארטפונים', icon: 'i-phone', img: 'img/cat-samsung.webp', desc: 'סמארטפונים של סמסונג, עם אפשרות להתקין סינון בחנות.', subs: ['סמארטפונים', 'מכשירים למבוגרים'] },
@@ -320,7 +320,7 @@
     PRODUCTS = PRODUCTS.filter(function (x) { return !x.hide; });
     /* קטגוריה שכל המוצרים שלה הוסתרו יורדת מהתפריטים (חוזרת לבד כשמחזירים מוצר) */
     var has = {};
-    PRODUCTS.forEach(function (x) { has[x.c] = 1; has[x.c + '/' + x.s] = 1; });
+    PRODUCTS.forEach(function (x) { has[x.c] = 1; has[x.c + '/' + x.s] = 1; if (inCat(x, 'hadran')) has.hadran = 1; });
     /* גם תת־קטגוריה ריקה יורדת מהרשימה */
     Object.keys(CATS).forEach(function (c) { if (has[c]) CATS[c].subs = CATS[c].subs.filter(function (s) { return has[c + '/' + s]; }); });
     for (var ci = CAT_ORDER.length - 1; ci >= 0; ci--) if (!has[CAT_ORDER[ci]]) CAT_ORDER.splice(ci, 1);
@@ -355,6 +355,8 @@
      tools/build-pages.js בונה דף לכל מכשיר (phone-*.html) ולכל מחלקה (cat-*.html). כאן נקבעים השמות שלהם. */
   var DEVICE_CATS = { kosher: 1, supported: 1, hadran: 1, iphone: 1, phones: 1 };
   function isDevice(x) { return !!DEVICE_CATS[x.c]; }
+  /* "מכשירי הדרן" מציג גם את כל הסמארטפונים של סמסונג. אלה אותם מוצרים, ולכן המחיר והצבעים נשמרים במקום אחד */
+  function inCat(x, c) { return x.c === c || (c === 'hadran' && x.c === 'phones' && /^samsung$/i.test(x.b)); }
   function catPage(c) { return 'cat-' + c + '.html'; }
   function phonePage(x) { return 'phone-' + x.n.replace(/הדרן/g, ' hadran ').replace(/\+/g, ' plus ').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') + '.html'; }
   /* הכתובת הראשית של הדף, כדי שמנועי חיפוש לא יראו אותו פעמיים */
@@ -449,7 +451,8 @@
 
   /* ---------- כרטיס מוצר ---------- */
   function card(x, o) {
-    var badges = '';
+    var badges = '', withF = o && o.filter && x.c !== o.filter ? '&filter=' + o.filter : '';
+    if (withF) badges += '<span class="badge filtered">אפשר עם הדרן</span>';
     if (x.o) badges += '<span class="badge sale">מבצע!</span>';
     if (x.out) badges += '<span class="badge out">המלאי אזל</span>';
     if (x.tag) badges += '<span class="badge ' + x.tag[0] + '">' + x.tag[1] + '</span>';
@@ -457,10 +460,10 @@
     var price = from && (x.priced || !PRICE_TBD) ? '<span class="now"><small>החל מ־</small>' + nis(x.p, x.priced) + '</span>' : '<span class="now">' + nis(x.p, x.priced) + '</span>';
     if (x.o && (x.priced || !PRICE_TBD)) price += '<del>' + nis(x.o, x.priced) + '</del><span class="save">חוסכים ' + nis(x.o - x.p, x.priced) + '</span>';
     var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
-      : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת גרסה</a>'
-      : x.models && x.models.length ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת דגם</a>'
-      : x.vers && x.vers.length ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + (x.vers.every(function (v) { return /^\d+\s?[GT]B$/.test(v.n); }) ? 'לבחירת נפח' : 'לבחירת גרסה') + '</a>'
-      : x.d && x.d.colors && x.d.colors.length > 1 ? '<a class="btn ghost" href="product.html?id=' + x.id + '" data-product="' + x.id + '">לבחירת צבע</a>'
+      : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">לבחירת גרסה</a>'
+      : x.models && x.models.length ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">לבחירת דגם</a>'
+      : x.vers && x.vers.length ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">' + (x.vers.every(function (v) { return /^\d+\s?[GT]B$/.test(v.n); }) ? 'לבחירת נפח' : 'לבחירת גרסה') + '</a>'
+      : x.d && x.d.colors && x.d.colors.length > 1 ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">לבחירת צבע</a>'
       : x.p === 0 ? '<button class="btn wa" type="button" data-wa="sim">לתיאום בוואטסאפ</button>'
       : '<button class="btn" type="button" data-add="' + x.id + '">הוספה לסל</button>';
     var st = x.st.length ? '<span class="st">' + x.st.join(' · ') + '</span>' : '';
@@ -469,10 +472,10 @@
     var psrc = photos && first(photos[(cols && cols[0] && photos[cols[0][0]]) ? cols[0][0] : Object.keys(photos)[0]]);
     var pic = photos ? thumbImg(psrc) + ' alt="' + esc(x.n) + '" loading="lazy" decoding="async">' + (isIllus(psrc) ? ILLUS : '') : ph(x.t, x.n) + ILLUS;
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
-    return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
-      '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.models && x.models.length ? '<span class="st">' + (x.models.length > 1 ? x.models.length + ' דגמים לבחירה' : 'ל־' + esc(x.models[0])) + '</span>' : x.d && x.d.features ? keySpecs(x) : st) + dots +
+    return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
+      '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.models && x.models.length ? '<span class="st">' + (x.models.length > 1 ? x.models.length + ' דגמים לבחירה' : 'ל־' + esc(x.models[0])) + '</span>' : x.d && x.d.features ? keySpecs(x) : st) + dots +
       '<div class="price">' + price + '</div>' + (x.p > 0 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn +
-      (o && o.quick && !x.out && x.p > 0 ? '<button class="qo" type="button" data-quick="' + x.id + '" aria-label="הזמנה מהירה בוואטסאפ: ' + esc(x.n) + '">הזמנה מהירה בוואטסאפ</button>' : '') + '</div></article>';
+      (o && o.quick && !x.out && x.p > 0 ? '<button class="qo" type="button" data-quick="' + x.id + '"' + (withF ? ' data-filter="הדרן"' : '') + ' aria-label="הזמנה מהירה בוואטסאפ: ' + esc(x.n) + '">הזמנה מהירה בוואטסאפ</button>' : '') + '</div></article>';
   }
 
   /* ---------- כותרת ותחתית ---------- */
@@ -831,7 +834,7 @@
       (x ? '<p class="qp"><b>' + esc(x.n) + (quick.qty > 1 ? ' × ' + quick.qty : '') + '</b>' + (opts.length ? '<small>' + esc(opts.join(' · ')) + '</small>' : '') + (quick.price ? nis(quick.price, true) : '') + '</p>' : field('qProd', 'מה אתם מחפשים?', 'maxlength="100"', 'כתבו שם של מוצר או מה אתם צריכים.')) +
       field('qName', 'שם', 'maxlength="60" autocomplete="name"', 'כתבו שם, כדי שנדע למי לחזור.') +
       field('qTel', 'טלפון <small>רק אם שונה מהוואטסאפ</small>', 'maxlength="20" inputmode="tel" autocomplete="tel"', 'מספר הטלפון לא נראה תקין.') +
-      (quick.needFilter ? '<label for="qFilt">סינון למכשיר</label><select id="qFilt" class="model-sel">' + QFILTERS.filter(function (f) { return x.c !== 'iphone' || !/כושר פליי|הדרן|אפוד/.test(f); }).map(function (f) { return '<option>' + f + '</option>'; }).join('') + '</select>' : '') +
+      (quick.needFilter ? '<label for="qFilt">סינון למכשיר</label><select id="qFilt" class="model-sel">' + QFILTERS.filter(function (f) { return x.c !== 'iphone' || !/כושר פליי|הדרן|אפוד/.test(f); }).map(function (f) { return '<option' + (f === o.filter ? ' selected' : '') + '>' + f + '</option>'; }).join('') + '</select>' : '') +
       '<label for="qMore">הערות <small>' + (x && !o.page ? 'דגם, צבע, גרסה או כמות' : 'לא חובה') + '</small></label><textarea id="qMore" rows="2" maxlength="300"></textarea>' +
       '<button class="btn wa" type="submit">פתיחת ההודעה בוואטסאפ</button><p class="cart-note">ההודעה מוכנה, ונשאר רק ללחוץ על שליחה בוואטסאפ. זו בקשה בלי חיוב, והיא לא נשמרת באתר.</p>';
     openDlg(el, el.querySelector(x ? '#qName' : '#qProd'));
@@ -859,7 +862,7 @@
   document.addEventListener('click', function (e) {
     var b = e.target.closest('[data-quick]'); if (!b) return;
     var x = byId(b.dataset.quick), fixed = x && x.priced && !x.from && !(x.vers && x.vers.length);
-    openQuick(x ? { id: x.id, price: fixed ? x.p : 0 } : {});
+    openQuick(x ? { id: x.id, price: fixed ? x.p : 0, filter: b.dataset.filter } : {});
   });
 
   /* ---------- חלון הסל ---------- */
@@ -982,7 +985,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery.length && !isIllus(mainPic(x.d.gallery))))); }
-  W.HM = { isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { inCat: inCat, isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

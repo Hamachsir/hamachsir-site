@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227j">
+<link rel="stylesheet" href="style.css?v=20261227k">
 </head>
 <body>
 <div id="site-header"></div>
@@ -126,7 +126,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227j"></script>
+<script src="site.js?v=20261227k"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -207,6 +207,9 @@
   if (FILTERS && p.c === 'iphone') FILTERS = FILTERS.filter(function (f) { return f[0] !== 'kp' && f[0] !== 'hadran'; });
   if (p.c === 'supported' || p.c === 'hadran') FILTERS = null;   /* מכשיר שכבר מגיע מסונן */
 
+  /* הגיעו ממחלקת "מכשירי הדרן": הסינון כבר מסומן, ואפשר לשנות */
+  var WANT = FILTERS && FILTERS.some(function (f) { return f[0] === H.qs('filter'); }) ? H.qs('filter') : 'none';
+
   /* ---------- מצב ---------- */
   /* גרסאות / תצורות של המכשיר (מגיעות מדף הניהול) */
   var VERS = p.vers && p.vers.length ? p.vers : null;
@@ -214,7 +217,7 @@
   var MODELS = p.models && p.models.length ? p.models : null;
   var VERS_COLOR = !!VERS && VERS.every(function (v) { return /^(לבן|שחור|כחול|אדום|ורוד|ירוק|סגול|אפור|זהב|כסוף)$/.test(v.n); });
   function verPrice(v) { return v.p == null ? 'לבירור מחיר' : v.p === 0 ? 'ללא תוספת' : '+₪' + v.p.toLocaleString('en-US'); }
-  var S = { ver: 0, model: MODELS && MODELS.length === 1 ? 0 : -1, color: 0, st: 0, filter: 'none', addons: {}, qty: 1, img: 0 };
+  var S = { ver: 0, model: MODELS && MODELS.length === 1 ? 0 : -1, color: 0, st: 0, filter: WANT, addons: {}, qty: 1, img: 0 };
   function stDelta(i) { return p.stD ? (p.stD[i] || 0) : [0, 400, 900, 1600][i] || 0; }
   function colDelta(i) { return colors && p.colD ? (p.colD[i] || 0) : 0; }
   function unitPrice() {
@@ -329,7 +332,7 @@
     document.getElementById('optFilter').hidden = false;
     document.getElementById('filters').innerHTML = FILTERS.map(function (f, i) {
       var price = f[3] === -1 ? '<span class="p">' + (f[4] || 'לבירור מחיר') + '</span>' : f[4] === 'free' ? '<span class="p free">חינם</span>' : '<span class="p"></span>';
-      return '<label><input type="radio" name="filter" value="' + f[0] + '"' + (i === 0 ? ' checked' : '') + '><span class="t"><b>' + f[1] + '</b>' + (f[2] ? '<small>' + f[2] + '</small>' : '') + '</span>' + price + '</label>';
+      return '<label><input type="radio" name="filter" value="' + f[0] + '"' + (f[0] === S.filter ? ' checked' : '') + '><span class="t"><b>' + f[1] + '</b>' + (f[2] ? '<small>' + f[2] + '</small>' : '') + '</span>' + price + '</label>';
     }).join('');
   }
   /* תוספות */

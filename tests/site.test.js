@@ -245,6 +245,19 @@ test('admin page loads only a fixed, signed version of its software', () => {
   for (const [tag] of html.matchAll(/<script[^>]+src="https?:[^>]+>/g)) { assert.match(tag, /@\d+\.\d+\.\d+\//); assert.match(tag, /integrity="sha384-/); assert.match(tag, /crossorigin="anonymous"/); }
 });
 
+test('Hadran devices: every Samsung phone, same product and price, Hadran already chosen', async () => {
+  const p = await open('category.html?c=hadran');
+  const n = await p.evaluate(() => HM.PRODUCTS.filter((x) => x.c === 'phones' && x.b === 'Samsung').length);
+  assert.ok(n > 5); assert.match(await p.textContent('#catCount'), new RegExp('^' + n + ' '));
+  assert.match(await p.textContent('#catDesc'), /15\.90\s₪ לחודש.*200\s₪/);
+  await p.locator('[data-quick]:not([data-quick=""])').first().click(); assert.equal(await p.inputValue('#qFilt'), 'הדרן'); await p.keyboard.press('Escape');
+  const href = await p.locator('#grid .card h3 a').first().getAttribute('href'); assert.match(href, /&filter=hadran$/);
+  await p.goto(p.url().replace(/category.*/, href)); await p.waitForSelector('#filters input');
+  assert.equal(await p.locator('#filters input:checked').inputValue(), 'hadran');
+  await p.click('#addBtn'); assert.ok(await p.evaluate(() => HM.cartItems()[0].opts.includes('סינון: הדרן') && HM.cartItems()[0].p === HM.byId(HM.cartItems()[0].id).p));
+  assert.deepEqual(p.errors, []); await p.context().close();
+});
+
 test('a filter name the shop removed does not come back in any page or file', () => {
   const fs = require('node:fs'), path = require('node:path'), root = path.join(__dirname, '..');
   const name = new RegExp('נט[ -]?' + 'ספא?רק|net' + ' ?spark', 'i');

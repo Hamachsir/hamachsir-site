@@ -1512,3 +1512,6 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .rp-review figcaption{font-size:14px;color:var(--muted)}
 .rp-review figcaption span{color:#a86a00;letter-spacing:2px}
 .kosher-box p a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.fcard.soon{position:relative}
+.fcard.soon .pp{display:block;margin-top:10px}
+.fcard .pp-sub{display:block;font-size:14px;color:#b9c6de}
