@@ -30,7 +30,7 @@ const openCart = async p => { await p.click('[data-cart]'); await p.waitForSelec
 const simple = p => p.evaluate(() => HM.PRODUCTS.filter(x => x.priced && x.p > 0 && !x.out && !x.from && !(x.models && x.models.length) && !(x.vers && x.vers.length) && !(x.d && x.d.colors && x.d.colors.length > 1)).map(x => ({ id: x.id, n: x.n, p: x.p })).slice(0, 2));
 
 test('every page opens without script errors and has one h1', async () => {
-  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'hadran.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', '404.html'];
+  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'hadran.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
   for (const f of files) {
     const p = await open(f);
     assert.deepEqual(p.errors, [], f);
@@ -60,7 +60,7 @@ test('menu opens, keeps the keyboard inside and gives the focus back', async () 
 test('search finds products, words from descriptions, and services', async () => {
   const p = await open('index.html');
   await p.fill('#q', 'נוקיה'); assert.ok(await p.locator('#suggest a[href*="product.html"]').count() > 0);
-  await p.fill('#q', 'תיקון מסך'); assert.equal(await p.locator('#suggest a[href="index.html#repair"]').count(), 1);
+  await p.fill('#q', 'תיקון מסך'); assert.equal(await p.locator('#suggest a[href="repair.html"]').count(), 1);
   await p.fill('#q', 'סינון'); assert.equal(await p.locator('#suggest a[href="filter.html"]').count(), 1);
   assert.ok(await p.evaluate(() => HM.search('מטען מהיר').length > 0));
   await p.fill('#q', 'זזזזז'); await p.click('#suggest a'); assert.equal((await p.evaluate(() => window.sent)).length, 1);
@@ -137,6 +137,43 @@ test('order: address needed for delivery, exact message, sent once', async () =>
   assert.equal(sent.length, 1); assert.match(sent[0], /^https:\/\/wa\.me\/972507779355\?text=/);
   for (const s of [`${a.n} × 2 – ₪${a.p * 2}`, `${b.n} × 2 – ₪${b.p * 2}`, 'כתובת: רחוב הבדיקה 1, אשקלון', 'שם: בדיקה', `₪${a.p * 2 + b.p * 2 + 50} (כולל משלוח)`]) assert.ok(sent[0].includes(s), s);
   assert.ok(p.url().startsWith(srv.url), 'the shop page stays open');
+  await p.context().close();
+});
+
+test('repair form: device and fault are needed, exact message, sent once', async () => {
+  let p = await open('repair.html');
+  await p.click('#repairForm [type=submit]');
+  assert.ok(await p.isVisible('#rDevErr')); assert.ok(await p.isVisible('#rIssErr')); assert.equal((await p.evaluate(() => window.sent)).length, 0);
+  await p.check('input[value="אייפון"]'); await p.check('input[value="נרטב"]'); await p.check('input[value="לא נדלק"]');
+  assert.ok(!(await p.isVisible('#rDevErr')));
+  await p.fill('#rModel', '13 & Pro'); await p.fill('#rMore', 'נפל\nלמים'); await p.dblclick('#repairForm [type=submit]');
+  const sent = await p.evaluate(() => window.sent);
+  assert.equal(sent.length, 1);
+  assert.equal(sent[0].split('?text=')[1], 'שלום, אשמח להצעת מחיר לתיקון:\nמכשיר: אייפון – 13 & Pro\nתקלה: לא נדלק, נרטב\nפרטים: נפל למים');
+  assert.ok(!JSON.stringify(await p.evaluate(() => ({ ...localStorage, ...sessionStorage }))).includes('נפל'), 'nothing is saved');
+  await p.context().close();
+  p = await open('repair-computer.html'); assert.ok(await p.isChecked('input[value="מחשב או לפטופ"]')); await p.context().close();
+  p = await open('repair-battery.html'); assert.ok(await p.isChecked('input[value="סוללה נגמרת מהר"]')); await p.context().close();
+});
+
+test('repair pages show no prices', () => {
+  const root = path.join(__dirname, '..');
+  for (const f of fs.readdirSync(root).filter(x => /^repair.*\.html$/.test(x))) assert.doesNotMatch(fs.readFileSync(path.join(root, f), 'utf8').match(/<main[\s\S]*<\/main>/)[0], /₪|ש"ח/, f);
+});
+
+test('chat answers in the browser and sends nothing out', async () => {
+  const p = await open('index.html'); const out = [];
+  p.on('request', r => { if (!r.url().startsWith(srv.url)) out.push(r.url()); });
+  await p.click('.chat-btn');
+  const [a] = await simple(p);
+  const ask = async q => { const n = await p.locator('.chat-msg.bot').count(); await p.fill('#hmChat textarea', q); await p.press('#hmChat textarea', 'Enter');
+    await p.waitForFunction(k => document.querySelectorAll('.chat-msg.bot:not(.typing)').length > k, n); return p.locator('.chat-msg.bot').last(); };
+  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /50 ₪/], ['יש סים?', /ניוד/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
+    assert.match(await (await ask(q)).textContent(), has, q);
+  assert.ok((await (await ask('כמה עולה ' + a.n)).textContent()).includes('₪' + a.p.toLocaleString('en-US')));
+  assert.equal(await (await ask('המסך נשבר')).locator('a[href$="repair.html"]').count(), 1);
+  await ask('<img src=x onerror=alert(1)>'); assert.equal(await p.locator('#hmChat img[src="x"]').count(), 0);
+  assert.deepEqual(out, []); assert.deepEqual(p.errors, []);
   await p.context().close();
 });
 

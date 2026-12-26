@@ -7,6 +7,7 @@
 const fs = require('fs'), path = require('path');
 const { JSDOM } = require('jsdom');
 const guides = require('./guides');
+const repairs = require('./repairs');
 
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://hamachshir.net/';
@@ -74,7 +75,7 @@ const STORE_LINE = '<b>המכשיר</b>, הרצל 36, אשקלון (ליד בנ�
 /* shown until site.js puts the real footer there */
 const FOOT = '<div class="wrap"><p>' + STORE_LINE + '</p><ul>' +
   cats.map(c => '<li><a href="' + HM.catPage(c) + '">' + HM.CATS[c].name + '</a></li>').join('') +
-  '<li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>';
+  '<li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>';
 const withFoot = html => put(html, '<div id="site-footer"></div>', '<div id="site-footer">' + FOOT + '</div>');
 const pageVar = (html, o) => putRe(html.replace('<main id="main" class="js-fill">', '<main id="main">'), /(?=<script src="site\.js)/, '<script>window.HM_PAGE = ' + JSON.stringify(o).replace(/</g, '\\u003c') + ';</script>\n');
 
@@ -167,6 +168,29 @@ out['guides.html'] = guidePage('guides.html', 'מדריכי קנייה: מכשי
   '<h1>מדריכי קנייה</h1>\n<p class="lead">תשובות קצרות לשאלות ששואלים אותנו בחנות, עם הדגמים והמחירים שלנו.</p>\n<ul class="guide-list">' + guideList.map(g => '<li><a href="' + g.file + '"><b>' + g.h1 + '</b></a><br>' + g.desc + '</li>').join('') + '</ul>',
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'מדריכי קנייה – המכשיר', url: SITE + 'guides.html', about: { '@id': SITE + '#store' } }, '<li aria-current="page">מדריכי קנייה</li>');
 
+/* ---------- repair pages, with a form that opens a WhatsApp message (repair.js) ---------- */
+const DEVICES = ['אייפון', 'סמסונג', 'מכשיר כשר', 'טלפון אחר', 'טאבלט', 'מחשב או לפטופ'];
+const ISSUES = ['מסך שבור או תקול', 'סוללה נגמרת מהר', 'לא נטען או נטען לאט', 'לא נדלק', 'נרטב', 'מצלמה, רמקול או מיקרופון', 'איטי או בעיית תוכנה', 'אחר'];
+const choices = (type, name, list, on) => '<div class="rp-opts">' + list.map(v => '<label><input type="' + type + '" name="' + name + '" value="' + v + '"' + (v === on ? ' checked' : '') + '><span>' + v + '</span></label>').join('') + '</div>';
+const repairForm = r => '<form class="rp-form" id="repairForm" novalidate aria-labelledby="rpH">\n<h2 id="rpH">פנייה לתיקון</h2>\n' +
+  '<fieldset><legend>איזה מכשיר?</legend>' + choices('radio', 'device', DEVICES, r.device) + '<small class="cart-err" id="rDevErr" role="alert" hidden>בחרו סוג מכשיר.</small></fieldset>\n' +
+  '<fieldset><legend>מה התקלה? <small>אפשר לבחור כמה</small></legend>' + choices('checkbox', 'issue', ISSUES, r.issue) + '<small class="cart-err" id="rIssErr" role="alert" hidden>בחרו לפחות תקלה אחת.</small></fieldset>\n' +
+  '<div class="rp-row"><p><label for="rModel">דגם <small>אם ידוע</small></label><input id="rModel" type="text" maxlength="60" autocomplete="off"></p><p><label for="rName">שם <small>לא חובה</small></label><input id="rName" type="text" maxlength="60" autocomplete="name"></p></div>\n' +
+  '<p><label for="rMore">עוד פרטים <small>לא חובה</small></label><textarea id="rMore" rows="3" maxlength="400"></textarea></p>\n' +
+  '<button class="btn wa" type="submit">שליחת הפנייה בוואטסאפ</button>\n<p class="note">הפנייה נפתחת אצלכם בוואטסאפ, ושם אפשר לצרף תמונה ולשלוח. היא לא נשמרת באתר. אל תכתבו סיסמאות או קוד נעילה.</p>\n</form>';
+for (const r of repairs) {
+  const strip = s => s.replace(/<[^>]+>/g, ''), hub = r.file === 'repair.html';
+  const links = '<nav class="rp-links" aria-label="סוגי תיקונים">' + repairs.filter(o => o !== r).map(o => '<a class="chip" href="' + o.file + '">' + o.short + '</a>').join('') + '</nav>';
+  const body = '<h1>' + r.h1 + '</h1>\n<p class="lead">' + r.lead + '</p>\n' + (hub ? links + '\n' : '') + repairForm(r) + '\n' + r.body + '\n<h2>שאלות נפוצות</h2>\n' +
+    r.faq.map(q => '<h3>' + q[0] + '</h3>\n<p>' + q[1] + '</p>').join('\n') + '\n<h2>איפה אנחנו</h2>\n<div class="box">' + STORE_LINE + '<br><a href="index.html#visit">ניווט לחנות</a></div>' + (hub ? '' : '\n<h2>עוד תיקונים</h2>\n' + links);
+  const page = guidePage(r.file, r.title, r.desc, body, { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'Service', name: r.h1, serviceType: r.short, description: r.desc, url: SITE + r.file, areaServed: 'אשקלון', provider: { '@id': SITE + '#store' } },
+    { '@type': 'FAQPage', url: SITE + r.file, mainEntity: r.faq.map(q => ({ '@type': 'Question', name: strip(q[0]), acceptedAnswer: { '@type': 'Answer', text: strip(q[1]) } })) },
+    crumbsLd([['דף הבית', ''], ['מעבדת תיקונים', 'repair.html']].concat(hub ? [] : [[r.short, r.file]]))] },
+    hub ? '<li aria-current="page">מעבדת תיקונים</li>' : '<li><a href="repair.html">מעבדת תיקונים</a></li><li aria-current="page">' + r.short + '</li>');
+  out[r.file] = page.replace(/<script src="site\.js(\?v=\w+)"><\/script>/, (m, v) => m + '\n<script src="repair.js' + v + '" defer></script>');
+}
+
 /* ---------- llms.txt: the whole shop on one plain page ---------- */
 const mdList = c => all.filter(x => x.c === c).sort(order).map(x => '- [' + x.n + '](' + SITE + HM.phonePage(x) + '): ' + price(x) + (x.out ? ' (אזל)' : '') + (x.d && x.d.desc ? '. ' + short(x.d.desc, 160) : '')).join('\n');
 out['llms.txt'] = '# המכשיר – הבית לסלולר ומחשבים, אשקלון\n\n' +
@@ -175,13 +199,13 @@ out['llms.txt'] = '# המכשיר – הבית לסלולר ומחשבים, אש
   '## מדריכים\n' + guideList.map(g => '- [' + g.h1 + '](' + SITE + g.file + '): ' + g.desc).join('\n') + '\n\n' +
   cats.filter(c => all.some(x => x.c === c && HM.isDevice(x))).map(c => '## ' + HM.CATS[c].name + '\n' + mdList(c)).join('\n\n') + '\n\n' +
   '## מחלקות נוספות\n' + cats.filter(c => !all.some(x => x.c === c && HM.isDevice(x))).map(c => '- [' + HM.CATS[c].name + '](' + SITE + HM.catPage(c) + '): ' + HM.CATS[c].desc).join('\n') + '\n\n' +
-  '## שירותים\n- [סינון הדרן ואפוד, מסלולים ומחירים](' + SITE + 'hadran.html)\n- [בפיקוח המכשיר, הסינון של החנות](' + SITE + 'filter.html)\n- [תיקון מסך ומעבדה](' + SITE + 'guide-screen-repair.html)\n- [תקנון](' + SITE + 'terms.html)\n';
+  '## שירותים\n- [סינון הדרן ואפוד, מסלולים ומחירים](' + SITE + 'hadran.html)\n- [בפיקוח המכשיר, הסינון של החנות](' + SITE + 'filter.html)\n' + repairs.map(r => '- [' + r.h1 + '](' + SITE + r.file + '): ' + r.desc).join('\n') + '\n- [תקנון](' + SITE + 'terms.html)\n';
 
 /* ---------- write only what changed, drop pages of removed products, update the sitemap ---------- */
 const old = {};
 for (const m of read('sitemap.xml').matchAll(/<loc>https:\/\/hamachshir\.net\/([^<]*)<\/loc><lastmod>([^<]*)/g)) old[m[1]] = m[2];
 let changed = 0;
-for (const f of fs.readdirSync(ROOT)) if (/^(phone|cat|guide)-.*\.html$/.test(f) && !out[f]) { fs.unlinkSync(path.join(ROOT, f)); changed++; }
+for (const f of fs.readdirSync(ROOT)) if (/^(phone|cat|guide|repair)-.*\.html$/.test(f) && !out[f]) { fs.unlinkSync(path.join(ROOT, f)); changed++; }
 const lastmod = {};
 for (const f of Object.keys(out)) {
   const p = path.join(ROOT, f), before = fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : null;
@@ -196,15 +220,5 @@ const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
   fixed.map(f => [f, old[f] || today]).concat(gen.map(f => [f, lastmod[f]])).map(u => '  <url><loc>' + SITE + u[0] + '</loc><lastmod>' + u[1] + '</lastmod></url>').join('\n') + '\n</urlset>\n';
 if (xml !== read('sitemap.xml')) { fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml); changed++; }
 
-/* ---------- the product list the chat worker reads ---------- */
-const chatList = JSON.stringify(all.map(x => ({
-  id: x.id, name: x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : ''), brand: x.b,
-  group: HM.CATS[x.c].name + (x.s ? ' > ' + x.s : ''), acc: x.c === 'accessories' || undefined,
-  price: x.p === 0 ? 'חינם' : x.verPrices ? x.verPrices : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : undefined,
-  models: x.models && x.models.length ? x.models : undefined, out: x.out ? true : undefined,
-  page: HM.isDevice(x) ? HM.phonePage(x) : undefined
-})), null, 0).replace(/\},\{/g, '},\n{') + '\n';
-const chatFile = path.join(ROOT, 'chat/catalog.json');
-if (!fs.existsSync(chatFile) || fs.readFileSync(chatFile, 'utf8') !== chatList) { fs.writeFileSync(chatFile, chatList); changed++; }
 console.log(devices.length + ' devices, ' + cats.length + ' departments, ' + guideList.length + ' guides; ' + changed + ' files changed');
 process.exit(0); /* the page's own timers would keep Node running */

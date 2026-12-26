@@ -493,14 +493,14 @@
       '<nav class="cats-round" aria-label="קטגוריות"><div class="wrap"><ul>' + round + '</ul></div></nav>' +
       '<div class="drawer" id="drawer" aria-hidden="true"><div class="shade" data-close-menu></div><div class="panel" role="dialog" aria-label="תפריט"><button class="close" type="button" aria-label="סגירת תפריט" data-close-menu>✕</button><div style="clear:both;height:8px"></div>' +
       navItems().map(function (n) { return '<a href="' + catUrl(n[0]) + '"><svg class="i" style="color:var(--brand)"><use href="#' + n[2] + '"/></svg>' + n[1] + '</a>'; }).join('') +
-      (hasDeals() ? '<a href="' + catUrl('deals') + '"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a>' : '') + '<a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a></div></div>';
+      (hasDeals() ? '<a href="' + catUrl('deals') + '"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a>' : '') + '<a href="repair.html"><svg class="i" style="color:var(--brand)"><use href="#i-tools"/></svg>מעבדת תיקונים</a><a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a></div></div>';
   }
 
   function footer() {
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא מטפלים בהזמנות.</p><p style="font-size:13px;margin:10px 0 0">התמונות באתר להמחשה בלבד ואינן מחייבות. הדגם והמפרט שבדף המוצר הם הקובעים. הופעת מוצר באתר אינה התחייבות שהוא במלאי, וההזמנה סופית רק אחרי שנאשר אותה. <a class="ul" href="terms.html#order">פרטים בתקנון</a></p></div>' +
       '<div><h2 class="fh">מחלקות</h2><ul>' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
+      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
       '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>ביט</span><span>פייבוקס</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
@@ -703,7 +703,7 @@
   }
   /* שירותים של החנות שמחפשים כמו מוצר */
   var SERVICES = [
-    { rx: /תיקו|לתקן|מעבדה|שבור|החלפת (מסך|סוללה)/, n: 'תיקונים במעבדה של החנות', u: 'index.html#repair', ic: 'i-tools' },
+    { rx: /תיקו|לתקן|מעבדה|שבור|החלפת (מסך|סוללה)/, n: 'תיקונים במעבדה של החנות', u: 'repair.html', ic: 'i-tools' },
     { rx: /סינו|לסנן|פיקוח/, n: 'הסינון של המכשיר', u: 'filter.html', ic: 'i-shield' },
     { rx: /סינו|לסנן|הדרן|אפוד/, n: 'סינון הדרן ואפוד', u: 'hadran.html', ic: 'i-shield' }
   ];
@@ -956,17 +956,15 @@
 })();
 
 /* =========================================================
-   צ'אט AI – "העוזר של המכשיר"
-   החלון שולח שאלות לשרת hamachshir-chat.hamachshir-api.workers.dev (Cloudflare Worker, קובץ chat/chat-worker.js).
-   הידע של הצ'אט נמצא בקובץ chat/knowledge.md
+   צ'אט – "העוזר של המכשיר"
+   עונה לבד בדפדפן מתשובות קבועות ומרשימת המוצרים. לא שולח כלום לשרת ולא עולה כסף
    ========================================================= */
 (function () {
   'use strict';
   if (window.HM_NO_CHAT) return;
-  var API = window.HM_CHAT_API || 'https://hamachshir-chat.hamachshir-api.workers.dev/';
   var KEY = 'hm-chat-v1';
-  var HELLO = 'שלום! 👋 אני העוזר הדיגיטלי של המכשיר. אפשר לשאול על מוצרים, מחירים, סינון (הדרן, אפוד ועוד), תיקונים, משלוחים ושעות פתיחה.';
-  var CHIPS = ['מה ההבדל בין הדרן לאפוד?', 'כמה עולה להחליף מסך?', 'איזה מכשיר כשר מומלץ?', 'מה שעות הפתיחה?'];
+  var HELLO = 'שלום! 👋 אני העוזר האוטומטי של המכשיר. אפשר לכתוב שם של מוצר, או לשאול על סינון, תיקונים, משלוחים ושעות פתיחה.';
+  var CHIPS = ['מה שעות הפתיחה?', 'איך מתקנים מסך?', 'כמה עולה הסינון?', 'מכשירים כשרים'];
   var msgs = [];
   try { msgs = JSON.parse(sessionStorage.getItem(KEY)) || []; } catch (e) {}
   var busy = false;
@@ -977,39 +975,60 @@
       .replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>')
       .replace(/https:\/\/(?:www\.)?hamachshir\.net\/[\w.\/?=%-]*/g, function (u) {
         u = u.replace(/[.)]+$/, '');
-        var label = /product\.html/.test(u) ? 'לדף המוצר' : /hadran/.test(u) ? 'לדף הדרן ואפוד' : /filter/.test(u) ? 'לדף הסינון שלנו' : /category/.test(u) ? 'לקטגוריה באתר' : 'לדף באתר';
+        var label = /product\.html/.test(u) ? 'לדף המוצר' : /hadran/.test(u) ? 'לדף הדרן ואפוד' : /filter/.test(u) ? 'לדף הסינון שלנו' : /repair/.test(u) ? 'לפתיחת פנייה לתיקון' : /cancel/.test(u) ? 'לטופס ביטול עסקה' : /terms/.test(u) ? 'לתקנון' : /c=kosher/.test(u) ? 'למכשירים כשרים' : /c=supported/.test(u) ? 'למכשירים תומכי כשר' : /[?]q=/.test(u) ? 'לכל התוצאות' : /category/.test(u) ? 'לקטגוריה באתר' : 'לדף באתר';
         return '<a href="' + u + '">' + label + ' ←</a>';
       })
       .replace(/\n/g, '<br>');
   }
   function save() { try { sessionStorage.setItem(KEY, JSON.stringify(msgs.slice(-20))); } catch (e) {} }
 
-  /* The chat worker keeps only the first 14,000 characters, so the list is compact:
-     products that match the customer's words first, then everything else grouped by category. */
-  function catalog(words) {
-    var HM = window.HM; if (!HM || !HM.PRODUCTS) return '';
-    words = (words || '').toLowerCase().split(/[^0-9a-z\u05d0-\u05ea]+/).filter(function (w) { return w.length > 2; });
-    function line(x, full) {
-      var price = x.p === 0 ? 'חינם' : x.verPrices ? x.verPrices : x.priced ? '₪' + x.p + (x.from ? ' ומעלה' : '') : full ? 'לבירור מחיר' : '';
-      return [full || x.c !== 'accessories' ? x.id : '',
-        x.n + (x.st && x.st.length ? ' (' + x.st.join('/') + ')' : '') + (full && x.models && x.models.length ? ' (דגמים: ' + x.models.join(', ') + ')' : ''),
-        price, x.out ? 'אזל' : ''].filter(Boolean).join(' | ');
+  /* ---------- התשובות ----------
+     הכול רץ בדפדפן, מתוך תשובות קבועות ורשימת המוצרים של האתר. אין שרת, אין בינה מלאכותית ואין עלות.
+     לעריכת תשובה: משנים את הטקסט ברשימה. r = מילים שמפעילות את התשובה */
+  var SITE = 'https://hamachshir.net/', WA_LINE = 'אפשר ללחוץ כאן למטה ולהמשיך עם נציג בוואטסאפ.';
+  var ANSWERS = [
+    { r: /vpn|נטספארק|netspark|טכנולוג|איך זה (בנוי|עובד מבפנים)/i, a: 'את הפרטים הטכניים נשמח להסביר בחנות או בוואטסאפ.' },
+    { r: /שעות|פתוח|סגור|מתי אתם|(ב|יום )(שישי|שבת)/, a: 'אנחנו פתוחים:\n- ראשון עד חמישי 10:30–18:00, ביום שלישי עד 15:00\n- שישי 10:30–12:30\n- שבת וחג סגור' },
+    { r: /כתובת|איפה (אתם|החנות|נמצא)|להגיע|חניה|נגיש|רמפה/, a: 'החנות בהרצל 36, אשקלון, ליד בניין גור. אין מדרגה בכניסה, יש רמפה, ויש חניה בקרבת מקום.' },
+    { r: /משלוח|שליח|איסוף/, a: 'איסוף עצמי מהחנות חינם. משלוח באשקלון והסביבה עולה 50 ₪ ומגיע תוך עד 3 ימי עסקים.' },
+    { r: /תשלומים|לשלם|אשראי|(^|\s)ב?ביט(?!\S)|פייבוקס|מזומן/, a: 'אפשר לשלם במזומן, באשראי, בביט ובפייבוקס. אפשר גם בתשלומים, ואת התנאים מסכמים מול החנות.' },
+    { r: /ביטול|לבטל|מבטל|החזר|להחזיר|זיכוי/, a: 'את תנאי הביטול וההחזרה אפשר לקרוא כאן:\n' + SITE + 'terms.html\nטופס ביטול עסקה:\n' + SITE + 'cancel.html' },
+    { r: /תיקו|לתקן|מתקנים|מעבדה|שבור|נשבר|נרטב|לא נדלק|לא נטען|סוללה (נגמר|מתרוקנ|נפוח)|החלפת? |להחליף (מסך|סוללה)/, a: 'יש לנו מעבדה בחנות לטלפונים, טאבלטים, מחשבים ולפטופים. המחיר לפי הדגם והתקלה, ונותנים אותו לפני שמתחילים. ממלאים כאן פנייה קצרה ונחזור אליכם:\n' + SITE + 'repair.html' },
+    { r: /אחריות/, a: 'האחריות תלויה במוצר ומופיעה בדף שלו. באחריות על תיקון תלוי סוג התיקון, ומקבלים אותה בכתב.' },
+    { r: /ההבדל.*(כשר|תומכ)|תומכ[יי]? כשר/, a: 'מכשיר כשר מגיע באישור ועדת הרבנים. מכשיר תומך כשר הוא מכשיר רגיל שעובד גם עם סים כשר. אלה שתי מחלקות שונות:\n' + SITE + 'category.html?c=kosher\n' + SITE + 'category.html?c=supported' },
+    { r: /הדרן|אפוד/, a: 'בדף הזה יש את כל המסלולים של הדרן ושל אפוד, עם המחירים וההבדלים:\n' + SITE + 'hadran.html\nלא בטוחים מה מתאים? נעזור לבחור בוואטסאפ.' },
+    { r: /סינון|סינונ|לסנן|פיקוח/, a: 'הסינון של החנות, "בפיקוח המכשיר", עולה 35 ₪ לחודש והתקנה חד־פעמית 80 ₪. ההתקנה בחנות:\n' + SITE + 'filter.html\nיש גם את הדרן ואפוד:\n' + SITE + 'hadran.html' },
+    { r: /ניוד|(^|\s)(כרטיס )?[הבל]?סים(?!\S)|חביל(ה|ת|ות)|קו חדש/, a: 'נשמח לעזור עם סים, חבילה וניוד קו. את הפרטים מסכמים בוואטסאפ או בחנות.' },
+    { r: /טלפון שלכם|נציג|בן אדם|להתקשר|וואטסאפ|ווטסאפ/, a: 'הטלפון והוואטסאפ שלנו: 050-777-9355. ' + WA_LINE },
+    { r: /^(תודה|תודה רבה|מעולה|סבבה)[!. ]*$/, a: 'בשמחה 🙂' },
+    { r: /^(היי|הי|שלום|בוקר טוב|ערב טוב)[!. ]*$/, a: 'שלום! במה אפשר לעזור? אפשר לכתוב שם של מוצר, או לשאול על תיקון, סינון, משלוח ושעות פתיחה.' }
+  ];
+  var STOP = /^(מה|כמה|עולה|עולים|מחיר|המחיר|של|יש|לכם|אתם|איזה|איזו|אני|רוצה|צריך|צריכה|מחפש|מחפשת|אפשר|מומלץ|מומלצים|על|את|עם|לי|זה|הכי|טוב|טובה|זול|בבקשה|האם|במלאי|לקנות|מוכרים|מכשיר|מכשירים|טלפון|לגבי|לילד|לילדה|או|גם|לא|כן|שלום|היי)$/;
+  function clean(t) { return t.replace(/[?!.,:;"״]/g, ' ').split(/\s+/).filter(function (w) { return w && !STOP.test(w); }); }
+  function products(t) {
+    var HM = window.HM, w = clean(t); if (!HM || !w.length) return [];
+    var list = HM.PRODUCTS.filter(function (x) { return HM.match(x, w.join(' ')); });
+    if (!list.length) {
+      /* אין מוצר עם כל המילים: לוקחים את אלה שמתאימים לרוב המילים */
+      var scored = HM.PRODUCTS.map(function (x) { return { x: x, n: w.filter(function (y) { return y.length > 1 && HM.match(x, y); }).length }; });
+      var best = Math.max.apply(null, scored.map(function (s) { return s.n; }));
+      if (best * 2 > w.length) list = scored.filter(function (s) { return s.n === best; }).map(function (s) { return s.x; });
     }
-    var scored = HM.PRODUCTS.map(function (x) {
-      var cat = HM.CATS[x.c] ? HM.CATS[x.c].name : x.c;
-      var text = (x.n + ' ' + x.b + ' ' + cat + ' ' + (x.s || '') + ' ' + (x.models || []).join(' ')).toLowerCase();
-      return { x: x, group: cat + (x.s ? ' > ' + x.s : ''), hits: words.filter(function (w) { return text.indexOf(w) > -1; }).length };
-    });
-    var top = scored.filter(function (r) { return r.hits; }).sort(function (a, b) { return b.hits - a.hits; }).slice(0, 25);
-    var groups = {}, order = [];
-    scored.sort(function (a, b) { return (a.x.c === 'accessories') - (b.x.c === 'accessories'); }).forEach(function (r) {
-      if (top.indexOf(r) > -1) return;
-      if (!groups[r.group]) { groups[r.group] = []; order.push(r.group); }
-      groups[r.group].push(line(r.x));
-    });
-    return (top.length ? 'מתאימים לשאלה:\n' + top.map(function (r) { return line(r.x, true) + ' | ' + r.group; }).join('\n') + '\n' : '') +
-      'שאר המוצרים (בלי מחיר = לבירור מחיר. את הזמינות במלאי מאשרת החנות):\n' +
-      order.map(function (g) { return '[' + g + ']\n' + groups[g].join('\n'); }).join('\n');
+    /* קודם מה שיש, ואז מוצר שהמילים בשם שלו ולא רק בתיאור */
+    function inName(x) { return w.filter(function (y) { return x.n.toLowerCase().indexOf(y.toLowerCase()) > -1; }).length + (x.n.indexOf(w.join(' ')) === 0 ? 1 : 0); }
+    return list.slice().sort(function (a, b) { return (a.out - b.out) || (inName(b) - inName(a)) || (HM.isDevice(b) - HM.isDevice(a)) || (a.rank - b.rank); });
+  }
+  function productLine(x) {
+    var price = x.p === 0 ? 'חינם' : x.verPrices ? x.verPrices : x.priced ? (x.from ? 'החל מ־' : '') + '₪' + x.p.toLocaleString('en-US') : 'לבירור מחיר';
+    return '**' + x.n + '** – ' + price + (x.out ? ' (אזל כרגע)' : '') + '\n' + SITE + 'product.html?id=' + x.id;
+  }
+  function answer(t) {
+    var plain = t.replace(/[?!.,:;"״]/g, ' ').trim();
+    var hits = ANSWERS.filter(function (o) { return o.r.test(plain); }).slice(0, 2), list = products(t);
+    if (hits.length) return hits.map(function (o) { return o.a; }).join('\n\n');
+    if (list.length) return (list.length > 3 ? 'מצאתי ' + list.length + ' מוצרים מתאימים. הנה כמה מהם:' : 'הנה מה שמצאתי:') + '\n' + list.slice(0, 3).map(productLine).join('\n') +
+      (list.length > 3 ? '\nלכל התוצאות:\n' + SITE + 'category.html?q=' + encodeURIComponent(clean(t).join(' ')) : '') + '\nאת הזמינות במלאי נאשר לפני התשלום.';
+    return 'על זה אני לא יודע לענות. ' + WA_LINE + ' אפשר גם לכתוב לי שם של מוצר, או לשאול על תיקון, סינון, משלוח ושעות פתיחה.';
   }
 
   function build() {
@@ -1020,7 +1039,7 @@
     var p = document.createElement('section');
     p.id = 'hmChat'; p.className = 'chat-panel'; p.hidden = true; p.setAttribute('role', 'dialog'); p.setAttribute('aria-label', 'צ׳אט עם העוזר של המכשיר');
     p.innerHTML =
-      '<header class="chat-head"><img src="img/logo-light.webp" alt="" width="360" height="175"><div><b>העוזר של המכשיר</b><small>עונה מיד · מבוסס בינה מלאכותית</small></div><button type="button" class="chat-x" aria-label="סגירת הצ׳אט">✕</button></header>' +
+      '<div class="chat-head"><img src="img/logo-light.webp" alt="" width="360" height="175"><div><b>העוזר של המכשיר</b><small>תשובות אוטומטיות · עונה מיד</small></div><button type="button" class="chat-x" aria-label="סגירת הצ׳אט">✕</button></div>' +
       '<div class="chat-log" aria-live="polite"></div>' +
       '<div class="chat-chips"></div>' +
       '<form class="chat-form"><label class="sr-only" for="hmChatIn">כתבו שאלה</label><textarea id="hmChatIn" rows="1" maxlength="600" placeholder="כתבו שאלה..." autocomplete="off"></textarea><button type="submit" aria-label="שליחה"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5 21 12 3 3.5l2.5 8.5L3 20.5zm2.5-8.5h8"/></svg></button></form>' +
@@ -1042,24 +1061,16 @@
     chips.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) send(b.textContent); });
 
     function send(text) {
-      text = (text || '').trim(); if (!text || busy) return;
+      text = (text || '').trim().slice(0, 600); if (!text || busy) return;
       busy = true; chips.hidden = true;
       msgs.push({ role: 'user', content: text }); save(); bubble('user', text);
       input.value = ''; input.style.height = '';
       var wait = bubble('assistant', '', 'typing'); wait.innerHTML = '<i></i><i></i><i></i><span class="sr-only">העוזר כותב...</span>';
-      var xhr = new XMLHttpRequest();
-      xhr.open('POST', API); xhr.setRequestHeader('Content-Type', 'application/json'); xhr.timeout = 45000;
-      function done(reply) {
+      setTimeout(function () {
+        var reply = answer(text);
         wait.remove(); busy = false;
         msgs.push({ role: 'assistant', content: reply }); save(); bubble('assistant', reply);
-      }
-      xhr.onload = function () {
-        var r = null; try { r = JSON.parse(xhr.responseText); } catch (e) {}
-        if (r && r.reply) done(r.reply);
-        else { wait.remove(); busy = false; bubble('assistant', 'סליחה, הצ׳אט לא זמין כרגע. אפשר לכתוב לנו בוואטסאפ 050-777-9355 🙏', 'err'); }
-      };
-      xhr.onerror = xhr.ontimeout = function () { wait.remove(); busy = false; bubble('assistant', 'אין חיבור כרגע. אפשר לכתוב לנו בוואטסאפ 050-777-9355 🙏', 'err'); };
-      xhr.send(JSON.stringify({ messages: msgs.slice(-12), catalog: catalog(msgs.filter(function (m) { return m.role === 'user'; }).slice(-2).map(function (m) { return m.content; }).join(' ')), page: document.title + ' · ' + location.pathname + location.search }));
+      }, 350);
     }
     form.addEventListener('submit', function (e) { e.preventDefault(); send(input.value); });
     input.addEventListener('keydown', function (e) { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input.value); } });

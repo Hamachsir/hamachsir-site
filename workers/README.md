@@ -2,7 +2,7 @@
 
 | Folder | Worker | What it does |
 |---|---|---|
-| `chat/` (code in `/chat/chat-worker.js`) | hamachshir-chat | The chat window on the site (Workers AI) |
+| `chat/` (code in `/chat/chat-worker.js`) | hamachshir-chat | Retired: tells old open pages to refresh. The chat answers in the browser (site.js) |
 | `cms-auth/` | hamachshir-cms-auth | GitHub sign-in for the price admin page `/admin` |
 | `gate/` | hamachshir-gate | The "site under construction" code gate |
 

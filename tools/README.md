@@ -13,5 +13,3 @@
 `tests/` checks the customer flows (search, product, cart, order message, keyboard) and the chat and gate Workers.
 Run: `cd tests && npm ci && npm test` (set `CHROME` to a Chrome or Chromium program if it isn't installed in the usual place).
 GitHub runs them on every change ("Tests" in Actions). No order or message is ever sent.
-
-`chat/catalog.json` is built here too. The chat reads products and prices from it.
