@@ -11033,6 +11033,720 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Samsung Galaxy Z Fold8",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 6600,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-zfold8-graphite-1.webp"
+      ],
+      "desc": "גלקסי פולד 8 נפתח למסך גדול של 7.6 אינץ׳, ובסגירה נכנס לכיס כמו טלפון רגיל. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך פנימי 7.6 אינץ׳ עד 120Hz, מסך חיצוני 5.5 אינץ׳",
+        "מעבד Snapdragon 8 Elite Gen 5",
+        "12GB RAM",
+        "מצלמות אחוריות 50MP + 50MP",
+        "סוללה 4,800mAh, טעינה עד 45W",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים בתקן IP48"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "256GB",
+          "price": 0
+        },
+        {
+          "name": "512GB",
+          "price": 800
+        }
+      ],
+      "colors": [
+        {
+          "name": "גרפיט",
+          "hex": "#5f6367",
+          "price": 0,
+          "images": [
+            "img/imports/sg-zfold8-graphite-1.webp",
+            "img/imports/sg-zfold8-graphite-2.webp",
+            "img/imports/sg-zfold8-graphite-3.webp"
+          ]
+        },
+        {
+          "name": "לבנדר",
+          "hex": "#bcb7ca",
+          "price": 0,
+          "images": [
+            "img/imports/sg-zfold8-lavender-1.webp",
+            "img/imports/sg-zfold8-lavender-2.webp",
+            "img/imports/sg-zfold8-lavender-3.webp"
+          ]
+        },
+        {
+          "name": "קרם",
+          "hex": "#f1f1ee",
+          "price": 0,
+          "images": [
+            "img/imports/sg-zfold8-cream-1.webp",
+            "img/imports/sg-zfold8-cream-2.webp",
+            "img/imports/sg-zfold8-cream-3.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy S26 Ultra",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 4500,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-s26ultra-black-1.webp"
+      ],
+      "desc": "גלקסי S26 אולטרה, הדגם הבכיר בסדרת S26: מסך 6.9 אינץ׳, מצלמה ראשית 200MP ועט S Pen. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך 6.9 אינץ׳ QHD+ עד 120Hz",
+        "מעבד Snapdragon 8 Elite Gen 5",
+        "12GB RAM",
+        "מצלמות אחוריות 200MP + 50MP + 50MP + 10MP",
+        "מצלמה קדמית 12MP",
+        "סוללה 5,000mAh, טעינה עד 60W",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים ובאבק בתקן IP68"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "256GB",
+          "price": 0
+        },
+        {
+          "name": "512GB",
+          "price": 400
+        }
+      ],
+      "colors": [
+        {
+          "name": "שחור",
+          "hex": "#494d53",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26ultra-black-1.webp",
+            "img/imports/sg-s26ultra-black-2.webp"
+          ]
+        },
+        {
+          "name": "סגול",
+          "hex": "#686884",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26ultra-cobaltviolet-1.webp",
+            "img/imports/sg-s26ultra-cobaltviolet-2.webp"
+          ]
+        },
+        {
+          "name": "תכלת",
+          "hex": "#b3cbd9",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26ultra-skyblue-1.webp",
+            "img/imports/sg-s26ultra-skyblue-2.webp"
+          ]
+        },
+        {
+          "name": "לבן",
+          "hex": "#f3f4f5",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26ultra-white-1.webp",
+            "img/imports/sg-s26ultra-white-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy S26+",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 3800,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-s26plus-black-1.webp"
+      ],
+      "desc": "גלקסי S26 פלוס עם מסך גדול וחד של 6.7 אינץ׳ ושלוש מצלמות אחוריות. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך 6.7 אינץ׳ QHD+ עד 120Hz",
+        "מעבד Exynos 2600",
+        "12GB RAM",
+        "מצלמות אחוריות 50MP + 12MP + 10MP",
+        "מצלמה קדמית 12MP",
+        "סוללה 4,900mAh",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים ובאבק בתקן IP68"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "256GB",
+          "price": 0
+        },
+        {
+          "name": "512GB",
+          "price": 650
+        }
+      ],
+      "colors": [
+        {
+          "name": "שחור",
+          "hex": "#494d53",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26plus-black-1.webp",
+            "img/imports/sg-s26plus-black-2.webp"
+          ]
+        },
+        {
+          "name": "סגול",
+          "hex": "#686884",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26plus-cobaltviolet-1.webp",
+            "img/imports/sg-s26plus-cobaltviolet-2.webp"
+          ]
+        },
+        {
+          "name": "תכלת",
+          "hex": "#b3cbd9",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26plus-skyblue-1.webp",
+            "img/imports/sg-s26plus-skyblue-2.webp"
+          ]
+        },
+        {
+          "name": "לבן",
+          "hex": "#f3f4f5",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26plus-white-1.webp",
+            "img/imports/sg-s26plus-white-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy Z Flip8",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 4000,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-zflip8-graphite-1.webp"
+      ],
+      "desc": "גלקסי פליפ 8 מתקפל לחצי ונכנס לכל כיס, עם מסך חיצוני של 4.1 אינץ׳ להודעות ולצילום. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך פנימי 6.9 אינץ׳ עד 120Hz, מסך חיצוני 4.1 אינץ׳",
+        "מעבד Exynos 2600",
+        "12GB RAM",
+        "מצלמות אחוריות 50MP + 12MP",
+        "מצלמה קדמית 10MP",
+        "סוללה 4,300mAh, טעינה עד 25W",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים בתקן IP48"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "256GB",
+          "price": 0
+        },
+        {
+          "name": "512GB",
+          "price": 600
+        }
+      ],
+      "colors": [
+        {
+          "name": "גרפיט",
+          "hex": "#5f6367",
+          "price": 0,
+          "images": [
+            "img/imports/sg-zflip8-graphite-1.webp",
+            "img/imports/sg-zflip8-graphite-2.webp",
+            "img/imports/sg-zflip8-graphite-3.webp"
+          ]
+        },
+        {
+          "name": "ורוד",
+          "hex": "#efc2e1",
+          "price": 0,
+          "images": [
+            "img/imports/sg-zflip8-pink-1.webp",
+            "img/imports/sg-zflip8-pink-2.webp",
+            "img/imports/sg-zflip8-pink-3.webp"
+          ]
+        },
+        {
+          "name": "קרם",
+          "hex": "#f1f1ee",
+          "price": 0,
+          "images": [
+            "img/imports/sg-zflip8-cream-1.webp",
+            "img/imports/sg-zflip8-cream-2.webp",
+            "img/imports/sg-zflip8-cream-3.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy S26",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 3450,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-s26-black-1.webp"
+      ],
+      "desc": "גלקסי S26 בגודל נוח ליד אחת, עם מסך 6.3 אינץ׳ ושלוש מצלמות אחוריות. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך 6.3 אינץ׳ FHD+ עד 120Hz",
+        "מעבד Exynos 2600",
+        "12GB RAM",
+        "מצלמות אחוריות 50MP + 12MP + 10MP",
+        "מצלמה קדמית 12MP",
+        "סוללה 4,300mAh",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים ובאבק בתקן IP68"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "256GB",
+          "price": 0
+        },
+        {
+          "name": "512GB",
+          "price": 400
+        }
+      ],
+      "colors": [
+        {
+          "name": "שחור",
+          "hex": "#494d53",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26-black-1.webp",
+            "img/imports/sg-s26-black-2.webp"
+          ]
+        },
+        {
+          "name": "סגול",
+          "hex": "#686884",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26-cobaltviolet-1.webp",
+            "img/imports/sg-s26-cobaltviolet-2.webp"
+          ]
+        },
+        {
+          "name": "תכלת",
+          "hex": "#b3cbd9",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26-skyblue-1.webp",
+            "img/imports/sg-s26-skyblue-2.webp"
+          ]
+        },
+        {
+          "name": "לבן",
+          "hex": "#f3f4f5",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26-white-1.webp",
+            "img/imports/sg-s26-white-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy S26 FE",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 2550,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-s26fe-graphite-1.webp"
+      ],
+      "desc": "גלקסי S26 FE עם מסך גדול של 6.7 אינץ׳ ושלוש מצלמות אחוריות, במחיר נוח יותר מסדרת S26. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך 6.7 אינץ׳ FHD+ עד 120Hz",
+        "מעבד Exynos 2500",
+        "8GB RAM",
+        "מצלמות אחוריות 50MP + 12MP + 8MP",
+        "מצלמה קדמית 12MP",
+        "סוללה 4,900mAh, טעינה עד 45W",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים ובאבק בתקן IP68"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "128GB",
+          "price": 0
+        },
+        {
+          "name": "256GB",
+          "price": 250
+        }
+      ],
+      "colors": [
+        {
+          "name": "גרפיט",
+          "hex": "#494d53",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26fe-graphite-1.webp",
+            "img/imports/sg-s26fe-graphite-2.webp"
+          ]
+        },
+        {
+          "name": "כחול",
+          "hex": "#666e91",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26fe-blueberry-1.webp",
+            "img/imports/sg-s26fe-blueberry-2.webp"
+          ]
+        },
+        {
+          "name": "ירוק בהיר",
+          "hex": "#bdcfce",
+          "price": 0,
+          "images": [
+            "img/imports/sg-s26fe-pistachio-1.webp",
+            "img/imports/sg-s26fe-pistachio-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy A57",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 1950,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-a57-navy-1.webp"
+      ],
+      "desc": "גלקסי A57 עם מסך 6.7 אינץ׳ חלק, סוללה גדולה ועמידות במים. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך 6.7 אינץ׳ FHD+ עד 120Hz",
+        "מעבד Exynos 1680",
+        "8GB RAM",
+        "מצלמות אחוריות 50MP + 12MP + 5MP",
+        "מצלמה קדמית 12MP",
+        "סוללה 5,000mAh, טעינה עד 45W",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים ובאבק בתקן IP68"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "128GB",
+          "price": 0
+        },
+        {
+          "name": "256GB",
+          "price": 250
+        }
+      ],
+      "colors": [
+        {
+          "name": "כחול כהה",
+          "hex": "#383e4e",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a57-navy-1.webp",
+            "img/imports/sg-a57-navy-2.webp"
+          ]
+        },
+        {
+          "name": "אפור",
+          "hex": "#7e7d80",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a57-gray-1.webp",
+            "img/imports/sg-a57-gray-2.webp"
+          ]
+        },
+        {
+          "name": "לילך",
+          "hex": "#b9b0d6",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a57-lilac-1.webp",
+            "img/imports/sg-a57-lilac-2.webp"
+          ]
+        },
+        {
+          "name": "תכלת",
+          "hex": "#c8d8eb",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a57-icyblue-1.webp",
+            "img/imports/sg-a57-icyblue-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy A37",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 1650,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-a37-charcoal-1.webp"
+      ],
+      "desc": "גלקסי A37 עם מסך 6.7 אינץ׳, סוללה גדולה וטעינה מהירה. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך 6.7 אינץ׳ FHD+ עד 120Hz",
+        "מעבד Exynos 1480",
+        "מצלמות אחוריות 50MP + 8MP + 5MP",
+        "מצלמה קדמית 12MP",
+        "סוללה 5,000mAh, טעינה עד 45W",
+        "דור 5",
+        "כרטיס סים פיזי וגם eSIM",
+        "עמידות במים ובאבק בתקן IP68"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "128GB",
+          "price": 0
+        },
+        {
+          "name": "256GB",
+          "price": 300
+        }
+      ],
+      "colors": [
+        {
+          "name": "אפור כהה",
+          "hex": "#525257",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a37-charcoal-1.webp",
+            "img/imports/sg-a37-charcoal-2.webp"
+          ]
+        },
+        {
+          "name": "ירוק כהה",
+          "hex": "#33474d",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a37-graygreen-1.webp",
+            "img/imports/sg-a37-graygreen-2.webp"
+          ]
+        },
+        {
+          "name": "לבנדר",
+          "hex": "#c9bfdc",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a37-lavender-1.webp",
+            "img/imports/sg-a37-lavender-2.webp"
+          ]
+        },
+        {
+          "name": "לבן",
+          "hex": "#f3f4f5",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a37-white-1.webp",
+            "img/imports/sg-a37-white-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy A27",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 1450,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-a27-black-1.webp"
+      ],
+      "desc": "גלקסי A27 עם מסך 6.7 אינץ׳, דור 5 ואפשרות להוסיף כרטיס זיכרון. בוחרים נפח וצבע, והתמונה מתחלפת לפי הצבע.",
+      "features": [
+        "מסך 6.7 אינץ׳ FHD+ עד 120Hz",
+        "מעבד Snapdragon 6 Gen 3",
+        "מצלמות אחוריות 50MP + 5MP + 2MP",
+        "מצלמה קדמית 12MP",
+        "סוללה 5,000mAh, טעינה עד 25W",
+        "דור 5",
+        "שני כרטיסי סים, או סים אחד וכרטיס זיכרון עד 2TB",
+        "עמידות בהתזות מים ובאבק בתקן IP64"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "128GB",
+          "price": 0
+        },
+        {
+          "name": "256GB",
+          "price": 400
+        }
+      ],
+      "colors": [
+        {
+          "name": "שחור",
+          "hex": "#3e4043",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a27-black-1.webp",
+            "img/imports/sg-a27-black-2.webp"
+          ]
+        },
+        {
+          "name": "כחול",
+          "hex": "#395081",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a27-blue-1.webp",
+            "img/imports/sg-a27-blue-2.webp"
+          ]
+        },
+        {
+          "name": "ורוד בהיר",
+          "hex": "#f2dee9",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a27-lightpink-1.webp",
+            "img/imports/sg-a27-lightpink-2.webp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Samsung Galaxy A18",
+      "category": "phones",
+      "sub": "סמארטפונים",
+      "brand": "Samsung",
+      "type": "phone",
+      "price": 980,
+      "old_price": null,
+      "images": [
+        "img/imports/sg-a18-black-1.webp"
+      ],
+      "desc": "גלקסי A18 עם מסך גדול של 6.7 אינץ׳, סוללה גדולה ואפשרות להוסיף כרטיס זיכרון. בוחרים צבע, והתמונה מתחלפת.",
+      "features": [
+        "מסך 6.7 אינץ׳ FHD+ עד 90Hz",
+        "נפח 128GB",
+        "4GB RAM",
+        "מצלמות אחוריות 50MP + 5MP + 2MP",
+        "מצלמה קדמית 13MP",
+        "סוללה 5,000mAh, טעינה עד 25W",
+        "דור 4",
+        "שני כרטיסי סים, או סים אחד וכרטיס זיכרון עד 2TB",
+        "עמידות בהתזות מים ובאבק בתקן IP64"
+      ],
+      "gift": "",
+      "warranty": "",
+      "out_of_stock": false,
+      "hidden": false,
+      "storage": [
+        {
+          "name": "128GB",
+          "price": 0
+        }
+      ],
+      "colors": [
+        {
+          "name": "שחור",
+          "hex": "#40424b",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a18-black-1.webp",
+            "img/imports/sg-a18-black-2.webp"
+          ]
+        },
+        {
+          "name": "כסוף",
+          "hex": "#c2c7ca",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a18-silver-1.webp",
+            "img/imports/sg-a18-silver-2.webp"
+          ]
+        },
+        {
+          "name": "תכלת",
+          "hex": "#a4c8e1",
+          "price": 0,
+          "images": [
+            "img/imports/sg-a18-lightblue-1.webp",
+            "img/imports/sg-a18-lightblue-2.webp"
+          ]
+        }
+      ]
     }
   ]
 }
