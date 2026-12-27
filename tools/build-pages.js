@@ -75,7 +75,7 @@ const STORE_LINE = '<b>המכשיר</b>, הרצל 36, אשקלון (ליד בנ�
 /* shown until site.js puts the real footer there */
 const FOOT = '<div class="wrap"><p>' + STORE_LINE + '</p><ul>' +
   cats.map(c => '<li><a href="' + HM.catPage(c) + '">' + HM.CATS[c].name + '</a></li>').join('') +
-  '<li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>';
+  '<li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">סינון הדרן ואפוד</a></li><li><a href="kosherplay.html">סינון כשר פליי</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li></ul></div>';
 const withFoot = html => put(html, '<div id="site-footer"></div>', '<div id="site-footer">' + FOOT + '</div>');
 const pageVar = (html, o) => putRe(html.replace('<main id="main" class="js-fill">', '<main id="main">'), /(?=<script src="site\.js)/, '<script>window.HM_PAGE = ' + JSON.stringify(o).replace(/</g, '\\u003c') + ';</script>\n');
 
@@ -203,7 +203,7 @@ out['llms.txt'] = '# המכשיר – הבית לסלולר ומחשבים, אש
   '## מדריכים\n' + guideList.map(g => '- [' + g.h1 + '](' + SITE + g.file + '): ' + g.desc).join('\n') + '\n\n' +
   cats.filter(c => all.some(x => x.c === c && HM.isDevice(x))).map(c => '## ' + HM.CATS[c].name + '\n' + mdList(c)).join('\n\n') + '\n\n' +
   '## מחלקות נוספות\n' + cats.filter(c => !all.some(x => x.c === c && HM.isDevice(x))).map(c => '- [' + HM.CATS[c].name + '](' + SITE + HM.catPage(c) + '): ' + HM.CATS[c].desc).join('\n') + '\n\n' +
-  '## שירותים\n- [סינון הדרן ואפוד, מסלולים ומחירים (משווק מורשה של הדרן באזור אשקלון)](' + SITE + 'hadran.html)\n- [בפיקוח המכשיר, הסינון של החנות, לאייפון ולאנדרואיד](' + SITE + 'filter.html)\n' + repairs.map(r => '- [' + r.h1 + '](' + SITE + r.file + '): ' + r.desc).join('\n') + '\n- [תקנון](' + SITE + 'terms.html)\n';
+  '## שירותים\n- [סינון הדרן ואפוד, מסלולים ומחירים (משווק מורשה של הדרן באזור אשקלון)](' + SITE + 'hadran.html)\n- [סינון כשר פליי, מה כלול ומסלולים](' + SITE + 'kosherplay.html)\n- [בפיקוח המכשיר, הסינון של החנות, לאייפון ולאנדרואיד](' + SITE + 'filter.html)\n' + repairs.map(r => '- [' + r.h1 + '](' + SITE + r.file + '): ' + r.desc).join('\n') + '\n- [תקנון](' + SITE + 'terms.html)\n';
 
 /* ---------- write only what changed, drop pages of removed products, update the sitemap ---------- */
 const old = {};
@@ -218,7 +218,7 @@ for (const f of Object.keys(out)) {
   lastmod[f] = norm(before) === norm(out[f]) && old[f] || today;
   if (before !== out[f]) { fs.writeFileSync(p, out[f]); changed++; }
 }
-const fixed = ['', 'hadran.html', 'filter.html', 'store.html', 'accessibility.html', 'terms.html', 'privacy.html'];
+const fixed = ['', 'hadran.html', 'kosherplay.html', 'filter.html', 'store.html', 'accessibility.html', 'terms.html', 'privacy.html'];
 const gen = Object.keys(out).filter(f => f.endsWith('.html'));
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   fixed.map(f => [f, old[f] || today]).concat(gen.map(f => [f, lastmod[f]])).map(u => '  <url><loc>' + SITE + u[0] + '</loc><lastmod>' + u[1] + '</lastmod></url>').join('\n') + '\n</urlset>\n';

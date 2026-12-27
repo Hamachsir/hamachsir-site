@@ -1529,6 +1529,9 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .rp-top{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .rp-top img{width:220px;height:160px;object-fit:contain;flex:none}
 @media (max-width:640px){.guide-list img{width:76px;height:64px}.rp-top img{width:104px;height:120px}.rp-top{gap:12px}}
+.kp-hero{display:flex;align-items:center;gap:22px}
+.kp-hero .f-logo{width:96px;height:96px;border-radius:18px}
+@media (max-width:640px){.kp-hero{align-items:flex-start;gap:14px}.kp-hero .f-logo{width:60px;height:60px;border-radius:12px;margin-top:4px}}
 
 /* ===== מחלקות לפי קבוצות: דף הבית ===== */
 .deps{display:grid;grid-template-columns:repeat(6,1fr);gap:26px 14px}
