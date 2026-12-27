@@ -71,6 +71,29 @@ test('search finds products, words from descriptions, and services', async () =>
   await p.context().close();
 });
 
+test('search understands the ways people write', async () => {
+  const p = await open('index.html');
+  const r = await p.evaluate(qs => Object.fromEntries(qs.map(q => [q, HM.search(q).map(x => x.n)])), ['בלוטות', 'בלוטוס', "רמקול בלוטות'", 'אייפון18', 'כיסוי לאייפון 16 פרו', 'type c', 'usb-c', 'טייפ סי', 'פלאפון כשר', 'פאוור בנק', 'כרטיס זכרון', 'דיסקונקי', "ג'יי בי אל", 'אירפודס', 'אזניות', 'גלקסי s26', 'a57', 'מטען לסמסונג', 'גלקסי באדס', 'סמסונג', 'פולד 8', 'סים', 'תומך כשר']);
+  for (const q in r) assert.ok(r[q].length, q);
+  assert.deepEqual(r['בלוטות'], r['בלוטוס']); assert.deepEqual(r['type c'], r['usb-c']);
+  assert.match(r['גלקסי s26'][0], /^Samsung Galaxy S26/); assert.match(r['a57'][0], /Galaxy A57/); assert.match(r['סמסונג'][0], /^Samsung Galaxy/); assert.match(r['פולד 8'][0], /Fold8/);
+  assert.ok(r['אייפון18'].slice(0, 2).every(n => /iPhone 18/.test(n))); assert.match(r['כיסוי לאייפון 16 פרו'][0], /כיסוי/);
+  assert.ok(r['תומך כשר'].length > 10); assert.ok(r['סים'].every(n => !/כרטיסים/.test(n)));
+  assert.equal(await p.evaluate(() => HM.search('פלאפון כשר')[0].c), 'kosher');
+  await p.context().close();
+  const bad = await open('category.html?q=50%'); assert.deepEqual(bad.errors, []); await bad.context().close();
+});
+
+test('a filter that is paid separately is said on the page, in the cart and in the order', async () => {
+  const p = await open('product.html?id=568025'), pay = 'הסינון בתשלום נפרד: 150 ₪ לשנה';
+  await p.check('#filters input[value="kpfull"]'); assert.ok((await p.textContent('#pNote')).includes(pay));
+  await p.click('#addBtn'); await p.click('#toCart');
+  assert.ok((await p.textContent('.cart-list')).includes(pay)); assert.match(await p.textContent('#cartTotal'), /לא כולל את התשלום הנפרד על הסינון/);
+  await p.click('[data-send-order]'); const [m] = await p.evaluate(() => window.sent);
+  assert.ok(m.includes(pay)); assert.match(m, /סה״כ לפי האתר: ₪\d+ \(לא כולל תשלום על הסינון\)/);
+  await p.context().close();
+});
+
 test('category: sort by price, and an unknown one says so', async () => {
   let p = await open('category.html?c=accessories');
   await p.selectOption('#mSort', 'low');
@@ -207,7 +230,7 @@ test('quick order: from a card, from a product page and for a product that is no
   await p.fill('#qName', 'בדיקה'); await p.fill('#qTel', '12'); await p.click('#quickForm [type=submit]'); assert.ok(await p.isVisible('#qTelErr'));
   await p.fill('#qTel', '050-1234567'); await p.selectOption('#qFilt', 'הדרן'); await p.fill('#qMore', 'כחול'); await p.dblclick('#quickForm [type=submit]');
   let sent = await p.evaluate(() => window.sent); assert.equal(sent.length, 1);
-  assert.equal(sent[0].split('?text=')[1], `שלום, אשמח להזמין מהאתר:\nמוצר: ${x.n}\nמחיר לפי האתר: ₪${x.p.toLocaleString('en-US')}\nסינון: הדרן\nשם: בדיקה\nטלפון: 050-1234567\nהערות: כחול\nhttps://hamachshir.net/product.html?id=${x.id}`);
+  assert.equal(sent[0].split('?text=')[1], `שלום, אשמח להזמין מהאתר:\nמוצר: ${x.n}\nמחיר לפי האתר: ₪${x.p.toLocaleString('en-US')}\nסינון: הדרן\nהסינון בתשלום נפרד: צריבה חד־פעמית 200 ₪, ותשלום חודשי לפי המסלול\nשם: בדיקה\nטלפון: 050-1234567\nהערות: כחול\nhttps://hamachshir.net/product.html?id=${x.id}`);
   await p.keyboard.press('Escape'); assert.equal(await p.evaluate(() => document.activeElement.dataset.quick), String(x.id), 'the focus goes back');
   await p.click('[data-quick=""]'); await p.click('#quickForm [type=submit]'); assert.ok(await p.isVisible('#qProdErr')); assert.deepEqual(p.errors, []);
   await p.context().close();
@@ -238,7 +261,7 @@ test('chat answers in the browser and sends nothing out', async () => {
   const [a] = await simple(p);
   const ask = async q => { const n = await p.locator('.chat-msg.bot').count(); await p.fill('#hmChat textarea', q); await p.press('#hmChat textarea', 'Enter');
     await p.waitForFunction(k => document.querySelectorAll('.chat-msg.bot:not(.typing)').length > k, n); return p.locator('.chat-msg.bot').last(); };
-  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /לכל הארץ/], ['יש סים?', /ניוד/], ['אפשר להתקין סינון מרחוק?', /כל הסינונים.*מרחוק.*תוספת תשלום.*050-777-9355/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כשר פליי?', /וואטסאפ ווייז בלבד, חינם למי שקונה.*150 ₪ לשנה/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
+  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /לכל הארץ/], ['יש סים?', /ניוד/], ['אפשר להתקין סינון מרחוק?', /כל הסינונים.*מרחוק.*תוספת תשלום.*050-777-9355/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כשר פליי?', /וואטסאפ ווייז בלבד, חינם למי שקונה.*150 ₪ לשנה/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['מכשיר למבוגרים', /לעזרה בבחירת מכשיר/], ['הדרן לאייפון', /לא מציעים לאייפון/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
     assert.match(await (await ask(q)).textContent(), has, q);
   assert.ok((await (await ask('כמה עולה ' + a.n)).textContent()).includes('₪' + a.p.toLocaleString('en-US')));
   assert.equal(await (await ask('המסך נשבר')).locator('a[href$="repair.html"]').count(), 1);

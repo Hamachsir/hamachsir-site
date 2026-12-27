@@ -123,7 +123,7 @@ for (const c of cats.concat('accessories')) {
   let h = categoryShell;
   h = head(h, {
     file, title: cat.name + ' באשקלון – דגמים ומחירים | המכשיר',
-    desc: short(cat.name + ' בחנות המכשיר, הרצל 36 אשקלון: ' + list.length + ' מוצרים.' + range + ' ' + cat.desc, 250),
+    desc: short(cat.name + ' בחנות המכשיר, הרצל 36 אשקלון: ' + (list.length === 1 ? 'מוצר אחד' : list.length + ' מוצרים') + '.' + range + ' ' + cat.desc, 250),
     ld: { '@context': 'https://schema.org', '@graph': [
       { '@type': 'CollectionPage', name: cat.name + ' – המכשיר', url: SITE + file, description: cat.desc, about: { '@id': SITE + '#store' },
         mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((x, i) => Object.assign({ '@type': 'ListItem', position: i + 1, name: x.n }, HM.isDevice(x) ? { url: SITE + HM.phonePage(x) } : {})) } },
@@ -132,7 +132,7 @@ for (const c of cats.concat('accessories')) {
   h = fill(h, 'crumbName', cat.name);
   h = fill(h, 'catTitle', cat.name);
   h = fill(h, 'catDesc', cat.desc);
-  h = fill(h, 'catCount', list.length + ' מוצרים');
+  h = fill(h, 'catCount', list.length === 1 ? 'מוצר אחד' : list.length + ' מוצרים');
   h = fill(h, 'grid', list.slice(0, 12).map(HM.card).join(''));
   h = put(h, '<p id="aboutText"></p>', '<p id="aboutText"></p><details class="price-list"><summary>רשימת כל המוצרים והמחירים</summary><ul>' + list.map(li).join('') + '</ul></details>');
   out[file] = pageVar(withFoot(h), { c });
@@ -144,7 +144,8 @@ const plans = file => [...new JSDOM(read(file)).window.document.querySelectorAll
   price: a.querySelector('.price-main') ? a.querySelector('.price-main').textContent.replace(/\s+/g, ' ').trim() : '',
   note: a.querySelector('.price-sub li') ? a.querySelector('.price-sub li').textContent.trim() : ''
 })).filter(p => /\d/.test(p.price));
-const guideList = guides({ photo: x => { const p = image(x); return p && !HM.isIllus(p) ? HM.thumb(p) : ''; }, HM, all, price, esc, STORE_LINE, link: x => '<a href="' + HM.phonePage(x) + '">' + esc(x.n) + '</a>', hadran: plans('hadran.html'), own: plans('filter.html') });
+const guideList = guides({ photo: x => { const p = image(x); return p && !HM.isIllus(p) ? HM.thumb(p) : ''; }, HM, all, price, esc, STORE_LINE, link: x => '<a href="' + HM.phonePage(x) + '">' + esc(x.n) + '</a>', hadran: plans('hadran.html'), own: plans('filter.html'),
+  efod: [...new JSDOM(read('hadran.html')).window.document.querySelectorAll('#efod article.plan')].map(a => ({ name: a.querySelector('h4').textContent.trim(), price: a.querySelector('.price-two b').textContent.trim() })) });
 const guideShell = read('store.html');
 function guidePage(file, title, desc, body, ld, crumb) {
   let h = head(guideShell, { file, title, desc, ld });

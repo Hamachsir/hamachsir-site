@@ -608,7 +608,9 @@ html[data-v="2"] .cat-hero .big{color:#fff;filter:drop-shadow(0 0 14px rgba(255,
 .choice .t b{display:block;font-size:15px}
 .choice .t small{color:var(--muted);font-size:13px}
 .choice .p{font-weight:800;white-space:nowrap}
-.choice .p.free{color:var(--ok)}
+.choice .p.free{color:#0b6b40}
+.q-pay{display:block;font-size:13px;color:var(--muted)}
+.fcard .pp-n{display:block;font-size:13px;color:var(--muted)}
 .choice .p.tbd{font-weight:600;font-size:13px;color:var(--muted)}
 .sim-offer{margin:0 0 18px;padding:14px;border-radius:12px;border:1.5px dashed #a9c7ef;background:rgba(31,139,255,.05)}
 .sim-offer b{display:block;font-size:15px}
