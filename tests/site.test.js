@@ -159,10 +159,10 @@ test('repair form: device and fault are needed, exact message, sent once', async
 test('filter form: device is needed, exact message, sent once', async () => {
   const p = await open('filter.html');
   await p.click('#filterForm [type=submit]'); assert.ok(await p.isVisible('#fOsErr')); assert.equal((await p.evaluate(() => window.sent)).length, 0);
-  await p.check('input[value="אייפון"]'); await p.check('input[value="לילד או לילדה"]'); await p.fill('#fModel', '13'); await p.dblclick('#filterForm [type=submit]');
+  await p.check('input[value="אייפון"]'); await p.check('input[value="לילד או לילדה"]'); await p.check('input[value="מרחוק"]'); await p.fill('#fModel', '13'); await p.dblclick('#filterForm [type=submit]');
   const sent = await p.evaluate(() => window.sent);
   assert.equal(sent.length, 1);
-  assert.equal(sent[0].split('?text=')[1], 'שלום, אשמח להתקין את הסינון "בפיקוח המכשיר":\nמכשיר: אייפון – 13\nלמי המכשיר: לילד או לילדה');
+  assert.equal(sent[0].split('?text=')[1], 'שלום, אשמח להתקין את הסינון "בפיקוח המכשיר":\nמכשיר: אייפון – 13\nלמי המכשיר: לילד או לילדה\nהתקנה: מרחוק');
   assert.deepEqual(p.errors, []); assert.doesNotMatch(await p.textContent('main'), /vpn/i);
   await p.context().close();
 });
@@ -206,7 +206,7 @@ test('chat answers in the browser and sends nothing out', async () => {
   const [a] = await simple(p);
   const ask = async q => { const n = await p.locator('.chat-msg.bot').count(); await p.fill('#hmChat textarea', q); await p.press('#hmChat textarea', 'Enter');
     await p.waitForFunction(k => document.querySelectorAll('.chat-msg.bot:not(.typing)').length > k, n); return p.locator('.chat-msg.bot').last(); };
-  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /לכל הארץ/], ['יש סים?', /ניוד/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כשר פליי?', /150 ₪.*חינם/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
+  for (const [q, has] of [['מה שעות הפתיחה?', /10:30/], ['אפשר משלוח?', /לכל הארץ/], ['יש סים?', /ניוד/], ['אפשר להתקין סינון מרחוק?', /כל הסינונים.*מרחוק.*תוספת תשלום.*050-777-9355/], ['כמה עולה הסינון?', /35 ₪.*80 ₪/s], ['איך מבטלים הזמנה', /ביטול/], ['כמה עולה כשר פליי?', /150 ₪.*חינם/], ['קשקוש מוחלט', /נציג בוואטסאפ/], ['כרטיס זיכרון', /^[^–]*:כרטיס זיכרון microSD/]])
     assert.match(await (await ask(q)).textContent(), has, q);
   assert.ok((await (await ask('כמה עולה ' + a.n)).textContent()).includes('₪' + a.p.toLocaleString('en-US')));
   assert.equal(await (await ask('המסך נשבר')).locator('a[href$="repair.html"]').count(), 1);

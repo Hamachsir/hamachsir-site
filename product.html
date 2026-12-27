@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227l">
+<link rel="stylesheet" href="style.css?v=20261227m">
 </head>
 <body>
 <div id="site-header"></div>
@@ -126,7 +126,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227l"></script>
+<script src="site.js?v=20261227m"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -200,8 +200,8 @@
     : [];
   var FILTERS = isPhone && p.c !== 'refurbished' || p.c === 'refurbished' ? [
       ['none', 'בלי סינון', '', 0, ''],
-      ['kp', 'כשר פליי בסיסי', 'חינם בקניית המכשיר, התקנה בחנות', 0, 'free'],
-      ['own', 'בפיקוח המכשיר', 'הסינון שלנו, גם לאייפון. התקנה 80 ₪', -1, '35 ₪ לחודש'],
+      ['kp', 'כשר פליי בסיסי', 'חינם בקניית המכשיר, כולל התקנה בחנות', 0, 'free'],
+      ['own', 'בפיקוח המכשיר', 'הסינון שלנו, גם לאייפון. התקנה בחנות 80 ₪', -1, '35 ₪ לחודש'],
       ['hadran', 'הדרן', 'אנחנו משווק מורשה של הדרן. צריבה 200 ₪', -1, 'מ־15.90 ₪ לחודש']] : null;
   /* באייפון: רק סינון שקיים לאייפון */
   if (FILTERS && p.c === 'iphone') FILTERS = FILTERS.filter(function (f) { return f[0] !== 'kp' && f[0] !== 'hadran'; });

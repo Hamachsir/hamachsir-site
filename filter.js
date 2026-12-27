@@ -15,6 +15,7 @@
     sentAt = Date.now();
     var lines = ['שלום, אשמח להתקין את הסינון "בפיקוח המכשיר":', 'מכשיר: ' + os + (val('fModel') ? ' – ' + val('fModel') : '')];
     if (picked('who')) lines.push('למי המכשיר: ' + picked('who'));
+    if (picked('where')) lines.push('התקנה: ' + picked('where'));
     if (val('fMore')) lines.push('מה חשוב לי: ' + val('fMore'));
     if (val('fName')) lines.push('שם: ' + val('fName'));
     HM.wa(lines.join('\n'));
