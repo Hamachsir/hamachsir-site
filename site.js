@@ -130,7 +130,7 @@
   P('storage', 'דיסק און קי', 'SanDisk', 'דיסק און קי 128GB', 'usb', 59, { rank: 8 });
   P('storage', 'דיסק און קי', 'SanDisk', 'דיסק און קי 32GB', 'usb', 25, { rank: 22 });
   P('storage', 'קוראי כרטיסים ומתאמים', 'כללי', 'קורא כרטיסים USB-C ו-USB', 'usb', 49, { rank: 10 });
-  P('storage', 'קוראי כרטיסים ומתאמים', 'כללי', 'מתאם USB-C ל-HDMI ו-USB', 'cable', 89, { rank: 12 });
+  P('pcgear', 'מפצלים ומתאמים', 'כללי', 'מתאם USB-C ל-HDMI ו-USB', 'cable', 89, { rank: 12 });
 
   /* כבלי טעינה – מחיר אמיתי: מטר 30 ₪, 2 מטר 40 ₪ */
   P('cables', 'USB-C', 'כללי', 'כבל USB רגיל ל-USB-C', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 4 });
