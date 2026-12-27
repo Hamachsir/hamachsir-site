@@ -531,7 +531,7 @@
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא מטפלים בהזמנות.</p><p style="font-size:13px;margin:10px 0 0">התמונות באתר להמחשה בלבד ואינן מחייבות. הדגם והמפרט שבדף המוצר הם הקובעים. הופעת מוצר באתר אינה התחייבות שהוא במלאי, וההזמנה סופית רק אחרי שנאשר אותה. <a class="ul" href="terms.html#order">פרטים בתקנון</a></p></div>' +
       '<div><h2 class="fh">מחלקות</h2><ul>' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">הדרן ואפוד (משווק מורשה של הדרן)</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
+      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">הדרן ואפוד (משווק מורשה של הדרן)</a></li><li><a href="kosherplay.html">סינון כשר פליי</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
       '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
@@ -736,6 +736,7 @@
   var SERVICES = [
     { rx: /תיקו|לתקן|מעבדה|שבור|החלפת (מסך|סוללה)/, n: 'תיקונים במעבדה של החנות', u: 'repair.html', ic: 'i-tools' },
     { rx: /סינו|לסנן|פיקוח/, n: 'הסינון של המכשיר, גם לאייפון', u: 'filter.html', ic: 'i-shield' },
+    { rx: /פליי/, n: 'סינון כשר פליי', u: 'kosherplay.html', ic: 'i-shield' },
     { rx: /סינו|לסנן|הדרן|אפוד/, n: 'סינון הדרן ואפוד', u: 'hadran.html', ic: 'i-shield' }
   ];
   function services(q) { return SERVICES.filter(function (s) { return s.rx.test(q); }); }
@@ -794,6 +795,11 @@
     repair: 'שלום, אשמח לתאם תיקון למכשיר',
     sim: 'שלום, אשמח לתאם ניוד קו',
     filter: 'שלום, אשמח להתייעץ לגבי סינון למכשיר',
+    'kp-basic': 'שלום, אשמח להזמין כשר פליי בסיסי',
+    'kp-android': 'שלום, אשמח להזמין כשר פליי – סינון מלא לאנדרואיד',
+    'kp-browser': 'שלום, אשמח להזמין כשר פליי – סינון לאנדרואיד עם דפדפן מסונן',
+    'kp-apple': 'שלום, אשמח להזמין כשר פליי – סינון למכשיר אפל',
+    'kp-pc': 'שלום, אשמח להזמין כשר פליי – סינון למחשב',
     'hadran-full': 'שלום, אשמח להזמין הדרן – מערכת הגנה מלאה',
     'hadran-wmx': 'שלום, אשמח להזמין הדרן – וויז מייל מורחב',
     'hadran-wm': 'שלום, אשמח להזמין הדרן – וויז מייל',
@@ -1062,7 +1068,7 @@
       .replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>')
       .replace(/https:\/\/(?:www\.)?hamachshir\.net\/[\w.\/?=%-]*/g, function (u) {
         u = u.replace(/[.)]+$/, '');
-        var label = /product\.html/.test(u) ? 'לדף המוצר' : /hadran/.test(u) ? 'לדף הדרן ואפוד' : /filter/.test(u) ? 'לדף הסינון שלנו' : /repair/.test(u) ? 'לפתיחת פנייה לתיקון' : /cancel/.test(u) ? 'לטופס ביטול עסקה' : /terms/.test(u) ? 'לתקנון' : /c=kosher/.test(u) ? 'למכשירים כשרים' : /c=supported/.test(u) ? 'למכשירים תומכי כשר' : /[?]q=/.test(u) ? 'לכל התוצאות' : /category/.test(u) ? 'לקטגוריה באתר' : 'לדף באתר';
+        var label = /product\.html/.test(u) ? 'לדף המוצר' : /kosherplay/.test(u) ? 'לדף כשר פליי' : /hadran/.test(u) ? 'לדף הדרן ואפוד' : /filter/.test(u) ? 'לדף הסינון שלנו' : /repair/.test(u) ? 'לפתיחת פנייה לתיקון' : /cancel/.test(u) ? 'לטופס ביטול עסקה' : /terms/.test(u) ? 'לתקנון' : /c=kosher/.test(u) ? 'למכשירים כשרים' : /c=supported/.test(u) ? 'למכשירים תומכי כשר' : /[?]q=/.test(u) ? 'לכל התוצאות' : /category/.test(u) ? 'לקטגוריה באתר' : 'לדף באתר';
         return '<a href="' + u + '">' + label + ' ←</a>';
       })
       .replace(/\n/g, '<br>');
@@ -1084,7 +1090,7 @@
     { r: /אחריות/, a: 'האחריות תלויה במוצר ומופיעה בדף שלו. באחריות על תיקון תלוי סוג התיקון, ומקבלים אותה בכתב.' },
     { r: /ההבדל.*(כשר|תומכ)|תומכ[יי]? כשר/, a: 'מכשיר כשר מגיע באישור ועדת הרבנים. מכשיר תומך כשר הוא מכשיר רגיל שעובד גם עם סים כשר. אלה שתי מחלקות שונות:\n' + SITE + 'category.html?c=kosher\n' + SITE + 'category.html?c=supported' },
     { r: /מרחוק/, a: 'כן, את כל הסינונים אפשר להתקין גם מרחוק: בפיקוח המכשיר, הדרן, אפוד וכשר פליי. יש תוספת תשלום, והפרטים בטלפון 050-777-9355. אפשר גם לבוא לחנות.' },
-    { r: /פליי/, a: 'כשר פליי בסיסי עולה 150 ₪. למי שקונה אצלנו מכשיר הוא חינם. מתקינים בחנות, וגם מרחוק בתוספת תשלום. פרטים על התקנה מרחוק בטלפון 050-777-9355.' },
+    { r: /פליי/, a: 'כשר פליי בסיסי עולה 150 ₪. למי שקונה אצלנו מכשיר הוא חינם. מה כלול, ומה יש במסלולים המלאים:\n' + SITE + 'kosherplay.html\nמתקינים בחנות, וגם מרחוק בתוספת תשלום. פרטים על התקנה מרחוק בטלפון 050-777-9355.' },
     { r: /הדרן|אפוד/, a: 'אנחנו משווק מורשה של הדרן באזור אשקלון. בדף הזה יש את כל המסלולים של הדרן ושל אפוד, עם המחירים וההבדלים:\n' + SITE + 'hadran.html\nלא בטוחים מה מתאים? נעזור לבחור בוואטסאפ.' },
     { r: /סינון|סינונ|לסנן|פיקוח/, a: 'הסינון של החנות, "בפיקוח המכשיר", קיים גם לאייפון וגם לאנדרואיד. הוא עולה 35 ₪ לחודש והתקנה חד־פעמית בחנות 80 ₪:\n' + SITE + 'filter.html\nיש גם את הדרן ואפוד:\n' + SITE + 'hadran.html\nמתקינים בחנות, וגם מרחוק בתוספת תשלום. פרטים על התקנה מרחוק בטלפון 050-777-9355.' },
     { r: /ניוד|(^|\s)(כרטיס )?[הבל]?סים(?!\S)|חביל(ה|ת|ות)|קו חדש/, a: 'נשמח לעזור עם סים, חבילה וניוד קו. את הפרטים מסכמים בוואטסאפ או בחנות.' },

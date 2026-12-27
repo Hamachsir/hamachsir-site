@@ -30,7 +30,7 @@ const openCart = async p => { await p.click('[data-cart]'); await p.waitForSelec
 const simple = p => p.evaluate(() => HM.PRODUCTS.filter(x => x.priced && x.p > 0 && !x.out && !x.from && !(x.models && x.models.length) && !(x.vers && x.vers.length) && !(x.d && x.d.colors && x.d.colors.length > 1)).map(x => ({ id: x.id, n: x.n, p: x.p })).slice(0, 2));
 
 test('every page opens without script errors and has one h1', async () => {
-  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'hadran.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
+  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'hadran.html', 'kosherplay.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
   for (const f of files) {
     const p = await open(f);
     assert.deepEqual(p.errors, [], f);
