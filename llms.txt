@@ -65,10 +65,19 @@
 
 ## מחלקות נוספות
 - [מכשירי הדרן](https://hamachshir.net/cat-hadran.html): סמסונג, אפשר עם סינון הדרן מותקן. המחיר הוא של המכשיר. הדרן בתוספת: מ־15.90 ₪ לחודש, וצריבה 200 ₪.
-- [אוזניות](https://hamachshir.net/cat-headphones.html): אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.
 - [שעונים חכמים](https://hamachshir.net/cat-watches.html): שעונים חכמים וצמידי כושר שמתחברים לטלפון.
-- [אביזרים](https://hamachshir.net/cat-accessories.html): כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.
+- [אוזניות](https://hamachshir.net/cat-headphones.html): אוזניות אלחוטיות, חוטיות ואוזניות קשת לכל מכשיר.
+- [רמקולים](https://hamachshir.net/cat-speakers.html): רמקולי בלוטוס של JBL, Edifier ועוד, בידוריות קריוקי ורמקולים למחשב.
+- [נגנים, רדיו ומשחקים](https://hamachshir.net/cat-players.html): נגני מוזיקה, כולל נגנים כשרים, רדיו טרנזיסטור ומשחקי כיס.
+- [מצלמות](https://hamachshir.net/cat-cameras.html): מצלמות דיגיטליות, מצלמות לילדים, מצלמות אבטחה ומצלמת רשת.
+- [מטענים וסוללות ניידות](https://hamachshir.net/cat-chargers.html): מטעני קיר מקוריים ומהירים, סוללות ניידות וטעינה אלחוטית.
+- [כבלים ומתאמים](https://hamachshir.net/cat-cables.html): כבלי טעינה לכל מכשיר, כבלים למסך, לרשת ולחשמל, ומתאמים.
+- [כיסויים ומגני מסך](https://hamachshir.net/cat-protection.html): כיסויים, מגני זכוכית ונרתיקים, עם התאמה מדויקת לדגם שלכם.
+- [מעמדים ומחזיקים](https://hamachshir.net/cat-holders.html): מעמדים שולחניים, טבעות ומחזיקים לטלפון, חצובות ומקלות סלפי.
+- [אביזרים לרכב](https://hamachshir.net/cat-car.html): מעמדים לטלפון, מטענים לרכב וציוד לדרך.
 - [אחסון נתונים](https://hamachshir.net/cat-storage.html): כרטיסי זיכרון, דיסק און קי, קוראי כרטיסים ומתאמים לכל מכשיר.
+- [ציוד למחשב ולרשת](https://hamachshir.net/cat-pcgear.html): עכברים, מקלדות, מפצלים, ראוטרים וציוד למחשב הנייד.
+- [חשמל וגאדג׳טים לבית](https://hamachshir.net/cat-home.html): סוללות, מפצלים, שלטים וגאדג׳טים שימושיים לבית.
 
 ## שירותים
 - [סינון הדרן ואפוד, מסלולים ומחירים (משווק מורשה של הדרן באזור אשקלון)](https://hamachshir.net/hadran.html)

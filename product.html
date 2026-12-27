@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227m">
+<link rel="stylesheet" href="style.css?v=20261227dep">
 </head>
 <body>
 <div id="site-header"></div>
@@ -126,7 +126,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227m"></script>
+<script src="site.js?v=20261227dep"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -447,7 +447,7 @@
   window.addEventListener('resize', checkSticky);
 
   /* מוצרים קשורים */
-  var rel = H.PRODUCTS.filter(function (x) { return x.c === p.c && x.id !== p.id; }).sort(function (a, b) { return (a.out - b.out) || (H.hasPhoto(b) - H.hasPhoto(a)) || (a.rank - b.rank); }).slice(0, 4);
+  var rel = H.PRODUCTS.filter(function (x) { return x.c === p.c && x.id !== p.id; }).sort(function (a, b) { return (a.out - b.out) || ((b.s === p.s) - (a.s === p.s)) || (H.hasPhoto(b) - H.hasPhoto(a)) || (a.rank - b.rank); }).slice(0, 4);
   document.getElementById('related').innerHTML = rel.map(H.card).join('');
   var accNames = isKosher ? ['כרטיס סים כשר', 'מטען לרכב כפול', 'סוללה ניידת 10,000mAh', 'כבל USB-C ל-USB-C']
     : isPhone ? ['מגן זכוכית מלא לאייפון', 'כיסוי סיליקון לאייפון', 'מטען קיר מהיר 25W', 'אוזניות אלחוטיות'] : [];
@@ -456,7 +456,7 @@
   var used = {};
   var acc = accNames.map(function (nm) {
     var rx = accRx[nm], pick = null;
-    if (rx) pick = H.PRODUCTS.filter(function (x) { return !x.out && !used[x.id] && (x.c === 'accessories' || x.c === 'headphones') && H.hasPhoto(x) && rx.test(x.n); })[0];
+    if (rx) pick = H.PRODUCTS.filter(function (x) { return !x.out && !used[x.id] && (H.inCat(x, 'accessories') || x.c === 'headphones') && H.hasPhoto(x) && rx.test(x.n); })[0];
     if (!pick) pick = H.PRODUCTS.filter(function (x) { return x.n === nm && !used[x.id]; })[0];
     if (pick) used[pick.id] = 1;
     return pick;

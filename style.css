@@ -1529,3 +1529,39 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .rp-top{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .rp-top img{width:220px;height:160px;object-fit:contain;flex:none}
 @media (max-width:640px){.guide-list img{width:76px;height:64px}.rp-top img{width:104px;height:120px}.rp-top{gap:12px}}
+
+/* ===== מחלקות לפי קבוצות: דף הבית ===== */
+.deps{display:grid;grid-template-columns:repeat(6,1fr);gap:26px 14px}
+.dep-g{grid-column:span 6}
+.dep-g.g4{grid-column:span 4}
+.dep-g.g2{grid-column:span 2}
+.dep-g h3{margin:0 0 10px;font-size:17px;font-weight:700}
+.dep-g>div{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.dep-g.g4>div{grid-template-columns:repeat(4,1fr)}
+.dep-g.g2>div{grid-template-columns:repeat(2,1fr)}
+html[data-v="2"] .tile.dep{padding:12px 12px 14px;justify-content:flex-start;gap:2px}
+html[data-v="2"] .tile.dep img{width:100%;height:112px;object-fit:contain;mix-blend-mode:multiply;margin-bottom:8px;transition:transform .3s}
+html[data-v="2"] .tile.dep:hover img{transform:scale(1.04)}
+.tile.dep b{font-size:18px;line-height:1.2}
+html[data-v="2"] .tile.dep span{font-size:13.5px;line-height:1.35}
+/* תפריט: שתי מחלקות בשורה, עם תמונה */
+.dr-h{clear:both;margin:18px 0 6px;font-size:14px;font-weight:700;color:var(--muted)}
+.dr-h:first-child{margin-top:0}
+.dr-g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.drawer .panel .dr-g a{padding:6px;gap:8px;border:1px solid var(--line);border-radius:8px;font-size:14.5px;line-height:1.2;min-height:58px}
+.drawer .panel .dr-g a[aria-current="page"]{border-color:var(--btn);color:var(--btn)}
+.dr-g img{flex:none;width:44px;height:44px;border-radius:6px;background:#fff}
+footer ul.f-cats{grid-template-columns:1fr 1fr;column-gap:16px}
+@media (max-width:860px){
+  .deps{gap:18px}
+  .dep-g,.dep-g.g4,.dep-g.g2{grid-column:span 6}
+  .dep-g>div{grid-template-columns:repeat(3,1fr);gap:8px}
+  .dep-g.g4>div,.dep-g.g2>div{grid-template-columns:repeat(2,1fr)}
+  html[data-v="2"] .tile.dep{padding:8px 6px 10px;text-align:center;align-items:center}
+  html[data-v="2"] .tile.dep img{height:74px;margin-bottom:4px}
+  .tile.dep b{font-size:15px}
+  .dep-g:not(.g4):not(.g2) .tile.dep span{display:none}
+}
+/* התפריט זמין גם במחשב: יש הרבה מחלקות, והעיגולים נגללים */
+header.site .burger{display:inline-flex}
+.subchips.all{flex-wrap:wrap}
