@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227p">
+<link rel="stylesheet" href="style.css?v=20261227q">
 </head>
 <body>
 <div id="site-header"></div>
@@ -126,7 +126,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227p"></script>
+<script src="site.js?v=20261227q"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -200,11 +200,12 @@
     : [];
   var FILTERS = isPhone && p.c !== 'refurbished' || p.c === 'refurbished' ? [
       ['none', 'בלי סינון', '', 0, ''],
-      ['kp', 'כשר פליי בסיסי', 'חינם בקניית המכשיר, כולל התקנה בחנות', 0, 'free'],
+      ['kp', 'כשר פליי בסיסי', 'וואטסאפ ווייז בלבד. חינם בקניית המכשיר', 0, 'free'],
+      ['kpfull', 'כשר פליי, חנות מלאה', 'חנות מלאה של אפליקציות כשרות', -1, '150 ₪ לשנה'],
       ['own', 'בפיקוח המכשיר', 'הסינון שלנו, גם לאייפון. התקנה בחנות 80 ₪', -1, '35 ₪ לחודש'],
       ['hadran', 'הדרן', 'אנחנו משווק מורשה של הדרן. צריבה 200 ₪', -1, 'מ־15.90 ₪ לחודש']] : null;
   /* באייפון: רק סינון שקיים לאייפון */
-  if (FILTERS && p.c === 'iphone') FILTERS = FILTERS.filter(function (f) { return f[0] !== 'kp' && f[0] !== 'hadran'; });
+  if (FILTERS && p.c === 'iphone') FILTERS = FILTERS.filter(function (f) { return f[0] !== 'kp' && f[0] !== 'kpfull' && f[0] !== 'hadran'; });
   if (p.c === 'supported' || p.c === 'hadran') FILTERS = null;   /* מכשיר שכבר מגיע מסונן */
 
   /* הגיעו ממחלקת "מכשירי הדרן": הסינון כבר מסומן, ואפשר לשנות */
@@ -330,7 +331,7 @@
   /* סינון */
   if (FILTERS) {
     document.getElementById('optFilter').hidden = false;
-    var LOGO = { kp: 'logo-kosherplay.svg', own: 'filter-seal-s.webp', hadran: 'logo-hadran-s.webp' };
+    var LOGO = { kp: 'logo-kosherplay.svg', kpfull: 'logo-kosherplay.svg', own: 'filter-seal-s.webp', hadran: 'logo-hadran-s.webp' };
     document.getElementById('filters').innerHTML = FILTERS.map(function (f, i) {
       var price = f[3] === -1 ? '<span class="p">' + (f[4] || 'לבירור מחיר') + '</span>' : f[4] === 'free' ? '<span class="p free">חינם</span>' : '<span class="p"></span>';
       return '<label><input type="radio" name="filter" value="' + f[0] + '"' + (f[0] === S.filter ? ' checked' : '') + '>' + (LOGO[f[0]] ? '<img class="f-logo" src="img/' + LOGO[f[0]] + '" alt="" width="44" height="44">' : '') + '<span class="t"><b>' + f[1] + '</b>' + (f[2] ? '<small>' + f[2] + '</small>' : '') + '</span>' + price + '</label>';
