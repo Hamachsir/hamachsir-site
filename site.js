@@ -16,13 +16,35 @@
     computers:   { name: 'מחשבים וטאבלטים', icon: 'i-laptop', desc: 'לפטופים, טאבלטים וציוד היקפי לעבודה, ללימודים ולבית.', subs: ['לפטופים', 'טאבלטים', 'ציוד היקפי'] },
     phones:      { name: 'סמארטפונים ומכשירים', short: 'סמארטפונים', icon: 'i-phone', img: 'img/cat-samsung.webp', desc: 'סמארטפונים של סמסונג, עם אפשרות להוסיף סינון.', subs: ['סמארטפונים', 'מכשירים למבוגרים'] },
     watches:     { name: 'שעונים חכמים', icon: 'i-watch', img: 'img/cat-watches.webp', desc: 'שעונים חכמים וצמידי כושר שמתחברים לטלפון.', subs: ['שעונים חכמים', 'צמידי כושר'] },
-    accessories: { name: 'אביזרים', icon: 'i-plug', img: 'img/cat-accessories.webp', desc: 'כל מה שהמכשיר צריך, עם התאמה מדויקת לדגם שלכם.', subs: ['כבלים', 'טעינה', 'הגנה', 'רמקולים', 'לרכב', 'מעמדים וצילום', 'נגנים, מצלמות ומשחקים', 'מחשב ורשת', 'בית, חשמל ופנאי'] },
+    speakers:    { name: 'רמקולים', icon: 'i-speaker', img: 'img/cat-speakers.webp', desc: 'רמקולי בלוטוס של JBL, Edifier ועוד, בידוריות קריוקי ורמקולים למחשב.', subs: ['רמקולי בלוטוס', 'בידוריות וקריוקי', 'רמקולים למחשב'] },
+    players:     { name: 'נגנים, רדיו ומשחקים', short: 'נגנים ומשחקים', icon: 'i-music', img: 'img/cat-players.webp', desc: 'נגני מוזיקה, כולל נגנים כשרים, רדיו טרנזיסטור ומשחקי כיס.', subs: ['נגני מוזיקה', 'רדיו', 'משחקי כיס'] },
+    cameras:     { name: 'מצלמות', icon: 'i-camera', img: 'img/cat-cameras.webp', desc: 'מצלמות דיגיטליות, מצלמות לילדים, מצלמות אבטחה ומצלמת רשת.', subs: ['מצלמות דיגיטליות', 'מצלמות לילדים', 'מצלמות אבטחה', 'מצלמות רשת'] },
+    chargers:    { name: 'מטענים וסוללות ניידות', short: 'מטענים', icon: 'i-plug', img: 'img/cat-chargers.webp', desc: 'מטעני קיר מקוריים ומהירים, סוללות ניידות וטעינה אלחוטית.', subs: ['מטעני קיר', 'סוללות ניידות', 'טעינה אלחוטית ולשעונים'] },
+    cables:      { name: 'כבלים ומתאמים', short: 'כבלים', icon: 'i-cable', img: 'img/cat-cables.webp', desc: 'כבלי טעינה לכל מכשיר, כבלים למסך, לרשת ולחשמל, ומתאמים.', subs: ['USB-C', 'לאייפון ו־3 ב־1', 'מיקרו ומיני USB', 'כבלי מסך ורשת', 'כבלי חשמל', 'כבלי AUX ושמע', 'מתאמים'] },
+    protection:  { name: 'כיסויים ומגני מסך', short: 'כיסויים ומגנים', icon: 'i-case', img: 'img/cat-protection.webp', desc: 'כיסויים, מגני זכוכית ונרתיקים, עם התאמה מדויקת לדגם שלכם.', subs: ['כיסויים', 'מגני זכוכית', 'נרתיקים', 'לטאבלט'] },
+    car:         { name: 'אביזרים לרכב', short: 'לרכב', icon: 'i-car', img: 'img/cat-car.webp', desc: 'מעמדים לטלפון, מטענים לרכב וציוד לדרך.', subs: ['מעמדים לרכב', 'מטענים לרכב', 'שמע ובלוטוס לרכב', 'ציוד לרכב'] },
+    holders:     { name: 'מעמדים ומחזיקים', short: 'מעמדים', icon: 'i-stand', img: 'img/cat-holders.webp', desc: 'מעמדים שולחניים, טבעות ומחזיקים לטלפון, חצובות ומקלות סלפי.', subs: ['מעמדים ומחזיקים', 'חצובות וסלפי'] },
+    pcgear:      { name: 'ציוד למחשב ולרשת', short: 'מחשב ורשת', icon: 'i-mouse', img: 'img/cat-pcgear.webp', desc: 'עכברים, מקלדות, מפצלים, ראוטרים וציוד למחשב הנייד.', subs: ['עכברים ומקלדות', 'מפצלים ומתאמים', 'אינטרנט וראוטרים', 'למחשב הנייד'] },
+    home:        { name: 'חשמל וגאדג׳טים לבית', short: 'חשמל ובית', icon: 'i-home', img: 'img/cat-home.webp', desc: 'סוללות, מפצלים, שלטים וגאדג׳טים שימושיים לבית.', subs: ['סוללות', 'חשמל לבית', 'גאדג׳טים'] },
+    accessories: { name: 'כל האביזרים', icon: 'i-plug', img: 'img/cat-accessories.webp', desc: 'כל האביזרים במקום אחד. בוחרים מחלקה, או מחפשים בכולן יחד.', subs: [] },
     storage:     { name: 'אחסון נתונים', icon: 'i-usb', img: 'img/cat-storage.webp', desc: 'כרטיסי זיכרון, דיסק און קי, קוראי כרטיסים ומתאמים לכל מכשיר.', subs: ['כרטיסי זיכרון', 'דיסק און קי', 'קוראי כרטיסים ומתאמים'] },
     refurbished: { name: 'משומשים ומחודשים', icon: 'i-recycle', desc: 'מכשירים שנבדקו בחנות, עם אחריות. איכות במחיר נמוך יותר.', subs: ['אייפון מחודש', 'סמסונג מחודש'] },
     sim:         { name: 'סים וקווים', icon: 'i-sim', desc: 'כרטיסי סים לכל המכשירים, וניוד קווים בקלות ובלי כאב ראש.', subs: ['כרטיסי סים', 'ניוד קווים'] },
     deals:       { name: 'מבצעים', icon: 'i-bolt', img: 'img/cat-deals.webp', desc: 'כל המוצרים במחיר מבצע, לזמן מוגבל.', subs: [] }
   };
-  var CAT_ORDER = ['kosher', 'supported', 'hadran', 'headphones', 'watches', 'iphone', 'phones', 'accessories', 'storage'];
+  /* הקבוצות של התפריט ושל דף הבית. הסדר כאן הוא הסדר בכל האתר */
+  var GROUPS = [
+    ['טלפונים ושעונים', ['kosher', 'supported', 'hadran', 'iphone', 'phones', 'watches']],
+    ['שמע, נגנים ומצלמות', ['headphones', 'speakers', 'players', 'cameras']],
+    ['אביזרים לטלפון ולרכב', ['chargers', 'cables', 'protection', 'holders', 'car', 'storage']],
+    ['מחשב ובית', ['pcgear', 'home']]
+  ];
+  var CAT_ORDER = [].concat.apply([], GROUPS.map(function (g) { return g[1]; }));
+  /* עד דצמבר 2026 כל אלה היו תת-קטגוריות של "אביזרים". קישור ישן, או מוצר שנשמר עם הקטגוריה הישנה, עוברים למחלקה החדשה */
+  var OLD_SUBS = { 'רמקולים': 'speakers', 'נגנים, מצלמות ומשחקים': 'players', 'טעינה': 'chargers', 'כבלים': 'cables', 'הגנה': 'protection', 'לרכב': 'car', 'מעמדים וצילום': 'holders', 'מחשב ורשת': 'pcgear', 'בית, חשמל ופנאי': 'home' };
+  /* המחלקות שדף "כל האביזרים" מרכז */
+  var ACC = { cameras: 1 };
+  for (var ok in OLD_SUBS) ACC[OLD_SUBS[ok]] = 1;
   /* קטגוריות שהוסתרו בינתיים (אפשר להחזיר אחר כך): מחשבים וטאבלטים, משומשים ומחודשים, סים וקווים */
   var HIDDEN = { computers: 1, refurbished: 1, sim: 1, samsung: 1 };
 
@@ -71,22 +93,22 @@
   P('watches', 'שעונים חכמים', 'Apple', 'Apple Watch SE', 'watch', 1090, { from: 1, rank: 10 });
   P('watches', 'צמידי כושר', 'Xiaomi', 'Xiaomi Smart Band 9', 'watch', 179, { o: 229, rank: 12 });
 
-  P('accessories', 'טעינה', 'Anker', 'מטען קיר מהיר 25W', 'acc', 59, { o: 89, rank: 5 });
-  P('accessories', 'טעינה', 'Anker', 'ראש מטען 20W', 'acc', 49, { rank: 10 });
-  P('accessories', 'כבלים', 'Anker', 'כבל USB-C ל-USB-C', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 2 });
-  P('accessories', 'כבלים', 'Anker', 'כבל USB-C לאייפון (לייטנינג)', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 3 });
-  P('accessories', 'טעינה', 'Anker', 'סוללה ניידת 10,000mAh', 'power', 99, { rank: 9 });
-  P('accessories', 'טעינה', 'Anker', 'סוללה ניידת 20,000mAh', 'power', 149, { rank: 20 });
-  P('accessories', 'הגנה', 'כללי', 'מגן זכוכית מלא לאייפון', 'glass', 29, { o: 49, rank: 4 });
-  P('accessories', 'הגנה', 'כללי', 'מגן זכוכית לסמסונג', 'glass', 39, { rank: 11 });
-  P('accessories', 'הגנה', 'כללי', 'כיסוי סיליקון לאייפון', 'case', 39, { rank: 7 });
-  P('accessories', 'הגנה', 'כללי', 'כיסוי שקוף מחוזק', 'case', 49, { rank: 15 });
-  P('accessories', 'רמקולים', 'JBL', 'רמקול בלוטות׳ נייד', 'speaker', 159, { rank: 13 });
+  P('chargers', 'מטעני קיר', 'Anker', 'מטען קיר מהיר 25W', 'acc', 59, { o: 89, rank: 5 });
+  P('chargers', 'מטעני קיר', 'Anker', 'ראש מטען 20W', 'acc', 49, { rank: 10 });
+  P('cables', 'USB-C', 'Anker', 'כבל USB-C ל-USB-C', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 2 });
+  P('cables', 'לאייפון ו־3 ב־1', 'Anker', 'כבל USB-C לאייפון (לייטנינג)', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 3 });
+  P('chargers', 'סוללות ניידות', 'Anker', 'סוללה ניידת 10,000mAh', 'power', 99, { rank: 9 });
+  P('chargers', 'סוללות ניידות', 'Anker', 'סוללה ניידת 20,000mAh', 'power', 149, { rank: 20 });
+  P('protection', 'מגני זכוכית', 'כללי', 'מגן זכוכית מלא לאייפון', 'glass', 29, { o: 49, rank: 4 });
+  P('protection', 'מגני זכוכית', 'כללי', 'מגן זכוכית לסמסונג', 'glass', 39, { rank: 11 });
+  P('protection', 'כיסויים', 'כללי', 'כיסוי סיליקון לאייפון', 'case', 39, { rank: 7 });
+  P('protection', 'כיסויים', 'כללי', 'כיסוי שקוף מחוזק', 'case', 49, { rank: 15 });
+  P('speakers', 'רמקולי בלוטוס', 'JBL', 'רמקול בלוטות׳ נייד', 'speaker', 159, { rank: 13 });
   P('storage', 'כרטיסי זיכרון', 'SanDisk', 'כרטיס זיכרון 128GB', 'card', 59, { rank: 10 });
   P('storage', 'כרטיסי זיכרון', 'SanDisk', 'כרטיס זיכרון 64GB', 'card', 39, { rank: 18 });
   P('storage', 'דיסק און קי', 'SanDisk', 'דיסק און קי 64GB', 'usb', 35, { rank: 16 });
-  P('accessories', 'לרכב', 'כללי', 'מעמד מגנטי לרכב', 'car', 59, { rank: 14 });
-  P('accessories', 'לרכב', 'Anker', 'מטען לרכב כפול', 'acc', 49, { rank: 22 });
+  P('car', 'מעמדים לרכב', 'כללי', 'מעמד מגנטי לרכב', 'car', 59, { rank: 14 });
+  P('car', 'מטענים לרכב', 'Anker', 'מטען לרכב כפול', 'acc', 49, { rank: 22 });
 
   P('refurbished', 'אייפון מחודש', 'Apple', 'iPhone 15 מחודש', 'phone', 2190, { from: 1, st: ['128GB', '256GB'], tag: ['refurb', 'מחודש'], rank: 5 });
   P('refurbished', 'אייפון מחודש', 'Apple', 'iPhone 14 מחודש', 'phone', 1790, { out: 1, tag: ['refurb', 'מחודש'], rank: 10 });
@@ -108,13 +130,13 @@
   P('storage', 'דיסק און קי', 'SanDisk', 'דיסק און קי 128GB', 'usb', 59, { rank: 8 });
   P('storage', 'דיסק און קי', 'SanDisk', 'דיסק און קי 32GB', 'usb', 25, { rank: 22 });
   P('storage', 'קוראי כרטיסים ומתאמים', 'כללי', 'קורא כרטיסים USB-C ו-USB', 'usb', 49, { rank: 10 });
-  P('storage', 'קוראי כרטיסים ומתאמים', 'כללי', 'מתאם USB-C ל-HDMI ו-USB', 'cable', 89, { rank: 12 });
+  P('pcgear', 'מפצלים ומתאמים', 'כללי', 'מתאם USB-C ל-HDMI ו-USB', 'cable', 89, { rank: 12 });
 
   /* כבלי טעינה – מחיר אמיתי: מטר 30 ₪, 2 מטר 40 ₪ */
-  P('accessories', 'כבלים', 'כללי', 'כבל USB רגיל ל-USB-C', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 4 });
-  P('accessories', 'כבלים', 'כללי', 'כבל USB רגיל לאייפון (לייטנינג)', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 5 });
-  P('accessories', 'כבלים', 'כללי', 'כבל USB רגיל למיקרו USB', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 6 });
-  P('accessories', 'כבלים', 'כללי', 'כבל 3 ב-1 (USB-C, לייטנינג ומיקרו)', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 7 });
+  P('cables', 'USB-C', 'כללי', 'כבל USB רגיל ל-USB-C', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 4 });
+  P('cables', 'לאייפון ו־3 ב־1', 'כללי', 'כבל USB רגיל לאייפון (לייטנינג)', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 5 });
+  P('cables', 'מיקרו ומיני USB', 'כללי', 'כבל USB רגיל למיקרו USB', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 6 });
+  P('cables', 'לאייפון ו־3 ב־1', 'כללי', 'כבל 3 ב-1 (USB-C, לייטנינג ומיקרו)', 'cable', 30, { from: 1, st: ['1 מטר', '2 מטר'], stD: [0, 10], stLabel: 'אורך הכבל', priced: 1, rank: 7 });
 
   /* ---------- מכשירים כשרים – ועדת הרבנים, דור 4 ----------
      K(תת-קטגוריה, מותג, שם, מחיר, צבעים, תכונות, מתנה, אחריות, אפשרויות) */
@@ -295,14 +317,15 @@
         var it = byName[x.n];
         if (it) { applyAdmin(x, it); if (it.hidden) x.hide = true; }
         /* מוצר שנמחק מהרשימה שלו בדף הניהול לא מופיע באתר */
-        else if (Array.isArray(data[x.c])) x.hide = true;
+        else if (Array.isArray(data[ACC[x.c] ? 'accessories' : x.c])) x.hide = true;   /* ב-prices.json כל האביזרים ברשימה אחת */
       });
     }
     var extra = loadJSON('products.json');
     var list = fromPrices.concat(extra && Array.isArray(extra.products) ? extra.products : []);
-    var TYPE = { phones: 'phone', kosher: 'kosher', supported: 'kosher', hadran: 'phone', iphone: 'phone', samsung: 'phone', headphones: 'buds', watches: 'watch', accessories: 'acc', storage: 'card', computers: 'laptop', refurbished: 'phone', sim: 'sim' };
+    var TYPE = { phones: 'phone', kosher: 'kosher', supported: 'kosher', hadran: 'phone', iphone: 'phone', samsung: 'phone', headphones: 'buds', watches: 'watch', speakers: 'speaker', players: 'player', cameras: 'camera', chargers: 'charger', cables: 'cable', protection: 'case', holders: 'holder', car: 'car', pcgear: 'mouse', home: 'acc', storage: 'card', computers: 'laptop', refurbished: 'phone', sim: 'sim' };
     var TAG = { kosher: ['kosher', 'כשר'], supported: ['supported', 'תומך כשר'] };
     list.forEach(function (it) {
+      if (it && it.category === 'accessories') { var moved = {}; for (var mk in it) moved[mk] = it[mk]; moved.category = OLD_SUBS[it.sub] || 'home'; if (OLD_SUBS[it.sub]) moved.sub = ''; it = moved; }
       if (!it || !it.name || !it.category || !CATS[it.category] || HIDDEN[it.category] || it.hidden) return;
       var str = function (v) { return v == null ? '' : String(v).trim(); };
       var imgs = (it.images || []).map(function (v) { return typeof v === 'string' ? v : v && v.image; }).filter(Boolean);
@@ -335,7 +358,7 @@
     PRODUCTS.forEach(function (x) { brands[String(x.b).toLowerCase()] = 1; });
     [].forEach.call(document.querySelectorAll('a[href*="category.html?"]'), function (a) {
       var h = a.getAttribute('href'), c = /[?&]c=([^&#]*)/.exec(h), b = /[?&]brand=([^&#]*)/.exec(h);
-      var empty = (c && (c[1] === 'deals' ? !hasDeals() : CAT_ORDER.indexOf(c[1]) < 0)) || (b && !brands[decodeURIComponent(b[1]).toLowerCase()]);
+      var empty = (c && (c[1] === 'deals' ? !hasDeals() : !isCat(c[1]))) || (b && !brands[decodeURIComponent(b[1]).toLowerCase()]);
       if (!empty) return;
       var box = a.closest('li, .tile, .slide') || a;
       if (box.classList.contains('slide')) { a.style.display = 'none'; return; }
@@ -356,7 +379,10 @@
   var DEVICE_CATS = { kosher: 1, supported: 1, hadran: 1, iphone: 1, phones: 1 };
   function isDevice(x) { return !!DEVICE_CATS[x.c]; }
   /* "מכשירי הדרן" מציג גם את כל הסמארטפונים של סמסונג. אלה אותם מוצרים, ולכן המחיר והצבעים נשמרים במקום אחד */
-  function inCat(x, c) { return x.c === c || (c === 'hadran' && x.c === 'phones' && /^samsung$/i.test(x.b)); }
+  function inCat(x, c) { return x.c === c || (c === 'hadran' && x.c === 'phones' && /^samsung$/i.test(x.b)) || (c === 'accessories' && !!ACC[x.c]); }
+  function isCat(c) { return CAT_ORDER.indexOf(c) > -1 || c === 'accessories'; }
+  /* קישור ישן כמו c=accessories&sub=כבלים: הכתובת של המחלקה החדשה, או '' */
+  function movedUrl(c, sub) { return c === 'accessories' && OLD_SUBS[sub] ? catUrl(OLD_SUBS[sub]) : ''; }
   function catPage(c) { return 'cat-' + c + '.html'; }
   function phonePage(x) { return 'phone-' + x.n.replace(/הדרן/g, ' hadran ').replace(/\+/g, ' plus ').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') + '.html'; }
   /* הכתובת הראשית של הדף, כדי שמנועי חיפוש לא יראו אותו פעמיים */
@@ -531,6 +557,14 @@
     '<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>' +
     '<symbol id="i-usb" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="7" rx="1"/><rect x="6" y="9" width="12" height="13" rx="2"/><path d="M10 5h.01M14 5h.01"/></symbol>' +
     '<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4l4 4v3h-8"/><circle cx="6" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>' +
+    '<symbol id="i-speaker" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><circle cx="12" cy="14.5" r="3.5"/><circle cx="12" cy="6.5" r="1.3"/></symbol>' +
+    '<symbol id="i-music" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><rect x="8.5" y="4.5" width="7" height="6" rx="1"/><circle cx="12" cy="16" r="2.8"/></symbol>' +
+    '<symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h4l1.5-2.5h7L17 7h4v12H3z"/><circle cx="12" cy="13" r="3.8"/></symbol>' +
+    '<symbol id="i-cable" viewBox="0 0 24 24"><rect x="4" y="2" width="5" height="7" rx="1"/><rect x="15" y="15" width="5" height="7" rx="1"/><path d="M6.5 9v6a4 4 0 0 0 5.5 3.7V7.5a2.8 2.8 0 0 1 5.5 0V15"/></symbol>' +
+    '<symbol id="i-case" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="3"/><rect x="8" y="4.5" width="5" height="5" rx="1.5"/></symbol>' +
+    '<symbol id="i-stand" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="1.5"/><path d="M6 15h12M12 15v5M7 21h10"/></symbol>' +
+    '<symbol id="i-mouse" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 7v3"/></symbol>' +
+    '<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5.5 9.5V21h13V9.5M10 21v-6h4v6"/></symbol>' +
     '<symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0zM5 13v8h14v-8M10 21v-5h4v5"/></symbol>' +
     '<symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>' +
     '</svg>';
@@ -539,9 +573,29 @@
     return CAT_ORDER.map(function (k) { return [k, CATS[k].short || CATS[k].name, CATS[k].icon, CATS[k].img]; });
   }
 
+  /* עיגולי המחלקות: אותם עיגולים בדף הבית ובשאר הדפים */
+  function roundHtml(active) {
+    return [['', 'כל המחלקות', '', '']].concat(navItems(), hasDeals() ? [['deals', 'מבצעים', 'i-bolt', 'img/cat-deals.webp']] : []).map(function (n) {
+      return '<li><a href="' + (n[0] ? catUrl(n[0]) : 'index.html#departments') + '"' + (n[0] && n[0] === active ? ' aria-current="page"' : '') + '>' +
+        (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg></span>') + n[1] + '</a></li>';
+    }).join('');
+  }
+  /* המחלקות לפי קבוצות: [שם הקבוצה, מחלקות שיש בהן מוצרים] */
+  function groups() {
+    return GROUPS.map(function (g) { return [g[0], g[1].filter(function (c) { return CAT_ORDER.indexOf(c) > -1; })]; }).filter(function (g) { return g[1].length; });
+  }
+  function drawerHtml(active) {
+    var svc = function (u, ic, t) { return '<a href="' + u + '"><svg class="i" style="color:var(--brand)"><use href="#' + ic + '"/></svg>' + t + '</a>'; };
+    return groups().map(function (g) {
+      return '<h2 class="dr-h">' + g[0] + '</h2><div class="dr-g">' + g[1].map(function (c) {
+        return '<a href="' + catUrl(c) + '"' + (c === active ? ' aria-current="page"' : '') + '><img src="' + CATS[c].img + '" alt="" width="44" height="44" loading="lazy" decoding="async"><span>' + (CATS[c].short || CATS[c].name) + '</span></a>';
+      }).join('') + '</div>';
+    }).join('') + '<h2 class="dr-h">שירותים ומידע</h2>' +
+      (hasDeals() ? svc(catUrl('deals'), 'i-bolt', 'מבצעים') : '') + svc('repair.html', 'i-tools', 'מעבדת תיקונים') + svc('hadran.html', 'i-shield', 'סינון הדרן ואפוד') + svc('filter.html', 'i-shield', 'בפיקוח המכשיר') +
+      '<a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a>';
+  }
+
   function header(active) {
-    /* שורת העיגולים של הקטגוריות – במקום תפריט טקסט */
-    var round = navItems().concat(hasDeals() ? [['deals', 'מבצעים', 'i-bolt', 'img/cat-deals.webp']] : []).map(function (n) { return '<li><a href="' + catUrl(n[0]) + '"' + (n[0] === active ? ' aria-current="page"' : '') + '>' + (n[3] ? '<span class="ic photo"><img src="' + n[3] + '" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#' + n[2] + '"/></svg></span>') + n[1] + '</a></li>'; }).join('') ;
     return SPRITE +
       '<a class="skip" href="#main">דלג לתוכן הראשי</a>' +
       '<header class="site"><div class="wrap head-row">' +
@@ -551,16 +605,15 @@
       '<div class="head-actions"><a class="icon-btn" href="tel:0507779355" aria-label="התקשרו אלינו 050-777-9355"><svg class="i"><use href="#i-call"/></svg><span class="lbl ltr">050-777-9355</span></a>' +
       '<button class="icon-btn" type="button" data-cart><svg class="i"><use href="#i-cart"/></svg><span class="lbl">הסל</span><span class="cart-count" id="cartCount" aria-live="polite">0</span></button></div>' +
       '</div></header>' +
-      '<nav class="cats-round" aria-label="קטגוריות"><div class="wrap"><ul>' + round + '</ul></div></nav>' +
+      '<nav class="cats-round" aria-label="קטגוריות"><div class="wrap"><ul>' + roundHtml(active) + '</ul></div></nav>' +
       '<div class="drawer" id="drawer" aria-hidden="true"><div class="shade" data-close-menu></div><div class="panel" role="dialog" aria-label="תפריט"><button class="close" type="button" aria-label="סגירת תפריט" data-close-menu>✕</button><div style="clear:both;height:8px"></div>' +
-      navItems().map(function (n) { return '<a href="' + catUrl(n[0]) + '"><svg class="i" style="color:var(--brand)"><use href="#' + n[2] + '"/></svg>' + n[1] + '</a>'; }).join('') +
-      (hasDeals() ? '<a href="' + catUrl('deals') + '"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a>' : '') + '<a href="repair.html"><svg class="i" style="color:var(--brand)"><use href="#i-tools"/></svg>מעבדת תיקונים</a><a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="index.html#faq">שאלות נפוצות</a><a href="index.html#contact">יצירת קשר</a></div></div>';
+      drawerHtml(active) + '</div></div>';
   }
 
   function footer() {
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא מטפלים בהזמנות.</p><p style="font-size:13px;margin:10px 0 0">התמונות באתר להמחשה בלבד ואינן מחייבות. הדגם והמפרט שבדף המוצר הם הקובעים. הופעת מוצר באתר אינה התחייבות שהוא במלאי, וההזמנה סופית רק אחרי שנאשר אותה. <a class="ul" href="terms.html#order">פרטים בתקנון</a></p></div>' +
-      '<div><h2 class="fh">מחלקות</h2><ul>' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
+      '<div><h2 class="fh">מחלקות</h2><ul class="f-cats">' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">הדרן ואפוד (משווק מורשה של הדרן)</a></li><li><a href="kosherplay.html">סינון כשר פליי</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
       '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>תשלומים</span></div></div>' +
@@ -751,7 +804,7 @@
      אם אין אף תוצאה, מחפשים גם בתיאור ובמפרט */
   var HEB = { Nokia: 'נוקיה', Xiaomi: 'שיאומי שאומי קין', Apple: 'אפל אייפון', Samsung: 'סמסונג גלקסי', QLYX: 'קליקס', Escolls: 'אסקולס', SanDisk: 'סנדיסק', Anker: 'אנקר', JBL: 'גי בי אל' };
   function words(q) { return String(q).toLowerCase().split(/\s+/).filter(Boolean); }
-  function hay(x) { return (x.n + ' ' + x.b + ' ' + (HEB[x.b] || '') + ' ' + CATS[x.c].name + ' ' + (x.s || '') + ' ' + (x.models || []).join(' ')).toLowerCase(); }
+  function hay(x) { return (x.n + ' ' + x.b + ' ' + (HEB[x.b] || '') + ' ' + CATS[x.c].name + (ACC[x.c] ? ' אביזרים' : '') + ' ' + (x.s || '') + ' ' + (x.models || []).join(' ')).toLowerCase(); }
   function match(x, q) { var h = hay(x); return words(q).every(function (w) { return h.indexOf(w) > -1; }); }
   function search(q) {
     if (!words(q).length) return [];
@@ -1022,7 +1075,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery.length && !isIllus(mainPic(x.d.gallery))))); }
-  W.HM = { fits: fits, forModel: forModel, modelName: modelName, inCat: inCat, isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { fits: fits, forModel: forModel, modelName: modelName, inCat: inCat, isCat: isCat, movedUrl: movedUrl, groups: groups, roundHtml: roundHtml, drawerHtml: drawerHtml, ACC: ACC, isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

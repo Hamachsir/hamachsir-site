@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227p">
+<link rel="stylesheet" href="style.css?v=20261227r">
 </head>
 <body>
 <div id="site-header"></div>
@@ -127,7 +127,7 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227p"></script>
+<script src="site.js?v=20261227r"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
@@ -450,7 +450,7 @@
   window.addEventListener('resize', checkSticky);
 
   /* מוצרים קשורים */
-  var rel = H.PRODUCTS.filter(function (x) { return x.c === p.c && x.id !== p.id; }).sort(function (a, b) { return (a.out - b.out) || (H.hasPhoto(b) - H.hasPhoto(a)) || (a.rank - b.rank); }).slice(0, 4);
+  var rel = H.PRODUCTS.filter(function (x) { return x.c === p.c && x.id !== p.id; }).sort(function (a, b) { return (a.out - b.out) || ((b.s === p.s) - (a.s === p.s)) || (H.hasPhoto(b) - H.hasPhoto(a)) || (a.rank - b.rank); }).slice(0, 4);
   document.getElementById('related').innerHTML = rel.map(H.card).join('');
   /* רק אביזרים שמתאימים לדגם הזה (הכללים ב-site.js) */
   var acc = H.isDevice(p) ? H.fits(p) : [];

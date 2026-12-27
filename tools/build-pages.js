@@ -116,7 +116,7 @@ for (const x of devices) {
 /* ---------- a page per department ---------- */
 const order = (a, b) => (a.out - b.out) || (HM.hasPhoto(b) - HM.hasPhoto(a)) || a.rank - b.rank; /* as in category.html */
 const li = x => '<li>' + (HM.isDevice(x) ? '<a href="' + HM.phonePage(x) + '">' + esc(x.n) + '</a>' : esc(x.n)) + ' – ' + price(x) + (x.out ? ' (אזל)' : '') + '</li>';
-for (const c of cats) {
+for (const c of cats.concat('accessories')) {
   const cat = HM.CATS[c], file = HM.catPage(c), list = all.filter(x => HM.inCat(x, c)).sort(order);
   const priced = list.filter(x => x.priced && x.p > 0).map(x => x.p);
   const range = priced.length > 1 ? ' מחירים: ₪' + Math.min(...priced) + ' עד ₪' + Math.max(...priced).toLocaleString('en-US') + '.' : '';

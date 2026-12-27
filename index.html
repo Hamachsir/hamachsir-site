@@ -31,7 +31,7 @@
 if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){document.documentElement.classList.add('intro');localStorage.setItem(k,now);}}catch(e){}})();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hamachshir.net/#website", "url": "https://hamachshir.net/", "name": "המכשיר", "alternateName": ["המכשיר אשקלון", "hamachshir.net"], "inLanguage": "he", "publisher": {"@id": "https://hamachshir.net/#store"}}, {"@type": "MobilePhoneStore", "@id": "https://hamachshir.net/#store", "name": "המכשיר", "description": "חנות סלולר באשקלון: מכשירים כשרים באישור ועדת הרבנים, מכשירים תומכי כשר, סמארטפונים, אביזרים, התקנת סינון תוכן ומעבדת תיקונים.", "areaServed": "אשקלון והסביבה", "sameAs": ["https://www.google.com/maps?cid=16647357877763134422", "https://www.facebook.com/p/Hamachsir-61587962652071/", "https://www.instagram.com/hamachshir_ashkelon/"], "alternateName": ["המכשיר אשקלון", "המכשיר – הבית לסלולר ומחשבים"], "url": "https://hamachshir.net/", "logo": "https://hamachshir.net/img/icons/icon-512.png", "image": "https://hamachshir.net/img/og-image.jpg", "telephone": "+972-50-777-9355", "address": {"@type": "PostalAddress", "streetAddress": "הרצל 36", "addressLocality": "אשקלון", "addressCountry": "IL", "postalCode": "7860135"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Wednesday", "Thursday"], "opens": "10:30", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "10:30", "closes": "15:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "10:30", "closes": "12:30"}], "priceRange": "₪₪", "currenciesAccepted": "ILS", "paymentAccepted": "מזומן, אשראי", "hasMap": "https://www.google.com/maps?cid=16647357877763134422"}]}</script>
-<link rel="stylesheet" href="style.css?v=20261227p">
+<link rel="stylesheet" href="style.css?v=20261227r">
 </head>
 <body>
 <div class="intro-splash" id="introSplash" aria-hidden="true">
@@ -180,6 +180,41 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
     <a class="btn" href="find.html">עזרו לי לבחור</a>
   </div></section>
 
+  <!-- כל המחלקות, לפי קבוצות. מחלקה חדשה: כאן וב-GROUPS שב-site.js -->
+  <section class="block" id="departments" aria-labelledby="depH">
+    <div class="wrap">
+      <div class="sec-head"><div><h2 id="depH">כל המחלקות<span class="dot">.</span></h2></div></div>
+      <div class="deps">
+        <div class="dep-g g6"><h3>טלפונים ושעונים</h3><div>
+          <a class="tile dep" href="category.html?c=kosher"><img loading="lazy" decoding="async" src="img/hero2/t-kosher.webp" alt=""><b>מכשירים כשרים</b><span>ועדת הרבנים, דור 4</span></a>
+          <a class="tile dep" href="category.html?c=supported"><img loading="lazy" decoding="async" src="img/hero2/t-supported.webp" alt=""><b>תומכי כשר</b><span>נוקיה, שיאומי, קובוט</span></a>
+          <a class="tile dep" href="category.html?c=hadran"><img loading="lazy" decoding="async" src="img/hero2/t-hadran.webp" alt=""><b>מכשירי הדרן</b><span>סמסונג, אפשר עם סינון</span></a>
+          <a class="tile dep" href="category.html?c=iphone"><img loading="lazy" decoding="async" src="img/hero2/t-iphone.webp" alt=""><b>אייפון</b><span>18 Pro ו־18 Pro Max</span></a>
+          <a class="tile dep" href="category.html?c=phones"><img loading="lazy" decoding="async" src="img/hero2/t-samsung.webp" alt=""><b>סמארטפונים</b><span>סמסונג גלקסי</span></a>
+          <a class="tile dep" href="category.html?c=watches"><img loading="lazy" decoding="async" src="img/hero2/t-watches.webp" alt=""><b>שעונים חכמים</b><span>לכל המכשירים</span></a>
+        </div></div>
+        <div class="dep-g g4"><h3>שמע, נגנים ומצלמות</h3><div>
+          <a class="tile dep" href="category.html?c=headphones"><img loading="lazy" decoding="async" src="img/hero2/t-headphones.webp" alt=""><b>אוזניות</b><span>אלחוטיות, חוטיות, קשת</span></a>
+          <a class="tile dep" href="category.html?c=speakers"><img loading="lazy" decoding="async" src="img/dep/speakers.webp" alt=""><b>רמקולים</b><span>בלוטוס, קריוקי, למחשב</span></a>
+          <a class="tile dep" href="category.html?c=players"><img loading="lazy" decoding="async" src="img/dep/players.webp" alt=""><b>נגנים ומשחקים</b><span>נגני מוזיקה, רדיו, משחקי כיס</span></a>
+          <a class="tile dep" href="category.html?c=cameras"><img loading="lazy" decoding="async" src="img/dep/cameras.webp" alt=""><b>מצלמות</b><span>דיגיטליות, לילדים, אבטחה</span></a>
+        </div></div>
+        <div class="dep-g g2"><h3>מחשב ובית</h3><div>
+          <a class="tile dep" href="category.html?c=pcgear"><img loading="lazy" decoding="async" src="img/dep/pcgear.webp" alt=""><b>מחשב ורשת</b><span>מקלדות, מפצלים, ראוטרים</span></a>
+          <a class="tile dep" href="category.html?c=home"><img loading="lazy" decoding="async" src="img/dep/home.webp" alt=""><b>חשמל ובית</b><span>סוללות, מפצלים, גאדג׳טים</span></a>
+        </div></div>
+        <div class="dep-g g6"><h3>אביזרים לטלפון ולרכב</h3><div>
+          <a class="tile dep" href="category.html?c=chargers"><img loading="lazy" decoding="async" src="img/dep/chargers.webp" alt=""><b>מטענים</b><span>קיר, סוללות ניידות, אלחוטי</span></a>
+          <a class="tile dep" href="category.html?c=cables"><img loading="lazy" decoding="async" src="img/dep/cables.webp" alt=""><b>כבלים</b><span>USB-C, אייפון, HDMI, חשמל</span></a>
+          <a class="tile dep" href="category.html?c=protection"><img loading="lazy" decoding="async" src="img/dep/protection.webp" alt=""><b>כיסויים ומגנים</b><span>כיסויים, זכוכיות, נרתיקים</span></a>
+          <a class="tile dep" href="category.html?c=holders"><img loading="lazy" decoding="async" src="img/dep/holders.webp" alt=""><b>מעמדים</b><span>מחזיקים, חצובות וסלפי</span></a>
+          <a class="tile dep" href="category.html?c=car"><img loading="lazy" decoding="async" src="img/dep/car.webp" alt=""><b>לרכב</b><span>מעמדים, מטענים, ציוד</span></a>
+          <a class="tile dep" href="category.html?c=storage"><img loading="lazy" decoding="async" src="img/hero2/t-storage.webp" alt=""><b>אחסון נתונים</b><span>כרטיסי זיכרון, דיסק און קי</span></a>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
   <!-- דגמים חמים -->
   <section class="block hot" id="hot">
     <div class="wrap">
@@ -223,25 +258,6 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
       </ul>
     </div>
   </section>
-
-  <!-- ריבועי קטגוריות -->
-  <section class="block" aria-label="קטגוריות">
-    <div class="wrap">
-      <div class="sec-head"><div><h2>כל המחלקות<span class="dot">.</span></h2></div></div>
-      <div class="tiles">
-        <a class="tile shot wide" href="category.html?c=kosher"><img loading="lazy" decoding="async" src="img/hero2/t-kosher.webp" alt=""><h3>מכשירים כשרים</h3><span>ועדת הרבנים · QLYX · Escolls</span></a>
-        <a class="tile shot" href="category.html?c=supported"><img loading="lazy" decoding="async" src="img/hero2/t-supported.webp" alt=""><h3>תומכי כשר</h3><span>נוקיה · שיאומי חצי טאץ׳</span></a>
-        <a class="tile shot" href="category.html?c=hadran"><img loading="lazy" decoding="async" src="img/hero2/t-hadran.webp" alt=""><h3>מכשירי הדרן</h3><span>סמסונג, אפשר עם סינון הדרן מותקן</span></a>
-        <a class="tile shot" href="category.html?c=headphones"><img loading="lazy" decoding="async" src="img/hero2/t-headphones.webp" alt=""><h3>אוזניות</h3><span>אלחוטיות · חוטיות · קשת</span></a>
-        <a class="tile shot" href="category.html?c=watches"><img loading="lazy" decoding="async" src="img/hero2/t-watches.webp" alt=""><h3>שעונים חכמים</h3><span>לכל המכשירים</span></a>
-        <a class="tile shot" href="category.html?c=phones"><img loading="lazy" decoding="async" src="img/hero2/t-samsung.webp" alt=""><h3>סמארטפונים</h3><span>סמסונג גלקסי</span></a>
-        <a class="tile shot wide" href="category.html?c=iphone"><img loading="lazy" decoding="async" src="img/hero2/t-iphone.webp" alt=""><h3>אייפון</h3><span>iPhone 18 Pro · 18 Pro Max</span></a>
-        <a class="tile shot wide" href="category.html?c=accessories"><img loading="lazy" decoding="async" src="img/hero2/t-acc.webp" alt=""><h3>אביזרים</h3><span>טעינה · הגנה · רמקולים · לרכב</span></a>
-        <a class="tile shot wide" href="category.html?c=storage"><img loading="lazy" decoding="async" src="img/hero2/t-storage.webp" alt=""><h3>אחסון נתונים</h3><span>כרטיסי זיכרון · דיסק און קי · מתאמים</span></a>
-      </div>
-    </div>
-  </section>
-
 
   <!-- מומלצים -->
   <section class="block" id="featured">
@@ -406,7 +422,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
     </div>
     <div>
       <h2 class="fh">מחלקות</h2>
-      <ul><li><a href="category.html?c=kosher">מכשירים כשרים</a></li><li><a href="category.html?c=supported">תומכי כשר</a></li><li><a href="category.html?c=hadran">מכשירי הדרן</a></li><li><a href="category.html?c=headphones">אוזניות</a></li><li><a href="category.html?c=watches">שעונים חכמים</a></li><li><a href="category.html?c=iphone">אייפון</a></li><li><a href="category.html?c=phones">סמארטפונים</a></li><li><a href="category.html?c=accessories">אביזרים</a></li><li><a href="category.html?c=storage">אחסון נתונים</a></li></ul>
+      <ul class="f-cats"><li><a href="category.html?c=kosher">מכשירים כשרים</a></li><li><a href="category.html?c=supported">תומכי כשר</a></li><li><a href="category.html?c=hadran">מכשירי הדרן</a></li><li><a href="category.html?c=headphones">אוזניות</a></li><li><a href="category.html?c=watches">שעונים חכמים</a></li><li><a href="category.html?c=iphone">אייפון</a></li><li><a href="category.html?c=phones">סמארטפונים</a></li><li><a href="category.html?c=speakers">רמקולים</a></li><li><a href="category.html?c=players">נגנים ומשחקים</a></li><li><a href="category.html?c=cameras">מצלמות</a></li><li><a href="category.html?c=chargers">מטענים</a></li><li><a href="category.html?c=cables">כבלים</a></li><li><a href="category.html?c=protection">כיסויים ומגנים</a></li><li><a href="category.html?c=holders">מעמדים</a></li><li><a href="category.html?c=car">לרכב</a></li><li><a href="category.html?c=pcgear">מחשב ורשת</a></li><li><a href="category.html?c=home">חשמל ובית</a></li><li><a href="category.html?c=storage">אחסון נתונים</a></li></ul>
     </div>
     <div>
       <h2 class="fh">מידע</h2>
@@ -431,23 +447,17 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 </button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="site.js?v=20261227p"></script>
+<script src="site.js?v=20261227r"></script>
 <script>
 (function(){
   document.documentElement.setAttribute('data-v', '2');
 
-  /* ---------- קטגוריות ---------- */
-  function cu(c, sub){ return 'category.html?c=' + c + (sub ? '&sub=' + encodeURIComponent(sub) : ''); }
-  var cats = [
-    ['מכשירים כשרים','i-kosher',cu('kosher'),'img/cat-kosher.webp'],['תומכי כשר','i-shield',cu('supported'),'img/cat-supported.webp'],['מכשירי הדרן','i-shield',cu('hadran'),'img/cat-hadran.webp'],['אוזניות','i-head',cu('headphones'),'img/cat-headphones.webp'],
-    ['שעונים חכמים','i-watch',cu('watches'),'img/cat-watches.webp'],['אייפון','i-phone',cu('iphone'),'img/cat-iphone18.webp'],['סמארטפונים','i-phone',cu('phones'),'img/cat-samsung.webp'],
-    ['אביזרים','i-plug',cu('accessories'),'img/cat-accessories.webp'],['אחסון נתונים','i-usb',cu('storage'),'img/cat-storage.webp'],['לרכב','i-car',cu('accessories','לרכב'),'img/cat-car.webp'],['מבצעים','i-bolt',cu('deals'),'img/cat-deals.webp']
-  ];
-  var nav = [['מכשירים כשרים',cu('kosher')],['תומכי כשר',cu('supported')],['מכשירי הדרן',cu('hadran')],['אוזניות',cu('headphones')],['שעונים חכמים',cu('watches')],['סמארטפונים',cu('phones')],['אביזרים',cu('accessories')],['אחסון נתונים',cu('storage')],['תיקונים','repair.html'],['מבצעים',cu('deals')]];
-  (document.getElementById('navList')||{}).innerHTML = nav.map(function(n){ return '<li><a href="'+n[1]+'"'+(n[0]==='מבצעים'?' class="hl"':'')+'>'+n[0]+'</a></li>'; }).join('');
-  document.getElementById('roundCats').innerHTML = cats.map(function(c){ return '<li><a href="'+c[2]+'">'+(c[3] ? '<span class="ic photo"><img src="'+c[3]+'" alt="" width="78" height="78" loading="lazy" decoding="async"></span>' : '<span class="ic"><svg class="i"><use href="#'+c[1]+'"/></svg></span>')+c[0]+'</a></li>'; }).join('');
-  if (window.HM) HM.autoRow(document.getElementById('roundCats'));  /* העיגולים זזים לבד */
-  document.getElementById('drawerList').innerHTML = cats.map(function(c){ return '<a href="'+c[2]+'"><svg class="i" style="color:var(--brand)"><use href="#'+c[1]+'"/></svg>'+c[0]+'</a>'; }).join('') + '<a href="'+cu('deals')+'"><svg class="i" style="color:var(--brand)"><use href="#i-bolt"/></svg>מבצעים</a><a href="repair.html"><svg class="i" style="color:var(--brand)"><use href="#i-tools"/></svg>מעבדת תיקונים</a><a href="hadran.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>סינון הדרן ואפוד</a><a href="filter.html"><svg class="i" style="color:var(--brand)"><use href="#i-shield"/></svg>בפיקוח המכשיר</a><a href="#faq">שאלות נפוצות</a><a href="#contact">יצירת קשר</a>';
+  /* ---------- קטגוריות: העיגולים, התפריט והרשימה שבתחתית נבנים ב-site.js מאותה רשימה ---------- */
+  if (window.HM) {
+    document.getElementById('roundCats').innerHTML = HM.roundHtml();
+    HM.autoRow(document.getElementById('roundCats'));  /* העיגולים זזים לבד */
+    document.getElementById('drawerList').innerHTML = HM.drawerHtml();
+  }
 
   /* ---------- איור למוצר שעוד אין לו תמונה ---------- */
   function ph(type, label){
@@ -493,7 +503,7 @@ if(!location.hash&&now-t>2592e5&&!(window.matchMedia&&matchMedia('(prefers-reduc
 
     /* ---------- קרוסלת "חדש באתר": מוצרים עם תמונה אמיתית, לסירוגין מכל מחלקה ---------- */
     var shown = {}; hotPick.forEach(function(h){ shown[h[0]] = 1; }); featNames.forEach(function(n){ shown[n] = 1; }); dealList.forEach(function(x){ shown[x.n] = 1; });
-    var pools = {}, order = ['headphones','accessories','phones','watches','storage','kosher','supported'];
+    var pools = {}, order = ['speakers','headphones','players','chargers','protection','phones','cameras','watches','kosher','supported'];
     visible.forEach(function(x){ if (shown[x.n] || !firstPhoto(x)) return; (pools[x.c] = pools[x.c] || []).push(x); });
     Object.keys(pools).forEach(function(c){ if (order.indexOf(c) < 0) order.push(c); });
     var carList = [];

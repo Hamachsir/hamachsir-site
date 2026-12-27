@@ -82,6 +82,26 @@ test('category: sort by price, and an unknown one says so', async () => {
   await p.context().close();
 });
 
+test('departments: each product is in one, old links lead to the new ones', async () => {
+  let p = await open('index.html');
+  const r = await p.evaluate(() => ({
+    lost: HM.PRODUCTS.filter(x => !HM.CAT_ORDER.includes(x.c) || (HM.CATS[x.c].subs.length && !HM.CATS[x.c].subs.includes(x.s))).map(x => x.n + ' | ' + x.c + ' | ' + x.s),
+    menu: HM.CAT_ORDER.filter(c => !document.querySelector('#drawerList a[href$="c=' + c + '"]') || !document.querySelector('#departments a[href$="c=' + c + '"]'))
+  }));
+  const root = path.join(__dirname, '..');
+  for (const i of await p.evaluate(() => HM.CAT_ORDER.map(c => HM.CATS[c].img))) assert.ok(fs.existsSync(path.join(root, i)), i);
+  assert.deepEqual(r.lost, []); assert.deepEqual(r.menu, []);
+  await p.context().close();
+  for (const [sub, c] of [['רמקולים', 'speakers'], ['כבלים', 'cables'], ['נגנים, מצלמות ומשחקים', 'players']])
+    for (const f of ['category.html?c=accessories&sub=', 'cat-accessories.html?sub=']) {
+      p = await open(f + encodeURIComponent(sub)); await p.waitForURL(u => u.search.includes('c=' + c));
+      assert.ok(await p.locator('#grid .card').count() > 0); await p.context().close();
+    }
+  p = await open('category.html?c=accessories');
+  assert.ok(await p.locator('#subchips a').count() >= 9); assert.deepEqual(p.errors, []);
+  await p.context().close();
+});
+
 test('a product that was removed is not replaced by another one', async () => {
   for (const q of ['?id=999999', '?id=abc', '']) {
     const p = await open('product.html' + q);

@@ -199,7 +199,7 @@ collections:
               - { name: out_of_stock, label: "אזל מהמלאי", widget: boolean, default: false, required: false }
               - { name: hidden, label: "הסתר מהאתר", hint: "המוצר לא יופיע באתר. אפשר להחזיר אותו בכל רגע", widget: boolean, default: false, required: false }
           - name: accessories
-            label: "אביזרים"
+            label: "אביזרים (כבלים, מטענים, כיסויים, רמקול ולרכב)"
             widget: list
             label_singular: "מוצר"
             collapsed: true
@@ -283,9 +283,18 @@ collections:
                   - { label: "שעונים חכמים", value: watches }
                   - { label: "אייפון", value: iphone }
                   - { label: "סמארטפונים ומכשירים", value: phones }
-                  - { label: "אביזרים", value: accessories }
+                  - { label: "רמקולים", value: speakers }
+                  - { label: "נגנים, רדיו ומשחקים", value: players }
+                  - { label: "מצלמות", value: cameras }
+                  - { label: "מטענים וסוללות ניידות", value: chargers }
+                  - { label: "כבלים ומתאמים", value: cables }
+                  - { label: "כיסויים ומגני מסך", value: protection }
+                  - { label: "אביזרים לרכב", value: car }
+                  - { label: "מעמדים ומחזיקים", value: holders }
+                  - { label: "ציוד למחשב ולרשת", value: pcgear }
+                  - { label: "חשמל וגאדג׳טים לבית", value: home }
                   - { label: "אחסון נתונים", value: storage }
-              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "לא חובה. למשל: QLYX, Escolls, נוקיה, שיאומי, אייפון 17, כבלים, טעינה, הגנה, כרטיסי זיכרון" }
+              - { name: sub, label: "תת-קטגוריה", widget: string, required: false, hint: "לא חובה. למשל: QLYX, Escolls, נוקיה, שיאומי, אייפון 18, רמקולי בלוטוס, מטעני קיר, כיסויים, מגני זכוכית. לכתוב בדיוק כמו באתר" }
               - { name: brand, label: "מותג", widget: string, required: false }
               - { name: price, label: "מחיר בשקלים", hint: "להשאיר ריק = באתר יופיע 'לבירור מחיר'", widget: number, value_type: int, min: 0, required: false }
               - { name: old_price, label: "מחיר לפני מבצע", hint: "רק אם יש מבצע", widget: number, value_type: int, min: 0, required: false }

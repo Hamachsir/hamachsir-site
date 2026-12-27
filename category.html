@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227p">
+<link rel="stylesheet" href="style.css?v=20261227r">
 </head>
 <body>
 <div id="site-header"></div>
@@ -122,14 +122,16 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227p"></script>
+<script src="site.js?v=20261227r"></script>
 <script>
 (function () {
   var H = HM, CATS = H.CATS;
   var PG = window.HM_PAGE;   /* בדפים הקבועים (cat-*.html) המחלקה ידועה מראש */
   var c = PG ? PG.c : H.qs('c'), brandQ = H.qs('brand'), q = H.qs('q').trim(), missing = false;
+  /* קישור ישן לתת-קטגוריה של "אביזרים" שהפכה למחלקה */
+  if (H.movedUrl(c, H.qs('sub'))) { location.replace(H.movedUrl(c, H.qs('sub'))); return; }
   /* קטגוריה לא קיימת או מוסתרת (למשל קישור ישן): אומרים את זה ומציגים את כל המוצרים */
-  if ((!CATS[c] || (H.CAT_ORDER.indexOf(c) < 0 && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) { missing = !!c; c = 'all'; }
+  if ((!CATS[c] || (!H.isCat(c) && !(c === 'deals' && H.hasDeals()))) && !brandQ && !q) { missing = !!c; c = 'all'; }
   H.mount({ active: c });
 
   function isKosherTag(x) { return x.tag && (x.tag[0] === 'kosher' || x.tag[0] === 'filtered' || x.tag[0] === 'supported'); }
@@ -185,6 +187,10 @@
   if (subs.length) {
     chips.innerHTML = '<button class="chip" type="button" data-sub="">הכל <span class="n">' + base.length + '</span></button>' +
       subs.map(function (s) { var n = base.filter(function (x) { return x.s === s; }).length; return '<button class="chip" type="button" data-sub="' + H.esc(s) + '">' + H.esc(s) + ' <span class="n">' + n + '</span></button>'; }).join('');
+  } else if (c === 'accessories' && !q && !brandQ) {
+    /* "כל האביזרים": במקום תתי קטגוריות, קישור לכל מחלקה */
+    chips.innerHTML = H.CAT_ORDER.filter(function (k) { return H.ACC[k]; }).map(function (k) { return '<a class="chip" href="' + H.catUrl(k) + '">' + (CATS[k].short || CATS[k].name) + ' <span class="n">' + base.filter(function (x) { return x.c === k; }).length + '</span></a>'; }).join('');
+    chips.setAttribute('aria-label', 'מחלקות האביזרים'); chips.classList.add('all');
   } else chips.hidden = true;
 
   /* מותגים */
@@ -335,6 +341,7 @@
   var GUIDES = { kosher: [['find.html', 'איזה מכשיר מתאים לי?'], ['guide-kosher-ashkelon.html', 'איזה מכשיר כשר לקנות'], ['guide-kosher-or-supported.html', 'כשר או תומך כשר'], ['guide-nokia.html', 'השוואת נוקיה']],
     supported: [['find.html', 'איזה מכשיר מתאים לי?'], ['guide-qin.html', 'השוואת דגמי Qin'], ['guide-kosher-or-supported.html', 'כשר או תומך כשר'], ['guide-nokia.html', 'השוואת נוקיה']],
     hadran: [['hadran.html', 'כל המסלולים של הדרן'], ['guide-filter.html', 'איזה סינון לבחור']],
+    protection: [['find.html#cases', 'כיסוי ומגן לפי דגם הטלפון']],
     phones: [['guide-filter.html', 'איזה סינון לבחור'], ['repair-screen.html', 'החלפת מסך']] }[c];
   if (GUIDES && !q && !brandQ) document.querySelector('.cat-about').insertAdjacentHTML('beforeend', '<p class="cat-guides"><b>מדריכים:</b> ' + GUIDES.map(function (g) { return '<a href="' + g[0] + '">' + g[1] + '</a>'; }).join(' · ') + '</p>');
   document.getElementById('aboutTitle').textContent = 'על ' + title + ' בחנות המכשיר';
