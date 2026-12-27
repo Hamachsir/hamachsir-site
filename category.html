@@ -332,8 +332,8 @@
   document.getElementById('moreCats').innerHTML = H.CAT_ORDER.filter(function (k) { return k !== c; }).map(function (k) { return '<li><a class="chip" href="' + H.catUrl(k) + '"><svg class="i" style="width:18px;height:18px;color:var(--brand)"><use href="#' + CATS[k].icon + '"/></svg>' + (CATS[k].short || CATS[k].name) + '</a></li>'; }).join('');
   if (c === 'all' || q || brandQ) document.querySelector('.cat-about').hidden = true;
   /* מדריכים שמתאימים למחלקה */
-  var GUIDES = { kosher: [['guide-kosher-ashkelon.html', 'איזה מכשיר כשר לקנות'], ['guide-kosher-or-supported.html', 'כשר או תומך כשר'], ['guide-nokia.html', 'השוואת נוקיה']],
-    supported: [['guide-qin.html', 'השוואת דגמי Qin'], ['guide-kosher-or-supported.html', 'כשר או תומך כשר'], ['guide-nokia.html', 'השוואת נוקיה']],
+  var GUIDES = { kosher: [['find.html', 'איזה מכשיר מתאים לי?'], ['guide-kosher-ashkelon.html', 'איזה מכשיר כשר לקנות'], ['guide-kosher-or-supported.html', 'כשר או תומך כשר'], ['guide-nokia.html', 'השוואת נוקיה']],
+    supported: [['find.html', 'איזה מכשיר מתאים לי?'], ['guide-qin.html', 'השוואת דגמי Qin'], ['guide-kosher-or-supported.html', 'כשר או תומך כשר'], ['guide-nokia.html', 'השוואת נוקיה']],
     hadran: [['hadran.html', 'כל המסלולים של הדרן'], ['guide-filter.html', 'איזה סינון לבחור']],
     phones: [['guide-filter.html', 'איזה סינון לבחור'], ['repair-screen.html', 'החלפת מסך']] }[c];
   if (GUIDES && !q && !brandQ) document.querySelector('.cat-about').insertAdjacentHTML('beforeend', '<p class="cat-guides"><b>מדריכים:</b> ' + GUIDES.map(function (g) { return '<a href="' + g[0] + '">' + g[1] + '</a>'; }).join(' · ') + '</p>');

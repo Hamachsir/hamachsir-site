@@ -30,7 +30,7 @@ const openCart = async p => { await p.click('[data-cart]'); await p.waitForSelec
 const simple = p => p.evaluate(() => HM.PRODUCTS.filter(x => x.priced && x.p > 0 && !x.out && !x.from && !(x.models && x.models.length) && !(x.vers && x.vers.length) && !(x.d && x.d.colors && x.d.colors.length > 1)).map(x => ({ id: x.id, n: x.n, p: x.p })).slice(0, 2));
 
 test('every page opens without script errors and has one h1', async () => {
-  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'hadran.html', 'kosherplay.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
+  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'find.html', 'hadran.html', 'kosherplay.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
   for (const f of files) {
     const p = await open(f);
     assert.deepEqual(p.errors, [], f);
@@ -263,4 +263,46 @@ test('a filter name the shop removed does not come back in any page or file', ()
   const name = new RegExp('נט[ -]?' + 'ספא?רק|net' + ' ?spark', 'i');
   const bad = fs.readdirSync(root).filter((f) => /\.(html|js|json|txt|xml|css|md)$/.test(f) && name.test(fs.readFileSync(path.join(root, f), 'utf8')));
   assert.deepEqual(bad, []);
+});
+
+test('accessories offered with a device really fit it, and the model is already chosen', async () => {
+  const p = await open('index.html');
+  const bad = await p.evaluate(() => HM.PRODUCTS.filter(HM.isDevice).flatMap(d => HM.fits(d).filter(a =>
+    (a.x.models && a.x.models.length && (a.model !== HM.modelName(d) || !a.x.models.includes(a.model))) || (d.b !== 'Apple' && /אייפון|Apple/.test(a.x.n) && !a.model)).map(a => d.n + ' / ' + a.x.n)));
+  assert.deepEqual(bad, []);
+  const id = await p.evaluate(() => HM.PRODUCTS.find(x => /Galaxy A57/.test(x.n)).id);
+  await p.goto(srv.url + 'product.html?id=' + id);
+  const links = await p.locator('#accGrid h3 a').evaluateAll(a => a.map(x => x.getAttribute('href')));
+  const own = links.find(h => /model=/.test(h)); assert.ok(own);
+  await p.click('#addBtn'); assert.ok(await p.isVisible('#aFit'));
+  await p.goto(srv.url + own);
+  assert.equal(await p.locator('#model option:checked').textContent(), 'Galaxy A57');
+  assert.deepEqual(p.errors, []);
+  await p.context().close();
+});
+
+test('phone finder: answers lead to the right devices and version', async () => {
+  const p = await open('find.html');
+  const names = () => p.locator('#outGrid h3').allTextContents();
+  assert.ok(!(await p.isVisible('#findOut')));
+  await p.locator('input[name=ok][value=yes]').check({ force: true });
+  const kosher = await p.evaluate(() => HM.PRODUCTS.filter(x => x.c === 'kosher' && !x.out).length);
+  assert.match(await p.textContent('#outH'), new RegExp('^' + kosher + ' '));
+  await p.locator('input[name=ok][value=no]').check({ force: true }); assert.ok(!(await p.isVisible('#findOut')));
+  await p.locator('input[name=need][value=sms]').check({ force: true });
+  await p.locator('input[name=keys][value=halftouch]').check({ force: true });
+  assert.ok((await names()).length && (await names()).every(n => /Qin/.test(n)));
+  await p.locator('input[name=need][value=calls]').check({ force: true });
+  await p.locator('input[name=keys][value=phone]').check({ force: true });
+  assert.ok((await names()).every(n => !/Galaxy|iPhone/.test(n)), 'an ordinary smartphone is not calls only');
+  await p.locator('input[name=need][value=sms]').check({ force: true });
+  await p.locator('input[name=keys][value=halftouch]').check({ force: true });
+  await p.click('#outWa');
+  assert.match((await p.evaluate(() => window.sent))[0], /שיחות והודעות\nהקלדה: מקשים ומסך מגע/);
+  await p.locator('#outGrid h3 a').first().click(); await p.waitForSelector('#versions input:checked');
+  assert.match(await p.locator('#versions label:has(input:checked) b').textContent(), /הודעות/);
+  await p.goto(srv.url + 'find.html'); await p.selectOption('#myModel', 'Galaxy A17');
+  assert.ok((await p.locator('#caseGrid .st').allTextContents()).every(t => t === 'מתאים ל־Galaxy A17'));
+  assert.deepEqual(p.errors, []);
+  await p.context().close();
 });

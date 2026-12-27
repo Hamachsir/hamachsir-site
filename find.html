@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-v="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a6fe0">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icons/icon-32.png">
+<link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="canonical" href="https://hamachshir.net/find.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="המכשיר">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="איזה מכשיר מתאים לי? עזרה בבחירת טלפון">
+<meta property="og:description" content="שלוש שאלות קצרות, ורואים אילו מכשירים כשרים, תומכי כשר וסמארטפונים מתאימים לכם, עם המחיר בחנות המכשיר באשקלון.">
+<meta property="og:image" content="https://hamachshir.net/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://hamachshir.net/find.html">
+<meta name="twitter:card" content="summary_large_image">
+<title>איזה מכשיר מתאים לי? עזרה בבחירת טלפון | המכשיר</title>
+<meta name="description" content="שלוש שאלות קצרות, ורואים אילו מכשירים כשרים, תומכי כשר וסמארטפונים מתאימים לכם, עם המחיר בחנות המכשיר באשקלון.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
+<link rel="stylesheet" href="style.css?v=20261227p">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main id="main" class="svc-page">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="מיקום באתר"><ol><li><a href="index.html">דף הבית</a></li><li aria-current="page">עזרה בבחירה</li></ol></nav>
+    <h1>איזה מכשיר מתאים לי<span class="dot">?</span></h1>
+    <p class="find-lead">מסמנים מה חשוב לכם, והרשימה מתעדכנת מיד.</p>
+
+    <form class="rp-form find-form" id="findForm">
+      <fieldset><legend>צריך מכשיר באישור ועדת הרבנים?</legend><div class="rp-opts">
+        <label><input type="radio" name="ok" value="yes"><span>כן, חובה</span></label>
+        <label><input type="radio" name="ok" value="no"><span>לא חובה</span></label></div></fieldset>
+      <fieldset id="qNeed" hidden><legend>מה צריך שיהיה במכשיר?</legend><div class="rp-opts">
+        <label><input type="radio" name="need" value="calls"><span>שיחות, בלי הודעות</span></label>
+        <label><input type="radio" name="need" value="sms"><span>שיחות והודעות</span></label>
+        <label><input type="radio" name="need" value="apps"><span>גם וייז ומייל</span></label></div></fieldset>
+      <fieldset id="qKeys" hidden><legend>איך נוח לכם להקליד?</legend><div class="rp-opts">
+        <label><input type="radio" name="keys" value="kosher"><span>מקשים</span></label>
+        <label><input type="radio" name="keys" value="halftouch"><span>מקשים ומסך מגע</span></label>
+        <label><input type="radio" name="keys" value="phone"><span>מסך מגע מלא</span></label>
+        <label><input type="radio" name="keys" value="any"><span>לא משנה לי</span></label></div></fieldset>
+    </form>
+
+    <section class="block" id="findOut" aria-labelledby="outH" hidden>
+      <div class="sec-head"><div><h2 id="outH" aria-live="polite"></h2><p class="sub" id="outNote"></p></div></div>
+      <div class="grid" id="outGrid"></div>
+      <p class="find-acts"><button class="btn ghost" type="button" id="outMore" hidden>הצגת עוד מכשירים</button>
+        <button class="btn wa" type="button" id="outWa">להתייעץ על זה בוואטסאפ</button></p>
+    </section>
+
+    <section class="block" id="cases" aria-labelledby="caseH">
+      <div class="sec-head"><div><h2 id="caseH">כיסוי ומגן לטלפון שלכם<span class="dot">.</span></h2><p class="sub">בוחרים דגם, ורואים רק מה שמתאים לו.</p></div></div>
+      <p class="find-model"><label for="myModel">הדגם שלכם</label><select class="model-sel" id="myModel"><option value="">בחרו דגם</option></select></p>
+      <div class="grid" id="caseGrid"></div>
+      <p class="svc-note">לא מוצאים את הדגם? <button class="btn wa sm" type="button" id="caseWa">שאלו אותנו בוואטסאפ</button></p>
+    </section>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="site.js?v=20261227p"></script>
+<script src="find.js?v=20261227p" defer></script>
+<script>HM.mount({});</script>
+</body>
+</html>

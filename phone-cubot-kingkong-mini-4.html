@@ -76,7 +76,7 @@
 
         <div class="kosher-box" id="kosherBox" hidden>
           <svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>
-          <div><b>מתלבטים איזה מכשיר כשר מתאים לכם?</b><p>נייעץ לכם אישית: איזה מכשיר, איזה קו, ואיך מעבירים את המספר הקיים בלי לאבד אותו. אפשר לבוא לחנות או לשלוח הודעה.</p><p><a href="guide-kosher-ashkelon.html">איזה מכשיר כשר לקנות</a> · <a href="guide-kosher-or-supported.html">כשר או תומך כשר</a></p></div>
+          <div><b>מתלבטים איזה מכשיר כשר מתאים לכם?</b><p>נייעץ לכם אישית: איזה מכשיר, איזה קו, ואיך מעבירים את המספר הקיים בלי לאבד אותו. אפשר לבוא לחנות או לשלוח הודעה.</p><p><a href="find.html">שלוש שאלות, והמכשיר שמתאים לכם</a> · <a href="guide-kosher-ashkelon.html">איזה מכשיר כשר לקנות</a> · <a href="guide-kosher-or-supported.html">כשר או תומך כשר</a></p></div>
         </div>
 
         <ul class="perks">
@@ -103,7 +103,7 @@
       <div class="grid" id="related"></div>
     </section>
     <section class="block related" aria-labelledby="accH" id="accSec">
-      <div class="sec-head"><div><h2 id="accH">מתאים למכשיר<span class="dot">.</span></h2><p class="sub">אביזרים שלקוחות קונים יחד עם המכשיר</p></div></div>
+      <div class="sec-head"><div><h2 id="accH">מתאים למכשיר<span class="dot">.</span></h2><p class="sub">אביזרים שמתאימים למכשיר הזה</p></div></div>
       <div class="grid" id="accGrid"></div>
     </section>
   </div>
@@ -122,6 +122,7 @@
     <h2 id="addedH"><span class="ok">✓</span>נוסף לסל</h2>
     <div class="row"><span class="th" id="aTh"></span><div><b id="aName"></b><small id="aOpts"></small></div></div>
     <div class="free-ship" id="freeShip"></div>
+    <div class="a-fit" id="aFit" hidden><b>מתאים למכשיר:</b><ul id="aFitList"></ul></div>
     <div class="acts"><button class="btn ghost" type="button" data-close-added>המשך קנייה</button><button class="btn" type="button" id="toCart">מעבר לסל</button></div>
   </div>
 </div>
@@ -221,7 +222,7 @@
   var MODELS = p.models && p.models.length ? p.models : null;
   var VERS_COLOR = !!VERS && VERS.every(function (v) { return /^(לבן|שחור|כחול|אדום|ורוד|ירוק|סגול|אפור|זהב|כסוף)$/.test(v.n); });
   function verPrice(v) { return v.p == null ? 'לבירור מחיר' : v.p === 0 ? 'ללא תוספת' : '+₪' + v.p.toLocaleString('en-US'); }
-  var S = { ver: 0, model: MODELS && MODELS.length === 1 ? 0 : -1, color: 0, st: 0, filter: WANT, addons: {}, qty: 1, img: 0 };
+  var S = { ver: VERS && VERS[+H.qs('ver')] ? +H.qs('ver') : 0, model: MODELS && MODELS.length === 1 ? 0 : -1, color: 0, st: 0, filter: WANT, addons: {}, qty: 1, img: 0 };
   function stDelta(i) { return p.stD ? (p.stD[i] || 0) : [0, 400, 900, 1600][i] || 0; }
   function colDelta(i) { return colors && p.colD ? (p.colD[i] || 0) : 0; }
   function unitPrice() {
@@ -310,13 +311,14 @@
   /* דגמים */
   if (MODELS) {
     document.getElementById('optModel').hidden = false;
-    document.getElementById('model').innerHTML = (MODELS.length > 1 ? '<option value="-1">בחרו דגם</option>' : '') + MODELS.map(function (m, i) { return '<option value="' + i + '">' + H.esc(m) + '</option>'; }).join('');
+    var wantM = MODELS.indexOf(H.qs('model')); if (wantM > -1) S.model = wantM;
+    document.getElementById('model').innerHTML = (MODELS.length > 1 ? '<option value="-1">בחרו דגם</option>' : '') + MODELS.map(function (m, i) { return '<option value="' + i + '"' + (i === S.model ? ' selected' : '') + '>' + H.esc(m) + '</option>'; }).join('');
   }
   /* גרסאות */
   if (VERS) {
     document.getElementById('optVersion').hidden = false;
     document.getElementById('versions').innerHTML = VERS.map(function (v, i) {
-      return '<label><input type="radio" name="ver" value="' + i + '"' + (i === 0 ? ' checked' : '') + '><span class="t"><b>' + H.esc(v.n) + '</b>' + (v.d ? '<small>' + H.esc(v.d) + '</small>' : '') + '</span><span class="p' + (v.p === 0 ? ' free' : v.p == null ? ' tbd' : '') + '">' + verPrice(v) + '</span></label>';
+      return '<label><input type="radio" name="ver" value="' + i + '"' + (i === S.ver ? ' checked' : '') + '><span class="t"><b>' + H.esc(v.n) + '</b>' + (v.d ? '<small>' + H.esc(v.d) + '</small>' : '') + '</span><span class="p' + (v.p === 0 ? ' free' : v.p == null ? ' tbd' : '') + '">' + verPrice(v) + '</span></label>';
     }).join('');
     var vn = document.getElementById('verNote');
     var isDev = /^(kosher|supported|hadran|phones|iphone|samsung|refurbished)$/.test(p.c);
@@ -453,19 +455,16 @@
   /* מוצרים קשורים */
   var rel = H.PRODUCTS.filter(function (x) { return x.c === p.c && x.id !== p.id; }).sort(function (a, b) { return (a.out - b.out) || (H.hasPhoto(b) - H.hasPhoto(a)) || (a.rank - b.rank); }).slice(0, 4);
   document.getElementById('related').innerHTML = rel.map(H.card).join('');
-  var accNames = isKosher ? ['כרטיס סים כשר', 'מטען לרכב כפול', 'סוללה ניידת 10,000mAh', 'כבל USB-C ל-USB-C']
-    : isPhone ? ['מגן זכוכית מלא לאייפון', 'כיסוי סיליקון לאייפון', 'מטען קיר מהיר 25W', 'אוזניות אלחוטיות'] : [];
-  /* לכל אביזר מוצע: מעדיפים מוצר דומה שיש לו תמונה אמיתית */
-  var accRx = { 'מטען לרכב כפול': /מטען לרכב/, 'סוללה ניידת 10,000mAh': /סוללה ניידת/, 'כבל USB-C ל-USB-C': /^כבל .*USB-C ל-USB-C/, 'מגן זכוכית מלא לאייפון': /מגן (זכוכית|מסך).*אייפון/, 'כיסוי סיליקון לאייפון': /כיסוי.*אייפון/, 'מטען קיר מהיר 25W': /^(מטען|ראש מטען)/, 'אוזניות אלחוטיות': /^אוזניות (בלוטוס|אלחוטיות)|Buds|Earbuds/ };
-  var used = {};
-  var acc = accNames.map(function (nm) {
-    var rx = accRx[nm], pick = null;
-    if (rx) pick = H.PRODUCTS.filter(function (x) { return !x.out && !used[x.id] && (x.c === 'accessories' || x.c === 'headphones') && H.hasPhoto(x) && rx.test(x.n); })[0];
-    if (!pick) pick = H.PRODUCTS.filter(function (x) { return x.n === nm && !used[x.id]; })[0];
-    if (pick) used[pick.id] = 1;
-    return pick;
-  }).filter(Boolean);
-  if (acc.length) document.getElementById('accGrid').innerHTML = acc.map(H.card).join(''); else document.getElementById('accSec').hidden = true;
+  /* רק אביזרים שמתאימים לדגם הזה (הכללים ב-site.js) */
+  var acc = H.isDevice(p) ? H.fits(p) : [];
+  if (acc.length) document.getElementById('accGrid').innerHTML = acc.map(function (a) { return H.card(a.x, a); }).join(''); else document.getElementById('accSec').hidden = true;
+  var fitBox = document.getElementById('aFit');
+  if (acc.length) {
+    document.getElementById('aFitList').innerHTML = acc.slice(0, 2).map(function (a) {
+      return '<li><a href="product.html?id=' + a.x.id + (a.model ? '&model=' + encodeURIComponent(a.model) : '') + '"><span class="th">' + H.pic1(a.x) + '</span><span><b>' + H.esc(a.x.n) + '</b><small>' + (a.model ? 'מתאים ל־' + H.esc(a.model) + ' · ' : '') + H.nis(a.x.p, a.x.priced) + '</small></span></a></li>';
+    }).join('');
+    fitBox.hidden = false;
+  }
 
   update();
   document.getElementById('main').classList.remove('js-fill');

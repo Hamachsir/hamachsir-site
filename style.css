@@ -1532,3 +1532,22 @@ html[data-v="2"] .store-strip.noimg{display:block}
 .kp-hero{display:flex;align-items:center;gap:22px}
 .kp-hero .f-logo{width:96px;height:96px;border-radius:18px}
 @media (max-width:640px){.kp-hero{align-items:flex-start;gap:14px}.kp-hero .f-logo{width:60px;height:60px;border-radius:12px;margin-top:4px}}
+/* עזרה בבחירה + אביזרים מתאימים */
+.find-band{background:var(--surface);border-block:1px solid var(--line);padding:18px 0}
+.find-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.find-band h2{margin:0;font-size:24px}
+.find-band p{margin:4px 0 0;color:var(--muted)}
+.find-band .btn{flex:none}
+.find-lead{font-size:18px;margin:6px 0 18px}
+.find-form fieldset+fieldset{margin-top:18px}
+.find-form [hidden],#findOut[hidden]{display:none}
+.find-acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.find-model{max-width:420px}
+.find-model label{display:block;font-weight:700;margin-bottom:6px}
+.a-fit{margin-top:14px}
+.a-fit ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.a-fit a{display:flex;align-items:center;gap:12px;padding:8px;border:1px solid var(--line);border-radius:10px;color:inherit;text-decoration:none}
+.a-fit .th{width:48px;height:48px;flex:none;display:grid;place-items:center;overflow:hidden}
+.a-fit .th img,.a-fit .th svg{width:100%;height:100%;object-fit:contain}
+.a-fit b{font-size:15px}.a-fit small{display:block;color:var(--muted)}
+@media (max-width:640px){.find-band .wrap{flex-direction:column;align-items:stretch}.find-band .btn{justify-content:center}}

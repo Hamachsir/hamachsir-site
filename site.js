@@ -450,9 +450,39 @@
   function mainPic(list) { return list.filter(function (s) { return !isIllus(s); })[0] || list[0]; }
 
   /* ---------- כרטיס מוצר ---------- */
+  /* ---------- אביזרים שמתאימים למכשיר ----------
+     כיסוי ומגן: רק אם הדגם עצמו מופיע ברשימת הדגמים של האביזר. מטען וכבל: רק לפי סוג השקע */
+  function modelName(p) {
+    var n = p.n.replace(/^Samsung\s+/i, '').replace(/\s+\d+\s?[GT]B\b.*$/i, '').trim();
+    return /^(Galaxy|iPhone) /.test(n) ? n : '';
+  }
+  function forModel(m) {
+    return PRODUCTS.filter(function (x) { return !x.out && x.models && x.models.indexOf(m) > -1; })
+      .sort(function (a, b) { return (hasPhoto(b) - hasPhoto(a)) || (a.p - b.p); });
+  }
+  function hasUsbC(p) {
+    return p.t === 'phone' || p.t === 'halftouch' || /(type|usb)-?c/i.test(((p.d && p.d.features) || []).join(' '));
+  }
+  function fits(p) {
+    var m = modelName(p), out = [], own = m ? forModel(m) : [], keys = p.t === 'kosher';
+    function add(rx, list, model) {
+      var x = (list || PRODUCTS).filter(function (x) { return !x.out && x.p > 0 && hasPhoto(x) && rx.test(x.n) && !out.some(function (o) { return o.x === x; }); })[0];
+      if (x) out.push({ x: x, model: model || '' });
+      return !!x;
+    }
+    if (m) { add(/^כיסוי/, own, m); add(/^מגן זכוכית(?! לעדשות)/, own, m); }
+    if (hasUsbC(p)) {
+      if (p.b !== 'Samsung' || !add(/^מטען סמסונג מקורי 25W עם כבל/)) add(/^מטען קיר .*כבל USB-C/);
+      if (out.length < 3) add(/^כבל USB-C ל-USB-C/);
+    }
+    if (!keys) add(/^אוזניות (בלוטוס|אלחוטיות)/);
+    if (out.length < 4) add(/^סוללה ניידת 10,000/);
+    return out.slice(0, 4);
+  }
   function card(x, o) {
-    var badges = '', withF = o && o.filter && x.c !== o.filter ? '&filter=' + o.filter : '';
-    if (withF) badges += '<span class="badge filtered">אפשר עם הדרן</span>';
+    var badges = '', filt = o && o.filter && x.c !== o.filter ? '&filter=' + o.filter : '',
+      withF = filt + (o && o.model ? '&model=' + encodeURIComponent(o.model) : '') + (o && o.ver ? '&ver=' + o.ver : '');
+    if (filt) badges += '<span class="badge filtered">אפשר עם הדרן</span>';
     if (x.o) badges += '<span class="badge sale">מבצע!</span>';
     if (x.out) badges += '<span class="badge out">המלאי אזל</span>';
     if (x.tag) badges += '<span class="badge ' + x.tag[0] + '">' + x.tag[1] + '</span>';
@@ -461,7 +491,7 @@
     if (x.o && (x.priced || !PRICE_TBD)) price += '<del>' + nis(x.o, x.priced) + '</del><span class="save">חוסכים ' + nis(x.o - x.p, x.priced) + '</span>';
     var btn = x.out ? '<button class="btn" type="button" disabled>אזל מהמלאי</button>'
       : x.from ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">לבחירת גרסה</a>'
-      : x.models && x.models.length ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">לבחירת דגם</a>'
+      : x.models && x.models.length ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">' + (o && o.model ? 'לפרטים והזמנה' : 'לבחירת דגם') + '</a>'
       : x.vers && x.vers.length ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">' + (x.vers.every(function (v) { return /^\d+\s?[GT]B$/.test(v.n); }) ? 'לבחירת נפח' : 'לבחירת גרסה') + '</a>'
       : x.d && x.d.colors && x.d.colors.length > 1 ? '<a class="btn ghost" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">לבחירת צבע</a>'
       : x.p === 0 ? '<button class="btn wa" type="button" data-wa="sim">לתיאום בוואטסאפ</button>'
@@ -473,9 +503,9 @@
     var pic = photos ? thumbImg(psrc) + ' alt="' + esc(x.n) + '" loading="lazy" decoding="async">' + (isIllus(psrc) ? ILLUS : '') : ph(x.t, x.n) + ILLUS;
     var dots = cols && cols.length > 1 ? '<span class="cdots" aria-label="' + cols.length + ' צבעים">' + cols.map(function (c) { return '<i style="background:' + c[1] + '" title="' + esc(c[0]) + '"></i>'; }).join('') + '</span>' : '';
     return '<article class="card' + (x.out ? ' is-out' : '') + '"><a class="pic" href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '" tabindex="-1" aria-hidden="true"><span class="badges">' + badges + '</span>' + pic + '</a>' +
-      '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (x.models && x.models.length ? '<span class="st">' + (x.models.length > 1 ? x.models.length + ' דגמים לבחירה' : 'ל־' + esc(x.models[0])) + '</span>' : x.d && x.d.features ? keySpecs(x) : st) + dots +
+      '<div class="body"><span class="brand">' + esc(x.b) + '</span><h3><a href="product.html?id=' + x.id + withF + '" data-product="' + x.id + '">' + esc(x.n) + '</a></h3>' + (o && o.model ? '<span class="st" style="direction:rtl">מתאים ל־<bdi>' + esc(o.model) + '</bdi></span>' : x.models && x.models.length ? '<span class="st">' + (x.models.length > 1 ? x.models.length + ' דגמים לבחירה' : 'ל־' + esc(x.models[0])) + '</span>' : x.d && x.d.features ? keySpecs(x) : st) + dots +
       '<div class="price">' + price + '</div>' + (x.p > 0 && (x.priced || !PRICE_TBD) ? '<span class="inst">אפשר בתשלומים</span>' : '') + btn +
-      (o && o.quick && !x.out && x.p > 0 ? '<button class="qo" type="button" data-quick="' + x.id + '"' + (withF ? ' data-filter="הדרן"' : '') + ' aria-label="הזמנה מהירה בוואטסאפ: ' + esc(x.n) + '">הזמנה מהירה בוואטסאפ</button>' : '') + '</div></article>';
+      (o && o.quick && !x.out && x.p > 0 ? '<button class="qo" type="button" data-quick="' + x.id + '"' + (filt ? ' data-filter="הדרן"' : '') + ' aria-label="הזמנה מהירה בוואטסאפ: ' + esc(x.n) + '">הזמנה מהירה בוואטסאפ</button>' : '') + '</div></article>';
   }
 
   /* ---------- כותרת ותחתית ---------- */
@@ -734,6 +764,7 @@
   }
   /* שירותים של החנות שמחפשים כמו מוצר */
   var SERVICES = [
+    { rx: /איזה|מתאים|לבחור|עזרה/, n: 'איזה מכשיר מתאים לי?', u: 'find.html', ic: 'i-search' },
     { rx: /תיקו|לתקן|מעבדה|שבור|החלפת (מסך|סוללה)/, n: 'תיקונים במעבדה של החנות', u: 'repair.html', ic: 'i-tools' },
     { rx: /סינו|לסנן|פיקוח/, n: 'הסינון של המכשיר, גם לאייפון', u: 'filter.html', ic: 'i-shield' },
     { rx: /פליי/, n: 'סינון כשר פליי', u: 'kosherplay.html', ic: 'i-shield' },
@@ -991,7 +1022,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery.length && !isIllus(mainPic(x.d.gallery))))); }
-  W.HM = { inCat: inCat, isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { fits: fits, forModel: forModel, modelName: modelName, inCat: inCat, isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

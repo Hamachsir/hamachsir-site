@@ -218,7 +218,7 @@ for (const f of Object.keys(out)) {
   lastmod[f] = norm(before) === norm(out[f]) && old[f] || today;
   if (before !== out[f]) { fs.writeFileSync(p, out[f]); changed++; }
 }
-const fixed = ['', 'hadran.html', 'kosherplay.html', 'filter.html', 'store.html', 'accessibility.html', 'terms.html', 'privacy.html'];
+const fixed = ['', 'find.html', 'hadran.html', 'kosherplay.html', 'filter.html', 'store.html', 'accessibility.html', 'terms.html', 'privacy.html'];
 const gen = Object.keys(out).filter(f => f.endsWith('.html'));
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   fixed.map(f => [f, old[f] || today]).concat(gen.map(f => [f, lastmod[f]])).map(u => '  <url><loc>' + SITE + u[0] + '</loc><lastmod>' + u[1] + '</lastmod></url>').join('\n') + '\n</urlset>\n';
