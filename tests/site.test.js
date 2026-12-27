@@ -30,7 +30,7 @@ const openCart = async p => { await p.click('[data-cart]'); await p.waitForSelec
 const simple = p => p.evaluate(() => HM.PRODUCTS.filter(x => x.priced && x.p > 0 && !x.out && !x.from && !(x.models && x.models.length) && !(x.vers && x.vers.length) && !(x.d && x.d.colors && x.d.colors.length > 1)).map(x => ({ id: x.id, n: x.n, p: x.p })).slice(0, 2));
 
 test('every page opens without script errors and has one h1', async () => {
-  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'find.html', 'hadran.html', 'kosherplay.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
+  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'plans.html', 'find.html', 'hadran.html', 'kosherplay.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
   for (const f of files) {
     const p = await open(f);
     assert.deepEqual(p.errors, [], f);
@@ -184,6 +184,18 @@ test('filter form: device is needed, exact message, sent once', async () => {
   assert.equal(sent.length, 1);
   assert.equal(sent[0].split('?text=')[1], 'שלום, אשמח להתקין את הסינון "בפיקוח המכשיר":\nמכשיר: אייפון – 13\nלמי המכשיר: לילד או לילדה\nהתקנה: מרחוק');
   assert.deepEqual(p.errors, []); assert.doesNotMatch(await p.textContent('main'), /vpn/i);
+  await p.context().close();
+});
+
+test('plan form: need is required, exact message, sent once, asks for no ID or card', async () => {
+  const p = await open('plans.html');
+  await p.click('#planForm [type=submit]'); assert.ok(await p.isVisible('#pNeedErr')); assert.equal((await p.evaluate(() => window.sent)).length, 0);
+  await p.check('input[value="מעבר עם המספר הקיים"]'); await p.check('input[value="קו כשר"]'); await p.check('input[value="2–3 קווים"]'); await p.fill('#pName', 'דנה'); await p.dblclick('#planForm [type=submit]');
+  const sent = await p.evaluate(() => window.sent);
+  assert.equal(sent.length, 1);
+  assert.equal(sent[0].split('?text=')[1], 'שלום, אשמח להצעה לחיבור לחברת תקשורת:\nמה צריך: מעבר עם המספר הקיים\nאיזה קו: קו כשר\nכמה קווים: 2–3 קווים\nשם: דנה');
+  assert.deepEqual(p.errors, []); assert.doesNotMatch(await p.textContent('main'), /₪|הכי זול/);
+  await p.fill('#q', 'ניוד'); assert.equal(await p.locator('#suggest a[href="plans.html"]').count(), 1);
   await p.context().close();
 });
 
