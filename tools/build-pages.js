@@ -81,6 +81,19 @@ const pageVar = (html, o) => putRe(html.replace('<main id="main" class="js-fill"
 
 const out = {};
 
+/* ---------- facts for Google's product results ---------- */
+/* Google's own category list, 267 = Electronics > Communications > Telephony > Mobile Phones. Every device page is a phone. */
+const PHONE_CATEGORY = { '@type': 'CategoryCode', inCodeSet: 'https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt', codeValue: '267' };
+/* Must say the same as terms.html#returns: 14 days, back to the shop at the buyer's cost, fee of 5% or 100 NIS, the lower.
+   A device with several prices is judged by its lowest one, which is the price shown first. */
+const returnPolicy = p => ({
+  '@type': 'MerchantReturnPolicy', applicableCountry: 'IL', returnPolicyCountry: 'IL',
+  returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow', merchantReturnDays: 14,
+  returnMethod: 'https://schema.org/ReturnInStore', returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+  refundType: 'https://schema.org/FullRefund', merchantReturnLink: SITE + 'terms.html#returns',
+  restockingFee: p * 0.05 <= 100 ? 5 : { '@type': 'MonetaryAmount', value: 100, currency: 'ILS' }
+});
+
 /* ---------- a page per device ---------- */
 const productShell = read('product.html'), categoryShell = read('category.html');
 for (const x of devices) {
@@ -94,9 +107,9 @@ for (const x of devices) {
     file, image: img, title: x.n + ' – ' + (x.priced ? 'מחיר ומפרט' : 'מפרט') + ' | המכשיר אשקלון',
     desc: short(x.n + (x.priced ? (x.stD ? ' החל מ־₪' : ' ב־₪') + x.p.toLocaleString('en-US') : '') + ' בחנות המכשיר, הרצל 36 אשקלון. ' + (d.desc || ''), 250),
     ld: { '@context': 'https://schema.org', '@graph': [
-      Object.assign({ '@type': 'Product', name: x.n, brand: { '@type': 'Brand', name: x.b }, category: cat.name, url: SITE + file, description: d.desc || cat.desc },
+      Object.assign({ '@type': 'Product', name: x.n, brand: { '@type': 'Brand', name: x.b }, category: PHONE_CATEGORY, url: SITE + file, description: d.desc || cat.desc },
         img ? { image: SITE + img } : {},
-        x.priced ? { offers: { ...(x.stD ? { '@type': 'AggregateOffer', lowPrice: x.p, highPrice: x.p + Math.max(...x.stD) + Math.max(0, ...(x.colD || [])), offerCount: x.st.length * ((x.colD || []).length || 1) } : { '@type': 'Offer', price: x.p }), priceCurrency: 'ILS', url: SITE + file, seller: { '@id': SITE + '#store' } } } : {}),
+        x.priced ? { offers: { ...(x.stD ? { '@type': 'AggregateOffer', lowPrice: x.p, highPrice: x.p + Math.max(...x.stD) + Math.max(0, ...(x.colD || [])), offerCount: x.st.length * ((x.colD || []).length || 1) } : { '@type': 'Offer', price: x.p }), priceCurrency: 'ILS', url: SITE + file, seller: { '@id': SITE + '#store' }, ...(x.out ? { availability: 'https://schema.org/OutOfStock' } : {}), hasMerchantReturnPolicy: returnPolicy(x.p) } } : {}),
       crumbsLd([['דף הבית', ''], [cat.name, HM.catPage(x.c)], [x.n, file]])] }
   });
   h = fill(h, 'crumbs', '<li><a href="index.html">דף הבית</a></li><li><a href="' + HM.catPage(x.c) + '">' + cat.name + '</a></li><li aria-current="page">' + esc(x.n) + '</li>');
