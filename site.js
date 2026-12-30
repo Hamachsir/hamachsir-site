@@ -551,6 +551,29 @@
       (o && o.quick && !x.out && x.p > 0 ? '<button class="qo" type="button" data-quick="' + x.id + '"' + (filt ? ' data-filter="הדרן"' : '') + ' aria-label="הזמנה מהירה בוואטסאפ: ' + esc(x.n) + '">הזמנה מהירה בוואטסאפ</button>' : '') + '</div></article>';
   }
 
+  /* ---------- כרטיסי המוצרים בדף הבית: לפי id של האזור. משמש גם את index.html וגם את tools/build-pages.js ---------- */
+  function homeHtml() {
+    var byName = function (n) { return PRODUCTS.filter(function (x) { return x.n === n; })[0]; };
+    var firstPhoto = function (x) { var d = x.d || {}; if (d.photos) { var k = (d.colors && d.photos[d.colors[0][0]]) ? d.colors[0][0] : Object.keys(d.photos)[0]; return [].concat(d.photos[k])[0]; } return d.gallery ? d.gallery[0] : null; };
+    var hotPick = [['QLYX Q8', 'מומלץ'], ['Xiaomi Qin F21 Pro', 'חצי טאץ׳'], ['Escolls 5X5', 'כשר'], ['Nokia 3210 4G (2024)', 'קלאסי'], ['Xiaomi Qin 3 Ultra', 'מסך גדול']];
+    var featNames = ['Escolls 4X4', 'QLYX Q3', 'Xiaomi Qin F22 Pro', 'Nokia 200 4G (2026)', 'Xiaomi Qin K25', 'Nokia 235 4G 2nd Edition (2026)', 'Nokia 225 4G (2024)', 'Xiaomi Qin F25 Pro'];
+    var hot = hotPick.map(function (h) {
+      var x = byName(h[0]); if (!x) return '';
+      var src = firstPhoto(x);
+      return '<article class="hot-card"><span class="tag">' + h[1] + '</span><a class="pic" href="' + prodUrl(x) + '">' + (src ? thumbImg(src) + ' alt="' + esc(x.n) + '" loading="lazy" decoding="async">' : ph(x.t, x.n)) + '</a><h3>' + esc(x.n) + '</h3><div class="hot-specs">' + keySpecs(x) + '</div>' +
+        '<div class="from">' + (x.from && x.priced ? 'החל מ־ ' : '') + '<b>' + nis(x.p, x.priced) + '</b></div><a class="btn sm" href="' + prodUrl(x) + '">להזמנה</a></article>';
+    }).join('');
+    var visible = PRODUCTS.filter(function (x) { return !x.out; }), deals = visible.filter(function (x) { return x.o; }).slice(0, 4);
+    /* "חדש באתר": מוצרים עם תמונה, לסירוגין מכל מחלקה, בלי מה שכבר מופיע למעלה או למטה */
+    var shown = {}, pools = {}, list = [], order = ['speakers', 'headphones', 'players', 'chargers', 'protection', 'phones', 'cameras', 'watches', 'kosher', 'supported'];
+    hotPick.forEach(function (h) { shown[h[0]] = 1; }); featNames.forEach(function (n) { shown[n] = 1; }); deals.forEach(function (x) { shown[x.n] = 1; });
+    visible.forEach(function (x) { if (shown[x.n] || !firstPhoto(x)) return; (pools[x.c] = pools[x.c] || []).push(x); });
+    Object.keys(pools).forEach(function (c) { if (order.indexOf(c) < 0) order.push(c); });
+    for (var r = 0; list.length < 16 && r < 40; r++) order.forEach(function (c) { var p = pools[c]; if (p && p[r] && list.length < 16) list.push(p[r]); });
+    var cards = function (a) { return a.map(function (x) { return card(x); }).join(''); };
+    return { hotGrid: hot, pcar: cards(list), dealsGrid: cards(deals), featGrid: cards(featNames.map(byName).filter(Boolean)) };
+  }
+
   /* ---------- כותרת ותחתית ---------- */
   var SPRITE = '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' +
     '<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10.5 5h3"/><path d="M11 19h2"/></symbol>' +
@@ -1151,7 +1174,7 @@
   }
 
   function hasPhoto(x) { return !!(x && x.d && (x.d.photos || (x.d.gallery && x.d.gallery.length && !isIllus(mainPic(x.d.gallery))))); }
-  W.HM = { fits: fits, forModel: forModel, modelName: modelName, inCat: inCat, isCat: isCat, movedUrl: movedUrl, groups: groups, roundHtml: roundHtml, drawerHtml: drawerHtml, ACC: ACC, isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, pageOf: pageOf, prodUrl: prodUrl, heName: heName, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, optsPay: optsPay, INST_MIN: INST_MIN, WA_TEXT: WA_TEXT, openCart: openCart };
+  W.HM = { homeHtml: homeHtml, fits: fits, forModel: forModel, modelName: modelName, inCat: inCat, isCat: isCat, movedUrl: movedUrl, groups: groups, roundHtml: roundHtml, drawerHtml: drawerHtml, ACC: ACC, isIllus: isIllus, ILLUS: ILLUS, mainPic: mainPic, isDevice: isDevice, catPage: catPage, phonePage: phonePage, pageOf: pageOf, prodUrl: prodUrl, heName: heName, canonical: canonical, hasPhoto: hasPhoto, hasDeals: hasDeals, pic1: pic1, thumb: thumb, thumbImg: thumbImg, CATS: CATS, CAT_ORDER: CAT_ORDER, PRODUCTS: PRODUCTS, ph: ph, card: card, nis: nis, esc: esc, qs: qs, catUrl: catUrl, toast: toast, mount: mount, byId: byId, PRICE_TBD: PRICE_TBD, autoRow: autoRow, keySpecs: keySpecs, addToCart: addToCart, cartCount: cartCount, cartItems: cartItems, match: match, search: search, services: services, initSearch: initSearch, openDlg: openDlg, closeDlg: closeDlg, wa: wa, openQuick: openQuick, optsPay: optsPay, INST_MIN: INST_MIN, WA_TEXT: WA_TEXT, openCart: openCart };
 })(window);
 
 /* ===== תפריט נגישות (מופיע בכל הדפים) =====

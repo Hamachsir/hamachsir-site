@@ -401,6 +401,19 @@ test('every product has its own page for Google, linked from its department, and
   assert.equal(list.find(x => x.f === 'phone-xiaomi-qin-f22-pro.html').he, 'שיאומי קין F22 פרו');
 });
 
+test('home page: product pictures are in the file itself, the same ones the browser shows', async () => {
+  const root = path.join(__dirname, '..'), html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const p = await open('index.html'), ids = ['hotGrid', 'pcar', 'featGrid'];
+  for (const id of ids) {
+    const part = html.match(new RegExp('<!--home:' + id + '-->([\\s\\S]*?)<!--/home:' + id + '-->'))[1];
+    const pics = [...part.matchAll(/<img class="real" src="([^"]+)"/g)].map(m => m[1]);
+    assert.ok(pics.length >= 4, id);
+    for (const f of pics) assert.ok(fs.existsSync(path.join(root, f)), f);
+    assert.deepEqual(await p.locator('#' + id + ' img.real').evaluateAll(a => a.map(i => i.getAttribute('src'))), pics, id);
+  }
+  await p.context().close();
+});
+
 test('an accessory page works like the general one, and a product whose page is not built yet still opens', async () => {
   let p = await open('index.html');
   const x = await p.evaluate(() => { const y = HM.PRODUCTS.find(y => !HM.isDevice(y) && y.models && y.models.length > 2 && y.priced && !y.out); return { id: y.id, n: y.n, f: HM.pageOf(y), m: y.models[1] }; });

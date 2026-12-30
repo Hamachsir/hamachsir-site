@@ -333,6 +333,14 @@ for (const f of Object.keys(out)) {
   lastmod[f] = norm(before) === norm(out[f]) && old[f] || today;
   if (before !== out[f]) { fs.writeFileSync(p, out[f]); changed++; }
 }
+/* the product cards of the home page, written into index.html itself so that Google sees the product pictures there.
+   Only the text between the <!--home:…--> marks is replaced; the rest of index.html is edited by hand. */
+{
+  const before = read('index.html'), cards = HM.homeHtml();
+  let h = before;
+  for (const id of Object.keys(cards)) h = putRe(h, new RegExp('(?<=<!--home:' + id + '-->)[\\s\\S]*?(?=<!--/home:' + id + '-->)'), cards[id]);
+  if (h !== before) { fs.writeFileSync(path.join(ROOT, 'index.html'), h); old[''] = today; changed++; }
+}
 const fixed = ['', 'find.html', 'hadran.html', 'kosherplay.html', 'filter.html', 'plans.html', 'store.html', 'accessibility.html', 'terms.html', 'privacy.html'];
 const gen = Object.keys(out).filter(f => f.endsWith('.html'));
 const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

@@ -5,7 +5,7 @@ name: Build readable pages
 on:
   push:
     branches: [main]
-    paths: [prices.json, products.json, site.js, product.html, product.js, category.html, store.html, hadran.html, filter.html, plans.html, 'tools/**', .github/workflows/build-pages.yml]
+    paths: [prices.json, products.json, site.js, index.html, product.html, product.js, category.html, store.html, hadran.html, filter.html, plans.html, 'tools/**', .github/workflows/build-pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -40,7 +40,7 @@ jobs:
             if git diff --cached --quiet; then echo "Already up to date"; exit 0; fi
             git commit -qm "Update the readable pages from the current prices and products"
             if git push -q origin HEAD:main; then
-              git diff --name-only HEAD~1 -- '*.html' | sed 's#^#https://hamachshir.net/#' > "$RUNNER_TEMP/urls"
+              git diff --name-only HEAD~1 -- '*.html' | sed 's#^index.html$##; s#^#https://hamachshir.net/#' > "$RUNNER_TEMP/urls"
               # a push made by a workflow does not start a GitHub Pages build by itself
               gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
               exit 0
