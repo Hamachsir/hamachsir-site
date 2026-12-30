@@ -8,6 +8,7 @@ const fs = require('fs'), path = require('path');
 const { JSDOM } = require('jsdom');
 const guides = require('./guides');
 const repairs = require('./repairs');
+const otherNames = require('./names');
 
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://hamachshir.net/';
@@ -101,11 +102,12 @@ const GUIDE_FOR = [[/ Qin /, 'guide-qin.html', 'השוואת דגמי Qin'], [/^
 const withHe = x => x.n + (HM.heName(x) ? ' (' + HM.heName(x) + ')' : '');
 /* the question people type, answered with facts of the shop. No price here: it is shown above and changes in the browser first */
 function localBuy(x) {
-  const cat = HM.CATS[x.c], name = esc(HM.heName(x) || x.n);
+  const cat = HM.CATS[x.c], name = esc(HM.heName(x) || x.n), names = otherNames(x, HM.heName(x));
   const like = all.filter(y => y.c === x.c && y !== x).sort((a, b) => (a.out - b.out) || ((b.s === x.s) - (a.s === x.s)) || ((b.b === x.b) - (a.b === x.b)) || a.rank - b.rank).slice(0, 6);
   const guide = GUIDE_FOR.find(g => g[0].test(x.n));
   return '<h2>' + name + ' באשקלון</h2>' +
     '<p>' + (x.out ? 'המלאי של ' + esc(x.n) + ' אזל כרגע. אפשר לשאול אותנו מתי יגיע' : 'את ' + esc(x.n) + ' אפשר להזמין באתר או לקנות בחנות המכשיר') + ', הרצל 36, אשקלון (ליד בניין גור). לפני שמגיעים כדאי לוודא שיש במלאי: <a class="ltr" href="tel:0507779355">050-777-9355</a>.</p>' +
+    (names.length ? '<p>' + (HM.isDevice(x) ? 'הדגם נקרא גם ' : 'מוכר גם בשם ') + names.map(n => '"' + esc(n) + '"').join(names.length > 2 ? ', ' : ' או ') + '.</p>' : '') +
     (x.models && x.models.length ? '<p>דגמים לבחירה: ' + x.models.map(esc).join(', ') + '.</p>' : '') +
     '<ul>' + like.map(y => '<li><a href="' + HM.pageOf(y) + '">' + esc(y.n) + '</a></li>').join('') +
     '<li><a href="' + HM.catPage(x.c) + '">כל המחלקה: ' + cat.name + '</a></li>' + (guide ? '<li><a href="' + guide[1] + '">' + guide[2] + '</a></li>' : '') + '</ul>';
@@ -122,7 +124,7 @@ for (const x of all) {
     file, image: img, title: he ? x.n + ' – ' + he + ' באשקלון | המכשיר' : x.n + ' – ' + (x.priced ? 'מחיר' : 'פרטים') + ' | המכשיר אשקלון',
     desc: short(withHe(x) + (x.priced ? (x.stD ? ' החל מ־₪' : ' ב־₪') + x.p.toLocaleString('en-US') : '') + ' בחנות המכשיר, הרצל 36 אשקלון. ' + (d.desc || ''), 250),
     ld: { '@context': 'https://schema.org', '@graph': [
-      Object.assign({ '@type': 'Product', name: x.n, ...(he ? { alternateName: he } : {}), ...(NO_BRAND[x.b] ? {} : { brand: { '@type': 'Brand', name: x.b } }), category: dev ? PHONE_CATEGORY : cat.name, url: SITE + file, description: d.desc || cat.desc },
+      Object.assign({ '@type': 'Product', name: x.n, ...(he ? { alternateName: [he].concat(otherNames(x, he)) } : {}), ...(NO_BRAND[x.b] ? {} : { brand: { '@type': 'Brand', name: x.b } }), category: dev ? PHONE_CATEGORY : cat.name, url: SITE + file, description: d.desc || cat.desc },
         img && (dev || !HM.isIllus(img)) ? { image: SITE + img } : {},
         x.priced && x.p > 0 ? { offers: { ...(x.stD ? { '@type': 'AggregateOffer', lowPrice: x.p, highPrice: x.p + Math.max(...x.stD) + Math.max(0, ...(x.colD || [])), offerCount: x.st.length * ((x.colD || []).length || 1) } : { '@type': 'Offer', price: x.p }), priceCurrency: 'ILS', url: SITE + file, seller: { '@id': SITE + '#store' }, ...(x.out ? { availability: 'https://schema.org/OutOfStock' } : {}), hasMerchantReturnPolicy: returnPolicy(x.p) } } : {}),
       crumbsLd([['דף הבית', ''], [cat.name, HM.catPage(x.c)], [x.n, file]])] }

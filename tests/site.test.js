@@ -394,3 +394,21 @@ test('an accessory page works like the general one, and a product whose page is 
   assert.equal(await p.textContent('h1'), x.n);
   await p.context().close();
 });
+
+test('search finds a model the way people say or misspell it', async () => {
+  const p = await open('index.html');
+  const want = { 'אף 22 פרו': 'Xiaomi Qin F22 Pro', 'אף22 פרו': 'Xiaomi Qin F22 Pro', 'f 22 pro': 'Xiaomi Qin F22 Pro', 'F-22': 'Xiaomi Qin F22 Pro', 'שיומי אף 21': 'Xiaomi Qin F21 Pro', "צ'ין F25": 'Xiaomi Qin F25 Pro', "ג'יי 36": 'Xiaomi Qin J36', 'קיי 25': 'Xiaomi Qin K25',
+    'איי 57': 'Samsung Galaxy A57', 'אס 26 אולטרה': 'Samsung Galaxy S26 Ultra', 'גלאקסי זד פליפ 8': 'Samsung Galaxy Z Flip8', 'אייפון 18 פרו מקס': 'iPhone 18 Pro Max', 'קיו 8': 'QLYX Q8', 'נוקיא 3210': 'Nokia 3210 4G (2024)', 'קובוט קינג קונג': 'Cubot KingKong Mini 4', 'סייקלון אקס 40': 'Cyclone X40 כשר', 'פירסט פון': 'First Phone PRO-30 כשר' };
+  const got = await p.evaluate(qs => qs.map(q => (HM.search(q)[0] || {}).n), Object.keys(want));
+  assert.deepEqual(got, Object.values(want)); await p.context().close();
+});
+
+test('a product page gives at most three other names', () => {
+  const root = path.join(__dirname, '..');
+  let n = 0;
+  for (const f of fs.readdirSync(root).filter(x => /^(phone|item)-/.test(x))) {
+    const m = fs.readFileSync(path.join(root, f), 'utf8').match(/<p>(?:הדגם נקרא גם|מוכר גם בשם) ([^<]*)<\/p>/);
+    if (m) { n++; assert.ok(m[1].split(/, | או /).length <= 3, f); }
+  }
+  assert.ok(n > 30); assert.match(fs.readFileSync(path.join(root, 'phone-xiaomi-qin-f22-pro.html'), 'utf8'), /אף 22 פרו/);
+});
