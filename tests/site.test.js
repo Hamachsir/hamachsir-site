@@ -30,7 +30,7 @@ const openCart = async p => { await p.click('[data-cart]'); await p.waitForSelec
 const simple = p => p.evaluate(() => HM.PRODUCTS.filter(x => x.priced && x.p > 0 && !x.out && !x.from && !(x.models && x.models.length) && !(x.vers && x.vers.length) && !(x.d && x.d.colors && x.d.colors.length > 1)).map(x => ({ id: x.id, n: x.n, p: x.p })).slice(0, 2));
 
 test('every page opens without script errors and has one h1', async () => {
-  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'store.html', 'filter.html', 'plans.html', 'find.html', 'hadran.html', 'kosherplay.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
+  const files = ['index.html', 'category.html?c=kosher', 'cat-accessories.html', 'phone-qlyx-q8.html', 'phone-xiaomi-qin-f22-pro.html', 'store.html', 'filter.html', 'plans.html', 'find.html', 'hadran.html', 'kosherplay.html', 'privacy.html', 'terms.html', 'cancel.html', 'accessibility.html', 'guides.html', 'repair.html', 'repair-screen.html', 'repair-computer.html', '404.html'];
   for (const f of files) {
     const p = await open(f);
     assert.deepEqual(p.errors, [], f);
@@ -59,7 +59,7 @@ test('menu opens, keeps the keyboard inside and gives the focus back', async () 
 
 test('search finds products, words from descriptions, and services', async () => {
   const p = await open('index.html');
-  await p.fill('#q', 'נוקיה'); assert.ok(await p.locator('#suggest a[href*="product.html"]').count() > 0);
+  await p.fill('#q', 'נוקיה'); assert.ok(await p.locator('#suggest a[href^="phone-nokia"]').count() > 0);
   await p.fill('#q', 'תיקון מסך'); assert.equal(await p.locator('#suggest a[href="repair.html"]').count(), 1);
   await p.fill('#q', 'סינון'); assert.equal(await p.locator('#suggest a[href="filter.html"]').count(), 1);
   assert.ok(await p.evaluate(() => HM.search('מטען מהיר').length > 0));
@@ -97,7 +97,7 @@ test('a filter that is paid separately is said on the page, in the cart and in t
 test('category: sort by price, and an unknown one says so', async () => {
   let p = await open('category.html?c=accessories');
   await p.selectOption('#mSort', 'low');
-  const prices = await p.evaluate(() => [...document.querySelectorAll('#grid .card:not(.is-out)')].map(c => HM.byId(new URL(c.querySelector('a').href).searchParams.get('id')).p));
+  const prices = await p.evaluate(() => [...document.querySelectorAll('#grid .card:not(.is-out)')].map(c => HM.byId(c.querySelector('a[data-product]').dataset.product).p));
   assert.deepEqual(prices, [...prices].sort((a, b) => a - b));
   await p.context().close();
   p = await open('category.html?c=nothing-here');
@@ -109,7 +109,7 @@ test('departments: each product is in one, old links lead to the new ones', asyn
   let p = await open('index.html');
   const r = await p.evaluate(() => ({
     lost: HM.PRODUCTS.filter(x => !HM.CAT_ORDER.includes(x.c) || (HM.CATS[x.c].subs.length && !HM.CATS[x.c].subs.includes(x.s))).map(x => x.n + ' | ' + x.c + ' | ' + x.s),
-    menu: HM.CAT_ORDER.filter(c => !document.querySelector('#drawerList a[href$="c=' + c + '"]') || !document.querySelector('#departments a[href$="c=' + c + '"]'))
+    menu: HM.CAT_ORDER.filter(c => !document.querySelector('#drawerList a[href="cat-' + c + '.html"]') || !document.querySelector('#departments a[href="cat-' + c + '.html"]'))
   }));
   const root = path.join(__dirname, '..');
   for (const i of await p.evaluate(() => HM.CAT_ORDER.map(c => HM.CATS[c].img))) assert.ok(fs.existsSync(path.join(root, i)), i);
@@ -117,7 +117,7 @@ test('departments: each product is in one, old links lead to the new ones', asyn
   await p.context().close();
   for (const [sub, c] of [['רמקולים', 'speakers'], ['כבלים', 'cables'], ['נגנים, מצלמות ומשחקים', 'players']])
     for (const f of ['category.html?c=accessories&sub=', 'cat-accessories.html?sub=']) {
-      p = await open(f + encodeURIComponent(sub)); await p.waitForURL(u => u.search.includes('c=' + c));
+      p = await open(f + encodeURIComponent(sub)); await p.waitForURL(u => u.pathname === '/cat-' + c + '.html');
       assert.ok(await p.locator('#grid .card').count() > 0); await p.context().close();
     }
   p = await open('category.html?c=accessories');
@@ -306,8 +306,8 @@ test('Hadran devices: every Samsung phone, same product and price, Hadran alread
   assert.ok(n > 5); assert.match(await p.textContent('#catCount'), new RegExp('^' + n + ' '));
   assert.match(await p.textContent('#catDesc'), /15\.90\s₪ לחודש.*200\s₪/);
   await p.locator('[data-quick]:not([data-quick=""])').first().click(); assert.equal(await p.inputValue('#qFilt'), 'הדרן'); await p.keyboard.press('Escape');
-  const href = await p.locator('#grid .card h3 a').first().getAttribute('href'); assert.match(href, /&filter=hadran$/);
-  await p.goto(p.url().replace(/category.*/, href)); await p.waitForSelector('#filters input');
+  const href = await p.locator('#grid .card h3 a').first().getAttribute('href'); assert.match(href, /^phone-samsung.*\?filter=hadran$/);
+  await p.goto(srv.url + href); await p.waitForSelector('#filters input');
   assert.equal(await p.locator('#filters input:checked').inputValue(), 'hadran');
   await p.click('#addBtn'); assert.ok(await p.evaluate(() => HM.cartItems()[0].opts.includes('סינון: הדרן') && HM.cartItems()[0].p === HM.byId(HM.cartItems()[0].id).p));
   assert.deepEqual(p.errors, []); await p.context().close();
@@ -359,5 +359,38 @@ test('phone finder: answers lead to the right devices and version', async () => 
   await p.goto(srv.url + 'find.html'); await p.selectOption('#myModel', 'Galaxy A17');
   assert.ok((await p.locator('#caseGrid .st').allTextContents()).every(t => t === 'מתאים ל־Galaxy A17'));
   assert.deepEqual(p.errors, []);
+  await p.context().close();
+});
+
+test('every product has its own page for Google, linked from its department, and in the sitemap', async () => {
+  const root = path.join(__dirname, '..'), map = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+  const p = await open('index.html');
+  const list = await p.evaluate(() => HM.PRODUCTS.map(x => ({ n: HM.esc(x.n), f: HM.pageOf(x), c: HM.catPage(x.c), he: HM.heName(x) })));
+  await p.context().close();
+  assert.equal(new Set(list.map(x => x.f)).size, list.length);
+  for (const x of list) {
+    const html = fs.readFileSync(path.join(root, x.f), 'utf8');
+    assert.ok(html.includes('<link rel="canonical" href="https://hamachshir.net/' + x.f + '">'), x.f);
+    assert.ok(html.match(/<title>([^<]*)/)[1].includes(x.n) && /<title>[^<]*אשקלון/.test(html), x.f);
+    assert.ok(html.includes('<h1 id="pName">' + x.n + '</h1>'), x.f); assert.ok(html.includes(x.he), x.f);
+    assert.ok(fs.readFileSync(path.join(root, x.c), 'utf8').includes('href="' + x.f + '"'), x.f + ' is not linked from ' + x.c);
+    assert.ok(map.includes('/' + x.f + '<'), x.f);
+  }
+  assert.equal(list.find(x => x.f === 'phone-xiaomi-qin-f22-pro.html').he, 'שיאומי קין F22 פרו');
+});
+
+test('an accessory page works like the general one, and a product whose page is not built yet still opens', async () => {
+  let p = await open('index.html');
+  const x = await p.evaluate(() => { const y = HM.PRODUCTS.find(y => !HM.isDevice(y) && y.models && y.models.length > 2 && y.priced && !y.out); return { id: y.id, n: y.n, f: HM.pageOf(y), m: y.models[1] }; });
+  await p.context().close();
+  p = await open(x.f + '?model=' + encodeURIComponent(x.m));
+  assert.equal(await p.textContent('h1'), x.n); assert.equal(await p.inputValue('#model'), '1');
+  await p.click('#addBtn'); assert.deepEqual((await cartOf(p)).map(i => i.id), [x.id]); assert.deepEqual(p.errors, []);
+  assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+  /* the hosting shows 404.html at the missing address */
+  const nf = fs.readFileSync(path.join(__dirname, '../404.html'), 'utf8');
+  await p.route('**/' + x.f + '*', r => r.fulfill({ status: 404, contentType: 'text/html; charset=utf-8', body: nf }));
+  await p.goto(srv.url + x.f + '?model=' + encodeURIComponent(x.m)); await p.waitForURL(/product\.html\?id=\d+&model=/);
+  assert.equal(await p.textContent('h1'), x.n);
   await p.context().close();
 });

@@ -1594,3 +1594,10 @@ header.site .burger{display:inline-flex}
 .co-h{font-size:18px;margin:18px 0 10px}
 .co-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .co-list li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 18px;font-size:18px;font-weight:700}
+/* שם הדגם בעברית ו"איפה קונים" בדף מוצר */
+.pinfo .alt-name{margin:-2px 0 10px;color:var(--muted);font-size:17px}
+.local-buy{max-width:900px;margin-top:30px}
+.local-buy h2{font-size:22px;margin:0 0 8px}
+.local-buy p{margin:0 0 10px}
+.local-buy ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px}
+.local-buy a{color:var(--brand);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:4px 0}

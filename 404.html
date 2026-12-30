@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Secular+One&display=swap"></noscript>
-<link rel="stylesheet" href="style.css?v=20261227u">
+<link rel="stylesheet" href="style.css?v=20261230a">
 </head>
 <body>
 <div id="site-header"></div>
@@ -36,8 +36,8 @@
     <p>ייתכן שהקישור ישן או שהמוצר כבר לא באתר. אפשר לחפש למעלה, לעבור לאחת המחלקות, או פשוט לשאול אותנו.</p>
     <div class="nf-actions">
       <a class="btn" href="index.html">לדף הבית</a>
-      <a class="btn ghost" href="category.html?c=kosher">מכשירים כשרים</a>
-      <a class="btn ghost" href="category.html?c=accessories">אביזרים</a>
+      <a class="btn ghost" href="cat-kosher.html">מכשירים כשרים</a>
+      <a class="btn ghost" href="cat-accessories.html">אביזרים</a>
       <button class="btn wa" type="button" data-wa="general">שאלה בוואטסאפ</button>
     </div>
   </div>
@@ -45,7 +45,16 @@
 
 <div id="site-footer"></div>
 
-<script src="site.js?v=20261227u"></script>
-<script>HM.mount({});</script>
+<script src="site.js?v=20261230a"></script>
+<script>
+/* מוצר או מחלקה חדשים, שהדף הקבוע שלהם עוד לא נבנה: עוברים לדף הכללי */
+(function () {
+  var f = location.pathname.slice(1), more = location.search.replace('?', '&'), c = /^cat-(\w+)\.html$/.exec(f);
+  var x = /^(phone|item)-/.test(f) && HM.PRODUCTS.filter(function (y) { return HM.pageOf(y) === f; })[0];
+  if (x) location.replace('product.html?id=' + x.id + more);
+  else if (c) location.replace('category.html?c=' + c[1] + more);
+  else HM.mount({});
+})();
+</script>
 </body>
 </html>

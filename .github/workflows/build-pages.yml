@@ -1,11 +1,11 @@
-# Rebuilds the pages that search engines and AI assistants read (phone-*, cat-*, guide-*, llms.txt, sitemap.xml)
+# Rebuilds the pages that search engines and AI assistants read (phone-*, item-*, cat-*, guide-*, llms.txt, sitemap.xml)
 # after every change of prices or products, so their prices always match the site.
 name: Build readable pages
 
 on:
   push:
     branches: [main]
-    paths: [prices.json, products.json, site.js, product.html, category.html, store.html, hadran.html, filter.html, 'tools/**', .github/workflows/build-pages.yml]
+    paths: [prices.json, products.json, site.js, product.html, product.js, category.html, store.html, hadran.html, filter.html, 'tools/**', .github/workflows/build-pages.yml]
   workflow_dispatch:
 
 permissions:

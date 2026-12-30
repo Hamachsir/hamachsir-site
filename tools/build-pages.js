@@ -1,5 +1,5 @@
 /* Builds the pages that search engines and AI assistants can read without running scripts:
-   phone-*.html (one per device), cat-*.html (one per department), guide-*.html, guides.html, llms.txt and sitemap.xml.
+   phone-*.html (one per device), item-*.html (one per other product), cat-*.html (one per department), guide-*.html, guides.html, llms.txt and sitemap.xml.
    Data comes from the site itself (site.js + prices.json + products.json), so prices always match it.
    Do not edit the generated files by hand. Run: cd tools && npm ci && npm run build
    GitHub runs it by itself after every price change (.github/workflows/build-pages.yml). */
@@ -94,27 +94,44 @@ const returnPolicy = p => ({
   restockingFee: p * 0.05 <= 100 ? 5 : { '@type': 'MonetaryAmount', value: 100, currency: 'ILS' }
 });
 
-/* ---------- a page per device ---------- */
+/* ---------- a page per product: phone-*.html for devices, item-*.html for the rest ---------- */
 const productShell = read('product.html'), categoryShell = read('category.html');
-for (const x of devices) {
-  const file = HM.phonePage(x), d = x.d || {}, cat = HM.CATS[x.c], img = image(x);
-  if (out[file]) throw new Error('Two devices share the page ' + file + ': ' + x.n);
+const NO_BRAND = { 'כללי': 1, 'המכשיר': 1 }; /* placeholders, not makers */
+const GUIDE_FOR = [[/ Qin /, 'guide-qin.html', 'השוואת דגמי Qin'], [/^Nokia /, 'guide-nokia.html', 'השוואת דגמי נוקיה'], [/כיסוי|מגן/, 'find.html', 'מה מתאים למכשיר שלי?']];
+const withHe = x => x.n + (HM.heName(x) ? ' (' + HM.heName(x) + ')' : '');
+/* the question people type, answered with facts of the shop. No price here: it is shown above and changes in the browser first */
+function localBuy(x) {
+  const cat = HM.CATS[x.c], name = esc(HM.heName(x) || x.n);
+  const like = all.filter(y => y.c === x.c && y !== x).sort((a, b) => (a.out - b.out) || ((b.s === x.s) - (a.s === x.s)) || ((b.b === x.b) - (a.b === x.b)) || a.rank - b.rank).slice(0, 6);
+  const guide = GUIDE_FOR.find(g => g[0].test(x.n));
+  return '<h2>' + name + ' באשקלון</h2>' +
+    '<p>' + (x.out ? 'המלאי של ' + esc(x.n) + ' אזל כרגע. אפשר לשאול אותנו מתי יגיע' : 'את ' + esc(x.n) + ' אפשר להזמין באתר או לקנות בחנות המכשיר') + ', הרצל 36, אשקלון (ליד בניין גור). לפני שמגיעים כדאי לוודא שיש במלאי: <a class="ltr" href="tel:0507779355">050-777-9355</a>.</p>' +
+    (x.models && x.models.length ? '<p>דגמים לבחירה: ' + x.models.map(esc).join(', ') + '.</p>' : '') +
+    '<ul>' + like.map(y => '<li><a href="' + HM.pageOf(y) + '">' + esc(y.n) + '</a></li>').join('') +
+    '<li><a href="' + HM.catPage(x.c) + '">כל המחלקה: ' + cat.name + '</a></li>' + (guide ? '<li><a href="' + guide[1] + '">' + guide[2] + '</a></li>' : '') + '</ul>';
+}
+for (const x of all) {
+  const dev = HM.isDevice(x), he = HM.heName(x);
+  const file = HM.pageOf(x), d = x.d || {}, cat = HM.CATS[x.c], img = image(x);
+  if (out[file]) throw new Error('Two products share the page ' + file + ': ' + x.n);
   const feats = (d.features || []).slice();
   if (d.colors && d.colors.length) feats.push('צבעים: ' + d.colors.map(c => c[0]).join(', '));
   if (d.warranty) feats.push(d.warranty);
   let h = productShell;
   h = head(h, {
-    file, image: img, title: x.n + ' – ' + (x.priced ? 'מחיר ומפרט' : 'מפרט') + ' | המכשיר אשקלון',
-    desc: short(x.n + (x.priced ? (x.stD ? ' החל מ־₪' : ' ב־₪') + x.p.toLocaleString('en-US') : '') + ' בחנות המכשיר, הרצל 36 אשקלון. ' + (d.desc || ''), 250),
+    file, image: img, title: he ? x.n + ' – ' + he + ' באשקלון | המכשיר' : x.n + ' – ' + (x.priced ? 'מחיר' : 'פרטים') + ' | המכשיר אשקלון',
+    desc: short(withHe(x) + (x.priced ? (x.stD ? ' החל מ־₪' : ' ב־₪') + x.p.toLocaleString('en-US') : '') + ' בחנות המכשיר, הרצל 36 אשקלון. ' + (d.desc || ''), 250),
     ld: { '@context': 'https://schema.org', '@graph': [
-      Object.assign({ '@type': 'Product', name: x.n, brand: { '@type': 'Brand', name: x.b }, category: PHONE_CATEGORY, url: SITE + file, description: d.desc || cat.desc },
-        img ? { image: SITE + img } : {},
-        x.priced ? { offers: { ...(x.stD ? { '@type': 'AggregateOffer', lowPrice: x.p, highPrice: x.p + Math.max(...x.stD) + Math.max(0, ...(x.colD || [])), offerCount: x.st.length * ((x.colD || []).length || 1) } : { '@type': 'Offer', price: x.p }), priceCurrency: 'ILS', url: SITE + file, seller: { '@id': SITE + '#store' }, ...(x.out ? { availability: 'https://schema.org/OutOfStock' } : {}), hasMerchantReturnPolicy: returnPolicy(x.p) } } : {}),
+      Object.assign({ '@type': 'Product', name: x.n, ...(he ? { alternateName: he } : {}), ...(NO_BRAND[x.b] ? {} : { brand: { '@type': 'Brand', name: x.b } }), category: dev ? PHONE_CATEGORY : cat.name, url: SITE + file, description: d.desc || cat.desc },
+        img && (dev || !HM.isIllus(img)) ? { image: SITE + img } : {},
+        x.priced && x.p > 0 ? { offers: { ...(x.stD ? { '@type': 'AggregateOffer', lowPrice: x.p, highPrice: x.p + Math.max(...x.stD) + Math.max(0, ...(x.colD || [])), offerCount: x.st.length * ((x.colD || []).length || 1) } : { '@type': 'Offer', price: x.p }), priceCurrency: 'ILS', url: SITE + file, seller: { '@id': SITE + '#store' }, ...(x.out ? { availability: 'https://schema.org/OutOfStock' } : {}), hasMerchantReturnPolicy: returnPolicy(x.p) } } : {}),
       crumbsLd([['דף הבית', ''], [cat.name, HM.catPage(x.c)], [x.n, file]])] }
   });
   h = fill(h, 'crumbs', '<li><a href="index.html">דף הבית</a></li><li><a href="' + HM.catPage(x.c) + '">' + cat.name + '</a></li><li aria-current="page">' + esc(x.n) + '</li>');
   h = fill(h, 'pBrand', esc(x.b));
   h = fill(h, 'pName', esc(x.n));
+  if (he) h = put(h, '<p class="alt-name" id="pAlt" hidden></p>', '<p class="alt-name" id="pAlt">' + esc(he) + '</p>');
+  h = put(h, '<section class="local-buy" id="localBuy" hidden></section>', '<section class="local-buy" id="localBuy">' + localBuy(x) + '</section>');
   h = fill(h, 'pPitch', (d.pitch || []).map(t => '<li>' + esc(t) + '</li>').join(''));
   h = fill(h, 'pNow', price(x));
   h = fill(h, 'pStockTxt', x.out ? 'המלאי אזל כרגע. אפשר לשאול אותנו מתי יגיע.' : 'אפשר להזמין. את הזמינות במלאי נאשר לכם לפני התשלום.');
@@ -128,7 +145,7 @@ for (const x of devices) {
 
 /* ---------- a page per department ---------- */
 const order = (a, b) => (a.out - b.out) || (HM.hasPhoto(b) - HM.hasPhoto(a)) || a.rank - b.rank; /* as in category.html */
-const li = x => '<li>' + (HM.isDevice(x) ? '<a href="' + HM.phonePage(x) + '">' + esc(x.n) + '</a>' : esc(x.n)) + ' – ' + price(x) + (x.out ? ' (אזל)' : '') + '</li>';
+const li = x => '<li>' + '<a href="' + HM.pageOf(x) + '">' + esc(x.n) + '</a>' + ' – ' + price(x) + (x.out ? ' (אזל)' : '') + '</li>';
 for (const c of cats.concat('accessories')) {
   const cat = HM.CATS[c], file = HM.catPage(c), list = all.filter(x => HM.inCat(x, c)).sort(order);
   const priced = list.filter(x => x.priced && x.p > 0).map(x => x.p);
@@ -139,7 +156,7 @@ for (const c of cats.concat('accessories')) {
     desc: short(cat.name + ' בחנות המכשיר, הרצל 36 אשקלון: ' + (list.length === 1 ? 'מוצר אחד' : list.length + ' מוצרים') + '.' + range + ' ' + cat.desc, 250),
     ld: { '@context': 'https://schema.org', '@graph': [
       { '@type': 'CollectionPage', name: cat.name + ' – המכשיר', url: SITE + file, description: cat.desc, about: { '@id': SITE + '#store' },
-        mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((x, i) => Object.assign({ '@type': 'ListItem', position: i + 1, name: x.n }, HM.isDevice(x) ? { url: SITE + HM.phonePage(x) } : {})) } },
+        mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.n, url: SITE + HM.pageOf(x) })) } },
       crumbsLd([['דף הבית', ''], [cat.name, file]])] }
   });
   h = fill(h, 'crumbName', cat.name);
@@ -223,7 +240,7 @@ out['llms.txt'] = '# המכשיר – הבית לסלולר ומחשבים, אש
 const old = {};
 for (const m of read('sitemap.xml').matchAll(/<loc>https:\/\/hamachshir\.net\/([^<]*)<\/loc><lastmod>([^<]*)/g)) old[m[1]] = m[2];
 let changed = 0;
-for (const f of fs.readdirSync(ROOT)) if (/^(phone|cat|guide|repair)-.*\.html$/.test(f) && !out[f]) { fs.unlinkSync(path.join(ROOT, f)); changed++; }
+for (const f of fs.readdirSync(ROOT)) if (/^(phone|item|cat|guide|repair)-.*\.html$/.test(f) && !out[f]) { fs.unlinkSync(path.join(ROOT, f)); changed++; }
 const lastmod = {};
 for (const f of Object.keys(out)) {
   const p = path.join(ROOT, f), before = fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : null;
@@ -238,5 +255,5 @@ const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.s
   fixed.map(f => [f, old[f] || today]).concat(gen.map(f => [f, lastmod[f]])).map(u => '  <url><loc>' + SITE + u[0] + '</loc><lastmod>' + u[1] + '</lastmod></url>').join('\n') + '\n</urlset>\n';
 if (xml !== read('sitemap.xml')) { fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml); changed++; }
 
-console.log(devices.length + ' devices, ' + cats.length + ' departments, ' + guideList.length + ' guides; ' + changed + ' files changed');
+console.log(devices.length + ' devices, ' + (all.length - devices.length) + ' other products, ' + cats.length + ' departments, ' + guideList.length + ' guides; ' + changed + ' files changed');
 process.exit(0); /* the page's own timers would keep Node running */
