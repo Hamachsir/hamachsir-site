@@ -7,6 +7,7 @@
 const fs = require('fs'), path = require('path');
 const { JSDOM } = require('jsdom');
 const guides = require('./guides');
+const categoryGuides = require('./category-guides');
 const repairs = require('./repairs');
 const otherNames = require('./names');
 const langs = require('./langs');
@@ -149,21 +150,27 @@ for (const x of all) {
 /* ---------- a page per department ---------- */
 const order = (a, b) => (a.out - b.out) || (HM.hasPhoto(b) - HM.hasPhoto(a)) || a.rank - b.rank; /* as in category.html */
 const li = x => '<li>' + '<a href="' + HM.pageOf(x) + '">' + esc(x.n) + '</a>' + ' – ' + price(x) + (x.out ? ' (אזל)' : '') + '</li>';
+const catGuides = categoryGuides({ all, price, link: x => '<a href="' + HM.phonePage(x) + '">' + esc(x.n) + '</a>' });
+const plain = s => s.replace(/<[^>]+>/g, '');
+const LOCAL_H1 = { kosher: 1, supported: 1, phones: 1, hadran: 1 }; /* the same departments as in category.html */
 for (const c of cats.concat('accessories')) {
+  const g = catGuides[c];
   const cat = HM.CATS[c], file = HM.catPage(c), list = all.filter(x => HM.inCat(x, c)).sort(order);
   const priced = list.filter(x => x.priced && x.p > 0).map(x => x.p);
   const range = priced.length > 1 ? ' מחירים: ₪' + Math.min(...priced) + ' עד ₪' + Math.max(...priced).toLocaleString('en-US') + '.' : '';
   let h = categoryShell;
   h = head(h, {
-    file, title: cat.name + ' באשקלון – דגמים ומחירים | המכשיר',
-    desc: short(cat.name + ' בחנות המכשיר, הרצל 36 אשקלון: ' + (list.length === 1 ? 'מוצר אחד' : list.length + ' מוצרים') + '.' + range + ' ' + cat.desc, 250),
+    file, title: g ? g.title : cat.name + ' באשקלון – דגמים ומחירים | המכשיר',
+    desc: g ? g.desc : short(cat.name + ' בחנות המכשיר, הרצל 36 אשקלון: ' + (list.length === 1 ? 'מוצר אחד' : list.length + ' מוצרים') + '.' + range + ' ' + cat.desc, 250),
     ld: { '@context': 'https://schema.org', '@graph': [
       { '@type': 'CollectionPage', name: cat.name + ' – המכשיר', url: SITE + file, description: cat.desc, about: { '@id': SITE + '#store' },
         mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.n, url: SITE + HM.pageOf(x) })) } },
+      ...(g ? [{ '@type': 'FAQPage', url: SITE + file, mainEntity: g.faq.map(q => ({ '@type': 'Question', name: plain(q[0]), acceptedAnswer: { '@type': 'Answer', text: plain(q[1]) } })) }] : []),
       crumbsLd([['דף הבית', ''], [cat.name, file]])] }
   });
+  if (g) h = put(h, '<section class="cat-guide guide" id="catGuide" hidden></section>', '<section class="cat-guide guide" id="catGuide">' + g.html + '\n<h2>שאלות נפוצות</h2>\n' + g.faq.map(q => '<h3>' + q[0] + '</h3>\n<p>' + q[1] + '</p>').join('\n') + '</section>');
   h = fill(h, 'crumbName', cat.name);
-  h = fill(h, 'catTitle', cat.name);
+  h = fill(h, 'catTitle', cat.name + (LOCAL_H1[c] ? ' באשקלון' : ''));
   h = fill(h, 'catDesc', cat.desc);
   h = fill(h, 'catCount', list.length === 1 ? 'מוצר אחד' : list.length + ' מוצרים');
   h = fill(h, 'grid', list.slice(0, 12).map(HM.card).join(''));
@@ -198,7 +205,7 @@ for (const g of guideList) {
     crumbsLd([['דף הבית', ''], ['מדריכי קנייה', 'guides.html'], [g.h1, g.file]])] },
     '<li><a href="guides.html">מדריכי קנייה</a></li><li aria-current="page">' + g.h1 + '</li>');
 }
-const GUIDE_PIC = { 'guide-kosher-ashkelon.html': 'hero2/t-kosher.webp', 'guide-kosher-or-supported.html': 'hero2/kosher.webp', 'guide-qin.html': 'hero2/t-supported.webp', 'guide-nokia.html': 'cat-supported.webp', 'guide-filter.html': 'filter-seal-s.webp', 'guide-screen-repair.html': 'hero2/repair.webp' };
+const GUIDE_PIC = { 'guide-kosher-best.html': 'hero2/t-kosher.webp', 'guide-kosher-ashkelon.html': 'hero2/t-kosher.webp', 'guide-kosher-or-supported.html': 'hero2/kosher.webp', 'guide-qin.html': 'hero2/t-supported.webp', 'guide-nokia.html': 'cat-supported.webp', 'guide-filter.html': 'filter-seal-s.webp', 'guide-screen-repair.html': 'hero2/repair.webp' };
 out['guides.html'] = guidePage('guides.html', 'מדריכי קנייה: מכשירים כשרים, סינון ותיקונים | המכשיר אשקלון', 'תשובות של חנות המכשיר באשקלון לשאלות של לקוחות: איזה מכשיר כשר לקנות, השוואת דגמי Qin ונוקיה, איך בוחרים סינון ותיקון מסך.',
   '<h1>מדריכי קנייה</h1>\n<p class="lead">תשובות קצרות לשאלות ששואלים אותנו בחנות, עם הדגמים והמחירים שלנו.</p>\n<ul class="guide-list">' + guideList.map(g => '<li><img src="img/' + GUIDE_PIC[g.file] + '" alt="" width="110" height="80" loading="lazy" decoding="async"><div><a href="' + g.file + '"><b>' + g.h1 + '</b></a><br>' + g.desc + '</div></li>').join('') + '</ul>',
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'מדריכי קנייה – המכשיר', url: SITE + 'guides.html', about: { '@id': SITE + '#store' } }, '<li aria-current="page">מדריכי קנייה</li>');

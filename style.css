@@ -1623,3 +1623,10 @@ html[data-v="2"] .lang-page :is(h1,h2){font-weight:700;letter-spacing:0;line-hei
 .lp-also a{color:inherit}
 .lp-foot{padding:20px 0}
 .lang-page .ul{text-decoration:underline;text-underline-offset:3px}
+
+/* הסבר ושאלות מתחת למוצרים במחלקות הכשרות */
+.cat-guide{margin-top:34px;max-width:900px;line-height:1.7}
+.cat-guide h2{font-size:22px;margin:26px 0 8px}
+.cat-guide h3{font-size:17px;margin:16px 0 4px}
+.cat-guide p{margin:0 0 10px}
+.cat-guide a{color:var(--brand);text-decoration:underline}
