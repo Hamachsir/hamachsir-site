@@ -5,7 +5,7 @@ name: Build readable pages
 on:
   push:
     branches: [main]
-    paths: [prices.json, products.json, site.js, product.html, product.js, category.html, store.html, hadran.html, filter.html, 'tools/**', .github/workflows/build-pages.yml]
+    paths: [prices.json, products.json, site.js, product.html, product.js, category.html, store.html, hadran.html, filter.html, plans.html, 'tools/**', .github/workflows/build-pages.yml]
   workflow_dispatch:
 
 permissions:

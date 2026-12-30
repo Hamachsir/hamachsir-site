@@ -222,6 +222,28 @@ test('plan form: need is required, exact message, sent once, asks for no ID or c
   await p.context().close();
 });
 
+test('SIM pages in other languages: linked both ways, in the sitemap, message also in Hebrew, no prices', async () => {
+  const root = path.join(__dirname, '..'), read = f => fs.readFileSync(path.join(root, f), 'utf8'), map = read('sitemap.xml'), he = read('plans.html');
+  const langs = require('../tools/langs').map(l => l.code), alts = h => h.match(/<link rel="alternate" hreflang[^>]*>/g).join();
+  assert.equal(he.match(/"@type": "FAQPage"/g).length, 1);
+  for (const l of langs) {
+    const f = 'sim-' + l + '.html', p = await open(f);
+    assert.deepEqual(p.errors, [], f); assert.equal(await p.locator('h1').count(), 1, f);
+    assert.equal(await p.getAttribute('html', 'lang'), l);
+    assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), f + ' is wider than the phone');
+    assert.ok(map.includes('/' + f + '<')); assert.equal(alts(read(f)), alts(he), f);
+    const wa = await p.locator('.lp-wa a').evaluateAll(a => a.map(x => decodeURIComponent(x.href)));
+    assert.equal(wa.length, 4); assert.match(wa[2], /^https:\/\/wa\.me\/972507779355\?text=.+\nשלום, אני צריך\/ה סים בתשלום מראש \(טוקמן\)$/);
+    assert.doesNotMatch(await p.textContent('main'), /₪|\bILS\b|vpn/i);
+    await p.context().close();
+  }
+  const p = await open('index.html');
+  for (const [q, f] of [['сим карта', 'sim-ru'], ['ซิมการ์ด', 'sim-th'], ['شريحة', 'sim-ar'], ['carte sim', 'sim-fr'], ['prepaid sim', 'sim-en'], ['סימים', 'plans'], ['טוקמנים', 'plans']]) {
+    await p.fill('#q', q); assert.equal(await p.locator('#suggest a[href="' + f + '.html"]').count(), 1, q);
+  }
+  await p.context().close();
+});
+
 test('quick order: from a card, from a product page and for a product that is not on the site', async () => {
   let p = await open('category.html?c=phones');
   const x = await p.evaluate(() => { const b = document.querySelector('[data-quick]:not([data-quick=""])'); const y = HM.byId(b.dataset.quick); return { id: y.id, n: y.n, p: y.p }; });

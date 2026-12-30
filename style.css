@@ -1601,3 +1601,25 @@ header.site .burger{display:inline-flex}
 .local-buy p{margin:0 0 10px}
 .local-buy ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px}
 .local-buy a{color:var(--brand);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:4px 0}
+
+/* ---------- דפי סים בשפות אחרות (sim-*.html) וקישורי השפות ---------- */
+.lang-row{display:flex;flex-wrap:wrap;gap:4px 16px}
+.lang-row a{display:inline-block;padding:4px 0;text-decoration:underline;text-underline-offset:3px}
+nav.lang-row{margin:14px 0 0}
+nav.lang-row a{color:var(--brand)}
+.lang-page,.lang-page h1,.lang-page h2,.lang-page h3,html[data-v="2"] .lang-page h1,html[data-v="2"] .lang-page h2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Thai","Leelawadee UI",Tahoma,Arial,sans-serif}
+html[data-v="2"] .lang-page :is(h1,h2){font-weight:700;letter-spacing:0;line-height:1.35}
+.lp-skip{position:absolute;inset-inline-start:-9999px}
+.lp-skip:focus{inset-inline-start:8px;top:8px;z-index:9;background:#fff;padding:10px}
+.lp-top{background:var(--surface);border-bottom:1px solid var(--line)}
+.lp-top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding-block:10px}
+.lp-top img{height:52px;width:auto;display:block}
+.lp-top nav{display:flex;flex-wrap:wrap;gap:0 16px}
+.lp-top nav a{padding:8px 0;color:var(--brand)}
+.lp-top nav a[aria-current]{color:var(--ink);font-weight:700;border-bottom:2px solid var(--tag)}
+.lp-wa{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:18px 0 0}
+.lp-wa .btn{text-align:center;justify-content:center;white-space:normal}
+.lp-hours{list-style:none;padding:0;margin:10px 0 0;line-height:1.9}
+.lp-also a{color:inherit}
+.lp-foot{padding:20px 0}
+.lang-page .ul{text-decoration:underline;text-underline-offset:3px}

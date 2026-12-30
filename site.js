@@ -631,7 +631,7 @@
     return '<footer><div class="wrap cols">' +
       '<div><a class="logo" href="index.html"><img src="img/logo-dark.webp" alt="המכשיר" width="360" height="175" loading="lazy"></a><p style="font-size:14px;margin:12px 0 0">הבית לסלולר ומחשבים באשקלון. מכירה, תיקון, אביזרים, ניוד קווים וסינון תוכן.</p><p style="font-size:13px;margin:10px 0 0">🕯️ האתר שומר שבת. בשבת ובחג לא מטפלים בהזמנות.</p><p style="font-size:13px;margin:10px 0 0">התמונות באתר להמחשה בלבד ואינן מחייבות. הדגם והמפרט שבדף המוצר הם הקובעים. הופעת מוצר באתר אינה התחייבות שהוא במלאי, וההזמנה סופית רק אחרי שנאשר אותה. <a class="ul" href="terms.html#order">פרטים בתקנון</a></p></div>' +
       '<div><h2 class="fh">מחלקות</h2><ul class="f-cats">' + navItems().map(function (n) { return '<li><a href="' + catUrl(n[0]) + '">' + n[1] + '</a></li>'; }).join('') + '</ul></div>' +
-      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="plans.html">חיבור לחברות התקשורת</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">הדרן ואפוד (משווק מורשה של הדרן)</a></li><li><a href="kosherplay.html">סינון כשר פליי</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
+      '<div><h2 class="fh">מידע</h2><ul><li><a href="terms.html">תקנון האתר</a></li><li><a href="terms.html#returns">החזרות ומדיניות ביטול</a></li><li><a href="terms.html#warranty">אחריות</a></li><li><a href="privacy.html">מדיניות פרטיות</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="index.html#faq">שאלות נפוצות</a></li><li><a href="repair.html">מעבדת תיקונים</a></li><li><a href="plans.html">כרטיסי סים וחיבור לחברות התקשורת</a></li><li class="lang-row"><a href="sim-ru.html" lang="ru" hreflang="ru">Русский</a><a href="sim-th.html" lang="th" hreflang="th">ไทย</a><a href="sim-en.html" lang="en" hreflang="en">English</a><a href="sim-fr.html" lang="fr" hreflang="fr">Français</a><a href="sim-ar.html" lang="ar" hreflang="ar">العربية</a></li><li><a href="guides.html">מדריכי קנייה</a></li><li><a href="hadran.html">הדרן ואפוד (משווק מורשה של הדרן)</a></li><li><a href="kosherplay.html">סינון כשר פליי</a></li><li><a href="filter.html">בפיקוח המכשיר</a></li><li><a href="store.html">תצוגה מהחנות</a></li></ul></div>' +
       '<div><h2 class="fh" id="contact">יצירת קשר</h2><ul><li>📍 הרצל 36, אשקלון (ליד בניין גור) · <a class="ul" href="https://waze.com/ul/hsv8s5h2gv" target="_blank" rel="noopener">ניווט ב־Waze</a></li><li>📞 <a class="ltr" href="tel:0507779355">050-777-9355</a></li><li>✉️ <a class="ltr" href="mailto:hamachsir@gmail.com">hamachsir@gmail.com</a></li><li>🕘 שעות פתיחה: א׳–ה׳ 10:30–18:00 (ג׳ עד 15:00) · ו׳ 10:30–12:30 · שבת סגור</li></ul>' +
       '<div class="pay"><span>מזומן</span><span>אשראי</span><span>תשלומים</span></div></div>' +
       '</div><div class="bottom"><span>© המכשיר – הבית לסלולר ומחשבים · <a href="cancel.html"><b>ביטול עסקה</b></a> · <a href="accessibility.html">נגישות</a></span><span>הרצל 36, אשקלון · <a class="ltr" href="tel:0507779355">050-777-9355</a></span></div></footer>' +
@@ -873,7 +873,13 @@
   var SERVICES = [
     { rx: /איזה|מתאים|לבחור|עזרה/, n: 'איזה מכשיר מתאים לי?', u: 'find.html', ic: 'i-search' },
     { rx: /תיקו|לתקן|מעבדה|שבור|החלפת (מסך|סוללה)/, n: 'תיקונים במעבדה של החנות', u: 'repair.html', ic: 'i-tools' },
-    { rx: /ניוד|לנייד|חביל(ה|ת|ות)|תקשורת|טוקמן|תשלום מראש|(^|\s)(סים|קו|קווים)(?!\S)/, n: 'חיבור לחברות התקשורת וניוד קו', u: 'plans.html', ic: 'i-sim' },
+    /* מי שכותב בשפה אחרת מגיע לדף בשפה שלו (tools/langs.js) */
+    { rx: /[\u0400-\u04FF]/, n: 'Сим-карты, телефоны, ремонт', u: 'sim-ru.html', ic: 'i-sim' },
+    { rx: /[\u0E00-\u0E7F]/, n: 'ซิมการ์ด โทรศัพท์ ซ่อมมือถือ', u: 'sim-th.html', ic: 'i-sim' },
+    { rx: /[\u0600-\u06FF]/, n: 'شرائح SIM، هواتف، تصليح', u: 'sim-ar.html', ic: 'i-sim' },
+    { rx: /(^|\s)(carte sim|forfait|pr[ée]pay[ée]e?)(?!\S)/i, n: 'Cartes SIM et lignes mobiles', u: 'sim-fr.html', ic: 'i-sim' },
+    { rx: /(^|\s)(sim|sims|sim cards?|prepaid|talkman|phone line)(?!\S)/i, n: 'SIM cards and phone lines', u: 'sim-en.html', ic: 'i-sim' },
+    { rx: /ניוד|לנייד|חביל(ה|ת|ות)|תקשורת|טוקמ[ןנ]|תשלום מראש|(^|\s)(סים|סימים|קו|קווים)(?!\S)/, n: 'חיבור לחברות התקשורת וניוד קו', u: 'plans.html', ic: 'i-sim' },
     { rx: /סינו|לסנן|פיקוח/, n: 'הסינון של המכשיר, גם לאייפון', u: 'filter.html', ic: 'i-shield' },
     { rx: /פליי/, n: 'סינון כשר פליי', u: 'kosherplay.html', ic: 'i-shield' },
     { rx: /סינו|לסנן|הדרן|אפוד/, n: 'סינון הדרן ואפוד', u: 'hadran.html', ic: 'i-shield' }
@@ -1222,7 +1228,7 @@
       .replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>')
       .replace(/https:\/\/(?:www\.)?hamachshir\.net\/[\w.\/?=%-]*/g, function (u) {
         u = u.replace(/[.)]+$/, '');
-        var label = /product\.html/.test(u) ? 'לדף המוצר' : /kosherplay/.test(u) ? 'לדף כשר פליי' : /hadran/.test(u) ? 'לדף הדרן ואפוד' : /filter/.test(u) ? 'לדף הסינון שלנו' : /repair/.test(u) ? 'לפתיחת פנייה לתיקון' : /cancel/.test(u) ? 'לטופס ביטול עסקה' : /terms/.test(u) ? 'לתקנון' : /find\.html/.test(u) ? 'לעזרה בבחירת מכשיר' : /c=pcgear/.test(u) ? 'לציוד למחשב' : /c=kosher/.test(u) ? 'למכשירים כשרים' : /c=supported/.test(u) ? 'למכשירים תומכי כשר' : /[?]q=/.test(u) ? 'לכל התוצאות' : /category/.test(u) ? 'לקטגוריה באתר' : 'לדף באתר';
+        var label = /sim-ru/.test(u) ? 'Открыть' : /sim-th/.test(u) ? 'เปิดหน้า' : /sim-ar/.test(u) ? 'افتح الصفحة' : /product\.html/.test(u) ? 'לדף המוצר' : /kosherplay/.test(u) ? 'לדף כשר פליי' : /hadran/.test(u) ? 'לדף הדרן ואפוד' : /filter/.test(u) ? 'לדף הסינון שלנו' : /repair/.test(u) ? 'לפתיחת פנייה לתיקון' : /cancel/.test(u) ? 'לטופס ביטול עסקה' : /terms/.test(u) ? 'לתקנון' : /find\.html/.test(u) ? 'לעזרה בבחירת מכשיר' : /c=pcgear/.test(u) ? 'לציוד למחשב' : /c=kosher/.test(u) ? 'למכשירים כשרים' : /c=supported/.test(u) ? 'למכשירים תומכי כשר' : /[?]q=/.test(u) ? 'לכל התוצאות' : /category/.test(u) ? 'לקטגוריה באתר' : 'לדף באתר';
         return '<a href="' + u + '">' + label + ' ←</a>';
       })
       .replace(/\n/g, '<br>');
@@ -1234,6 +1240,9 @@
      לעריכת תשובה: משנים את הטקסט ברשימה. r = מילים שמפעילות את התשובה */
   var SITE = 'https://hamachshir.net/', WA_LINE = 'אפשר ללחוץ כאן למטה ולהמשיך עם נציג בוואטסאפ.';
   var ANSWERS = [
+    { only: 1, r: /[\u0400-\u04FF]/, a: 'Здравствуйте! Страница на русском: сим-карты, адрес и часы работы.\n' + SITE + 'sim-ru.html' },
+    { only: 1, r: /[\u0E00-\u0E7F]/, a: 'สวัสดี! หน้าภาษาไทย: ซิมการ์ด ที่อยู่ และเวลาเปิดร้าน\n' + SITE + 'sim-th.html' },
+    { only: 1, r: /[\u0600-\u06FF]/, a: 'مرحبًا! صفحة بالعربية: شرائح SIM، العنوان وساعات العمل.\n' + SITE + 'sim-ar.html' },
     { r: /vpn|טכנולוג|איך זה (בנוי|עובד מבפנים)/i, a: 'את הפרטים הטכניים נשמח להסביר בחנות או בוואטסאפ.' },
     { r: /שעות|פתוח|סגור|מתי אתם|(ב|יום )(שישי|שבת)/, a: 'אנחנו פתוחים:\n- ראשון עד חמישי 10:30–18:00, ביום שלישי עד 15:00\n- שישי 10:30–12:30\n- שבת וחג סגור' },
     { r: /כתובת|איפה (אתם|החנות|נמצא)|להגיע|חניה|נגיש|רמפה/, a: 'החנות בהרצל 36, אשקלון, ליד בניין גור. אין מדרגה בכניסה, יש רמפה, ויש חניה בקרבת מקום.' },
@@ -1248,7 +1257,7 @@
     { only: 1, r: /(הדרן|אפוד).*(אייפון|iphone|אפל)|(אייפון|iphone|אפל).*(הדרן|אפוד)/i, a: 'את הדרן ואת אפוד אנחנו לא מציעים לאייפון. לאייפון יש את הסינון של החנות, "בפיקוח המכשיר":\n' + SITE + 'filter.html' },
     { r: /הדרן|אפוד/, a: 'אנחנו משווק מורשה של הדרן באזור אשקלון. בדף הזה יש את כל המסלולים של הדרן ושל אפוד, עם המחירים וההבדלים:\n' + SITE + 'hadran.html\nלא בטוחים מה מתאים? נעזור לבחור בוואטסאפ.' },
     { r: /סינון|סינונ|לסנן|פיקוח/, a: 'הסינון של החנות, "בפיקוח המכשיר", קיים גם לאייפון וגם לאנדרואיד. הוא עולה 35 ₪ לחודש והתקנה חד־פעמית בחנות 80 ₪:\n' + SITE + 'filter.html\nיש גם את הדרן ואפוד:\n' + SITE + 'hadran.html\nמתקינים בחנות, וגם מרחוק בתוספת תשלום. פרטים על התקנה מרחוק בטלפון 050-777-9355.' },
-    { r: /ניוד|(^|\s)(כרטיס )?[הבל]?סים(?!\S)|חביל(ה|ת|ות)|קו חדש|טוקמן|תשלום מראש|חבר(ה|ת|ות) ה?(תקשורת|סלולר)/, a: 'נשמח לעזור עם סים, חבילה וניוד קו. ממלאים כאן בקשה קצרה ונחזור אליכם עם הצעה:\n' + SITE + 'plans.html' },
+    { r: /ניוד|(^|\s)(כרטיסי? )?[הבל]?(סים|סימים)(?!\S)|חביל(ה|ת|ות)|קו חדש|טוקמ[ןנ]|תשלום מראש|חבר(ה|ת|ות) ה?(תקשורת|סלולר)/, a: 'נשמח לעזור עם סים, חבילה וניוד קו. ממלאים כאן בקשה קצרה ונחזור אליכם עם הצעה:\n' + SITE + 'plans.html' },
     { r: /(טלפון|פלאפון|מכשיר).*(מבוגר|קשיש|סבא|סבתא|ילד|לבן שלי|לבת שלי|מתאים לי)|לבחור (טלפון|מכשיר|פלאפון)|^\s*ל?(מבוגרים|ילדים)\s*$/, a: 'עונים על כמה שאלות קצרות, ורואים אילו מכשירים מתאימים, עם מחיר:\n' + SITE + 'find.html\nאפשר גם להתייעץ איתנו בחנות או בוואטסאפ.' },
     { r: /(^|\s)ה?(מחשבים|מחשב נייד|לפטופ|לפטופים)(?!\S)/, a: 'מחשבים לא נמכרים כרגע באתר. אנחנו מתקנים מחשבים ולפטופים, ויש ציוד נלווה כמו עכברים, מקלדות ומטענים:\n' + SITE + 'cat-pcgear.html' },
     { r: /(קונים|לוקחים|מחליפים).*(ישן|ישנים|ישנה|משומש|משומשים|יד ?שני)|טרייד/, a: 'על מכשירים ישנים עונים לכם אישית. כתבו לנו את הדגם ואת המצב שלו. ' + WA_LINE },
